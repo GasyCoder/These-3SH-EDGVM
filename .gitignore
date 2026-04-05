@@ -1,0 +1,18 @@
+# Fichiers temporaires LibreOffice
+.~lock.*
+
+# Exports docx individuels (seul these-complet.docx est versionné)
+00_*.docx
+01_*.docx
+02_*.docx
+03_*.docx
+04_*.docx
+05_*.docx
+06_*.docx
+07_*.docx
+
+# Template pandoc
+reference-template.docx
+
+# CSL-JSON (on garde le .bib)
+references.json
