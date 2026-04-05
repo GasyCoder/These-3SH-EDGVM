@@ -567,13 +567,15 @@ Le chapitre suivant décrit le terrain, la population et les instruments de coll
 
 \newpage
 
-# CHAPITRE 6 : TERRAIN, POPULATION ET INSTRUMENTS DE COLLECTE
+# CHAPITRE 6 : PRÉSENTATION DU TERRAIN D'ÉTUDE
 
-Le chapitre précédent a posé les choix épistémologiques et le design de recherche. Ce chapitre entre dans le concret. Où va-t-on collecter les données ? Auprès de qui ? Avec quels outils ? Ces questions n'ont rien de routinier. Dans un contexte comme celui de l'UMG, où les organigrammes ne reflètent pas toujours la réalité du travail et où les bases de données du personnel sont incomplètes, chaque décision méthodologique doit être justifiée et adaptée au terrain.
+Le chapitre précédent a posé les choix épistémologiques et le design de recherche. Avant de décrire les matériels et les méthodes mobilisés, il convient de présenter le terrain sur lequel la recherche se déploie. Dans un contexte comme celui de l'enseignement supérieur malgache, où les réalités institutionnelles varient fortement d'une université a l'autre et d'un service a l'autre, la connaissance fine du terrain conditionne la pertinence de chaque décision méthodologique.
 
 ## 6.1 Description du terrain principal : Université de Mahajanga
 
-L'Université de Mahajanga constitue le terrain principal de la recherche. Située dans la région Boeny, au nord-ouest de Madagascar, sur la côte du Canal de Mozambique, elle est l'une des six universités publiques historiques du pays. Son histoire commence en 1977 avec la création de l'École supérieure de chirurgie dentaire (ESCD). En 1982, des formations en médecine et en sciences naturelles viennent s'ajouter, et l'institution acquiert le statut d'université à part entière en 1983. Depuis lors, l'UMG n'a cessé de se diversifier. Elle regroupe aujourd'hui quatorze établissements répartis en plusieurs catégories, couvrant des domaines aussi variés que la médecine, les sciences fondamentales, la gestion, le droit, le tourisme, la pharmacie ou l'agronomie.
+L'Université de Mahajanga constitue le terrain principal de la recherche. Située dans la région Boeny, au nord-ouest de Madagascar, sur la côte du Canal de Mozambique, elle est l'une des six universités publiques historiques du pays. Son histoire commence en 1977 avec la création de l'École supérieure de chirurgie dentaire (ESCD). En 1982, des formations en médecine et en sciences naturelles viennent s'ajouter, et l'institution acquiert le statut d'université a part entière en 1983. Depuis lors, l'UMG n'a cessé de se diversifier. Elle regroupe aujourd'hui quatorze établissements répartis en plusieurs catégories, couvrant des domaines aussi variés que la médecine, les sciences fondamentales, la gestion, le droit, le tourisme, la pharmacie ou l'agronomie.
+
+### 6.1.1 Structure institutionnelle
 
 La figure 2 présente la structure institutionnelle de l'UMG sous forme d'organigramme, et le tableau 3 en détaille la composition.
 
@@ -605,9 +607,9 @@ La figure 2 présente la structure institutionnelle de l'UMG sous forme d'organi
 
 *Source : Site officiel de l'Université de Mahajanga (www.mahajanga-univ.mg), 2026.*
 
-En termes d'effectifs, l'UMG accueille environ 40 000 étudiants, encadrés par quelque 500 enseignants et enseignants-chercheurs. Le personnel administratif et technique (PATS) compte 547 agents. L'institution est actuellement dirigée par le Professeur RANDRIANAMBININA Blanchard, onzième président de l'UMG, dont le mandat couvre la période 2022-2028. Le campus principal est situé à Ambondrona, dans la ville de Mahajanga.
+### 6.1.2 Effectifs et gouvernance
 
-Ce qui rend l'UMG intéressante comme terrain, c'est précisément sa diversité interne. D'un établissement à l'autre, les pratiques de gestion numérique varient fortement. Certaines facultés ont commencé à informatiser la gestion des notes. D'autres fonctionnent encore avec des registres papier et des procès-verbaux manuscrits. Les services centraux de la présidence (finances, ressources humaines, patrimoine, baccalauréat, service TIC) présentent eux aussi des niveaux d'appropriation très différents. Cette hétérogénéité est un atout pour la recherche : elle permet des comparaisons internes qui seraient impossibles dans une institution plus homogène.
+En termes d'effectifs, l'UMG accueille environ 40 000 étudiants, encadrés par quelque 500 enseignants et enseignants-chercheurs. Le personnel administratif et technique (PATS) compte 547 agents. L'institution est actuellement dirigée par le Professeur RANDRIANAMBININA Blanchard, onzième président de l'UMG, dont le mandat couvre la période 2022-2028. Le campus principal est situé a Ambondrona, dans la ville de Mahajanga.
 
 Le tableau 4 synthétise les effectifs par catégorie d'acteurs.
 
@@ -622,11 +624,17 @@ Le tableau 4 synthétise les effectifs par catégorie d'acteurs.
 
 *Source : Site officiel de l'UMG, 2026.*
 
-L'accès au terrain repose sur une posture de recherche endogène, dans laquelle le chercheur occupe simultanément une fonction au sein de l'institution étudiée. Cette immersion professionnelle confère une connaissance approfondie des acteurs, des circuits de décision et des blocages récurrents. Elle facilite également la mobilisation des canaux institutionnels pour l'administration des questionnaires et l'organisation des entretiens. Ce type de posture, qualifié de « praticien-chercheur » dans la littérature [@paille_analyse_2016], présente des avantages méthodologiques indéniables en termes d'accès aux données et de compréhension contextuelle. Le risque de biais inhérent à cette double posture est pris en compte dans le protocole méthodologique, notamment par la triangulation des sources, la tenue d'un journal de réflexivité et la mise en place de procédures de distanciation analytique.
+### 6.1.3 Hétérogénéité des pratiques numériques
+
+Ce qui rend l'UMG intéressante comme terrain, c'est précisément sa diversité interne. D'un établissement a l'autre, les pratiques de gestion numérique varient fortement. Certaines facultés ont commencé a informatiser la gestion des notes. D'autres fonctionnent encore avec des registres papier et des procès-verbaux manuscrits. Les services centraux de la présidence (finances, ressources humaines, patrimoine, baccalauréat, service TIC) présentent eux aussi des niveaux d'appropriation très différents. Cette hétérogénéité est un atout pour la recherche : elle permet des comparaisons internes qui seraient impossibles dans une institution plus homogène.
+
+### 6.1.4 Posture de recherche endogène et accès au terrain
+
+L'accès au terrain repose sur une posture de recherche endogène, dans laquelle le chercheur occupe simultanément une fonction au sein de l'institution étudiée. Cette immersion professionnelle confère une connaissance approfondie des acteurs, des circuits de décision et des blocages récurrents. Elle facilite également la mobilisation des canaux institutionnels pour l'administration des questionnaires et l'organisation des entretiens. Ce type de posture, qualifié de « praticien-chercheur » dans la littérature [@paille_analyse_2016], présente des avantages méthodologiques indéniables en termes d'accès aux données et de compréhension contextuelle. Le risque de biais inhérent a cette double posture est pris en compte dans le protocole méthodologique, notamment par la triangulation des sources, la tenue d'un journal de réflexivité et la mise en place de procédures de distanciation analytique.
 
 ## 6.2 Description des cinq universités nationales comparatives
 
-Les cinq autres universités publiques historiques de Madagascar servent de terrain comparatif. Il ne s'agit pas de les étudier avec la même profondeur que l'UMG. L'objectif est plus modeste : recueillir suffisamment de données pour savoir si les constats faits à Mahajanga sont spécifiques ou partagés.
+Les cinq autres universités publiques historiques de Madagascar servent de terrain comparatif. Il ne s'agit pas de les étudier avec la meme profondeur que l'UMG. L'objectif est plus modeste : recueillir suffisamment de données pour savoir si les constats faits a Mahajanga sont spécifiques ou partagés.
 
 La figure 3 localise les six universités publiques historiques sur le territoire national, et le tableau 5 en résume les caractéristiques.
 
@@ -643,56 +651,207 @@ La figure 3 localise les six universités publiques historiques sur le territoir
 | Université de Toliara | Toliara | Atsimo-Andrefana | 1973 | Halieutique, sciences marines ; contraintes de connectivité |
 | **Université de Mahajanga** | **Mahajanga** | **Boeny** | **1977** | **14 établissements ; 3 écoles doctorales ; terrain principal** |
 
-*Sources : Ministère de l'Enseignement Supérieur et de la Recherche Scientifique (MESupReS) ; Wikipédia « Enseignement supérieur à Madagascar ».*
+*Sources : Ministère de l'Enseignement Supérieur et de la Recherche Scientifique (MESupReS) ; Wikipédia « Enseignement supérieur a Madagascar ».*
 
-L'Université d'Antananarivo est la plus grande et la plus ancienne. Elle dispose de davantage de ressources et de partenariats, notamment le Dispositif de Formation Ouverte et À Distance (DFOAD). Les universités de Fianarantsoa, Toamasina, Antsiranana et Toliara partagent avec l'UMG une situation périphérique, avec des contraintes similaires en matière de connectivité et de moyens. La comparaison entre ces établissements permettra de distinguer ce qui relève du contexte national commun et ce qui tient aux spécificités locales de chaque université.
+L'Université d'Antananarivo est la plus grande et la plus ancienne. Elle dispose de davantage de ressources et de partenariats, notamment le Dispositif de Formation Ouverte et A Distance (DFOAD). Les universités de Fianarantsoa, Toamasina, Antsiranana et Toliara partagent avec l'UMG une situation périphérique, avec des contraintes similaires en matière de connectivité et de moyens. La comparaison entre ces établissements permettra de distinguer ce qui relève du contexte national commun et ce qui tient aux spécificités locales de chaque université.
 
 Il convient de noter que le paysage universitaire public malgache s'est élargi depuis 2013, avec la création de nouvelles universités (Vakinankaratra en 2013, Itasy en 2015, et quatre autres en 2025). Toutefois, seules les six universités historiques sont retenues dans le périmètre comparatif de cette recherche, en raison de leur ancienneté, de leur taille et de la maturité relative de leurs structures organisationnelles.
 
-Un questionnaire allégé sera administré dans ces cinq universités, ciblant 50 à 100 répondants au total. Les résultats serviront de base de comparaison pour les analyses inter-établissements du chapitre 9. Quelques entretiens exploratoires pourront compléter ces données si les conditions le permettent.
+Un questionnaire allégé sera administré dans ces cinq universités, ciblant 50 a 100 répondants au total. Les résultats serviront de base de comparaison pour les analyses inter-établissements. Quelques entretiens exploratoires pourront compléter ces données si les conditions le permettent.
 
-## 6.3 Population cible
+Le chapitre suivant présente les matériels mobilisés pour la collecte, le traitement et l'analyse des données.
 
-La population cible comprend l'ensemble des acteurs impliqués dans la gestion pédagogique et administrative de l'UMG. Trois catégories sont distinguées, non pas par commodité mais parce qu'elles correspondent à des positions, des contraintes et des logiques d'action différentes face au numérique.
 
-Les enseignants, d'abord. Ils sont au coeur du volet pédagogique. Ce sont eux qui saisissent les notes, qui organisent les cours, qui interagissent avec les étudiants. Leur rapport au numérique est conditionné par leur discipline, leur génération, leur formation, leur charge de travail. Un enseignant en informatique et un enseignant en lettres ne vivent pas le numérique de la même manière.
+\newpage
 
-Les personnels administratifs et techniques, ensuite. Ils gèrent les inscriptions, traitent les dossiers, assurent la logistique des examens, tiennent les comptes, s'occupent du patrimoine. Leur travail est fait de procédures répétitives qui sont, en théorie, les premières candidates à la numérisation. Mais en pratique, beaucoup de ces agents ont appris leur métier sur papier et n'ont jamais reçu de formation au numérique.
+# CHAPITRE 7 : MATÉRIELS
 
-Les responsables institutionnels, enfin. Doyens, directeurs, chefs de service, vice-présidents. Ils prennent les décisions, fixent les priorités, allouent les ressources. Leur vision du numérique détermine en grande partie ce qui se passe dans les services qu'ils dirigent. Un doyen convaincu de l'intérêt du numérique peut faire avancer les choses dans sa faculté, même avec peu de moyens. Un doyen indifférent ou hostile peut bloquer toute initiative, même quand les outils sont disponibles.
+Le chapitre précédent a décrit le terrain d'étude. Celui-ci présente l'ensemble des matériels mobilisés pour la recherche. Dans une thèse en sciences de gestion portant sur la transformation numérique, les matériels ne se limitent pas aux équipements physiques du chercheur. Ils englobent aussi les instruments de collecte de données, les logiciels d'analyse et les ressources d'infrastructure sans lesquels la démarche empirique ne pourrait pas se déployer.
 
-Le tableau 6 résume les trois catégories de la population cible et leurs caractéristiques.
+## 7.1 Matériels de collecte de données
 
-: Tableau 6 : Catégories de la population cible et variables d'intérêt
+Le tableau 6 recense les matériels physiques utilisés pour la collecte.
 
-| Catégorie | Effectif estimé (UMG) | Rôle dans la gestion | Rapport au numérique |
+: Tableau 6 : Matériels physiques de collecte
+
+| Matériel | Usage | Spécifications |
+|:---------|:------|:---------------|
+| Ordinateur portable | Administration du questionnaire en ligne, saisie des données, rédaction | Configuration minimale : processeur i5, 8 Go RAM, connexion Wi-Fi |
+| Clé USB de sauvegarde | Stockage sécurisé des données collectées | 32 Go minimum, chiffrée |
+| Dictaphone numérique | Enregistrement des entretiens semi-directifs | Qualité audio suffisante pour retranscription fidèle |
+| Téléphone portable | Enregistrement de secours, prise de photos (observation), communication avec les répondants | Fonction enregistreur vocal et appareil photo |
+| Questionnaires imprimés | Distribution papier pour les répondants sans accès internet | 300 exemplaires prévus (format A4 recto-verso) |
+| Bloc-notes et stylos | Prise de notes pendant les observations et entretiens | Support de terrain complémentaire |
+| Appareil photo | Documentation visuelle des environnements de travail lors des observations | Pour illustrer l'état des équipements et des espaces |
+
+## 7.2 Matériels logiciels
+
+Le tableau 7 présente les logiciels utilisés pour la collecte, le traitement et l'analyse des données.
+
+: Tableau 7 : Logiciels et outils numériques mobilisés
+
+| Logiciel / Outil | Version | Usage | Phase |
+|:-----------------|:--------|:------|:------|
+| Google Forms / KoboToolbox | En ligne | Conception et administration du questionnaire en ligne | Collecte quantitative |
+| SPSS | v.26 | Saisie, nettoyage, statistiques descriptives, régressions, tests d'hypothèses | Analyse quantitative |
+| Macro PROCESS (Hayes) | v.4.x | Analyse de médiation et de modération (modèles 4, 7, 14) | Analyse quantitative |
+| Microsoft Excel | 2019+ | Préparation des fichiers de données, tableaux croisés préliminaires | Collecte et analyse |
+| NVivo / MAXQDA | Dernière version disponible | Codage thématique des entretiens, construction de matrices | Analyse qualitative |
+| Zotero | v.6+ | Gestion des références bibliographiques, export BibTeX | Rédaction |
+| Pandoc + citeproc | v.3.x | Conversion Markdown vers DOCX avec citations APA 7 | Rédaction |
+| Audacity | Libre | Nettoyage audio des enregistrements si nécessaire | Retranscription |
+
+## 7.3 Ressources de connectivité et infrastructure
+
+La conduite de la recherche dans le contexte de l'UMG suppose un accès régulier a internet pour l'administration du questionnaire en ligne, la synchronisation des données et les communications avec les universités comparatives. Le réseau de l'UMG sera utilisé en priorité, complété si nécessaire par une connexion mobile (4G). Les données seront sauvegardées quotidiennement sur un support externe et sur un espace de stockage en cloud sécurisé (Google Drive ou équivalent), afin de prévenir toute perte accidentelle.
+
+Le tableau 8 résume la stratégie de sauvegarde et de sécurisation des données.
+
+: Tableau 8 : Stratégie de sauvegarde et de sécurisation des données
+
+| Niveau | Support | Fréquence | Localisation |
+|:-------|:--------|:----------|:-------------|
+| Primaire | Disque dur de l'ordinateur | En continu | Local |
+| Secondaire | Clé USB chiffrée | Quotidienne | Local (transportable) |
+| Tertiaire | Cloud sécurisé (Google Drive) | Hebdomadaire | Distant |
+| Archives finales | Disque dur externe dédié | A la fin de chaque phase | Local (bureau) |
+
+## 7.4 Instruments de collecte
+
+Quatre instruments sont mobilisés. Chacun capte un type de données que les autres ne peuvent pas capter. C'est leur complémentarité qui fait la force du dispositif. La figure 4 illustre la répartition de l'échantillon et la mobilisation des instruments par question de recherche. Le tableau 9 en donne une vue synoptique.
+
+![Figure 4 : (a) Population cible vs. échantillon visé ; (b) Instruments par question de recherche](figures/fig_echantillon_instruments.png){width=100%}
+
+: Tableau 9 : Synthèse des instruments de collecte
+
+| Instrument | Type de données | Cibles | Volume visé | Lien avec les questions de recherche |
+|:-----------|:---------------|:-------|:------------|:-------------------------------------|
+| Questionnaire structuré | Quantitatives (échelles, fréquences) | Enseignants, PATS, responsables | 250-385 répondants | Q1, Q2, Q3 (test des hypothèses) |
+| Entretien semi-directif | Qualitatives (discours, récits) | Acteurs sélectionnés | 30-40 entretiens | Q2, Q3 (compréhension des logiques) |
+| Grille d'observation | Qualitatives (pratiques observées) | Services et postes de travail | 8-12 séances | Q1 (pratiques effectives) |
+| Analyse documentaire | Qualitatives (textes, rapports) | Documents institutionnels | Variable | Q1, Q3 (cadre formel et écarts) |
+
+### 7.4.1 Questionnaire structuré
+
+Le questionnaire est l'instrument principal de la phase quantitative. Il couvre les quatre catégories de variables du modèle conceptuel : facteurs organisationnels, facteurs humains, facteurs réglementaires, facteurs matériels. Il mesure aussi la variable médiatrice (appropriation) et les variables dépendantes (transformation des pratiques pédagogiques et administratives).
+
+La construction du questionnaire s'appuie sur des instruments validés dans la littérature. Les items sur l'utilité perçue et la facilité d'utilisation perçue sont adaptés du TAM [@davis_perceived_1989]. Les items sur la performance attendue, l'effort attendu, l'influence sociale et les conditions facilitatrices s'inspirent de l'UTAUT [@venkatesh_user_2003]. Les items sur la gouvernance IT sont adaptés des travaux de @bianchi_it_2016 et @khouja_it_2018. Les formulations sont ajustées au contexte universitaire malgache et traduites en français accessible, en évitant le jargon technique.
+
+Le tableau 10 détaille la structure thématique du questionnaire.
+
+: Tableau 10 : Structure thématique du questionnaire
+
+| Section | Dimensions mesurées | Nombre d'items estimé | Sources théoriques |
+|:--------|:-------------------|:---------------------:|:-------------------|
+| A. Profil sociodémographique | Âge, sexe, ancienneté, poste, établissement, niveau d'études | 8-10 | - |
+| B. Facteurs organisationnels | Leadership numérique, vision stratégique, communication interne | 6-8 | @bianchi_it_2016 ; @khouja_it_2018 |
+| C. Facteurs humains | Compétences numériques, formation reçue, motivation, résistance | 8-10 | @venkatesh_user_2003 ; @davis_perceived_1989 |
+| D. Facteurs réglementaires | Cadre normatif, procédures formalisées, politique numérique | 5-7 | @heeks_information_2002 |
+| E. Facteurs matériels | Équipements, connectivité, logiciels, maintenance | 6-8 | @venkatesh_user_2003 |
+| F. Appropriation numérique (médiateur) | Fréquence d'usage, types d'outils, intensité d'utilisation | 8-10 | @davis_perceived_1989 ; @venkatesh_user_2003 |
+| G. Transformation des pratiques | Changements pédagogiques, changements administratifs, efficacité perçue | 8-10 | @vial_understanding_2019 |
+| **Total estimé** | | **49-63 items** | |
+
+Le questionnaire utilise des échelles de Likert a cinq points pour la plupart des items (1 = Pas du tout d'accord, 5 = Tout a fait d'accord). Il comprend aussi des questions factuelles (fréquence d'usage des outils, types d'outils utilisés, formation reçue) et des questions sociodémographiques.
+
+### 7.4.2 Guide d'entretien semi-directif
+
+Le guide d'entretien est conçu pour explorer ce que le questionnaire ne peut pas saisir : les raisonnements, les expériences vécues, les frustrations, les stratégies d'adaptation. Il est semi-directif, c'est-a-dire qu'il propose des thèmes a aborder mais laisse la personne s'exprimer librement a l'intérieur de chaque thème.
+
+Les thèmes couvrent les memes dimensions que le questionnaire, mais sous un angle différent. On ne demande pas a la personne de noter son niveau de satisfaction sur une échelle. On lui demande de raconter comment se passe concrètement son travail, quels outils elle utilise et pourquoi, ce qui la gene, ce qu'elle aimerait voir changer. @paille_analyse_2016 soulignent l'importance de cette posture d'écoute dans l'entretien de recherche.
+
+Le guide sera finalisé après l'analyse des résultats quantitatifs. Les thèmes seront affinés en fonction des questions que les données statistiques soulèvent sans y répondre. Des relances spécifiques seront prévues pour les points qui surprennent ou qui contredisent les hypothèses.
+
+### 7.4.3 Grille d'observation standardisée
+
+L'observation directe permet de voir ce que les gens font réellement, par opposition a ce qu'ils déclarent faire dans un questionnaire ou un entretien. Une grille d'observation standardisée sera utilisée pour recueillir des données sur l'environnement de travail, les équipements disponibles, les supports utilisés (papier, numérique, mixte), les interactions entre collègues, les pratiques de coordination.
+
+Le tableau 11 présente les dimensions de la grille d'observation.
+
+: Tableau 11 : Dimensions de la grille d'observation standardisée
+
+| Dimension | Indicateurs observés |
+|:----------|:--------------------|
+| Environnement physique | Disposition des postes, éclairage, câblage, climatisation |
+| Équipements numériques | Nombre et état des ordinateurs, imprimantes, scanners, vidéoprojecteurs |
+| Connectivité | Présence/absence de connexion, type (filaire, Wi-Fi), stabilité perçue |
+| Supports de travail | Part du papier vs. numérique dans les tâches observées |
+| Pratiques de coordination | E-mail, téléphone, déplacement physique, messagerie instantanée |
+| Affichages et procédures | Notes de service, organigrammes, procédures écrites, panneau d'affichage |
+
+Les observations seront conduites dans un échantillon de services, choisis pour leur diversité. Chaque séance d'observation donnera lieu a un compte rendu structuré selon la grille. Ces données complèteront les résultats du questionnaire et des entretiens en apportant un regard extérieur sur les pratiques effectives.
+
+La posture de recherche endogène facilite l'accès aux services mais pose un problème classique en observation : les acteurs risquent de modifier leur comportement en sachant qu'ils sont observés. Ce biais, désigné sous le terme d'effet Hawthorne dans la littérature, sera atténué par des observations répétées et par l'insertion prolongée du chercheur dans l'environnement institutionnel, ce qui réduit l'effet de nouveauté et favorise la naturalité des comportements observés.
+
+### 7.4.4 Analyse documentaire
+
+L'analyse documentaire porte sur les textes officiels, les rapports internes, les procès-verbaux, les notes de service, les organigrammes, les plans stratégiques (quand ils existent) de l'UMG. Elle vise a reconstituer le cadre formel dans lequel les pratiques s'inscrivent, ou dont elles s'écartent.
+
+Le tableau 12 présente les catégories de documents visés.
+
+: Tableau 12 : Catégories de documents pour l'analyse documentaire
+
+| Catégorie | Exemples | Source |
+|:----------|:---------|:-------|
+| Textes réglementaires nationaux | Lois sur l'enseignement supérieur, décrets sur la gouvernance universitaire | MESupReS, Journal officiel |
+| Documents stratégiques | Plan Stratégique Numérique (PSN 2023-2028), plans de développement de l'UMG | Présidence UMG, MESupReS |
+| Documents opérationnels internes | Notes de service, procès-verbaux, organigrammes, circulaires | Services centraux, établissements |
+| Rapports d'organismes internationaux | Rapports PNUD, AUF, Banque mondiale sur le numérique universitaire a Madagascar | @pnud_madagascar_digitalisation_2024 ; @auf_convention_2022 |
+| Documents de projets | Projets Erasmus+ (RAVENALA), DOCET4AFRICA, InfPrev4frica | Partenaires internationaux |
+
+Les documents seront collectés auprès des services concernés, avec l'autorisation de la hiérarchie. Ils seront analysés en complément des autres sources de données, pour repérer les décalages entre ce que les textes prévoient et ce que les acteurs font réellement.
+
+Le chapitre suivant décrit les méthodes de collecte et d'analyse des données.
+
+
+\newpage
+
+# CHAPITRE 8 : MÉTHODES
+
+Les deux chapitres précédents ont présenté le terrain et les matériels. Ce chapitre décrit comment la recherche se déploie concrètement. Qui interroge-t-on ? Comment constitue-t-on l'échantillon ? Quand va-t-on sur le terrain ? Comment traite-t-on les données une fois collectées ? Ces questions appellent des réponses précises. Une méthode bien décrite est une méthode que le lecteur peut évaluer, critiquer, et éventuellement reproduire.
+
+## 8.1 Population cible
+
+La population cible comprend l'ensemble des acteurs impliqués dans la gestion pédagogique et administrative de l'UMG. Trois catégories sont distinguées, non pas par commodité mais parce qu'elles correspondent a des positions, des contraintes et des logiques d'action différentes face au numérique.
+
+Les enseignants, d'abord. Ils sont au coeur du volet pédagogique. Ce sont eux qui saisissent les notes, qui organisent les cours, qui interagissent avec les étudiants. Leur rapport au numérique est conditionné par leur discipline, leur génération, leur formation, leur charge de travail. Un enseignant en informatique et un enseignant en lettres ne vivent pas le numérique de la meme manière.
+
+Les personnels administratifs et techniques, ensuite. Ils gèrent les inscriptions, traitent les dossiers, assurent la logistique des examens, tiennent les comptes, s'occupent du patrimoine. Leur travail est fait de procédures répétitives qui sont, en théorie, les premières candidates a la numérisation. Mais en pratique, beaucoup de ces agents ont appris leur métier sur papier et n'ont jamais reçu de formation au numérique.
+
+Les responsables institutionnels, enfin. Doyens, directeurs, chefs de service, vice-présidents. Ils prennent les décisions, fixent les priorités, allouent les ressources. Leur vision du numérique détermine en grande partie ce qui se passe dans les services qu'ils dirigent. Un doyen convaincu de l'intéret du numérique peut faire avancer les choses dans sa faculté, meme avec peu de moyens. Un doyen indifférent ou hostile peut bloquer toute initiative, meme quand les outils sont disponibles.
+
+Le tableau 13 résume les trois catégories de la population cible et leurs caractéristiques.
+
+: Tableau 13 : Catégories de la population cible et variables d'intéret
+
+| Catégorie | Effectif estimé (UMG) | Role dans la gestion | Rapport au numérique |
 |:----------|:---------------------:|:---------------------|:---------------------|
 | Enseignants et enseignants-chercheurs | ≈ 500 | Saisie des notes, organisation pédagogique, coordination avec les étudiants | Variable selon discipline, génération et formation |
 | Personnel administratif et technique (PATS) | 547 | Inscriptions, dossiers, logistique des examens, comptabilité, patrimoine | Procédures souvent manuelles ; formation numérique limitée |
-| Responsables institutionnels | ≈ 50 | Décisions stratégiques, allocation des ressources, pilotage | Rôle de facilitateur ou de frein selon la vision individuelle |
+| Responsables institutionnels | ≈ 50 | Décisions stratégiques, allocation des ressources, pilotage | Role de facilitateur ou de frein selon la vision individuelle |
 | **Total population cible** | **≈ 1 097** | | |
 
 *Source : Données institutionnelles UMG, 2026.*
 
-Cette distinction en trois catégories n'est pas rigide. Certains acteurs cumulent les rôles : un enseignant qui est aussi chef de département, un technicien informatique qui fait aussi de l'administration. Le questionnaire et les entretiens tiennent compte de ces chevauchements.
+Cette distinction en trois catégories n'est pas rigide. Certains acteurs cumulent les roles : un enseignant qui est aussi chef de département, un technicien informatique qui fait aussi de l'administration. Le questionnaire et les entretiens tiennent compte de ces chevauchements.
 
-## 6.4 Échantillonnage
+## 8.2 Échantillonnage
 
-L'échantillonnage est le point où la rigueur méthodologique rencontre les contraintes du terrain. Il faut un échantillon suffisamment large pour que les analyses statistiques soient fiables, suffisamment diversifié pour couvrir les différentes catégories d'acteurs, et suffisamment accessible pour être réalisable dans les délais d'une thèse.
+L'échantillonnage est le point ou la rigueur méthodologique rencontre les contraintes du terrain. Il faut un échantillon suffisamment large pour que les analyses statistiques soient fiables, suffisamment diversifié pour couvrir les différentes catégories d'acteurs, et suffisamment accessible pour etre réalisable dans les délais d'une thèse.
 
-### 6.4.1 Méthode d'échantillonnage et calcul de la taille
+### 8.2.1 Méthode d'échantillonnage et calcul de la taille
 
-Pour le volet quantitatif, la recherche vise 200 à 300 questionnaires à l'UMG et 50 à 100 dans les cinq autres universités. Le calcul de la taille de l'échantillon repose sur des considérations à la fois statistiques et pratiques. Sur le plan statistique, un échantillon de 200 répondants permet de conduire des régressions multiples avec quatre à cinq prédicteurs, ce qui correspond au modèle conceptuel. La règle courante est de disposer d'au moins 15 à 20 observations par variable indépendante. Avec quatre catégories de facteurs et une variable médiatrice, 200 répondants constituent un minimum raisonnable. La marge visée (jusqu'à 300) permet d'absorber les questionnaires incomplets ou inexploitables.
+Pour le volet quantitatif, la recherche vise 200 a 300 questionnaires a l'UMG et 50 a 100 dans les cinq autres universités. Le calcul de la taille de l'échantillon repose sur des considérations a la fois statistiques et pratiques. Sur le plan statistique, un échantillon de 200 répondants permet de conduire des régressions multiples avec quatre a cinq prédicteurs, ce qui correspond au modèle conceptuel. La règle courante est de disposer d'au moins 15 a 20 observations par variable indépendante. Avec quatre catégories de facteurs et une variable médiatrice, 200 répondants constituent un minimum raisonnable. La marge visée (jusqu'a 300) permet d'absorber les questionnaires incomplets ou inexploitables.
 
-La méthode d'échantillonnage est stratifiée non proportionnelle. On ne tire pas les répondants au hasard dans la population totale. On s'assure d'avoir un nombre suffisant de répondants dans chaque catégorie (enseignants, administratifs, responsables) et dans chaque établissement, quitte à surreprésenter les catégories moins nombreuses. Cette surreprésentation sera corrigée par pondération lors de l'analyse.
+La méthode d'échantillonnage est stratifiée non proportionnelle. On ne tire pas les répondants au hasard dans la population totale. On s'assure d'avoir un nombre suffisant de répondants dans chaque catégorie (enseignants, administratifs, responsables) et dans chaque établissement, quitte a surreprésenter les catégories moins nombreuses. Cette surreprésentation sera corrigée par pondération lors de l'analyse.
 
-Pour le volet qualitatif, la logique est différente. On ne cherche pas la représentativité statistique mais la diversité des situations et la saturation théorique. @miles_qualitative_2014 rappellent que l'échantillonnage qualitatif est intentionnel : on choisit les personnes à interroger en fonction de ce qu'elles peuvent apporter à la compréhension du phénomène.
+Pour le volet qualitatif, la logique est différente. On ne cherche pas la représentativité statistique mais la diversité des situations et la saturation théorique. @miles_qualitative_2014 rappellent que l'échantillonnage qualitatif est intentionnel : on choisit les personnes a interroger en fonction de ce qu'elles peuvent apporter a la compréhension du phénomène.
 
-### 6.4.2 Répartition par catégorie d'acteurs et par établissement
+### 8.2.2 Répartition par catégorie d'acteurs et par établissement
 
-Le tableau 7 présente la répartition indicative de l'échantillon quantitatif à l'UMG.
+Le tableau 14 présente la répartition indicative de l'échantillon quantitatif a l'UMG.
 
-: Tableau 7 : Répartition indicative de l'échantillon quantitatif (UMG)
+: Tableau 14 : Répartition indicative de l'échantillon quantitatif (UMG)
 
 | Établissement | Enseignants | PATS | Responsables | Sous-total |
 |:-------------|:----------:|:----:|:------------:|:----------:|
@@ -710,9 +869,9 @@ Le tableau 7 présente la répartition indicative de l'échantillon quantitatif 
 
 *Note : Répartition indicative, ajustable en fonction des taux de réponse effectifs. La surreprésentation des catégories moins nombreuses (responsables) sera corrigée par pondération.*
 
-Pour les cinq universités comparatives, le questionnaire sera administré de manière plus concentrée, en ciblant les services de scolarité, les services administratifs centraux et un échantillon d'enseignants. L'objectif n'est pas d'obtenir une image aussi fine que pour l'UMG, mais de disposer de données comparables sur les variables principales du modèle.
+Pour les cinq universités comparatives, le questionnaire sera administré de manière plus concentrée, en ciblant les services de scolarité, les services administratifs centraux et un échantillon d'enseignants.
 
-: Tableau 8 : Répartition indicative de l'échantillon comparatif (cinq universités)
+: Tableau 15 : Répartition indicative de l'échantillon comparatif (cinq universités)
 
 | Université | Répondants visés | Mode d'administration |
 |:-----------|:----------------:|:---------------------|
@@ -723,13 +882,13 @@ Pour les cinq universités comparatives, le questionnaire sera administré de ma
 | Université de Toliara | 10-15 | En ligne + relais institutionnel |
 | **Total comparatif** | **60-85** | |
 
-### 6.4.3 Plan d'échantillonnage qualitatif pour entretiens
+### 8.2.3 Plan d'échantillonnage qualitatif pour entretiens
 
-Les 30 à 40 entretiens semi-directifs seront répartis selon une logique de diversification maximale. L'idée est de couvrir des situations contrastées : des services qui ont avancé dans le numérique et des services qui n'ont pas bougé, des acteurs enthousiastes et des acteurs réticents, des responsables qui ont impulsé des initiatives et d'autres qui les ont freinées.
+Les 30 a 40 entretiens semi-directifs seront répartis selon une logique de diversification maximale. L'idée est de couvrir des situations contrastées : des services qui ont avancé dans le numérique et des services qui n'ont pas bougé, des acteurs enthousiastes et des acteurs réticents, des responsables qui ont impulsé des initiatives et d'autres qui les ont freinées.
 
-Le tableau 9 présente la répartition prévisionnelle des entretiens.
+Le tableau 16 présente la répartition prévisionnelle des entretiens.
 
-: Tableau 9 : Plan d'échantillonnage qualitatif (entretiens semi-directifs)
+: Tableau 16 : Plan d'échantillonnage qualitatif (entretiens semi-directifs)
 
 | Catégorie | Nombre d'entretiens | Critères de sélection |
 |:----------|:-------------------:|:---------------------|
@@ -740,108 +899,163 @@ Le tableau 9 présente la répartition prévisionnelle des entretiens.
 | Acteurs institutionnels nationaux | 2-4 | MESupReS, AUF, partenaires projets numériques |
 | **Total** | **30-40** | |
 
-Le choix des personnes à interroger sera guidé par les résultats de la phase quantitative. Si le questionnaire révèle qu'un service présente un score d'usage anormalement élevé ou anormalement bas, ce service deviendra une cible prioritaire pour les entretiens. Si une catégorie d'acteurs se distingue par des réponses atypiques, des entretiens ciblés permettront de comprendre pourquoi. Cette articulation entre le quantitatif et le qualitatif est au coeur du design séquentiel explicatif [@creswell_designing_2018].
+Le choix des personnes a interroger sera guidé par les résultats de la phase quantitative. Si le questionnaire révèle qu'un service présente un score d'usage anormalement élevé ou anormalement bas, ce service deviendra une cible prioritaire pour les entretiens. Si une catégorie d'acteurs se distingue par des réponses atypiques, des entretiens ciblés permettront de comprendre pourquoi. Cette articulation entre le quantitatif et le qualitatif est au coeur du design séquentiel explicatif [@creswell_designing_2018].
 
-## 6.5 Instruments de collecte
-
-Quatre instruments sont mobilisés. Chacun capte un type de données que les autres ne peuvent pas capter. C'est leur complémentarité qui fait la force du dispositif. La figure 4 illustre la répartition de l'échantillon et la mobilisation des instruments par question de recherche. Le tableau 10 en donne une vue synoptique.
-
-![Figure 4 : (a) Population cible vs. échantillon visé ; (b) Instruments par question de recherche](figures/fig_echantillon_instruments.png){width=100%}
-
-: Tableau 10 : Synthèse des instruments de collecte
-
-| Instrument | Type de données | Cibles | Volume visé | Lien avec les questions de recherche |
-|:-----------|:---------------|:-------|:------------|:-------------------------------------|
-| Questionnaire structuré | Quantitatives (échelles, fréquences) | Enseignants, PATS, responsables | 250-385 répondants | Q1, Q2, Q3 (test des hypothèses) |
-| Entretien semi-directif | Qualitatives (discours, récits) | Acteurs sélectionnés | 30-40 entretiens | Q2, Q3 (compréhension des logiques) |
-| Grille d'observation | Qualitatives (pratiques observées) | Services et postes de travail | 8-12 séances | Q1 (pratiques effectives) |
-| Analyse documentaire | Qualitatives (textes, rapports) | Documents institutionnels | Variable | Q1, Q3 (cadre formel et écarts) |
-
-### 6.5.1 Questionnaire structuré
-
-Le questionnaire est l'instrument principal de la phase quantitative. Il couvre les quatre catégories de variables du modèle conceptuel : facteurs organisationnels, facteurs humains, facteurs réglementaires, facteurs matériels. Il mesure aussi la variable médiatrice (appropriation) et les variables dépendantes (transformation des pratiques pédagogiques et administratives).
-
-La construction du questionnaire s'appuie sur des instruments validés dans la littérature. Les items sur l'utilité perçue et la facilité d'utilisation perçue sont adaptés du TAM [@davis_perceived_1989]. Les items sur la performance attendue, l'effort attendu, l'influence sociale et les conditions facilitatrices s'inspirent de l'UTAUT [@venkatesh_user_2003]. Les items sur la gouvernance IT sont adaptés des travaux de @bianchi_it_2016 et @khouja_it_2018. Les formulations sont ajustées au contexte universitaire malgache et traduites en français accessible, en évitant le jargon technique.
-
-Le tableau 11 détaille la structure thématique du questionnaire.
-
-: Tableau 11 : Structure thématique du questionnaire
-
-| Section | Dimensions mesurées | Nombre d'items estimé | Sources théoriques |
-|:--------|:-------------------|:---------------------:|:-------------------|
-| A. Profil sociodémographique | Âge, sexe, ancienneté, poste, établissement, niveau d'études | 8-10 | - |
-| B. Facteurs organisationnels | Leadership numérique, vision stratégique, communication interne | 6-8 | @bianchi_it_2016 ; @khouja_it_2018 |
-| C. Facteurs humains | Compétences numériques, formation reçue, motivation, résistance | 8-10 | @venkatesh_user_2003 ; @davis_perceived_1989 |
-| D. Facteurs réglementaires | Cadre normatif, procédures formalisées, politique numérique | 5-7 | @heeks_information_2002 |
-| E. Facteurs matériels | Équipements, connectivité, logiciels, maintenance | 6-8 | @venkatesh_user_2003 |
-| F. Appropriation numérique (médiateur) | Fréquence d'usage, types d'outils, intensité d'utilisation | 8-10 | @davis_perceived_1989 ; @venkatesh_user_2003 |
-| G. Transformation des pratiques | Changements pédagogiques, changements administratifs, efficacité perçue | 8-10 | @vial_understanding_2019 |
-| **Total estimé** | | **49-63 items** | |
-
-Le questionnaire utilise des échelles de Likert à cinq points pour la plupart des items (1 = Pas du tout d'accord, 5 = Tout à fait d'accord). Il comprend aussi des questions factuelles (fréquence d'usage des outils, types d'outils utilisés, formation reçue) et des questions sociodémographiques.
-
-### 6.5.2 Guide d'entretien semi-directif
-
-Le guide d'entretien est conçu pour explorer ce que le questionnaire ne peut pas saisir : les raisonnements, les expériences vécues, les frustrations, les stratégies d'adaptation. Il est semi-directif, c'est-à-dire qu'il propose des thèmes à aborder mais laisse la personne s'exprimer librement à l'intérieur de chaque thème.
-
-Les thèmes couvrent les mêmes dimensions que le questionnaire, mais sous un angle différent. On ne demande pas à la personne de noter son niveau de satisfaction sur une échelle. On lui demande de raconter comment se passe concrètement son travail, quels outils elle utilise et pourquoi, ce qui la gêne, ce qu'elle aimerait voir changer. @paille_analyse_2016 soulignent l'importance de cette posture d'écoute dans l'entretien de recherche.
-
-Le guide sera finalisé après l'analyse des résultats quantitatifs. Les thèmes seront affinés en fonction des questions que les données statistiques soulèvent sans y répondre. Des relances spécifiques seront prévues pour les points qui surprennent ou qui contredisent les hypothèses.
-
-### 6.5.3 Grille d'observation standardisée
-
-L'observation directe permet de voir ce que les gens font réellement, par opposition à ce qu'ils déclarent faire dans un questionnaire ou un entretien. Une grille d'observation standardisée sera utilisée pour recueillir des données sur l'environnement de travail, les équipements disponibles, les supports utilisés (papier, numérique, mixte), les interactions entre collègues, les pratiques de coordination.
-
-Le tableau 12 présente les dimensions de la grille d'observation.
-
-: Tableau 12 : Dimensions de la grille d'observation standardisée
-
-| Dimension | Indicateurs observés |
-|:----------|:--------------------|
-| Environnement physique | Disposition des postes, éclairage, câblage, climatisation |
-| Équipements numériques | Nombre et état des ordinateurs, imprimantes, scanners, vidéoprojecteurs |
-| Connectivité | Présence/absence de connexion, type (filaire, Wi-Fi), stabilité perçue |
-| Supports de travail | Part du papier vs. numérique dans les tâches observées |
-| Pratiques de coordination | E-mail, téléphone, déplacement physique, messagerie instantanée |
-| Affichages et procédures | Notes de service, organigrammes, procédures écrites, panneau d'affichage |
-
-Les observations seront conduites dans un échantillon de services, choisis pour leur diversité. Chaque séance d'observation donnera lieu à un compte rendu structuré selon la grille. Ces données complèteront les résultats du questionnaire et des entretiens en apportant un regard extérieur sur les pratiques effectives.
-
-La posture de recherche endogène facilite l'accès aux services mais pose un problème classique en observation : les acteurs risquent de modifier leur comportement en sachant qu'ils sont observés. Ce biais, désigné sous le terme d'effet Hawthorne dans la littérature, sera atténué par des observations répétées et par l'insertion prolongée du chercheur dans l'environnement institutionnel, ce qui réduit l'effet de nouveauté et favorise la naturalité des comportements observés.
-
-### 6.5.4 Analyse documentaire
-
-L'analyse documentaire porte sur les textes officiels, les rapports internes, les procès-verbaux, les notes de service, les organigrammes, les plans stratégiques (quand ils existent) de l'UMG. Elle vise à reconstituer le cadre formel dans lequel les pratiques s'inscrivent, ou dont elles s'écartent.
-
-Le tableau 13 présente les catégories de documents visés.
-
-: Tableau 13 : Catégories de documents pour l'analyse documentaire
-
-| Catégorie | Exemples | Source |
-|:----------|:---------|:-------|
-| Textes réglementaires nationaux | Lois sur l'enseignement supérieur, décrets sur la gouvernance universitaire | MESupReS, Journal officiel |
-| Documents stratégiques | Plan Stratégique Numérique (PSN 2023-2028), plans de développement de l'UMG | Présidence UMG, MESupReS |
-| Documents opérationnels internes | Notes de service, procès-verbaux, organigrammes, circulaires | Services centraux, établissements |
-| Rapports d'organismes internationaux | Rapports PNUD, AUF, Banque mondiale sur le numérique universitaire à Madagascar | @pnud_madagascar_digitalisation_2024 ; @auf_convention_2022 |
-| Documents de projets | Projets Erasmus+ (RAVENALA), DOCET4AFRICA, InfPrev4frica | Partenaires internationaux |
-
-Les documents seront collectés auprès des services concernés, avec l'autorisation de la hiérarchie. Ils seront analysés en complément des autres sources de données, pour repérer les décalages entre ce que les textes prévoient et ce que les acteurs font réellement.
-
-## 6.6 Procédure de pré-test et validation des instruments
+## 8.3 Pré-test et validation des instruments
 
 Les instruments ne seront pas utilisés directement sur le terrain sans vérification préalable. Un pré-test sera conduit avant la phase de collecte principale.
 
-Le questionnaire sera testé auprès d'une vingtaine de personnes représentatives des différentes catégories d'acteurs. L'objectif est de vérifier la clarté des formulations, le temps de remplissage, la cohérence des échelles, et d'identifier les questions qui posent problème (ambiguïté, double sens, termes techniques non compris). Les retours seront utilisés pour ajuster le questionnaire avant l'administration à grande échelle.
+Le questionnaire sera testé auprès d'une vingtaine de personnes représentatives des différentes catégories d'acteurs. L'objectif est de vérifier la clarté des formulations, le temps de remplissage, la cohérence des échelles, et d'identifier les questions qui posent problème (ambiguïté, double sens, termes techniques non compris). Les retours seront utilisés pour ajuster le questionnaire avant l'administration a grande échelle.
 
-Le guide d'entretien sera testé avec trois à cinq entretiens pilotes. Ces entretiens permettront de vérifier que les thèmes couvrent bien les dimensions visées, que les relances fonctionnent, et que la durée est raisonnable (45 minutes à une heure).
+Le guide d'entretien sera testé avec trois a cinq entretiens pilotes. Ces entretiens permettront de vérifier que les thèmes couvrent bien les dimensions visées, que les relances fonctionnent, et que la durée est raisonnable (45 minutes a une heure).
 
 La grille d'observation sera testée dans deux ou trois services pour vérifier qu'elle capture bien les informations pertinentes et que les catégories sont mutuellement exclusives et exhaustives.
 
-## 6.7 Indicateurs de qualité
+## 8.4 Calendrier de terrain
 
-La qualité d'une recherche mixte ne se mesure pas avec les mêmes critères que celle d'une recherche purement quantitative ou purement qualitative. Mais des critères existent pour chaque composante. Le tableau 14 en donne une vue d'ensemble.
+La collecte de données se déroule en deux phases principales, conformément au design séquentiel explicatif [@creswell_designing_2018].
 
-: Tableau 14 : Critères de qualité par composante méthodologique
+La première phase est quantitative. Elle commence par le pré-test du questionnaire, suivi de l'administration a grande échelle a l'UMG (200 a 300 répondants) puis dans les cinq autres universités (50 a 100 répondants). Cette phase doit durer entre deux et trois mois, en tenant compte des contraintes du calendrier universitaire. Il faut éviter les périodes d'examens, ou les enseignants et les administratifs sont débordés, et les vacances, ou une partie du personnel est absente.
+
+La deuxième phase est qualitative. Elle intervient après une première analyse des résultats quantitatifs, ce qui laisse un délai d'un a deux mois entre les deux phases. Les entretiens semi-directifs (30 a 40) et les observations sont conduits sur une période de deux a trois mois.
+
+L'analyse documentaire se déroule en parallèle des deux phases. La collecte des documents officiels, rapports internes et textes réglementaires peut commencer dès le début du terrain et se poursuivre tout au long de la recherche.
+
+Le tableau 17 présente le chronogramme prévisionnel de la collecte de données.
+
+: Tableau 17 : Chronogramme prévisionnel de la collecte de données
+
+| Phase | Activité | Période indicative | Durée |
+|:------|:---------|:-------------------|:------|
+| **Préparation** | Finalisation du questionnaire et du guide d'entretien | Mois 1 | 4 semaines |
+| | Pré-test des instruments (20 questionnaires, 3-5 entretiens pilotes) | Mois 2 | 3 semaines |
+| | Ajustement des instruments après pré-test | Mois 2 | 1 semaine |
+| **Phase 1 : Quantitative** | Administration du questionnaire a l'UMG (200-300 répondants) | Mois 3-4 | 6-8 semaines |
+| | Administration du questionnaire dans les 5 universités comparatives (50-100 répondants) | Mois 4-5 | 4-6 semaines |
+| | Saisie, nettoyage et premières analyses descriptives | Mois 5-6 | 4 semaines |
+| **Transition** | Analyse des résultats quantitatifs et ajustement du guide d'entretien | Mois 6-7 | 3-4 semaines |
+| **Phase 2 : Qualitative** | Entretiens semi-directifs (30-40 entretiens) | Mois 7-9 | 8-10 semaines |
+| | Observations directes (8-12 séances) | Mois 7-9 | En parallèle |
+| | Retranscription et codage des entretiens | Mois 8-10 | En continu |
+| **Transversal** | Collecte et analyse documentaire | Mois 1-10 | En continu |
+| **Analyse intégrée** | Triangulation et rédaction des résultats | Mois 10-12 | 8 semaines |
+
+*Note : Les mois sont indicatifs et seront ajustés en fonction du calendrier universitaire de l'UMG.*
+
+## 8.5 Modalités d'administration
+
+L'administration du questionnaire pose des défis pratiques qu'il ne faut pas sous-estimer. Tous les répondants n'ont pas un ordinateur. Tous n'ont pas une connexion internet fiable. Certains n'ont pas d'adresse e-mail professionnelle. Proposer un questionnaire uniquement en ligne reviendrait a exclure une partie de la population cible, ce qui biaiserait les résultats.
+
+La solution retenue est un mode d'administration mixte. Le questionnaire sera disponible en ligne, via une plateforme comme Google Forms ou KoboToolbox, pour les répondants qui ont accès a internet. Il sera aussi distribué sous forme papier, avec une saisie ultérieure par l'enqueteur, pour ceux qui n'ont pas accès ou qui préfèrent le format physique. Ce double format n'est pas idéal, car il introduit une source de variabilité. Mais c'est un compromis réaliste dans un contexte ou l'objectif est d'atteindre le maximum de répondants, y compris ceux qui sont les moins connectés, c'est-a-dire précisément ceux dont l'avis compte le plus pour cette recherche.
+
+A l'UMG, le questionnaire sera distribué par établissement, en coordination avec les responsables administratifs de chaque faculté ou école. Des créneaux seront prévus pour le remplissage assisté, dans les cas ou un répondant aurait besoin d'aide pour comprendre une question. Le chercheur, en sa qualité de membre de l'institution, mobilisera les relais institutionnels disponibles pour faciliter la distribution. Toutefois, la posture de recherche endogène impose une vigilance particulière. Un questionnaire distribué par un acteur interne pourrait inciter les répondants a surévaluer leurs pratiques numériques, par désirabilité sociale. Pour atténuer ce biais, le questionnaire sera anonyme et la confidentialité des réponses sera explicitement garantie dans le formulaire de consentement.
+
+Dans les cinq autres universités, l'administration sera coordonnée a distance, en s'appuyant sur des contacts institutionnels identifiés au préalable. Le questionnaire sera le meme que celui utilisé a l'UMG, avec quelques ajustements mineurs pour tenir compte des spécificités de chaque établissement.
+
+Les entretiens seront conduits en face a face, dans un lieu choisi par la personne interrogée, de préférence calme et confidentiel. Chaque entretien durera entre 45 minutes et une heure. Avec l'accord du participant, l'entretien sera enregistré et retranscrit intégralement. Si la personne refuse l'enregistrement, une prise de notes détaillée sera réalisée pendant l'entretien, complétée immédiatement après par un compte rendu étendu.
+
+## 8.6 Consentement éclairé et considérations éthiques
+
+Toute recherche impliquant des personnes humaines pose des questions éthiques. Celles-ci ne sont pas de pure forme. Elles touchent a la confiance que les participants accordent au chercheur, et cette confiance conditionne la qualité des données.
+
+Chaque participant, qu'il s'agisse du questionnaire ou de l'entretien, recevra une fiche d'information qui présente la recherche : son objet, ses objectifs, ce qui est attendu du participant, la manière dont les données seront utilisées, les garanties de confidentialité. Le consentement sera recueilli par écrit avant toute collecte de données.
+
+L'anonymat des réponses au questionnaire sera assuré. Aucun identifiant personnel ne sera demandé. Les données seront agrégées de manière a rendre impossible l'identification d'un répondant a partir de ses réponses. Pour les entretiens, les noms et les fonctions précises seront anonymisés dans les retranscriptions et dans le texte de la thèse. On parlera de "un enseignant de la faculté X" ou de "un chef de service" sans donner de détails qui permettraient l'identification.
+
+Un point délicat tient a la posture de recherche endogène. Certains répondants pourraient se sentir obligés de participer parce que la demande émane d'un membre de l'institution. Le formulaire de consentement précisera explicitement que la participation est volontaire, que le refus n'entraine aucune conséquence, et que les réponses ne seront pas utilisées a des fins d'évaluation professionnelle.
+
+Les autorisations institutionnelles nécessaires seront obtenues avant le début de la collecte : autorisation du Président de l'UMG, avis favorable des responsables de chaque établissement concerné. Ces autorisations seront jointes en annexe de la thèse.
+
+## 8.7 Traitement des données quantitatives
+
+Une fois les questionnaires collectés, un travail considérable commence. Les données brutes ne disent rien. Il faut les nettoyer, les coder, les explorer, puis les soumettre a des analyses de plus en plus sophistiquées. Cette section décrit chaque étape.
+
+### 8.7.1 Saisie et nettoyage des données
+
+Les questionnaires papier seront saisis manuellement dans une base de données. Les questionnaires en ligne seront exportés directement. Les deux sources seront fusionnées dans un fichier unique, sous SPSS v.26.
+
+Le nettoyage comprend la vérification des doublons, le repérage des valeurs aberrantes, le traitement des données manquantes. Les questionnaires incomplets a plus de 20 % seront écartés. Pour les données manquantes ponctuelles (un item oublié sur trente), une imputation par la moyenne de l'échelle sera envisagée, a condition que le taux de données manquantes reste inférieur a 5 % par variable.
+
+### 8.7.2 Codage des variables
+
+Chaque variable du modèle conceptuel sera codée en fonction de son type. Les variables catégorielles (sexe, poste, établissement) seront codées en variables indicatrices. Les échelles de Likert seront traitées comme des variables ordinales ou, quand le nombre d'items est suffisant et la distribution raisonnable, comme des variables continues par agrégation.
+
+Des scores composites seront calculés pour chaque dimension du modèle : facteurs organisationnels, facteurs humains, facteurs réglementaires, facteurs matériels, appropriation, transformation pédagogique, transformation administrative. Chaque score sera la moyenne des items qui le composent, après vérification de la cohérence interne par l'alpha de Cronbach.
+
+### 8.7.3 Statistiques descriptives
+
+La première étape de l'analyse sera descriptive. Il s'agit de dresser le portrait de l'échantillon et de caractériser les pratiques numériques. Fréquences, moyennes, écarts-types, distributions. Des tableaux croisés permettront de repérer les premières différences entre catégories d'acteurs, entre établissements, entre services. @karsenti_analyses_nodate fournit des repères pour les analyses quantitatives descriptives dans le champ de l'éducation.
+
+Cette étape répond directement a Q1 et a OS1. Elle produira la cartographie des pratiques et des besoins qui constitue le socle de la recherche.
+
+### 8.7.4 Tests d'hypothèses
+
+Les hypothèses seront testées par des analyses inférentielles. Le tableau 18 résume les tests prévus pour chaque hypothèse.
+
+: Tableau 18 : Plan d'analyse par hypothèse
+
+| Hypothèse | Variable(s) testée(s) | Test statistique | Logiciel | Seuil de significativité |
+|:----------|:---------------------|:----------------|:---------|:------------------------|
+| H1 | Scores d'usage : coordination vs. processus formels | Test t apparié ou Wilcoxon | SPSS v.26 | p < 0,05 |
+| H2 | Facteurs organisationnels, humains, réglementaires, matériels -> pratiques | Régression multiple hiérarchique | SPSS v.26 | R² incrémental, p < 0,05 |
+| H3 | Facteurs -> Appropriation -> Transformation | Médiation (PROCESS, modèle 4) | SPSS v.26 + macro PROCESS | IC bootstrap 95 %, 5000 rééchantillonnages |
+
+Pour H1 (le numérique transforme d'abord la coordination avant les processus formels), un test de comparaison de moyennes sera utilisé. Le score d'usage du numérique pour la coordination sera comparé au score d'usage pour les processus formels, au sein du meme échantillon. Un test t de Student pour échantillons appariés sera privilégié si les conditions de normalité sont remplies. Sinon, un test de Wilcoxon sera utilisé.
+
+Pour H2 (les facteurs organisationnels et humains expliquent davantage les variations que les facteurs matériels), une régression multiple hiérarchique sera conduite. Les blocs de variables seront introduits successivement : facteurs matériels d'abord (pour controler leur effet), puis facteurs réglementaires, puis facteurs humains, puis facteurs organisationnels. La comparaison des R² incrémentaux permettra de mesurer la contribution relative de chaque bloc a l'explication de la variance dans les pratiques numériques.
+
+Pour H3 (la réussite dépend de la clarté des règles, de l'organisation et de l'accompagnement), le role médiateur de l'appropriation sera testé.
+
+### 8.7.5 Analyse de médiation
+
+L'analyse de médiation constitue le test le plus important du modèle conceptuel. Elle vérifie si l'effet des facteurs organisationnels et humains sur la transformation des pratiques passe effectivement par l'appropriation du numérique, comme le modèle le postule.
+
+La macro PROCESS de Hayes, installée sous SPSS, sera utilisée pour cette analyse. Le modèle 4 (médiation simple) sera testé dans un premier temps. La variable indépendante sera un score composite des facteurs organisationnels et humains. La variable médiatrice sera le score d'appropriation. La variable dépendante sera le score de transformation des pratiques.
+
+L'effet indirect (a x b) sera estimé par bootstrap, avec 5000 rééchantillonnages et un intervalle de confiance a 95 %. Si l'intervalle de confiance ne contient pas zéro, l'effet indirect sera considéré comme significatif, ce qui confirmera le role médiateur de l'appropriation.
+
+Des analyses complémentaires pourront etre conduites avec les modèles 7 ou 14 de PROCESS si des effets de modération sont suspectés (par exemple, le role modérateur de l'établissement ou de la catégorie d'acteur).
+
+## 8.8 Analyse qualitative
+
+Les données qualitatives, issues des entretiens, des observations et des documents, seront analysées par codage thématique. L'approche retenue est celle de @braun_using_2006, qui propose une procédure en six étapes : familiarisation avec les données, production de codes initiaux, recherche de thèmes, révision des thèmes, définition et nomination des thèmes, rédaction du rapport.
+
+Les entretiens seront retranscrits intégralement. Chaque retranscription sera lue plusieurs fois avant le codage. Le codage initial sera inductif : on laisse émerger les catégories des données plutot que de plaquer une grille préétablie. Mais les dimensions du modèle conceptuel serviront de cadre de référence pour organiser les codes en thèmes et en sous-thèmes. @paille_analyse_2016 qualifient cette approche de "semi-ouverte" : ni purement inductive ni purement déductive.
+
+@miles_qualitative_2014 proposent des outils complémentaires qui seront utilisés : les matrices thématiques (pour croiser les thèmes avec les cas), les réseaux causaux (pour représenter les relations entre facteurs), et les tableaux de synthèse (pour comparer les cas entre eux).
+
+Pour assurer la fiabilité du codage, une partie des entretiens (au moins 20 %) sera codée indépendamment par un second codeur. Le taux d'accord inter-codeurs sera calculé. Les désaccords seront discutés et résolus, et les codes ajustés si nécessaire.
+
+## 8.9 Stratégie de triangulation et critères de robustesse
+
+La triangulation est le dispositif central qui garantit la robustesse des résultats. L'idée est simple : si des données issues de sources différentes convergent vers les memes constats, on peut avoir une confiance raisonnable dans ces constats. Si elles divergent, c'est encore plus intéressant, car les divergences révèlent des dimensions que chaque source prise isolément ne capte pas.
+
+Quatre types de triangulation seront mobilisés, comme le résume le tableau 19.
+
+: Tableau 19 : Stratégie de triangulation
+
+| Type de triangulation | Principe | Mise en oeuvre dans cette recherche |
+|:---------------------|:---------|:-----------------------------------|
+| Triangulation des données | Memes questions, sources différentes | Questionnaire + entretiens + observations sur les memes dimensions |
+| Triangulation des méthodes | Résultats statistiques vs. analyse thématique | Coefficient de régression confronté aux récits des acteurs |
+| Triangulation des sources | Multiplicité des informateurs | Enseignants, PATS, responsables ; différents établissements |
+| Triangulation théorique | Pluralité des cadres interprétatifs | TAM/UTAUT, théorie institutionnelle, gouvernance des communs |
+
+La triangulation des données, d'abord. Les memes questions seront abordées par le questionnaire, les entretiens et l'observation. Si les enseignants déclarent dans le questionnaire qu'ils utilisent régulièrement une plateforme pédagogique, les entretiens permettront de vérifier ce que "régulièrement" signifie concrètement, et l'observation de constater si la plateforme est effectivement ouverte sur les postes de travail.
+
+La triangulation des méthodes, ensuite. Les résultats des analyses statistiques seront confrontés aux résultats de l'analyse thématique. Un coefficient de régression significatif entre les facteurs organisationnels et la transformation des pratiques dira que la relation existe. Les entretiens diront comment et pourquoi elle se manifeste dans la vie quotidienne des services.
+
+La triangulation des sources, aussi. Au sein de chaque méthode, les données proviennent de sources multiples : différentes catégories d'acteurs, différents établissements, différents niveaux hiérarchiques. Un constat qui se vérifie chez les enseignants, chez les administratifs et chez les responsables est plus solide qu'un constat qui n'apparait que dans une seule catégorie.
+
+La triangulation théorique, enfin. Les résultats seront interprétés a la lumière de plusieurs cadres théoriques, ce qui évitera de forcer les données dans un seul moule interprétatif.
+
+@creswell_designing_2018 rappellent que la triangulation ne garantit pas la vérité. Elle réduit le risque d'erreur systématique. C'est un filet de sécurité, pas une preuve absolue. @yin_case_2018 insiste sur la nécessité de constituer une "chaine d'évidence" qui permette au lecteur de retracer le chemin entre les données brutes et les conclusions. Le journal de recherche, les retranscriptions, les fichiers SPSS annotés et les matrices de codage constitueront cette chaine.
+
+## 8.10 Indicateurs de qualité
+
+La qualité d'une recherche mixte ne se mesure pas avec les memes critères que celle d'une recherche purement quantitative ou purement qualitative. Mais des critères existent pour chaque composante. Le tableau 20 en donne une vue d'ensemble.
+
+: Tableau 20 : Critères de qualité par composante méthodologique
 
 | Composante | Critère | Indicateur | Seuil ou procédure |
 |:-----------|:--------|:-----------|:-------------------|
@@ -852,208 +1066,7 @@ La qualité d'une recherche mixte ne se mesure pas avec les mêmes critères que
 | | Transférabilité | Description dense du contexte | Détail suffisant pour le lecteur |
 | | Fiabilité | Codage croisé (20 % des entretiens) | Accord inter-codeurs calculé [@braun_using_2006] |
 | | Confirmabilité | Journal de réflexivité | Traçabilité des choix interprétatifs |
-| **Mixte** | Cohérence du design | Articulation QUAN → QUAL | Séquence explicative documentée [@creswell_designing_2018] |
+| **Mixte** | Cohérence du design | Articulation QUAN -> QUAL | Séquence explicative documentée [@creswell_designing_2018] |
 | | Méta-inférence | Convergence/divergence des résultats | Matrice de triangulation [@miles_qualitative_2014] |
-
-Le chapitre suivant détaille les procédures de collecte et le plan d'analyse des données.
-
-
-\newpage
-
-# CHAPITRE 7 : PROCÉDURES DE COLLECTE ET PLAN D'ANALYSE DES DONNÉES
-
-Le chapitre précédent a présenté le terrain, les acteurs et les instruments. Celui-ci explique comment tout cela va fonctionner concrètement. Quand est-ce qu'on va sur le terrain ? Comment administre-t-on le questionnaire dans un contexte où tout le monde n'a pas d'adresse e-mail ? Comment s'assure-t-on que les entretiens ne perturbent pas le fonctionnement des services ? Et surtout, une fois les données en main, qu'est-ce qu'on en fait ? Ce chapitre répond à ces questions. Il décrit le calendrier, les modalités pratiques, le cadre éthique, puis détaille le plan d'analyse, d'abord pour les données quantitatives, ensuite pour les données qualitatives, et enfin pour leur croisement.
-
-## 7.1 Calendrier de terrain
-
-La collecte de données se déroule en deux phases principales, conformément au design séquentiel explicatif [@creswell_designing_2018].
-
-La première phase est quantitative. Elle commence par le pré-test du questionnaire, suivi de l'administration à grande échelle à l'UMG (200 à 300 répondants) puis dans les cinq autres universités (50 à 100 répondants). Cette phase doit durer entre deux et trois mois, en tenant compte des contraintes du calendrier universitaire. Il faut éviter les périodes d'examens, où les enseignants et les administratifs sont débordés, et les vacances, où une partie du personnel est absente.
-
-La deuxième phase est qualitative. Elle intervient après une première analyse des résultats quantitatifs, ce qui laisse un délai d'un à deux mois entre les deux phases. Les entretiens semi-directifs (30 à 40) et les observations sont conduits sur une période de deux à trois mois. Les entretiens sont planifiés en fonction de la disponibilité des personnes, ce qui suppose une certaine souplesse dans le calendrier.
-
-L'analyse documentaire se déroule en parallèle des deux phases. La collecte des documents officiels, rapports internes et textes réglementaires peut commencer dès le début du terrain et se poursuivre tout au long de la recherche.
-
-Le tableau 21 présente le chronogramme prévisionnel de la collecte de données.
-
-: Tableau 21 : Chronogramme prévisionnel de la collecte de données
-
-| Phase | Activité | Période indicative | Durée |
-|:------|:---------|:-------------------|:------|
-| **Préparation** | Finalisation du questionnaire et du guide d'entretien | Mois 1 | 4 semaines |
-| | Pré-test des instruments (20 questionnaires, 3-5 entretiens pilotes) | Mois 2 | 3 semaines |
-| | Ajustement des instruments après pré-test | Mois 2 | 1 semaine |
-| **Phase 1 : Quantitative** | Administration du questionnaire à l'UMG (200-300 répondants) | Mois 3-4 | 6-8 semaines |
-| | Administration du questionnaire dans les 5 universités comparatives (50-100 répondants) | Mois 4-5 | 4-6 semaines |
-| | Saisie, nettoyage et premières analyses descriptives | Mois 5-6 | 4 semaines |
-| **Transition** | Analyse des résultats quantitatifs et ajustement du guide d'entretien | Mois 6-7 | 3-4 semaines |
-| **Phase 2 : Qualitative** | Entretiens semi-directifs (30-40 entretiens) | Mois 7-9 | 8-10 semaines |
-| | Observations directes (8-12 séances) | Mois 7-9 | En parallèle |
-| | Retranscription et codage des entretiens | Mois 8-10 | En continu |
-| **Transversal** | Collecte et analyse documentaire | Mois 1-10 | En continu |
-| **Analyse intégrée** | Triangulation et rédaction des résultats | Mois 10-12 | 8 semaines |
-
-*Note : Les mois sont indicatifs et seront ajustés en fonction du calendrier universitaire de l'UMG. Les périodes d'examens et les vacances seront évitées pour la collecte.*
-
-## 7.2 Matériels mobilisés
-
-Toute recherche empirique repose sur un ensemble de matériels techniques sans lesquels la collecte, le traitement et l'analyse des données ne peuvent pas être conduits. Cette section décrit les ressources matérielles et logicielles mobilisées pour la réalisation du travail de terrain.
-
-### 7.2.1 Matériels de collecte de données
-
-Le tableau 18 recense les matériels physiques utilisés pour la collecte.
-
-: Tableau 18 : Matériels physiques de collecte
-
-| Matériel | Usage | Spécifications |
-|:---------|:------|:---------------|
-| Ordinateur portable | Administration du questionnaire en ligne, saisie des données, rédaction | Configuration minimale : processeur i5, 8 Go RAM, connexion Wi-Fi |
-| Clé USB de sauvegarde | Stockage sécurisé des données collectées | 32 Go minimum, chiffrée |
-| Dictaphone numérique | Enregistrement des entretiens semi-directifs | Qualité audio suffisante pour retranscription fidèle |
-| Téléphone portable | Enregistrement de secours, prise de photos (observation), communication avec les répondants | Fonction enregistreur vocal et appareil photo |
-| Questionnaires imprimés | Distribution papier pour les répondants sans accès internet | 300 exemplaires prévus (format A4 recto-verso) |
-| Bloc-notes et stylos | Prise de notes pendant les observations et entretiens | Support de terrain complémentaire |
-| Appareil photo | Documentation visuelle des environnements de travail lors des observations | Pour illustrer l'état des équipements et des espaces |
-
-### 7.2.2 Matériels logiciels
-
-Le tableau 19 présente les logiciels utilisés pour la collecte, le traitement et l'analyse des données.
-
-: Tableau 19 : Logiciels et outils numériques mobilisés
-
-| Logiciel / Outil | Version | Usage | Phase |
-|:-----------------|:--------|:------|:------|
-| Google Forms / KoboToolbox | En ligne | Conception et administration du questionnaire en ligne | Collecte quantitative |
-| SPSS | v.26 | Saisie, nettoyage, statistiques descriptives, régressions, tests d'hypothèses | Analyse quantitative |
-| Macro PROCESS (Hayes) | v.4.x | Analyse de médiation et de modération (modèles 4, 7, 14) | Analyse quantitative |
-| Microsoft Excel | 2019+ | Préparation des fichiers de données, tableaux croisés préliminaires | Collecte et analyse |
-| NVivo / MAXQDA | Dernière version disponible | Codage thématique des entretiens, construction de matrices | Analyse qualitative |
-| Zotero | v.6+ | Gestion des références bibliographiques, export BibTeX | Rédaction |
-| Pandoc + citeproc | v.3.x | Conversion Markdown vers DOCX avec citations APA 7 | Rédaction |
-| Audacity | Libre | Nettoyage audio des enregistrements si nécessaire | Retranscription |
-
-### 7.2.3 Ressources de connectivité et infrastructure
-
-La conduite de la recherche dans le contexte de l'UMG suppose un accès régulier a internet pour l'administration du questionnaire en ligne, la synchronisation des données et les communications avec les universités comparatives. Le réseau de l'UMG sera utilisé en priorité, complété si nécessaire par une connexion mobile (4G). Les données seront sauvegardées quotidiennement sur un support externe et sur un espace de stockage en cloud sécurisé (Google Drive ou équivalent), afin de prévenir toute perte accidentelle.
-
-Le tableau 20 résume la stratégie de sauvegarde et de sécurisation des données.
-
-: Tableau 20 : Stratégie de sauvegarde et de sécurisation des données
-
-| Niveau | Support | Fréquence | Localisation |
-|:-------|:--------|:----------|:-------------|
-| Primaire | Disque dur de l'ordinateur | En continu | Local |
-| Secondaire | Clé USB chiffrée | Quotidienne | Local (transportable) |
-| Tertiaire | Cloud sécurisé (Google Drive) | Hebdomadaire | Distant |
-| Archives finales | Disque dur externe dédié | A la fin de chaque phase | Local (bureau) |
-
-## 7.3 Modalités d'administration
-
-L'administration du questionnaire pose des défis pratiques qu'il ne faut pas sous-estimer. Tous les répondants n'ont pas un ordinateur. Tous n'ont pas une connexion internet fiable. Certains n'ont pas d'adresse e-mail professionnelle. Proposer un questionnaire uniquement en ligne reviendrait à exclure une partie de la population cible, ce qui biaiserait les résultats.
-
-La solution retenue est un mode d'administration mixte. Le questionnaire sera disponible en ligne, via une plateforme comme Google Forms ou KoboToolbox, pour les répondants qui ont accès à internet. Il sera aussi distribué sous forme papier, avec une saisie ultérieure par l'enquêteur, pour ceux qui n'ont pas accès ou qui préfèrent le format physique. Ce double format n'est pas idéal, car il introduit une source de variabilité. Mais c'est un compromis réaliste dans un contexte où l'objectif est d'atteindre le maximum de répondants, y compris ceux qui sont les moins connectés, c'est-à-dire précisément ceux dont l'avis compte le plus pour cette recherche.
-
-À l'UMG, le questionnaire sera distribué par établissement, en coordination avec les responsables administratifs de chaque faculté ou école. Des créneaux seront prévus pour le remplissage assisté, dans les cas où un répondant aurait besoin d'aide pour comprendre une question. Le chercheur, en sa qualité de membre de l'institution, mobilisera les relais institutionnels disponibles pour faciliter la distribution. Toutefois, la posture de recherche endogène impose une vigilance particulière. Un questionnaire distribué par un acteur interne pourrait inciter les répondants à surévaluer leurs pratiques numériques, par désirabilité sociale. Pour atténuer ce biais, le questionnaire sera anonyme et la confidentialité des réponses sera explicitement garantie dans le formulaire de consentement.
-
-Dans les cinq autres universités, l'administration sera coordonnée à distance, en s'appuyant sur des contacts institutionnels identifiés au préalable. Le questionnaire sera le même que celui utilisé à l'UMG, avec quelques ajustements mineurs pour tenir compte des spécificités de chaque établissement.
-
-Les entretiens seront conduits en face à face, dans un lieu choisi par la personne interrogée, de préférence calme et confidentiel. Chaque entretien durera entre 45 minutes et une heure. Avec l'accord du participant, l'entretien sera enregistré et retranscrit intégralement. Si la personne refuse l'enregistrement, une prise de notes détaillée sera réalisée pendant l'entretien, complétée immédiatement après par un compte rendu étendu.
-
-## 7.4 Consentement éclairé et considérations éthiques
-
-Toute recherche impliquant des personnes humaines pose des questions éthiques. Celles-ci ne sont pas de pure forme. Elles touchent à la confiance que les participants accordent au chercheur, et cette confiance conditionne la qualité des données.
-
-Chaque participant, qu'il s'agisse du questionnaire ou de l'entretien, recevra une fiche d'information qui présente la recherche : son objet, ses objectifs, ce qui est attendu du participant, la manière dont les données seront utilisées, les garanties de confidentialité. Le consentement sera recueilli par écrit avant toute collecte de données.
-
-L'anonymat des réponses au questionnaire sera assuré. Aucun identifiant personnel ne sera demandé. Les données seront agrégées de manière à rendre impossible l'identification d'un répondant à partir de ses réponses. Pour les entretiens, les noms et les fonctions précises seront anonymisés dans les retranscriptions et dans le texte de la thèse. On parlera de "un enseignant de la faculté X" ou de "un chef de service" sans donner de détails qui permettraient l'identification.
-
-Un point délicat tient à la posture de recherche endogène. Certains répondants pourraient se sentir obligés de participer parce que la demande émane d'un membre de l'institution. Le formulaire de consentement précisera explicitement que la participation est volontaire, que le refus n'entraîne aucune conséquence, et que les réponses ne seront pas utilisées à des fins d'évaluation professionnelle.
-
-Les autorisations institutionnelles nécessaires seront obtenues avant le début de la collecte : autorisation du Président de l'UMG, avis favorable des responsables de chaque établissement concerné. Ces autorisations seront jointes en annexe de la thèse.
-
-## 7.5 Traitement des données quantitatives
-
-Une fois les questionnaires collectés, un travail considérable commence. Les données brutes ne disent rien. Il faut les nettoyer, les coder, les explorer, puis les soumettre à des analyses de plus en plus sophistiquées. Cette section décrit chaque étape.
-
-### 7.5.1 Saisie et nettoyage des données
-
-Les questionnaires papier seront saisis manuellement dans une base de données. Les questionnaires en ligne seront exportés directement. Les deux sources seront fusionnées dans un fichier unique, sous SPSS v.26.
-
-Le nettoyage comprend la vérification des doublons, le repérage des valeurs aberrantes, le traitement des données manquantes. Les questionnaires incomplets à plus de 20 % seront écartés. Pour les données manquantes ponctuelles (un item oublié sur trente), une imputation par la moyenne de l'échelle sera envisagée, à condition que le taux de données manquantes reste inférieur à 5 % par variable.
-
-### 7.5.2 Codage des variables
-
-Chaque variable du modèle conceptuel sera codée en fonction de son type. Les variables catégorielles (sexe, poste, établissement) seront codées en variables indicatrices. Les échelles de Likert seront traitées comme des variables ordinales ou, quand le nombre d'items est suffisant et la distribution raisonnable, comme des variables continues par agrégation.
-
-Des scores composites seront calculés pour chaque dimension du modèle : facteurs organisationnels, facteurs humains, facteurs réglementaires, facteurs matériels, appropriation, transformation pédagogique, transformation administrative. Chaque score sera la moyenne des items qui le composent, après vérification de la cohérence interne par l'alpha de Cronbach.
-
-### 7.5.3 Statistiques descriptives
-
-La première étape de l'analyse sera descriptive. Il s'agit de dresser le portrait de l'échantillon et de caractériser les pratiques numériques. Fréquences, moyennes, écarts-types, distributions. Des tableaux croisés permettront de repérer les premières différences entre catégories d'acteurs, entre établissements, entre services. @karsenti_analyses_nodate fournit des repères pour les analyses quantitatives descriptives dans le champ de l'éducation.
-
-Cette étape répond directement à Q1 et à OS1. Elle produira la cartographie des pratiques et des besoins qui constitue le socle de la recherche.
-
-### 7.5.4 Tests d'hypothèses
-
-Les hypothèses seront testées par des analyses inférentielles. Le tableau 22 résume les tests prévus pour chaque hypothèse.
-
-: Tableau 22 : Plan d'analyse par hypothèse
-
-| Hypothèse | Variable(s) testée(s) | Test statistique | Logiciel | Seuil de significativité |
-|:----------|:---------------------|:----------------|:---------|:------------------------|
-| H1 | Scores d'usage : coordination vs. processus formels | Test t apparié ou Wilcoxon | SPSS v.26 | p < 0,05 |
-| H2 | Facteurs organisationnels, humains, réglementaires, matériels → pratiques | Régression multiple hiérarchique | SPSS v.26 | R² incrémental, p < 0,05 |
-| H3 | Facteurs → Appropriation → Transformation | Médiation (PROCESS, modèle 4) | SPSS v.26 + macro PROCESS | IC bootstrap 95 %, 5000 rééchantillonnages |
-
-Pour H1 (le numérique transforme d'abord la coordination avant les processus formels), un test de comparaison de moyennes sera utilisé. Le score d'usage du numérique pour la coordination sera comparé au score d'usage pour les processus formels, au sein du même échantillon. Un test t de Student pour échantillons appariés sera privilégié si les conditions de normalité sont remplies. Sinon, un test de Wilcoxon sera utilisé.
-
-Pour H2 (les facteurs organisationnels et humains expliquent davantage les variations que les facteurs matériels), une régression multiple hiérarchique sera conduite. Les blocs de variables seront introduits successivement : facteurs matériels d'abord (pour contrôler leur effet), puis facteurs réglementaires, puis facteurs humains, puis facteurs organisationnels. La comparaison des R² incrémentaux permettra de mesurer la contribution relative de chaque bloc à l'explication de la variance dans les pratiques numériques.
-
-Pour H3 (la réussite dépend de la clarté des règles, de l'organisation et de l'accompagnement), le rôle médiateur de l'appropriation sera testé.
-
-### 7.5.5 Analyse de médiation
-
-L'analyse de médiation constitue le test le plus important du modèle conceptuel. Elle vérifie si l'effet des facteurs organisationnels et humains sur la transformation des pratiques passe effectivement par l'appropriation du numérique, comme le modèle le postule.
-
-La macro PROCESS de Hayes, installée sous SPSS, sera utilisée pour cette analyse. Le modèle 4 (médiation simple) sera testé dans un premier temps. La variable indépendante sera un score composite des facteurs organisationnels et humains. La variable médiatrice sera le score d'appropriation. La variable dépendante sera le score de transformation des pratiques.
-
-L'effet indirect (a × b) sera estimé par bootstrap, avec 5000 rééchantillonnages et un intervalle de confiance à 95 %. Si l'intervalle de confiance ne contient pas zéro, l'effet indirect sera considéré comme significatif, ce qui confirmera le rôle médiateur de l'appropriation.
-
-Des analyses complémentaires pourront être conduites avec les modèles 7 ou 14 de PROCESS si des effets de modération sont suspectés (par exemple, le rôle modérateur de l'établissement ou de la catégorie d'acteur).
-
-## 7.6 Analyse qualitative
-
-Les données qualitatives, issues des entretiens, des observations et des documents, seront analysées par codage thématique. L'approche retenue est celle de @braun_using_2006, qui propose une procédure en six étapes : familiarisation avec les données, production de codes initiaux, recherche de thèmes, révision des thèmes, définition et nomination des thèmes, rédaction du rapport.
-
-Les entretiens seront retranscrits intégralement. Chaque retranscription sera lue plusieurs fois avant le codage. Le codage initial sera inductif : on laisse émerger les catégories des données plutôt que de plaquer une grille préétablie. Mais les dimensions du modèle conceptuel serviront de cadre de référence pour organiser les codes en thèmes et en sous-thèmes. @paille_analyse_2016 qualifient cette approche de "semi-ouverte" : ni purement inductive ni purement déductive.
-
-@miles_qualitative_2014 proposent des outils complémentaires qui seront utilisés : les matrices thématiques (pour croiser les thèmes avec les cas), les réseaux causaux (pour représenter les relations entre facteurs), et les tableaux de synthèse (pour comparer les cas entre eux).
-
-Pour assurer la fiabilité du codage, une partie des entretiens (au moins 20 %) sera codée indépendamment par un second codeur. Le taux d'accord inter-codeurs sera calculé. Les désaccords seront discutés et résolus, et les codes ajustés si nécessaire.
-
-## 7.7 Stratégie de triangulation et critères de robustesse
-
-La triangulation est le dispositif central qui garantit la robustesse des résultats. L'idée est simple : si des données issues de sources différentes convergent vers les mêmes constats, on peut avoir une confiance raisonnable dans ces constats. Si elles divergent, c'est encore plus intéressant, car les divergences révèlent des dimensions que chaque source prise isolément ne capte pas.
-
-Quatre types de triangulation seront mobilisés, comme le résume le tableau 23.
-
-: Tableau 23 : Stratégie de triangulation
-
-| Type de triangulation | Principe | Mise en oeuvre dans cette recherche |
-|:---------------------|:---------|:-----------------------------------|
-| Triangulation des données | Mêmes questions, sources différentes | Questionnaire + entretiens + observations sur les mêmes dimensions |
-| Triangulation des méthodes | Résultats statistiques vs. analyse thématique | Coefficient de régression confronté aux récits des acteurs |
-| Triangulation des sources | Multiplicité des informateurs | Enseignants, PATS, responsables ; différents établissements |
-| Triangulation théorique | Pluralité des cadres interprétatifs | TAM/UTAUT, théorie institutionnelle, gouvernance des communs |
-
-La triangulation des données, d'abord. Les mêmes questions seront abordées par le questionnaire, les entretiens et l'observation. Si les enseignants déclarent dans le questionnaire qu'ils utilisent régulièrement une plateforme pédagogique, les entretiens permettront de vérifier ce que "régulièrement" signifie concrètement, et l'observation de constater si la plateforme est effectivement ouverte sur les postes de travail.
-
-La triangulation des méthodes, ensuite. Les résultats des analyses statistiques seront confrontés aux résultats de l'analyse thématique. Un coefficient de régression significatif entre les facteurs organisationnels et la transformation des pratiques dira que la relation existe. Les entretiens diront comment et pourquoi elle se manifeste dans la vie quotidienne des services.
-
-La triangulation des sources, aussi. Au sein de chaque méthode, les données proviennent de sources multiples : différentes catégories d'acteurs, différents établissements, différents niveaux hiérarchiques. Un constat qui se vérifie chez les enseignants, chez les administratifs et chez les responsables est plus solide qu'un constat qui n'apparaît que dans une seule catégorie.
-
-La triangulation théorique, enfin. Les résultats seront interprétés à la lumière de plusieurs cadres théoriques, ce qui évitera de forcer les données dans un seul moule interprétatif.
-
-@creswell_designing_2018 rappellent que la triangulation ne garantit pas la vérité. Elle réduit le risque d'erreur systématique. C'est un filet de sécurité, pas une preuve absolue. @yin_case_2018 insiste sur la nécessité de constituer une "chaîne d'évidence" qui permette au lecteur de retracer le chemin entre les données brutes et les conclusions. Le journal de recherche, les retranscriptions, les fichiers SPSS annotés et les matrices de codage constitueront cette chaîne.
 
 La troisième partie de la thèse présentera les résultats issus de ce dispositif méthodologique.
