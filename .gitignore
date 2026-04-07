@@ -16,3 +16,4 @@ reference-template.docx
 
 # CSL-JSON (on garde le .bib)
 references.json
+data_private/
