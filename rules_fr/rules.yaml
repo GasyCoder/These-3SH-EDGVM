@@ -1,0 +1,10 @@
+# Règles FR initiales (exemples)
+- id: avoid_it_is_important
+  pattern: "il est important de noter"
+  suggestion: "Supprimer ou reformuler en phrase factuelle"
+- id: avoid_impersonal
+  pattern: "il convient de"
+  suggestion: "Remplacer par formulation active (ex. 'les résultats montrent que')"
+- id: avoid_adverbs_vague
+  pattern: "\\b(très|extrêmement|fortement)\\b"
+  suggestion: "Préciser par données ou supprimer"
