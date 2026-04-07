@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
 """
-Squelette : lire references/references.json -> générer references/refs_index.json et references_clean.bib
+Squelette : lire references.json -> générer references/refs_index.json et references_clean.bib
 Remplir selon besoins (bibtexparser, json).
 """
 import json
 from pathlib import Path
 
-IN = Path("references/references.json")
+IN = Path("references.json")
 OUT_INDEX = Path("references/refs_index.json")
 
 def main():
     if not IN.exists():
-        print("references/references.json introuvable.")
+        print("references.json introuvable.")
         return
     data = json.loads(IN.read_text(encoding="utf-8"))
     index = []
