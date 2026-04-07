@@ -1,0 +1,376 @@
+# =============================================================================
+# RÈGLES DE DÉTECTION DES TICS D'IA EN FRANÇAIS ACADÉMIQUE
+# Adapté pour thèse de doctorat - Sciences de gestion
+# 36 catégories de motifs courants
+# =============================================================================
+
+# ---------------------------------------------------------------------------
+# CATÉGORIE 1 : CONNECTEURS LOGIQUES SURUTILISÉS
+# Les IA utilisent systématiquement les mêmes transitions
+# ---------------------------------------------------------------------------
+- id: C01_en_outre
+  category: connecteurs
+  severity: medium
+  pattern: "\\bEn outre\\b"
+  suggestion: "Varier : 'De plus', 'Ajoutons que', ou supprimer si le lien est évident"
+
+- id: C01_par_ailleurs
+  category: connecteurs
+  severity: medium
+  pattern: "\\bPar ailleurs\\b"
+  suggestion: "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+
+- id: C01_il_convient
+  category: connecteurs
+  severity: high
+  pattern: "\\b[Ii]l convient de\\b"
+  suggestion: "Tic IA typique. Reformuler en phrase active directe"
+
+- id: C01_il_est_important
+  category: connecteurs
+  severity: high
+  pattern: "\\b[Ii]l est important de (noter|souligner|mentionner|rappeler)\\b"
+  suggestion: "Tic IA typique. Dire directement le fait sans cette introduction"
+
+- id: C01_il_est_essentiel
+  category: connecteurs
+  severity: high
+  pattern: "\\b[Ii]l est essentiel de\\b"
+  suggestion: "Tic IA. Reformuler sans cette béquille"
+
+- id: C01_force_est_de_constater
+  category: connecteurs
+  severity: medium
+  pattern: "\\b[Ff]orce est de constater\\b"
+  suggestion: "Lourd et cliché. Constater directement"
+
+- id: C01_en_effet
+  category: connecteurs
+  severity: low
+  pattern: "\\bEn effet\\b"
+  suggestion: "Acceptable ponctuellement mais surutilisé par les IA. Vérifier la fréquence"
+
+- id: C01_neanmoins
+  category: connecteurs
+  severity: low
+  pattern: "\\bNéanmoins\\b"
+  suggestion: "Acceptable mais vérifier qu'il n'est pas systématique. Alterner avec 'mais', 'pourtant', 'cependant'"
+
+- id: C01_en_somme
+  category: connecteurs
+  severity: medium
+  pattern: "\\bEn somme\\b"
+  suggestion: "Tic de conclusion IA. Varier ou supprimer"
+
+- id: C01_ainsi
+  category: connecteurs
+  severity: low
+  pattern: "^Ainsi,"
+  suggestion: "Début de phrase IA typique. Reformuler sans connecteur si possible"
+
+# ---------------------------------------------------------------------------
+# CATÉGORIE 2 : EXPRESSIONS IMPERSONNELLES ET PASSIVES
+# Les IA évitent la première personne et abusent du passif
+# ---------------------------------------------------------------------------
+- id: C02_il_apparait
+  category: impersonnel
+  severity: medium
+  pattern: "\\b[Ii]l appara[iî]t (que|clairement|évident)\\b"
+  suggestion: "Reformuler en phrase active. Qui constate ? Le chercheur, les données ?"
+
+- id: C02_on_peut_observer
+  category: impersonnel
+  severity: medium
+  pattern: "\\b[Oo]n peut (observer|constater|noter|remarquer|souligner)\\b"
+  suggestion: "Qui observe ? Préciser le sujet ou utiliser la voix active"
+
+- id: C02_il_semble
+  category: impersonnel
+  severity: medium
+  pattern: "\\b[Ii]l semble (que|pertinent|important|nécessaire)\\b"
+  suggestion: "Trop prudent / impersonnel. Affirmer si c'est justifié"
+
+- id: C02_cela_souligne
+  category: impersonnel
+  severity: high
+  pattern: "\\b[Cc]ela (souligne|met en lumière|illustre|démontre|témoigne de)\\b"
+  suggestion: "Tic IA : 'Cela souligne...' Reformuler avec un sujet concret"
+
+- id: C02_il_est_a_noter
+  category: impersonnel
+  severity: high
+  pattern: "\\b[Ii]l est à noter que\\b"
+  suggestion: "Tic IA typique. Dire le fait directement"
+
+# ---------------------------------------------------------------------------
+# CATÉGORIE 3 : ADVERBES ET INTENSIFICATEURS VAGUES
+# Les IA saupoudrent d'adverbes pour faire "riche"
+# ---------------------------------------------------------------------------
+- id: C03_adverbes_vagues
+  category: adverbes
+  severity: medium
+  pattern: "\\b(fondamentalement|intrinsèquement|indéniablement|indubitablement|assurément|incontestablement)\\b"
+  suggestion: "Adverbe pompeux typique IA. Supprimer ou remplacer par une preuve"
+
+- id: C03_particulierement
+  category: adverbes
+  severity: low
+  pattern: "\\bparticulièrement\\b"
+  suggestion: "Vérifier la fréquence. Acceptable si ponctuel, tic si systématique"
+
+- id: C03_significativement
+  category: adverbes
+  severity: low
+  pattern: "\\bsignificativement\\b"
+  suggestion: "En statistiques OK. Sinon, tic IA. Préciser le degré"
+
+- id: C03_considerablement
+  category: adverbes
+  severity: medium
+  pattern: "\\bconsidérablement\\b"
+  suggestion: "Vague. Quantifier si possible"
+
+# ---------------------------------------------------------------------------
+# CATÉGORIE 4 : STRUCTURES SYMÉTRIQUES ET LISTES
+# Les IA adorent les triades et les parallélismes parfaits
+# ---------------------------------------------------------------------------
+- id: C04_d_abord_ensuite_enfin
+  category: structure
+  severity: medium
+  pattern: "d'abord[\\s\\S]{20,300}?ensuite[\\s\\S]{20,300}?enfin"
+  suggestion: "Triade systématique. Vérifier que ce n'est pas une structure IA mécanique"
+
+- id: C04_premierement
+  category: structure
+  severity: medium
+  pattern: "\\bPremièrement\\b[\\s\\S]{20,500}?\\bDeuxièmement\\b"
+  suggestion: "Numérotation rhétorique IA. Envisager une prose plus fluide"
+
+- id: C04_dune_part_dautre_part
+  category: structure
+  severity: low
+  pattern: "\\bD'une part\\b[\\s\\S]{20,500}?\\bD'autre part\\b"
+  suggestion: "Acceptable si naturel. Vérifier que ce n'est pas systématique"
+
+# ---------------------------------------------------------------------------
+# CATÉGORIE 5 : MÉTAPHORES ET IMAGES CLICHÉS IA
+# ---------------------------------------------------------------------------
+- id: C05_au_coeur
+  category: metaphores
+  severity: medium
+  pattern: "\\bau c[oœ]ur de\\b"
+  suggestion: "Métaphore surutilisée par les IA. Reformuler : 'central dans', 'essentiel pour'"
+
+- id: C05_pierre_angulaire
+  category: metaphores
+  severity: high
+  pattern: "\\bpierre angulaire\\b"
+  suggestion: "Cliché IA typique. Reformuler simplement"
+
+- id: C05_levier
+  category: metaphores
+  severity: medium
+  pattern: "\\blevier (de|pour|essentiel|stratégique|majeur)\\b"
+  suggestion: "Métaphore IA fréquente. Dire 'moyen', 'outil', 'facteur'"
+
+- id: C05_catalyseur
+  category: metaphores
+  severity: high
+  pattern: "\\bcatalyseur\\b"
+  suggestion: "Cliché IA. Reformuler : 'accélérateur', 'facteur déclenchant', ou terme précis"
+
+- id: C05_epine_dorsale
+  category: metaphores
+  severity: high
+  pattern: "\\bépine dorsale\\b"
+  suggestion: "Cliché IA. Reformuler simplement"
+
+- id: C05_ecosystem
+  category: metaphores
+  severity: medium
+  pattern: "\\bécosystème (numérique|digital|technologique)\\b"
+  suggestion: "Buzzword IA. Préférer 'environnement', 'infrastructure', 'dispositif'"
+
+- id: C05_paysage
+  category: metaphores
+  severity: medium
+  pattern: "\\bpaysage (numérique|technologique|institutionnel|éducatif)\\b"
+  suggestion: "Métaphore IA surutilisée. Dire 'contexte', 'situation', 'état des lieux'"
+
+- id: C05_tissu
+  category: metaphores
+  severity: medium
+  pattern: "\\btissu (institutionnel|organisationnel|social|numérique)\\b"
+  suggestion: "Métaphore IA. Reformuler plus simplement"
+
+# ---------------------------------------------------------------------------
+# CATÉGORIE 6 : CONCLUSIONS ET TRANSITIONS GÉNÉRIQUES
+# ---------------------------------------------------------------------------
+- id: C06_en_conclusion
+  category: conclusions
+  severity: high
+  pattern: "\\bEn conclusion\\b"
+  suggestion: "Tic de conclusion IA. Conclure sans l'annoncer"
+
+- id: C06_en_definitive
+  category: conclusions
+  severity: medium
+  pattern: "\\bEn définitive\\b"
+  suggestion: "Transition IA de conclusion. Varier"
+
+- id: C06_chapitre_suivant
+  category: conclusions
+  severity: low
+  pattern: "\\b[Ll]e chapitre suivant (présente|décrit|détaille|aborde|examine)\\b"
+  suggestion: "Transition mécanique. Acceptable en thèse mais vérifier la formulation"
+
+- id: C06_au_terme_de
+  category: conclusions
+  severity: medium
+  pattern: "\\b[Aa]u terme de (cette|ce|cette analyse|cet examen)\\b"
+  suggestion: "Formule de conclusion IA. Conclure directement"
+
+# ---------------------------------------------------------------------------
+# CATÉGORIE 7 : VERBES ET TOURNURES POMPEUSES
+# ---------------------------------------------------------------------------
+- id: C07_reveler
+  category: verbes
+  severity: medium
+  pattern: "\\b(révèle|révèlent) (que|l'importance|la nécessité|le besoin)\\b"
+  suggestion: "Verbe dramatique IA. Préférer 'montre', 'indique', 'fait apparaître'"
+
+- id: C07_souligner
+  category: verbes
+  severity: low
+  pattern: "\\b(souligne|soulignent) (que|l'importance|la nécessité)\\b"
+  suggestion: "Surutilisé par les IA. Varier avec 'insiste sur', 'fait valoir', 'note'"
+
+- id: C07_temoigner
+  category: verbes
+  severity: medium
+  pattern: "\\btémoigne(nt)? de (l'importance|la nécessité|la complexité|la richesse)\\b"
+  suggestion: "Tournure IA. Reformuler avec un verbe plus simple"
+
+- id: C07_mettre_en_lumiere
+  category: verbes
+  severity: high
+  pattern: "\\bmet(tre|tent)? en lumière\\b"
+  suggestion: "Cliché IA. Dire 'montre', 'révèle', 'fait apparaître'"
+
+- id: C07_jouer_un_role
+  category: verbes
+  severity: medium
+  pattern: "\\bjoue(nt)? un rôle (crucial|déterminant|central|fondamental|essentiel|clé|majeur|prépondérant|primordial)\\b"
+  suggestion: "Formule IA typique. Préciser concrètement quel effet produit l'élément"
+
+- id: C07_revetir_importance
+  category: verbes
+  severity: high
+  pattern: "\\brevêt(ir|ent)? une importance (particulière|capitale|majeure|cruciale)\\b"
+  suggestion: "Tic IA pompeux. Simplifier"
+
+# ---------------------------------------------------------------------------
+# CATÉGORIE 8 : ADJECTIFS EMPHATIQUES IA
+# ---------------------------------------------------------------------------
+- id: C08_crucial
+  category: adjectifs
+  severity: medium
+  pattern: "\\b(crucial|cruciale|cruciaux|cruciales)\\b"
+  suggestion: "Adjectif IA surutilisé. Préférer 'important', 'décisif', 'déterminant'"
+
+- id: C08_incontournable
+  category: adjectifs
+  severity: high
+  pattern: "\\bincontournable\\b"
+  suggestion: "Cliché IA. Reformuler"
+
+- id: C08_primordial
+  category: adjectifs
+  severity: medium
+  pattern: "\\bprimordial(e)?\\b"
+  suggestion: "Surutilisé par les IA. Préférer 'essentiel', 'central', ou justifier"
+
+- id: C08_sans_precedent
+  category: adjectifs
+  severity: high
+  pattern: "\\bsans précédent\\b"
+  suggestion: "Exagération IA typique. Vraiment sans précédent ? Sinon, reformuler"
+
+- id: C08_paradigme
+  category: adjectifs
+  severity: medium
+  pattern: "\\bchangement de paradigme\\b"
+  suggestion: "Buzzword IA. Préciser ce qui change concrètement"
+
+# ---------------------------------------------------------------------------
+# CATÉGORIE 9 : INTRODUCTIONS ET CHAPEAUX MÉCANIQUES
+# ---------------------------------------------------------------------------
+- id: C09_dans_un_monde
+  category: introductions
+  severity: high
+  pattern: "\\b[Dd]ans un (monde|contexte|environnement) (de plus en plus|en constante|en perpétuelle|où)\\b"
+  suggestion: "Introduction IA générique par excellence. Commencer par un fait précis"
+
+- id: C09_a_lere_du
+  category: introductions
+  severity: high
+  pattern: "\\b[AÀà] l'ère (du|de la|des)\\b"
+  suggestion: "Cliché d'introduction IA. Commencer par un fait concret"
+
+- id: C09_il_ne_fait_aucun_doute
+  category: introductions
+  severity: high
+  pattern: "\\b[Ii]l ne fait aucun doute que\\b"
+  suggestion: "Affirmation gratuite IA. Supprimer et affirmer directement avec preuve"
+
+- id: C09_il_est_indeniable
+  category: introductions
+  severity: high
+  pattern: "\\b[Ii]l est (indéniable|évident|clair) que\\b"
+  suggestion: "Si c'est si évident, pas besoin de le dire. Affirmer directement"
+
+# ---------------------------------------------------------------------------
+# CATÉGORIE 10 : LONGUEUR ET RÉGULARITÉ DES PHRASES
+# (détecté par le script, pas par regex)
+# ---------------------------------------------------------------------------
+- id: C10_phrase_regularity
+  category: structure_stat
+  severity: medium
+  pattern: "__STAT_CHECK__"
+  suggestion: "Vérification statistique : les phrases ont-elles une longueur trop régulière ?"
+
+# ---------------------------------------------------------------------------
+# CATÉGORIE 11 : FORMULES DE POLITESSE / ENTHOUSIASME DÉPLACÉ
+# ---------------------------------------------------------------------------
+- id: C11_passionnant
+  category: ton
+  severity: high
+  pattern: "\\b(passionnant|fascinant|remarquable|extraordinaire|formidable)\\b"
+  suggestion: "Ton promotionnel IA. Un texte académique ne s'enthousiasme pas"
+
+- id: C11_offre_des_perspectives
+  category: ton
+  severity: medium
+  pattern: "\\boffre des perspectives (prometteuses|intéressantes|nouvelles|riches)\\b"
+  suggestion: "Conclusion vague et enthousiaste IA. Préciser quelles perspectives concrètes"
+
+# ---------------------------------------------------------------------------
+# CATÉGORIE 12 : REDONDANCES ET PLÉONASMES IA
+# ---------------------------------------------------------------------------
+- id: C12_voire_meme
+  category: redondance
+  severity: low
+  pattern: "\\bvoire même\\b"
+  suggestion: "Pléonasme. 'Voire' suffit"
+
+- id: C12_mais_cependant
+  category: redondance
+  severity: low
+  pattern: "\\bmais (cependant|néanmoins|toutefois|pourtant)\\b"
+  suggestion: "Redondance de connecteurs adversatifs. Garder un seul"
+
+- id: C12_averer_vrai
+  category: redondance
+  severity: low
+  pattern: "\\bs'avère(r)? (être|vrai)\\b"
+  suggestion: "Pléonasme : 's'avérer' signifie déjà 'se révéler vrai'"

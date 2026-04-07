@@ -9,8 +9,20 @@ def load_refs(path):
         return json.load(f)
 
 def shortkey(title, year, idx):
+    # normaliser year si c'est une structure complexe
+    if isinstance(year, dict) or isinstance(year, list):
+        try:
+            # tenter d'extraire l'année si format Zotero
+            if isinstance(year, dict):
+                y = year.get("date-parts", [[None]])[0][0]
+            else:
+                y = year[0][0] if year and isinstance(year[0], list) else None
+        except Exception:
+            y = "noyear"
+    else:
+        y = str(year) if year else "noyear"
     base = "".join(c for c in title.lower() if c.isalnum() or c.isspace()).strip().replace(" ", "_")[:40]
-    return f"{base}_{year or 'noyear'}_{idx+1}"
+    return f"{base}_{y}_{idx+1}"
 
 TEMPLATE = """---
 title: "{title}"

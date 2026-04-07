@@ -1,0 +1,9 @@
+[
+  {
+    "rule_id": "avoid_adverbs_vague",
+    "match": "très",
+    "start": 5462,
+    "end": 5466,
+    "suggestion": "Préciser par données ou supprimer"
+  }
+]
