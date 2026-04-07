@@ -11,6 +11,9 @@
 06_*.docx
 07_*.docx
 
+.docx
+.pdf
+
 # Template pandoc
 reference-template.docx
 
