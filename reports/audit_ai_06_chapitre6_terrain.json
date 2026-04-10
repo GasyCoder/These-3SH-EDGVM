@@ -1,0 +1,52 @@
+{
+  "score": 25,
+  "word_count": 880,
+  "findings_count": 5,
+  "findings": [
+    {
+      "rule_id": "STAT_monotone_sequence",
+      "category": "structure_stat",
+      "severity": "medium",
+      "match": "Phrases 14-18: longueurs [12, 9, 12, 11, 10]",
+      "line": 0,
+      "context": "Séquence de 5 phrases de longueur quasi identique",
+      "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
+    },
+    {
+      "rule_id": "VOCAB_notamment",
+      "category": "vocabulaire",
+      "severity": "medium",
+      "match": "'notamment' : 2x (4.0‰)",
+      "line": 0,
+      "context": "Sur 498 mots analysés",
+      "suggestion": "Le mot 'notamment' apparaît 2 fois (4.0 pour mille). Un humain varie davantage ses connecteurs."
+    },
+    {
+      "rule_id": "C01_il_convient",
+      "category": "connecteurs",
+      "severity": "high",
+      "match": "il convient de",
+      "line": 9,
+      "context": "...es matériels et les méthodes mobilisés, il convient de présenter le terrain sur lequel la rech...",
+      "suggestion": "Tic IA typique. Reformuler en phrase active directe"
+    },
+    {
+      "rule_id": "C01_il_convient",
+      "category": "connecteurs",
+      "severity": "high",
+      "match": "Il convient de",
+      "line": 95,
+      "context": "...ificités locales de chaque université.  Il convient de noter que le paysage universitaire publ...",
+      "suggestion": "Tic IA typique. Reformuler en phrase active directe"
+    },
+    {
+      "rule_id": "C06_chapitre_suivant",
+      "category": "conclusions",
+      "severity": "low",
+      "match": "Le chapitre suivant présente",
+      "line": 99,
+      "context": "...nnées si les conditions le permettent.  Le chapitre suivant présente les matériels mobilisés pour la collect...",
+      "suggestion": "Transition mécanique. Acceptable en thèse mais vérifier la formulation"
+    }
+  ]
+}

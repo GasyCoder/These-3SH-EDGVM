@@ -1,0 +1,16 @@
+{
+  "score": 1,
+  "word_count": 1451,
+  "findings_count": 1,
+  "findings": [
+    {
+      "rule_id": "C03_significativement",
+      "category": "adverbes",
+      "severity": "low",
+      "match": "significativement",
+      "line": 33,
+      "context": "...tage de fichiers, planification) seront significativement plus élevés que les scores d'usage pour...",
+      "suggestion": "En statistiques OK. Sinon, tic IA. Préciser le degré"
+    }
+  ]
+}
