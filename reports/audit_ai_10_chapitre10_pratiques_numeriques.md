@@ -1,5 +1,5 @@
 # Audit anti-IA : 10_chapitre10_pratiques_numeriques.md
-**Mode** : rewrite
+**Mode** : detect
 
 **Score IA** : 0/100 
 (Faible risque de détection IA)
