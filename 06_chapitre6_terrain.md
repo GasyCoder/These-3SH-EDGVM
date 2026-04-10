@@ -6,7 +6,7 @@ csl: apa.csl
 
 # CHAPITRE 6 : PRÉSENTATION DU TERRAIN D'ÉTUDE
 
-Le chapitre précédent a posé les choix épistémologiques et le design de recherche. Avant de décrire les matériels et les méthodes mobilisés, il convient de présenter le terrain sur lequel la recherche se déploie. Dans un contexte comme celui de l'enseignement supérieur malgache, où les réalités institutionnelles varient fortement d'une université a l'autre et d'un service a l'autre, la connaissance fine du terrain conditionne la pertinence de chaque décision méthodologique.
+Le chapitre précédent a posé les choix épistémologiques et le design de recherche. Avant de décrire les matériels et les méthodes mobilisés, ce chapitre présente le terrain sur lequel la recherche se déploie. Dans un contexte comme celui de l'enseignement supérieur malgache, où les réalités institutionnelles varient fortement d'une université a l'autre et d'un service a l'autre, la connaissance fine du terrain conditionne la pertinence de chaque décision méthodologique.
 
 ## 6.1 Description du terrain principal : Université de Mahajanga
 
@@ -92,8 +92,8 @@ La figure 3 localise les six universités publiques historiques sur le territoir
 
 L'Université d'Antananarivo est la plus grande et la plus ancienne. Elle dispose de davantage de ressources et de partenariats, notamment le Dispositif de Formation Ouverte et A Distance (DFOAD). Les universités de Fianarantsoa, Toamasina, Antsiranana et Toliara partagent avec l'UMG une situation périphérique, avec des contraintes similaires en matière de connectivité et de moyens. La comparaison entre ces établissements permettra de distinguer ce qui relève du contexte national commun et ce qui tient aux spécificités locales de chaque université.
 
-Il convient de noter que le paysage universitaire public malgache s'est élargi depuis 2013, avec la création de nouvelles universités (Vakinankaratra en 2013, Itasy en 2015, et quatre autres en 2025). Toutefois, seules les six universités historiques sont retenues dans le périmètre comparatif de cette recherche, en raison de leur ancienneté, de leur taille et de la maturité relative de leurs structures organisationnelles.
+Le paysage universitaire public malgache s'est élargi depuis 2013, avec la création de nouvelles universités (Vakinankaratra en 2013, Itasy en 2015, et quatre autres en 2025). Toutefois, seules les six universités historiques sont retenues dans le périmètre comparatif de cette recherche, en raison de leur ancienneté, de leur taille et de la maturité relative de leurs structures organisationnelles.
 
 Un questionnaire allégé sera administré dans ces cinq universités, ciblant 50 a 100 répondants au total. Les résultats serviront de base de comparaison pour les analyses inter-établissements. Quelques entretiens exploratoires pourront compléter ces données si les conditions le permettent.
 
-Le chapitre suivant présente les matériels mobilisés pour la collecte, le traitement et l'analyse des données.
+Les matériels mobilisés pour la collecte, le traitement et l'analyse des données font l'objet du chapitre suivant.

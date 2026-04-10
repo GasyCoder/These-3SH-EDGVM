@@ -1,25 +1,23 @@
 # Audit anti-IA : 06_chapitre6_terrain.md
 
-**Score IA** : 25/100 
-(Risque modéré)
+**Score IA** : 9/100 
+(Faible risque de détection IA)
 
-**Mots analysés** : 880
-**Problèmes détectés** : 5
+**Mots analysés** : 875
+**Problèmes détectés** : 2
 
 ## Résumé par catégorie
 
 | Catégorie | Occurrences |
 |:----------|:----------:|
-| connecteurs | 2 |
 | structure_stat | 1 |
 | vocabulaire | 1 |
-| conclusions | 1 |
 
 ## Résumé par sévérité
 
-- **high** !!! : 2
+- **high** !!! : 0
 - **medium** !! : 2
-- **low** ! : 1
+- **low** ! : 0
 
 ## Détails
 
@@ -30,23 +28,5 @@
 
 ### 2. [MED] VOCAB_notamment
 - **Match** : `'notamment' : 2x (4.0‰)`
-- **Contexte** : Sur 498 mots analysés
+- **Contexte** : Sur 497 mots analysés
 - **Suggestion** : Le mot 'notamment' apparaît 2 fois (4.0 pour mille). Un humain varie davantage ses connecteurs.
-
-### 3. [HIGH] C01_il_convient
-- **Ligne** : 9
-- **Match** : `il convient de`
-- **Contexte** : ...es matériels et les méthodes mobilisés, il convient de présenter le terrain sur lequel la rech...
-- **Suggestion** : Tic IA typique. Reformuler en phrase active directe
-
-### 4. [HIGH] C01_il_convient
-- **Ligne** : 95
-- **Match** : `Il convient de`
-- **Contexte** : ...ificités locales de chaque université.  Il convient de noter que le paysage universitaire publ...
-- **Suggestion** : Tic IA typique. Reformuler en phrase active directe
-
-### 5. [LOW] C06_chapitre_suivant
-- **Ligne** : 99
-- **Match** : `Le chapitre suivant présente`
-- **Contexte** : ...nnées si les conditions le permettent.  Le chapitre suivant présente les matériels mobilisés pour la collect...
-- **Suggestion** : Transition mécanique. Acceptable en thèse mais vérifier la formulation

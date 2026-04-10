@@ -3,7 +3,8 @@
     "allow": [
       "Bash(python3 -c \" import sys, json for line in sys.stdin: try: obj = json.loads\\(line.strip\\(\\)\\) if obj.get\\('type'\\) == 'human': msg = obj.get\\('message', {}\\) if isinstance\\(msg, dict\\): content = msg.get\\('content', ''\\) else: content = str\\(msg\\) print\\('USER:', str\\(content\\)[:500]\\) elif obj.get\\('type'\\) == 'assistant': msg = obj.get\\('message', {}\\) if isinstance\\(msg, dict\\): content = msg.get\\('content', ''\\) else: content = str\\(msg\\) print\\('ASSISTANT:', str\\(content\\)[:500]\\) except: pass \")",
       "Bash(ls 0*.md)",
-      "Bash(python3 scripts/audit_ai_fr.py --all --rules rules_fr/ai_isms_fr.yaml --out reports)"
+      "Bash(python3 scripts/audit_ai_fr.py --all --rules rules_fr/ai_isms_fr.yaml --out reports)",
+      "Bash(python3 scripts/audit_ai_fr.py --input 06_chapitre6_terrain.md --rules rules_fr/ai_isms_fr.yaml --out reports)"
     ]
   }
 }
