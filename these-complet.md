@@ -1070,3 +1070,513 @@ La qualité d'une recherche mixte ne se mesure pas avec les memes critères que 
 | | Méta-inférence | Convergence/divergence des résultats | Matrice de triangulation [@miles_qualitative_2014] |
 
 La troisième partie de la thèse présentera les résultats issus de ce dispositif méthodologique.
+
+\newpage
+
+# TROISIÈME PARTIE : RÉSULTATS
+
+# CHAPITRE 9 : PROFIL DES RÉPONDANTS ET DONNÉES DESCRIPTIVES
+
+Ce chapitre ouvre la troisième partie de la thèse, consacrée aux résultats. Les données proviennent du questionnaire administré a {{N_TOTAL}} répondants, dont {{N_UMG}} a l'Université de Mahajanga et {{N_COMP}} dans les cinq universités comparatives. Après exclusion des questionnaires incomplets a plus de 20 %, {{N_VALIDE}} questionnaires ont été retenus, soit un taux d'exploitation de {{TAUX_EXPLOIT}} %.
+
+## 9.1 Caractéristiques sociodémographiques
+
+Les résultats de la section A du questionnaire sont présentés dans le tableau 21.
+
+: Tableau 21 : Caractéristiques sociodémographiques de l'échantillon
+
+| Variable (item) | Modalité | *n* | % |
+|:----------------|:---------|:---:|:---:|
+| **A1. Sexe** | Masculin | {{A1_M_N}} | {{A1_M_PCT}} |
+| | Féminin | {{A1_F_N}} | {{A1_F_PCT}} |
+| **A2. Tranche d'age** | Moins de 30 ans | {{A2_1_N}} | {{A2_1_PCT}} |
+| | 30-39 ans | {{A2_2_N}} | {{A2_2_PCT}} |
+| | 40-49 ans | {{A2_3_N}} | {{A2_3_PCT}} |
+| | 50 ans et plus | {{A2_4_N}} | {{A2_4_PCT}} |
+| **A3. Catégorie** | Enseignant-chercheur | {{A3_1_N}} | {{A3_1_PCT}} |
+| | Personnel administratif | {{A3_2_N}} | {{A3_2_PCT}} |
+| | Responsable pédagogique | {{A3_3_N}} | {{A3_3_PCT}} |
+| | Responsable TIC | {{A3_4_N}} | {{A3_4_PCT}} |
+| | Autre | {{A3_5_N}} | {{A3_5_PCT}} |
+| **A5. Ancienneté** | Moins de 5 ans | {{A5_1_N}} | {{A5_1_PCT}} |
+| | 5-10 ans | {{A5_2_N}} | {{A5_2_PCT}} |
+| | 11-20 ans | {{A5_3_N}} | {{A5_3_PCT}} |
+| | Plus de 20 ans | {{A5_4_N}} | {{A5_4_PCT}} |
+| **A6. Niveau d'étude** | Licence | {{A6_1_N}} | {{A6_1_PCT}} |
+| | Master | {{A6_2_N}} | {{A6_2_PCT}} |
+| | Doctorat | {{A6_3_N}} | {{A6_3_PCT}} |
+| | Professorat | {{A6_4_N}} | {{A6_4_PCT}} |
+
+{{COMMENTAIRE_SOCIO}}
+
+La répartition par établissement (A4) est présentée dans le tableau 22.
+
+: Tableau 22 : Répartition par établissement
+
+| Établissement | Enseignants | PATS | Responsables | Total | % |
+|:-------------|:----------:|:----:|:------------:|:-----:|:---:|
+| Faculté de Médecine | {{FM_ENS}} | {{FM_PATS}} | {{FM_RESP}} | {{FM_TOT}} | {{FM_PCT}} |
+| FSTE | {{FSTE_ENS}} | {{FSTE_PATS}} | {{FSTE_RESP}} | {{FSTE_TOT}} | {{FSTE_PCT}} |
+| IUGM | {{IUGM_ENS}} | {{IUGM_PATS}} | {{IUGM_RESP}} | {{IUGM_TOT}} | {{IUGM_PCT}} |
+| Autres établissements | {{AUT_ENS}} | {{AUT_PATS}} | {{AUT_RESP}} | {{AUT_TOT}} | {{AUT_PCT}} |
+| Services centraux | -- | {{SC_PATS}} | {{SC_RESP}} | {{SC_TOT}} | {{SC_PCT}} |
+| **Total UMG** | **{{TOT_ENS}}** | **{{TOT_PATS}}** | **{{TOT_RESP}}** | **{{N_UMG}}** | **100** |
+
+## 9.2 Compétences numériques et formation reçue
+
+La section E du questionnaire mesure les compétences numériques perçues.
+
+: Tableau 23 : Compétences numériques (Section E, *n* = {{N_UMG}})
+
+| Item | Libellé | Moy. | É.T. | % accord (4+5) |
+|:-----|:--------|:----:|:----:|:---------------:|
+| E1 | Maitrise logiciels bureautique | {{E1_MOY}} | {{E1_ET}} | {{E1_ACC}} |
+| E2 | Formation spécifique reçue | {{E2_MOY}} | {{E2_ET}} | {{E2_ACC}} |
+| E3 | Résolution problèmes techniques | {{E3_MOY}} | {{E3_ET}} | {{E3_ACC}} |
+| E4 | Aisance plateformes numériques | {{E4_MOY}} | {{E4_ET}} | {{E4_ACC}} |
+| E5 | Ouverture nouveaux outils | {{E5_MOY}} | {{E5_ET}} | {{E5_ACC}} |
+| **E_SCORE** | **Score composite** | **{{E_MOY}}** | **{{E_ET}}** | |
+
+{{COMMENTAIRE_COMPETENCES}}
+
+## 9.3 Disponibilité et qualité des infrastructures
+
+La section B mesure la perception de l'infrastructure et des équipements.
+
+: Tableau 24 : Infrastructure et équipements (Section B, *n* = {{N_UMG}})
+
+| Item | Libellé | Moy. | É.T. | % accord (4+5) |
+|:-----|:--------|:----:|:----:|:---------------:|
+| B1 | Ordinateur fonctionnel | {{B1_MOY}} | {{B1_ET}} | {{B1_ACC}} |
+| B2 | Connexion internet fiable | {{B2_MOY}} | {{B2_ET}} | {{B2_ACC}} |
+| B3 | Logiciels disponibles | {{B3_MOY}} | {{B3_ET}} | {{B3_ACC}} |
+| B4 | Support technique accessible | {{B4_MOY}} | {{B4_ET}} | {{B4_ACC}} |
+| B5 | Alimentation électrique stable | {{B5_MOY}} | {{B5_ET}} | {{B5_ACC}} |
+| B6 | Équipements numériques salles | {{B6_MOY}} | {{B6_ET}} | {{B6_ACC}} |
+| **B_SCORE** | **Score composite** | **{{B_MOY}}** | **{{B_ET}}** | |
+
+{{COMMENTAIRE_INFRA}}
+
+## 9.4 Scores par dimension et distributions
+
+### 9.4.1 Fiabilité des échelles
+
+La cohérence interne de chaque échelle a été vérifiée par l'alpha de Cronbach (seuil retenu : α ≥ 0,70).
+
+: Tableau 25 : Fiabilité des échelles (alpha de Cronbach)
+
+| Échelle | Section | Items | α | Verdict |
+|:--------|:--------|:-----:|:---:|:--------|
+| Infrastructure | B | 6 | {{ALPHA_B}} | {{INTERP_B}} |
+| Gestion pédagogique | C | 7 | {{ALPHA_C}} | {{INTERP_C}} |
+| Gestion administrative | D | 6 | {{ALPHA_D}} | {{INTERP_D}} |
+| Compétences numériques | E | 5 | {{ALPHA_E}} | {{INTERP_E}} |
+| Facteurs organisationnels | F | 5 | {{ALPHA_F}} | {{INTERP_F}} |
+| Appropriation globale | G | 13 | {{ALPHA_G}} | {{INTERP_G}} |
+| Gouvernance | I | 5 | {{ALPHA_I}} | {{INTERP_I}} |
+
+{{COMMENTAIRE_ALPHA}}
+
+### 9.4.2 Statistiques descriptives des scores composites
+
+: Tableau 26 : Statistiques descriptives des scores composites (*n* = {{N_UMG}})
+
+| Score | Moy. | É.T. | Méd. | Min. | Max. |
+|:------|:----:|:----:|:----:|:----:|:----:|
+| B_SCORE (infrastructure) | {{B_MOY}} | {{B_ET}} | {{B_MED}} | {{B_MIN}} | {{B_MAX}} |
+| C_SCORE (gestion pédagogique) | {{C_MOY}} | {{C_ET}} | {{C_MED}} | {{C_MIN}} | {{C_MAX}} |
+| D_SCORE (gestion administrative) | {{D_MOY}} | {{D_ET}} | {{D_MED}} | {{D_MIN}} | {{D_MAX}} |
+| E_SCORE (compétences) | {{E_MOY}} | {{E_ET}} | {{E_MED}} | {{E_MIN}} | {{E_MAX}} |
+| F_SCORE (organisationnels) | {{F_MOY}} | {{F_ET}} | {{F_MED}} | {{F_MIN}} | {{F_MAX}} |
+| G_SCORE (appropriation) | {{G_MOY}} | {{G_ET}} | {{G_MED}} | {{G_MIN}} | {{G_MAX}} |
+| I_SCORE (gouvernance) | {{I_MOY}} | {{I_ET}} | {{I_MED}} | {{I_MIN}} | {{I_MAX}} |
+
+{{COMMENTAIRE_SCORES}}
+
+### 9.4.3 Scores par catégorie d'acteur
+
+: Tableau 27 : Scores moyens par catégorie (ANOVA a un facteur)
+
+| Score | Enseignants | PATS | Responsables | *F* | *p* |
+|:------|:----------:|:----:|:------------:|:---:|:---:|
+| B_SCORE | {{B_ENS}} | {{B_PATS}} | {{B_RESP}} | {{F_B}} | {{P_B}} |
+| C_SCORE | {{C_ENS}} | {{C_PATS}} | {{C_RESP}} | {{F_C}} | {{P_C}} |
+| D_SCORE | {{D_ENS}} | {{D_PATS}} | {{D_RESP}} | {{F_D}} | {{P_D}} |
+| E_SCORE | {{E_ENS}} | {{E_PATS}} | {{E_RESP}} | {{F_E}} | {{P_E}} |
+| G_SCORE | {{G_ENS}} | {{G_PATS}} | {{G_RESP}} | {{F_G}} | {{P_G}} |
+
+*Note : Post-hoc de Tukey si p < 0.05.*
+
+{{COMMENTAIRE_ANOVA}}
+
+# CHAPITRE 10 : PRATIQUES NUMÉRIQUES EN GESTION PÉDAGOGIQUE ET ADMINISTRATIVE
+
+Le chapitre précédent a dressé le profil des répondants et les données descriptives globales. Celui-ci entre dans le détail des pratiques numériques, item par item, en distinguant gestion pédagogique (section C) et gestion administrative (section D). Cette analyse répond directement a Q1 et a OS1.
+
+## 10.1 Gestion pédagogique numérique
+
+### 10.1.1 Usage des plateformes pédagogiques et fréquence d'utilisation
+
+: Tableau 28 : Pratiques numériques en gestion pédagogique (Section C, *n* = {{N_UMG}})
+
+| Item | Libellé | Moy. | É.T. | % accord | % désaccord |
+|:-----|:--------|:----:|:----:|:--------:|:-----------:|
+| C1 | Inscriptions gérées numériquement | {{C1_MOY}} | {{C1_ET}} | {{C1_ACC}} | {{C1_DES}} |
+| C2 | Notes saisies et diffusées par voie numérique | {{C2_MOY}} | {{C2_ET}} | {{C2_ACC}} | {{C2_DES}} |
+| C3 | Emplois du temps via outils numériques | {{C3_MOY}} | {{C3_ET}} | {{C3_ACC}} | {{C3_DES}} |
+| C4 | Suivi parcours par système d'information | {{C4_MOY}} | {{C4_ET}} | {{C4_ACC}} | {{C4_DES}} |
+| C5 | Plateformes pédagogiques en ligne | {{C5_MOY}} | {{C5_ET}} | {{C5_ACC}} | {{C5_DES}} |
+| C6 | Supports de cours partagés numériquement | {{C6_MOY}} | {{C6_ET}} | {{C6_ACC}} | {{C6_DES}} |
+| C7 | Délibérations et PV dématérialisés | {{C7_MOY}} | {{C7_ET}} | {{C7_ACC}} | {{C7_DES}} |
+| **C_SCORE** | **Score global** | **{{C_MOY}}** | **{{C_ET}}** | | |
+
+{{COMMENTAIRE_C}}
+
+### 10.1.2 Dématérialisation des processus pédagogiques
+
+{{ANALYSE_DEMAT_PED}}
+
+### 10.1.3 Mesures d'efficacité perçue
+
+{{ANALYSE_EFFICACITE}}
+
+## 10.2 Gestion administrative numérique
+
+### 10.2.1 Dématérialisation administrative et traçabilité des procédures
+
+: Tableau 29 : Pratiques numériques en gestion administrative (Section D, *n* = {{N_UMG}})
+
+| Item | Libellé | Moy. | É.T. | % accord | % désaccord |
+|:-----|:--------|:----:|:----:|:--------:|:-----------:|
+| D1 | Procédures administratives dématérialisées | {{D1_MOY}} | {{D1_ET}} | {{D1_ACC}} | {{D1_DES}} |
+| D2 | GRH utilise outils numériques | {{D2_MOY}} | {{D2_ET}} | {{D2_ACC}} | {{D2_DES}} |
+| D3 | Suivi budgétaire informatisé | {{D3_MOY}} | {{D3_ET}} | {{D3_ACC}} | {{D3_DES}} |
+| D4 | Courriers circulent par voie numérique | {{D4_MOY}} | {{D4_ET}} | {{D4_ACC}} | {{D4_DES}} |
+| D5 | Archives numérisées et accessibles | {{D5_MOY}} | {{D5_ET}} | {{D5_ACC}} | {{D5_DES}} |
+| D6 | Traçabilité assurée par le numérique | {{D6_MOY}} | {{D6_ET}} | {{D6_ACC}} | {{D6_DES}} |
+| **D_SCORE** | **Score global** | **{{D_MOY}}** | **{{D_ET}}** | | |
+
+{{COMMENTAIRE_D}}
+
+### 10.2.2 Impact sur les délais et couts administratifs
+
+{{ANALYSE_IMPACT}}
+
+### 10.2.3 Satisfaction des usagers internes et externes
+
+{{ANALYSE_SATISFACTION}}
+
+## 10.3 Comparaisons inter-services et inter-établissements
+
+### 10.3.1 Scores par établissement
+
+: Tableau 30 : Scores de transformation par établissement
+
+| Établissement | C_SCORE | D_SCORE | G_SCORE | *n* |
+|:-------------|:-------:|:-------:|:-------:|:---:|
+| FM | {{C_FM}} | {{D_FM}} | {{G_FM}} | {{N_FM}} |
+| FSTE | {{C_FSTE}} | {{D_FSTE}} | {{G_FSTE}} | {{N_FSTE}} |
+| IUGM | {{C_IUGM}} | {{D_IUGM}} | {{G_IUGM}} | {{N_IUGM}} |
+| Services centraux | {{C_SC}} | {{D_SC}} | {{G_SC}} | {{N_SC}} |
+| Autres | {{C_AUT}} | {{D_AUT}} | {{G_AUT}} | {{N_AUT}} |
+
+{{COMMENTAIRE_ETAB}}
+
+### 10.3.2 Comparaison UMG vs universités comparatives
+
+: Tableau 31 : Comparaison UMG vs universités comparatives
+
+| Score | UMG (*n* = {{N_UMG}}) | Comparatives (*n* = {{N_COMP}}) | *t* | *p* |
+|:------|:---:|:---:|:---:|:---:|
+| C_SCORE | {{C_UMG}} | {{C_COMP}} | {{T_C}} | {{P_C}} |
+| D_SCORE | {{D_UMG}} | {{D_COMP}} | {{T_D}} | {{P_D}} |
+| B_SCORE | {{B_UMG}} | {{B_COMP}} | {{T_B}} | {{P_B}} |
+
+{{COMMENTAIRE_COMP}}
+
+### 10.3.3 Besoins prioritaires (Section H)
+
+: Tableau 32 : Classement des besoins prioritaires (rang moyen)
+
+| Rang | Besoin | Rang moyen |
+|:----:|:-------|:----------:|
+| 1 | {{H_R1}} | {{H_R1_MOY}} |
+| 2 | {{H_R2}} | {{H_R2_MOY}} |
+| 3 | {{H_R3}} | {{H_R3_MOY}} |
+| 4 | {{H_R4}} | {{H_R4_MOY}} |
+| 5 | {{H_R5}} | {{H_R5_MOY}} |
+| 6 | {{H_R6}} | {{H_R6_MOY}} |
+
+*H1 = Formation, H2 = Internet, H3 = Système intégré, H4 = Accompagnement, H5 = Stratégie, H6 = Équipements*
+
+{{COMMENTAIRE_BESOINS}}
+
+# CHAPITRE 11 : ANALYSES STATISTIQUES AVANCÉES ET TEST DES HYPOTHÈSES
+
+Les deux chapitres précédents ont présenté les résultats descriptifs. Celui-ci teste les trois hypothèses de recherche par des analyses inférentielles : tests de différence (H1), régression hiérarchique (H2) et analyse de médiation PROCESS (H3).
+
+## 11.1 Tests d'association et de différence
+
+### 11.1.1 Test de H1 : gestion pédagogique vs administrative
+
+H1 postule que le numérique transforme d'abord les modes de coordination et les pratiques de travail quotidiennes, avant de modifier les processus formels. Les scores C_SCORE et D_SCORE ont été comparés au sein du meme échantillon.
+
+: Tableau 33 : Comparaison C_SCORE vs D_SCORE (test apparié)
+
+| Score | Moy. | É.T. | Diff. | Test | Stat. | *p* | *d* |
+|:------|:----:|:----:|:-----:|:-----|:-----:|:---:|:---:|
+| C_SCORE (pédagogique) | {{C_MOY}} | {{C_ET}} | | | | | |
+| D_SCORE (administrative) | {{D_MOY}} | {{D_ET}} | {{DIFF_H1}} | {{TEST_H1}} | {{STAT_H1}} | {{P_H1}} | {{D_H1}} |
+
+{{COMMENTAIRE_H1}}
+
+### 11.1.2 Corrélations bivariées
+
+: Tableau 34 : Matrice de corrélation de Pearson (*n* = {{N_UMG}})
+
+| | B | C | D | E | F | G | I |
+|:--|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| B_SCORE | 1 | | | | | | |
+| C_SCORE | {{R_BC}} | 1 | | | | | |
+| D_SCORE | {{R_BD}} | {{R_CD}} | 1 | | | | |
+| E_SCORE | {{R_BE}} | {{R_CE}} | {{R_DE}} | 1 | | | |
+| F_SCORE | {{R_BF}} | {{R_CF}} | {{R_DF}} | {{R_EF}} | 1 | | |
+| G_SCORE | {{R_BG}} | {{R_CG}} | {{R_DG}} | {{R_EG}} | {{R_FG}} | 1 | |
+| I_SCORE | {{R_BI}} | {{R_CI}} | {{R_DI}} | {{R_EI}} | {{R_FI}} | {{R_GI}} | 1 |
+
+*\*p < 0.05 ; \*\*p < 0.01 ; \*\*\*p < 0.001*
+
+{{COMMENTAIRE_CORR}}
+
+## 11.2 Modèles de régression explicatifs
+
+### 11.2.1 Vérification des conditions d'application
+
+: Tableau 35 : Conditions de la régression
+
+| Condition | Test | Résultat | Verdict |
+|:----------|:-----|:---------|:--------|
+| Normalité résidus | Kolmogorov-Smirnov | {{KS}} | {{KS_V}} |
+| Homoscédasticité | Breusch-Pagan | {{BP}} | {{BP_V}} |
+| Multicolinéarité | VIF | {{VIF}} | {{VIF_V}} |
+| Indépendance résidus | Durbin-Watson | {{DW}} | {{DW_V}} |
+
+### 11.2.2 Test de H2 : régression hiérarchique sur C_SCORE
+
+H2 postule que les facteurs organisationnels et humains expliquent davantage les variations de pratiques que les facteurs matériels.
+
+: Tableau 36 : Régression hiérarchique, VD = C_SCORE
+
+| Bloc | Variables | R² | ΔR² | ΔF | *p* (ΔF) |
+|:-----|:---------|:---:|:---:|:--:|:---------:|
+| 1 | Controle (A1, A2, A5) | {{R2_1C}} | {{DR2_1C}} | {{DF_1C}} | {{PF_1C}} |
+| 2 | + B_SCORE (matériels) | {{R2_2C}} | {{DR2_2C}} | {{DF_2C}} | {{PF_2C}} |
+| 3 | + E_SCORE (humains) | {{R2_3C}} | {{DR2_3C}} | {{DF_3C}} | {{PF_3C}} |
+| 4 | + F_SCORE (organisationnels) | {{R2_4C}} | {{DR2_4C}} | {{DF_4C}} | {{PF_4C}} |
+
+: Tableau 37 : Coefficients du modèle final (VD = C_SCORE)
+
+| Prédicteur | B | β | *t* | *p* |
+|:-----------|:---:|:---:|:---:|:---:|
+| (Constante) | {{B0_C}} | | {{T0_C}} | {{P0_C}} |
+| B_SCORE | {{B_B_C}} | {{BETA_B_C}} | {{T_B_C}} | {{P_B_C}} |
+| E_SCORE | {{B_E_C}} | {{BETA_E_C}} | {{T_E_C}} | {{P_E_C}} |
+| F_SCORE | {{B_F_C}} | {{BETA_F_C}} | {{T_F_C}} | {{P_F_C}} |
+
+{{COMMENTAIRE_REG_C}}
+
+### 11.2.3 Régression hiérarchique sur D_SCORE
+
+: Tableau 38 : Régression hiérarchique, VD = D_SCORE
+
+| Bloc | Variables | R² | ΔR² | ΔF | *p* (ΔF) |
+|:-----|:---------|:---:|:---:|:--:|:---------:|
+| 1 | Controle (A1, A2, A5) | {{R2_1D}} | {{DR2_1D}} | {{DF_1D}} | {{PF_1D}} |
+| 2 | + B_SCORE | {{R2_2D}} | {{DR2_2D}} | {{DF_2D}} | {{PF_2D}} |
+| 3 | + E_SCORE | {{R2_3D}} | {{DR2_3D}} | {{DF_3D}} | {{PF_3D}} |
+| 4 | + F_SCORE | {{R2_4D}} | {{DR2_4D}} | {{DF_4D}} | {{PF_4D}} |
+
+: Tableau 39 : Coefficients du modèle final (VD = D_SCORE)
+
+| Prédicteur | B | β | *t* | *p* |
+|:-----------|:---:|:---:|:---:|:---:|
+| (Constante) | {{B0_D}} | | {{T0_D}} | {{P0_D}} |
+| B_SCORE | {{B_B_D}} | {{BETA_B_D}} | {{T_B_D}} | {{P_B_D}} |
+| E_SCORE | {{B_E_D}} | {{BETA_E_D}} | {{T_E_D}} | {{P_E_D}} |
+| F_SCORE | {{B_F_D}} | {{BETA_F_D}} | {{T_F_D}} | {{P_F_D}} |
+
+{{COMMENTAIRE_REG_D}}
+
+### 11.2.4 Bilan H2
+
+{{BILAN_H2}}
+
+## 11.3 Analyse de médiation de l'appropriation numérique
+
+### 11.3.1 Test de H3 : médiation PROCESS (modèle 4)
+
+H3 postule que la réussite de la transformation numérique dépend de la clarté des règles, de l'organisation du travail et de l'accompagnement humain, et que cet effet transite par l'appropriation (G_USE_SCORE).
+
+La macro PROCESS de Hayes a été utilisée avec 5000 rééchantillonnages bootstrap et IC a 95 %.
+
+: Tableau 40 : Médiation PROCESS, VD = C_SCORE
+
+| Chemin | Coeff. | SE | *t* | *p* | IC 95 % |
+|:-------|:------:|:--:|:---:|:---:|:-------:|
+| a (VI -> APPR) | {{A_C}} | {{SEA_C}} | {{TA_C}} | {{PA_C}} | [{{ICA_LO_C}}, {{ICA_HI_C}}] |
+| b (APPR -> VD) | {{B_C}} | {{SEB_C}} | {{TB_C}} | {{PB_C}} | [{{ICB_LO_C}}, {{ICB_HI_C}}] |
+| c' (direct) | {{CP_C}} | {{SECP_C}} | {{TCP_C}} | {{PCP_C}} | [{{ICCP_LO_C}}, {{ICCP_HI_C}}] |
+| c (total) | {{CT_C}} | {{SECT_C}} | {{TCT_C}} | {{PCT_C}} | [{{ICCT_LO_C}}, {{ICCT_HI_C}}] |
+| **ab (indirect)** | **{{AB_C}}** | **{{SEAB_C}}** | | | **[{{ICAB_LO_C}}, {{ICAB_HI_C}}]** |
+
+{{COMMENTAIRE_MED_C}}
+
+: Tableau 41 : Médiation PROCESS, VD = D_SCORE
+
+| Chemin | Coeff. | SE | *t* | *p* | IC 95 % |
+|:-------|:------:|:--:|:---:|:---:|:-------:|
+| a (VI -> APPR) | {{A_D}} | {{SEA_D}} | {{TA_D}} | {{PA_D}} | [{{ICA_LO_D}}, {{ICA_HI_D}}] |
+| b (APPR -> VD) | {{B_D}} | {{SEB_D}} | {{TB_D}} | {{PB_D}} | [{{ICB_LO_D}}, {{ICB_HI_D}}] |
+| c' (direct) | {{CP_D}} | {{SECP_D}} | {{TCP_D}} | {{PCP_D}} | [{{ICCP_LO_D}}, {{ICCP_HI_D}}] |
+| c (total) | {{CT_D}} | {{SECT_D}} | {{TCT_D}} | {{PCT_D}} | [{{ICCT_LO_D}}, {{ICCT_HI_D}}] |
+| **ab (indirect)** | **{{AB_D}}** | **{{SEAB_D}}** | | | **[{{ICAB_LO_D}}, {{ICAB_HI_D}}]** |
+
+{{COMMENTAIRE_MED_D}}
+
+### 11.3.2 Bilan H3
+
+{{BILAN_H3}}
+
+## 11.4 Diagnostics, robustesse et tests complémentaires
+
+{{DIAGNOSTICS_ROBUSTESSE}}
+
+## 11.5 Synthèse du test des hypothèses
+
+: Tableau 42 : Synthèse des résultats par hypothèse
+
+| Hypothèse | Énoncé | Test | Résultat | Statut |
+|:----------|:-------|:-----|:---------|:-------|
+| H1 | Coordination > processus formels | Test t / Wilcoxon | {{RES_H1}} | {{STAT_H1}} |
+| H2 | Facteurs org. et humains > matériels | Régression hiérarchique | {{RES_H2}} | {{STAT_H2}} |
+| H3 | Médiation par l'appropriation | PROCESS mod. 4 | {{RES_H3}} | {{STAT_H3}} |
+
+{{COMMENTAIRE_SYNTHESE}}
+
+# CHAPITRE 12 : SYNTHÈSE QUANTITATIVE ET QUALITATIVE
+
+Les trois chapitres précédents ont présenté les résultats de la phase quantitative. Ce chapitre croise ces résultats avec les données qualitatives issues des {{N_ENTRETIENS}} entretiens semi-directifs et des {{N_OBSERVATIONS}} séances d'observation directe. L'analyse suit la procédure de codage thématique de @braun_using_2006.
+
+## 12.1 Concordances et divergences entre données quantitatives et qualitatives
+
+: Tableau 43 : Matrice de triangulation
+
+| Dimension | Résultat quantitatif | Résultat qualitatif | Convergence / Divergence |
+|:----------|:--------------------|:--------------------|:------------------------|
+| Pratiques pédagogiques vs administratives (H1) | {{QUANTI_H1}} | {{QUALI_H1}} | {{TRIANG_H1}} |
+| Poids des facteurs organisationnels (H2) | {{QUANTI_H2}} | {{QUALI_H2}} | {{TRIANG_H2}} |
+| Role de l'appropriation (H3) | {{QUANTI_H3}} | {{QUALI_H3}} | {{TRIANG_H3}} |
+| Besoins prioritaires | {{QUANTI_BES}} | {{QUALI_BES}} | {{TRIANG_BES}} |
+| Disparités inter-établissements | {{QUANTI_DISP}} | {{QUALI_DISP}} | {{TRIANG_DISP}} |
+
+{{COMMENTAIRE_TRIANGULATION}}
+
+## 12.2 Extraits d'entretiens illustratifs
+
+### 12.2.1 Thème 1 : Pratiques de travail et usages numériques (Q1-Q3 du guide)
+
+{{INTRO_THEME1}}
+
+> « {{VERBATIM_1_1}} » ({{SOURCE_1_1}})
+
+{{ANALYSE_1_1}}
+
+> « {{VERBATIM_1_2}} » ({{SOURCE_1_2}})
+
+{{ANALYSE_1_2}}
+
+> « {{VERBATIM_1_3}} » ({{SOURCE_1_3}})
+
+{{ANALYSE_1_3}}
+
+### 12.2.2 Thème 2 : Difficultés et freins (Q4-Q6 du guide)
+
+{{INTRO_THEME2}}
+
+> « {{VERBATIM_2_1}} » ({{SOURCE_2_1}})
+
+{{ANALYSE_2_1}}
+
+> « {{VERBATIM_2_2}} » ({{SOURCE_2_2}})
+
+{{ANALYSE_2_2}}
+
+> « {{VERBATIM_2_3}} » ({{SOURCE_2_3}})
+
+{{ANALYSE_2_3}}
+
+### 12.2.3 Thème 3 : Besoins et attentes (Q7-Q9 du guide)
+
+{{INTRO_THEME3}}
+
+> « {{VERBATIM_3_1}} » ({{SOURCE_3_1}})
+
+{{ANALYSE_3_1}}
+
+> « {{VERBATIM_3_2}} » ({{SOURCE_3_2}})
+
+{{ANALYSE_3_2}}
+
+### 12.2.4 Thème 4 : Gouvernance et pilotage numérique (Q10-Q12 du guide)
+
+{{INTRO_THEME4}}
+
+> « {{VERBATIM_4_1}} » ({{SOURCE_4_1}})
+
+{{ANALYSE_4_1}}
+
+> « {{VERBATIM_4_2}} » ({{SOURCE_4_2}})
+
+{{ANALYSE_4_2}}
+
+### 12.2.5 Thème 5 : Perspectives et vision (Q13-Q14 du guide)
+
+{{INTRO_THEME5}}
+
+> « {{VERBATIM_5_1}} » ({{SOURCE_5_1}})
+
+{{ANALYSE_5_1}}
+
+## 12.3 Résultats des observations directes
+
+: Tableau 44 : Synthèse des observations directes ({{N_OBSERVATIONS}} séances)
+
+| Service observé | Type | Durée | Niveau numérisation | Constats principaux |
+|:---------------|:-----|:-----:|:-------------------:|:-------------------|
+| {{OBS_1_SERVICE}} | {{OBS_1_TYPE}} | {{OBS_1_DUREE}} | {{OBS_1_NIVEAU}} | {{OBS_1_CONSTAT}} |
+| {{OBS_2_SERVICE}} | {{OBS_2_TYPE}} | {{OBS_2_DUREE}} | {{OBS_2_NIVEAU}} | {{OBS_2_CONSTAT}} |
+| {{OBS_3_SERVICE}} | {{OBS_3_TYPE}} | {{OBS_3_DUREE}} | {{OBS_3_NIVEAU}} | {{OBS_3_CONSTAT}} |
+| {{OBS_4_SERVICE}} | {{OBS_4_TYPE}} | {{OBS_4_DUREE}} | {{OBS_4_NIVEAU}} | {{OBS_4_CONSTAT}} |
+
+{{COMMENTAIRE_OBS}}
+
+## 12.4 Cartographie des besoins prioritaires et profils types
+
+### 12.4.1 Profils types d'acteurs face au numérique
+
+{{PROFILS_TYPES}}
+
+### 12.4.2 Cartographie synthétique des besoins
+
+{{CARTOGRAPHIE_BESOINS}}
+
+## 12.5 Synthèse du chapitre
+
+Les principaux apports de la triangulation sont :
+
+1. {{SYNTHESE_1}}
+2. {{SYNTHESE_2}}
+3. {{SYNTHESE_3}}
+4. {{SYNTHESE_4}}
+
+La quatrième partie discutera ces résultats a la lumière du cadre théorique et proposera des recommandations.

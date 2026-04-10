@@ -21,5 +21,8 @@
       "context": "...et ce que les acteurs font réellement.  Le chapitre suivant décrit les méthodes de collecte et d'analyse d...",
       "suggestion": "Transition mécanique. Acceptable en thèse mais vérifier la formulation"
     }
-  ]
+  ],
+  "rewrite_path": "reports/07_chapitre7_materiels.rewrite.md",
+  "diff_path": "reports/audit_ai_07_chapitre7_materiels.diff",
+  "substitutions_count": 0
 }

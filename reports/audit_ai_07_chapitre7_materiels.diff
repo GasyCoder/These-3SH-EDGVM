@@ -1,0 +1,16 @@
+--- a/07_chapitre7_materiels.md+++ b/07_chapitre7_materiels.md@@ -60,7 +60,7 @@ 
+ Quatre instruments sont mobilisés. Chacun capte un type de données que les autres ne peuvent pas capter. C'est leur complémentarité qui fait la force du dispositif. La figure 4 illustre la répartition de l'échantillon et la mobilisation des instruments par question de recherche. Le tableau 9 en donne une vue synoptique.
+ 
+-![Figure 4 : (a) Population cible vs. échantillon visé ; (b) Instruments par question de recherche](figures/fig_echantillon_instruments.png){width=100%}
++![Figure 4 : (a) Population cible vs. Échantillon visé ; (b) Instruments par question de recherche](figures/fig_echantillon_instruments.png){width=100%}
+ 
+ : Tableau 9 : Synthèse des instruments de collecte
+ 
+@@ -115,7 +115,7 @@ | Environnement physique | Disposition des postes, éclairage, câblage, climatisation |
+ | Équipements numériques | Nombre et état des ordinateurs, imprimantes, scanners, vidéoprojecteurs |
+ | Connectivité | Présence/absence de connexion, type (filaire, Wi-Fi), stabilité perçue |
+-| Supports de travail | Part du papier vs. numérique dans les tâches observées |
++| Supports de travail | Part du papier vs. Numérique dans les tâches observées |
+ | Pratiques de coordination | E-mail, téléphone, déplacement physique, messagerie instantanée |
+ | Affichages et procédures | Notes de service, organigrammes, procédures écrites, panneau d'affichage |
+ 

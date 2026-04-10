@@ -1,0 +1,139 @@
+---
+title: "Chapitre 9 : Profil des répondants et données descriptives"
+bibliography: references.bib
+csl: apa.csl
+---
+
+# CHAPITRE 9 : PROFIL DES RÉPONDANTS ET DONNÉES DESCRIPTIVES
+
+Ce chapitre ouvre la troisième partie de la thèse, consacrée aux résultats. Les données proviennent du questionnaire administré a {{N_TOTAL}} répondants, dont {{N_UMG}} a l'Université de Mahajanga et {{N_COMP}} dans les cinq universités comparatives. Après exclusion des questionnaires incomplets a plus de 20 %, {{N_VALIDE}} questionnaires ont été retenus, soit un taux d'exploitation de {{TAUX_EXPLOIT}} %.
+
+## 9.1 Caractéristiques sociodémographiques
+
+Les résultats de la section A du questionnaire sont présentés dans le tableau 21.
+
+: Tableau 21 : Caractéristiques sociodémographiques de l'échantillon
+
+| Variable (item) | Modalité | *n* | % |
+|:----------------|:---------|:---:|:---:|
+| **A1. Sexe** | Masculin | {{A1_M_N}} | {{A1_M_PCT}} |
+| | Féminin | {{A1_F_N}} | {{A1_F_PCT}} |
+| **A2. Tranche d'age** | Moins de 30 ans | {{A2_1_N}} | {{A2_1_PCT}} |
+| | 30-39 ans | {{A2_2_N}} | {{A2_2_PCT}} |
+| | 40-49 ans | {{A2_3_N}} | {{A2_3_PCT}} |
+| | 50 ans et plus | {{A2_4_N}} | {{A2_4_PCT}} |
+| **A3. Catégorie** | Enseignant-chercheur | {{A3_1_N}} | {{A3_1_PCT}} |
+| | Personnel administratif | {{A3_2_N}} | {{A3_2_PCT}} |
+| | Responsable pédagogique | {{A3_3_N}} | {{A3_3_PCT}} |
+| | Responsable TIC | {{A3_4_N}} | {{A3_4_PCT}} |
+| | Autre | {{A3_5_N}} | {{A3_5_PCT}} |
+| **A5. Ancienneté** | Moins de 5 ans | {{A5_1_N}} | {{A5_1_PCT}} |
+| | 5-10 ans | {{A5_2_N}} | {{A5_2_PCT}} |
+| | 11-20 ans | {{A5_3_N}} | {{A5_3_PCT}} |
+| | Plus de 20 ans | {{A5_4_N}} | {{A5_4_PCT}} |
+| **A6. Niveau d'étude** | Licence | {{A6_1_N}} | {{A6_1_PCT}} |
+| | Master | {{A6_2_N}} | {{A6_2_PCT}} |
+| | Doctorat | {{A6_3_N}} | {{A6_3_PCT}} |
+| | Professorat | {{A6_4_N}} | {{A6_4_PCT}} |
+
+{{COMMENTAIRE_SOCIO}}
+
+La répartition par établissement (A4) est présentée dans le tableau 22.
+
+: Tableau 22 : Répartition par établissement
+
+| Établissement | Enseignants | PATS | Responsables | Total | % |
+|:-------------|:----------:|:----:|:------------:|:-----:|:---:|
+| Faculté de Médecine | {{FM_ENS}} | {{FM_PATS}} | {{FM_RESP}} | {{FM_TOT}} | {{FM_PCT}} |
+| FSTE | {{FSTE_ENS}} | {{FSTE_PATS}} | {{FSTE_RESP}} | {{FSTE_TOT}} | {{FSTE_PCT}} |
+| IUGM | {{IUGM_ENS}} | {{IUGM_PATS}} | {{IUGM_RESP}} | {{IUGM_TOT}} | {{IUGM_PCT}} |
+| Autres établissements | {{AUT_ENS}} | {{AUT_PATS}} | {{AUT_RESP}} | {{AUT_TOT}} | {{AUT_PCT}} |
+| Services centraux | -- | {{SC_PATS}} | {{SC_RESP}} | {{SC_TOT}} | {{SC_PCT}} |
+| **Total UMG** | **{{TOT_ENS}}** | **{{TOT_PATS}}** | **{{TOT_RESP}}** | **{{N_UMG}}** | **100** |
+
+## 9.2 Compétences numériques et formation reçue
+
+La section E du questionnaire mesure les compétences numériques perçues.
+
+: Tableau 23 : Compétences numériques (Section E, *n* = {{N_UMG}})
+
+| Item | Libellé | Moy. | É.T. | % accord (4+5) |
+|:-----|:--------|:----:|:----:|:---------------:|
+| E1 | Maitrise logiciels bureautique | {{E1_MOY}} | {{E1_ET}} | {{E1_ACC}} |
+| E2 | Formation spécifique reçue | {{E2_MOY}} | {{E2_ET}} | {{E2_ACC}} |
+| E3 | Résolution problèmes techniques | {{E3_MOY}} | {{E3_ET}} | {{E3_ACC}} |
+| E4 | Aisance plateformes numériques | {{E4_MOY}} | {{E4_ET}} | {{E4_ACC}} |
+| E5 | Ouverture nouveaux outils | {{E5_MOY}} | {{E5_ET}} | {{E5_ACC}} |
+| **E_SCORE** | **Score composite** | **{{E_MOY}}** | **{{E_ET}}** | |
+
+{{COMMENTAIRE_COMPETENCES}}
+
+## 9.3 Disponibilité et qualité des infrastructures
+
+La section B mesure la perception de l'infrastructure et des équipements.
+
+: Tableau 24 : Infrastructure et équipements (Section B, *n* = {{N_UMG}})
+
+| Item | Libellé | Moy. | É.T. | % accord (4+5) |
+|:-----|:--------|:----:|:----:|:---------------:|
+| B1 | Ordinateur fonctionnel | {{B1_MOY}} | {{B1_ET}} | {{B1_ACC}} |
+| B2 | Connexion internet fiable | {{B2_MOY}} | {{B2_ET}} | {{B2_ACC}} |
+| B3 | Logiciels disponibles | {{B3_MOY}} | {{B3_ET}} | {{B3_ACC}} |
+| B4 | Support technique accessible | {{B4_MOY}} | {{B4_ET}} | {{B4_ACC}} |
+| B5 | Alimentation électrique stable | {{B5_MOY}} | {{B5_ET}} | {{B5_ACC}} |
+| B6 | Équipements numériques salles | {{B6_MOY}} | {{B6_ET}} | {{B6_ACC}} |
+| **B_SCORE** | **Score composite** | **{{B_MOY}}** | **{{B_ET}}** | |
+
+{{COMMENTAIRE_INFRA}}
+
+## 9.4 Scores par dimension et distributions
+
+### 9.4.1 Fiabilité des échelles
+
+La cohérence interne de chaque échelle a été vérifiée par l'alpha de Cronbach (seuil retenu : α ≥ 0,70).
+
+: Tableau 25 : Fiabilité des échelles (alpha de Cronbach)
+
+| Échelle | Section | Items | α | Verdict |
+|:--------|:--------|:-----:|:---:|:--------|
+| Infrastructure | B | 6 | {{ALPHA_B}} | {{INTERP_B}} |
+| Gestion pédagogique | C | 7 | {{ALPHA_C}} | {{INTERP_C}} |
+| Gestion administrative | D | 6 | {{ALPHA_D}} | {{INTERP_D}} |
+| Compétences numériques | E | 5 | {{ALPHA_E}} | {{INTERP_E}} |
+| Facteurs organisationnels | F | 5 | {{ALPHA_F}} | {{INTERP_F}} |
+| Appropriation globale | G | 13 | {{ALPHA_G}} | {{INTERP_G}} |
+| Gouvernance | I | 5 | {{ALPHA_I}} | {{INTERP_I}} |
+
+{{COMMENTAIRE_ALPHA}}
+
+### 9.4.2 Statistiques descriptives des scores composites
+
+: Tableau 26 : Statistiques descriptives des scores composites (*n* = {{N_UMG}})
+
+| Score | Moy. | É.T. | Méd. | Min. | Max. |
+|:------|:----:|:----:|:----:|:----:|:----:|
+| B_SCORE (infrastructure) | {{B_MOY}} | {{B_ET}} | {{B_MED}} | {{B_MIN}} | {{B_MAX}} |
+| C_SCORE (gestion pédagogique) | {{C_MOY}} | {{C_ET}} | {{C_MED}} | {{C_MIN}} | {{C_MAX}} |
+| D_SCORE (gestion administrative) | {{D_MOY}} | {{D_ET}} | {{D_MED}} | {{D_MIN}} | {{D_MAX}} |
+| E_SCORE (compétences) | {{E_MOY}} | {{E_ET}} | {{E_MED}} | {{E_MIN}} | {{E_MAX}} |
+| F_SCORE (organisationnels) | {{F_MOY}} | {{F_ET}} | {{F_MED}} | {{F_MIN}} | {{F_MAX}} |
+| G_SCORE (appropriation) | {{G_MOY}} | {{G_ET}} | {{G_MED}} | {{G_MIN}} | {{G_MAX}} |
+| I_SCORE (gouvernance) | {{I_MOY}} | {{I_ET}} | {{I_MED}} | {{I_MIN}} | {{I_MAX}} |
+
+{{COMMENTAIRE_SCORES}}
+
+### 9.4.3 Scores par catégorie d'acteur
+
+: Tableau 27 : Scores moyens par catégorie (ANOVA a un facteur)
+
+| Score | Enseignants | PATS | Responsables | *F* | *p* |
+|:------|:----------:|:----:|:------------:|:---:|:---:|
+| B_SCORE | {{B_ENS}} | {{B_PATS}} | {{B_RESP}} | {{F_B}} | {{P_B}} |
+| C_SCORE | {{C_ENS}} | {{C_PATS}} | {{C_RESP}} | {{F_C}} | {{P_C}} |
+| D_SCORE | {{D_ENS}} | {{D_PATS}} | {{D_RESP}} | {{F_D}} | {{P_D}} |
+| E_SCORE | {{E_ENS}} | {{E_PATS}} | {{E_RESP}} | {{F_E}} | {{P_E}} |
+| G_SCORE | {{G_ENS}} | {{G_PATS}} | {{G_RESP}} | {{F_G}} | {{P_G}} |
+
+*Note : Post-hoc de Tukey si p < 0.05.*
+
+{{COMMENTAIRE_ANOVA}}

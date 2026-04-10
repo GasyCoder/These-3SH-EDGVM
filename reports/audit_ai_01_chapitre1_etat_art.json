@@ -48,5 +48,8 @@
       "context": "... intégrant la dimension numérique comme levier de transparence. La question qui se pose e...",
       "suggestion": "Métaphore IA fréquente. Dire 'moyen', 'outil', 'facteur'"
     }
-  ]
+  ],
+  "rewrite_path": "reports/01_chapitre1_etat_art.rewrite.md",
+  "diff_path": "reports/audit_ai_01_chapitre1_etat_art.diff",
+  "substitutions_count": 2
 }

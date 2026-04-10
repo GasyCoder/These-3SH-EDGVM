@@ -1,4 +1,5 @@
 # Audit anti-IA : 03_chapitre3_cadres_theoriques.md
+**Mode** : rewrite
 
 **Score IA** : 4/100 
 (Faible risque de détection IA)
@@ -20,7 +21,7 @@
 - **medium** !! : 1
 - **low** ! : 2
 
-## Détails
+## Détails des détections
 
 ### 1. [MED] STAT_monotone_sequence
 - **Match** : `Phrases 38-42: longueurs [15, 18, 20, 20, 22]`

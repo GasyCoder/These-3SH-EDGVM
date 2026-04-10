@@ -1,4 +1,5 @@
 # Audit anti-IA : 04_chapitre4_hypotheses.md
+**Mode** : rewrite
 
 **Score IA** : 1/100 
 (Faible risque de détection IA)
@@ -18,7 +19,7 @@
 - **medium** !! : 0
 - **low** ! : 1
 
-## Détails
+## Détails des détections
 
 ### 1. [LOW] C03_significativement
 - **Ligne** : 33

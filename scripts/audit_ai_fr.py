@@ -4,15 +4,18 @@ audit_ai_fr.py - Détecteur de tics d'IA en français académique
 ===============================================================
 Deux modes :
   --mode detect   : signale les passages suspects (défaut)
-  --mode rewrite  : signale ET propose des corrections contextuelles
+  --mode rewrite  : signale ET applique des reformulations automatiques
+                    Produit un fichier .rewrite.md et un rapport .diff
 
 Usage :
   python scripts/audit_ai_fr.py --input 01_chapitre1_etat_art.md
-  python scripts/audit_ai_fr.py --input 01_chapitre1_etat_art.md --mode detect
+  python scripts/audit_ai_fr.py --input 01_chapitre1_etat_art.md --mode rewrite
   python scripts/audit_ai_fr.py --input these-complet.md --mode detect --severity high
   python scripts/audit_ai_fr.py --all   # audite tous les chapitres
+  python scripts/audit_ai_fr.py --all --mode rewrite --apply  # applique les corrections in-place
 """
 import argparse
+import difflib
 import json
 import re
 import statistics
@@ -177,6 +180,85 @@ def analyze_vocabulary(text):
 
 
 # ---------------------------------------------------------------------------
+# Réécriture automatique
+# ---------------------------------------------------------------------------
+def apply_rewrites(text, rules):
+    """Applique les rewrites définis dans les règles YAML.
+    Retourne (texte_corrigé, liste_des_substitutions).
+    """
+    substitutions = []
+    result = text
+
+    for r in rules:
+        if "rewrites" not in r:
+            continue
+        for rw in r["rewrites"]:
+            pat = rw["pattern"]
+            repl = rw["replace"]
+            flags = re.IGNORECASE
+            if "\n" in pat:
+                flags |= re.DOTALL
+            try:
+                regex = re.compile(pat, flags=flags)
+            except re.error:
+                continue
+
+            for m in regex.finditer(result):
+                # Calculer la ligne avant remplacement
+                line_num = result[:m.start()].count("\n") + 1
+                original = m.group(0)
+                replaced = regex.sub(repl, original, count=1)
+                # Fixer la casse : si le original commençait par majuscule
+                # et que le remplacement est vide (suppression), mettre
+                # la première lettre suivante en majuscule
+                if replaced == "" or replaced.isspace():
+                    # On note la substitution mais on la fera en bloc
+                    pass
+                substitutions.append({
+                    "rule_id": r["id"],
+                    "line": line_num,
+                    "original": original.strip(),
+                    "replacement": replaced.strip(),
+                })
+
+            # Appliquer toutes les substitutions pour cette règle
+            new_result = regex.sub(repl, result)
+            if new_result != result:
+                result = new_result
+
+    # Nettoyer : recapitaliser après suppression en début de phrase
+    # Pattern: ". lettre_minuscule" -> ". Lettre_majuscule"
+    result = re.sub(
+        r'([.!?]\s+)([a-zéèêàâùûôïî])',
+        lambda m: m.group(1) + m.group(2).upper(),
+        result
+    )
+    # Début de ligne après un saut (début de paragraphe)
+    result = re.sub(
+        r'(\n\n)([a-zéèêàâùûôïî])',
+        lambda m: m.group(1) + m.group(2).upper(),
+        result
+    )
+    # Doubles espaces -> simple
+    result = re.sub(r'  +', ' ', result)
+
+    return result, substitutions
+
+
+def generate_diff(original, rewritten, filename):
+    """Génère un diff unifié entre l'original et la réécriture."""
+    orig_lines = original.splitlines(keepends=True)
+    new_lines = rewritten.splitlines(keepends=True)
+    diff = difflib.unified_diff(
+        orig_lines, new_lines,
+        fromfile=f"a/{filename}",
+        tofile=f"b/{filename}",
+        lineterm=""
+    )
+    return "".join(diff)
+
+
+# ---------------------------------------------------------------------------
 # Score global
 # ---------------------------------------------------------------------------
 SEVERITY_WEIGHTS = {"high": 3, "medium": 2, "low": 1}
@@ -196,9 +278,11 @@ def compute_score(findings, word_count):
 # ---------------------------------------------------------------------------
 # Rapport
 # ---------------------------------------------------------------------------
-def generate_report(input_path, findings, score, word_count, mode="detect"):
+def generate_report(input_path, findings, score, word_count,
+                    mode="detect", substitutions=None):
     lines = []
     lines.append(f"# Audit anti-IA : {input_path}")
+    lines.append(f"**Mode** : {mode}")
     lines.append("")
     lines.append(f"**Score IA** : {score}/100 ", )
     if score < 20:
@@ -212,6 +296,8 @@ def generate_report(input_path, findings, score, word_count, mode="detect"):
     lines.append("")
     lines.append(f"**Mots analysés** : {word_count}")
     lines.append(f"**Problèmes détectés** : {len(findings)}")
+    if substitutions:
+        lines.append(f"**Corrections appliquées** : {len(substitutions)}")
     lines.append("")
 
     # Résumé par catégorie
@@ -241,9 +327,21 @@ def generate_report(input_path, findings, score, word_count, mode="detect"):
             lines.append(f"- **{sev}** {emoji} : {severities.get(sev, 0)}")
         lines.append("")
 
+    # Substitutions (mode rewrite)
+    if substitutions:
+        lines.append("## Corrections appliquées")
+        lines.append("")
+        lines.append("| # | Règle | Ligne | Avant | Après |")
+        lines.append("|:-:|:------|:-----:|:------|:------|")
+        for i, s in enumerate(substitutions, 1):
+            before = s["original"][:50].replace("|", "\\|")
+            after = s["replacement"][:50].replace("|", "\\|") if s["replacement"] else "*(supprimé)*"
+            lines.append(f"| {i} | {s['rule_id']} | {s['line']} | `{before}` | `{after}` |")
+        lines.append("")
+
     # Détails
     if findings:
-        lines.append("## Détails")
+        lines.append("## Détails des détections")
         lines.append("")
         for i, f in enumerate(findings, 1):
             sev_mark = {"high": "[HIGH]", "medium": "[MED]", "low": "[LOW]"}
@@ -261,7 +359,8 @@ def generate_report(input_path, findings, score, word_count, mode="detect"):
 # ---------------------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------------------
-def audit_file(input_path, rules_path, out_dir, mode="detect", severity_filter=None):
+def audit_file(input_path, rules_path, out_dir, mode="detect",
+               severity_filter=None, apply_inplace=False):
     text = Path(input_path).read_text(encoding="utf-8")
     rules = load_rules(rules_path)
 
@@ -270,7 +369,7 @@ def audit_file(input_path, rules_path, out_dir, mode="detect", severity_filter=N
     clean = re.sub(r"^\|.*\|$", "", clean, flags=re.MULTILINE)
     word_count = len(clean.split())
 
-    # Analyses
+    # Analyses (détection)
     findings = scan_regex(text, rules, severity_filter)
     findings += analyze_sentence_regularity(text)
     findings += analyze_vocabulary(text)
@@ -281,8 +380,15 @@ def audit_file(input_path, rules_path, out_dir, mode="detect", severity_filter=N
     # Score
     score = compute_score(findings, word_count)
 
+    # Mode rewrite : appliquer les substitutions
+    substitutions = []
+    rewritten = None
+    if mode == "rewrite" and findings:
+        rewritten, substitutions = apply_rewrites(text, rules)
+
     # Rapport
-    report = generate_report(input_path, findings, score, word_count, mode)
+    report = generate_report(input_path, findings, score, word_count,
+                             mode, substitutions)
     outdir = Path(out_dir)
     outdir.mkdir(parents=True, exist_ok=True)
     base = Path(input_path).stem
@@ -291,14 +397,38 @@ def audit_file(input_path, rules_path, out_dir, mode="detect", severity_filter=N
     json_path = outdir / f"audit_ai_{base}.json"
 
     md_path.write_text(report, encoding="utf-8")
+
+    json_data = {
+        "score": score, "word_count": word_count,
+        "findings_count": len(findings), "findings": findings,
+    }
+
+    # Mode rewrite : sauvegarder le fichier corrigé + diff
+    if mode == "rewrite" and rewritten and rewritten != text:
+        if apply_inplace:
+            # Écrire directement dans le fichier source
+            Path(input_path).write_text(rewritten, encoding="utf-8")
+            json_data["applied"] = True
+            json_data["substitutions_count"] = len(substitutions)
+        else:
+            # Sauvegarder à côté
+            rewrite_path = outdir / f"{base}.rewrite.md"
+            rewrite_path.write_text(rewritten, encoding="utf-8")
+            json_data["rewrite_path"] = str(rewrite_path)
+
+        # Générer le diff
+        diff_text = generate_diff(text, rewritten, Path(input_path).name)
+        diff_path = outdir / f"audit_ai_{base}.diff"
+        diff_path.write_text(diff_text, encoding="utf-8")
+        json_data["diff_path"] = str(diff_path)
+        json_data["substitutions_count"] = len(substitutions)
+
     json_path.write_text(
-        json.dumps({"score": score, "word_count": word_count,
-                     "findings_count": len(findings), "findings": findings},
-                    ensure_ascii=False, indent=2),
+        json.dumps(json_data, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
 
-    return score, len(findings), md_path
+    return score, len(findings), md_path, len(substitutions)
 
 
 def main():
@@ -313,38 +443,53 @@ def main():
     parser.add_argument("--mode", choices=["detect", "rewrite"], default="detect")
     parser.add_argument("--severity", choices=["high", "medium", "low"],
                         help="Filtrer par sévérité")
+    parser.add_argument("--apply", action="store_true",
+                        help="En mode rewrite, appliquer les corrections in-place")
+    parser.add_argument("--threshold", type=int, default=None,
+                        help="Score seuil (exit 1 si dépassé, pour pre-commit)")
     args = parser.parse_args()
 
     if args.all:
         files = sorted(Path(".").glob("0*.md"))
+        files += sorted(Path(".").glob("1*.md"))
     elif args.input:
         files = [Path(args.input)]
     else:
         parser.error("Spécifier --input ou --all")
         return
 
+    # Filtrer : ne garder que les fichiers .md qui sont des chapitres
+    files = [f for f in files if f.suffix == ".md" and f.name[0].isdigit()]
+
     print("=" * 60)
-    print("  AUDIT ANTI-IA - FRANÇAIS ACADÉMIQUE")
+    print(f"  AUDIT ANTI-IA - FRANÇAIS ACADÉMIQUE  [{args.mode.upper()}]")
     print("=" * 60)
     print()
 
     total_score = 0
     results = []
+    total_fixes = 0
 
     for f in files:
-        score, count, report_path = audit_file(
-            str(f), args.rules, args.out, args.mode, args.severity
+        score, count, report_path, fixes = audit_file(
+            str(f), args.rules, args.out, args.mode,
+            args.severity, args.apply
         )
         total_score += score
-        results.append((f.name, score, count))
+        total_fixes += fixes
+        results.append((f.name, score, count, fixes))
         level = "OK" if score < 20 else "ATTENTION" if score < 40 else "ALERTE"
-        print(f"  [{level:>9}] {f.name:45} Score: {score:3}/100  ({count} problèmes)")
+        fix_info = f"  {fixes} corrections" if args.mode == "rewrite" and fixes else ""
+        print(f"  [{level:>9}] {f.name:45} Score: {score:3}/100  ({count} problèmes){fix_info}")
 
     print()
     print("-" * 60)
     if results:
         avg = total_score / len(results)
         print(f"  Score moyen : {avg:.0f}/100")
+        if args.mode == "rewrite" and total_fixes:
+            applied = "appliquées in-place" if args.apply else "proposées (voir reports/)"
+            print(f"  Corrections : {total_fixes} {applied}")
         if avg < 20:
             print("  Verdict : Faible risque de détection IA")
         elif avg < 40:
@@ -353,8 +498,16 @@ def main():
             print("  Verdict : Risque élevé, réécriture recommandée")
         else:
             print("  Verdict : Risque très élevé, réécriture nécessaire")
+
     print(f"\n  Rapports générés dans : {args.out}/")
     print()
+
+    # Exit code pour pre-commit hook
+    if args.threshold is not None and results:
+        avg = total_score / len(results)
+        if avg > args.threshold:
+            print(f"  BLOQUÉ : score moyen {avg:.0f} > seuil {args.threshold}")
+            sys.exit(1)
 
 
 if __name__ == "__main__":

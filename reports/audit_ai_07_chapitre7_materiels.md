@@ -1,4 +1,5 @@
 # Audit anti-IA : 07_chapitre7_materiels.md
+**Mode** : rewrite
 
 **Score IA** : 4/100 
 (Faible risque de détection IA)
@@ -19,7 +20,7 @@
 - **medium** !! : 0
 - **low** ! : 2
 
-## Détails
+## Détails des détections
 
 ### 1. [LOW] C07_souligner
 - **Ligne** : 101

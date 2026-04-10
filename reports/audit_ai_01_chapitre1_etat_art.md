@@ -1,10 +1,12 @@
 # Audit anti-IA : 01_chapitre1_etat_art.md
+**Mode** : rewrite
 
 **Score IA** : 8/100 
 (Faible risque de détection IA)
 
 **Mots analysés** : 2109
 **Problèmes détectés** : 5
+**Corrections appliquées** : 2
 
 ## Résumé par catégorie
 
@@ -21,7 +23,14 @@
 - **medium** !! : 3
 - **low** ! : 2
 
-## Détails
+## Corrections appliquées
+
+| # | Règle | Ligne | Avant | Après |
+|:-:|:------|:-----:|:------|:------|
+| 1 | C05_levier | 67 | `levier de` | `moyen de` |
+| 2 | C05_ecosystem | 33 | `écosystème numérique` | `environnement numérique` |
+
+## Détails des détections
 
 ### 1. [MED] STAT_monotone_sequence
 - **Match** : `Phrases 26-30: longueurs [19, 26, 25, 20, 22]`

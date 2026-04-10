@@ -1,4 +1,5 @@
 # Audit anti-IA : 02_chapitre2_concepts_modeles.md
+**Mode** : rewrite
 
 **Score IA** : 4/100 
 (Faible risque de détection IA)
@@ -20,7 +21,7 @@
 - **medium** !! : 1
 - **low** ! : 3
 
-## Détails
+## Détails des détections
 
 ### 1. [MED] STAT_monotone_sequence
 - **Match** : `Phrases 107-111: longueurs [17, 17, 15, 15, 18]`

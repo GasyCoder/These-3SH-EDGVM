@@ -13,42 +13,69 @@
   severity: medium
   pattern: "\\bEn outre\\b"
   suggestion: "Varier : 'De plus', 'Ajoutons que', ou supprimer si le lien est évident"
+  rewrites:
+    - pattern: "\\bEn outre,\\s*"
+      replace: ""
+    - pattern: "\\bEn outre\\b"
+      replace: "De plus"
 
 - id: C01_par_ailleurs
   category: connecteurs
   severity: medium
   pattern: "\\bPar ailleurs\\b"
   suggestion: "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+  rewrites:
+    - pattern: "\\bPar ailleurs,\\s*"
+      replace: ""
+    - pattern: "\\bPar ailleurs\\b"
+      replace: "D'un autre côté"
 
 - id: C01_il_convient
   category: connecteurs
   severity: high
   pattern: "\\b[Ii]l convient de\\b"
   suggestion: "Tic IA typique. Reformuler en phrase active directe"
+  rewrites:
+    - pattern: "\\b[Ii]l convient de (noter|souligner|rappeler|mentionner|préciser) que\\s*"
+      replace: ""
+    - pattern: "\\b[Ii]l convient de\\s*"
+      replace: ""
 
 - id: C01_il_est_important
   category: connecteurs
   severity: high
   pattern: "\\b[Ii]l est important de (noter|souligner|mentionner|rappeler)\\b"
   suggestion: "Tic IA typique. Dire directement le fait sans cette introduction"
+  rewrites:
+    - pattern: "\\b[Ii]l est important de (noter|souligner|mentionner|rappeler) que\\s*"
+      replace: ""
 
 - id: C01_il_est_essentiel
   category: connecteurs
   severity: high
   pattern: "\\b[Ii]l est essentiel de\\b"
   suggestion: "Tic IA. Reformuler sans cette béquille"
+  rewrites:
+    - pattern: "\\b[Ii]l est essentiel de\\s*"
+      replace: ""
 
 - id: C01_force_est_de_constater
   category: connecteurs
   severity: medium
   pattern: "\\b[Ff]orce est de constater\\b"
   suggestion: "Lourd et cliché. Constater directement"
+  rewrites:
+    - pattern: "\\b[Ff]orce est de constater que\\s*"
+      replace: ""
 
 - id: C01_en_effet
   category: connecteurs
   severity: low
   pattern: "\\bEn effet\\b"
   suggestion: "Acceptable ponctuellement mais surutilisé par les IA. Vérifier la fréquence"
+  rewrites:
+    - pattern: "\\bEn effet,\\s*"
+      replace: ""
 
 - id: C01_neanmoins
   category: connecteurs
@@ -61,12 +88,18 @@
   severity: medium
   pattern: "\\bEn somme\\b"
   suggestion: "Tic de conclusion IA. Varier ou supprimer"
+  rewrites:
+    - pattern: "\\bEn somme,\\s*"
+      replace: ""
 
 - id: C01_ainsi
   category: connecteurs
   severity: low
   pattern: "^Ainsi,"
   suggestion: "Début de phrase IA typique. Reformuler sans connecteur si possible"
+  rewrites:
+    - pattern: "^Ainsi,\\s*"
+      replace: ""
 
 # ---------------------------------------------------------------------------
 # CATÉGORIE 2 : EXPRESSIONS IMPERSONNELLES ET PASSIVES
@@ -77,30 +110,51 @@
   severity: medium
   pattern: "\\b[Ii]l appara[iî]t (que|clairement|évident)\\b"
   suggestion: "Reformuler en phrase active. Qui constate ? Le chercheur, les données ?"
+  rewrites:
+    - pattern: "\\b[Ii]l appara[iî]t que\\s*"
+      replace: "Les données montrent que "
+    - pattern: "\\b[Ii]l appara[iî]t clairement que\\s*"
+      replace: ""
 
 - id: C02_on_peut_observer
   category: impersonnel
   severity: medium
   pattern: "\\b[Oo]n peut (observer|constater|noter|remarquer|souligner)\\b"
   suggestion: "Qui observe ? Préciser le sujet ou utiliser la voix active"
+  rewrites:
+    - pattern: "\\b[Oo]n peut (observer|constater|noter|remarquer|souligner) que\\s*"
+      replace: ""
 
 - id: C02_il_semble
   category: impersonnel
   severity: medium
   pattern: "\\b[Ii]l semble (que|pertinent|important|nécessaire)\\b"
   suggestion: "Trop prudent / impersonnel. Affirmer si c'est justifié"
+  rewrites:
+    - pattern: "\\b[Ii]l semble que\\s*"
+      replace: ""
 
 - id: C02_cela_souligne
   category: impersonnel
   severity: high
   pattern: "\\b[Cc]ela (souligne|met en lumière|illustre|démontre|témoigne de)\\b"
   suggestion: "Tic IA : 'Cela souligne...' Reformuler avec un sujet concret"
+  rewrites:
+    - pattern: "\\b[Cc]ela souligne\\b"
+      replace: "Ce résultat montre"
+    - pattern: "\\b[Cc]ela (met en lumière|illustre|démontre)\\b"
+      replace: "Ce constat indique"
+    - pattern: "\\b[Cc]ela témoigne de\\b"
+      replace: "Ce résultat traduit"
 
 - id: C02_il_est_a_noter
   category: impersonnel
   severity: high
   pattern: "\\b[Ii]l est à noter que\\b"
   suggestion: "Tic IA typique. Dire le fait directement"
+  rewrites:
+    - pattern: "\\b[Ii]l est à noter que\\s*"
+      replace: ""
 
 # ---------------------------------------------------------------------------
 # CATÉGORIE 3 : ADVERBES ET INTENSIFICATEURS VAGUES
@@ -111,6 +165,9 @@
   severity: medium
   pattern: "\\b(fondamentalement|intrinsèquement|indéniablement|indubitablement|assurément|incontestablement)\\b"
   suggestion: "Adverbe pompeux typique IA. Supprimer ou remplacer par une preuve"
+  rewrites:
+    - pattern: "\\b(fondamentalement|intrinsèquement|indéniablement|indubitablement|assurément|incontestablement),?\\s*"
+      replace: ""
 
 - id: C03_particulierement
   category: adverbes
@@ -129,6 +186,9 @@
   severity: medium
   pattern: "\\bconsidérablement\\b"
   suggestion: "Vague. Quantifier si possible"
+  rewrites:
+    - pattern: "\\bconsidérablement\\b"
+      replace: "nettement"
 
 # ---------------------------------------------------------------------------
 # CATÉGORIE 4 : STRUCTURES SYMÉTRIQUES ET LISTES
@@ -160,48 +220,74 @@
   severity: medium
   pattern: "\\bau c[oœ]ur de\\b"
   suggestion: "Métaphore surutilisée par les IA. Reformuler : 'central dans', 'essentiel pour'"
+  rewrites:
+    - pattern: "\\bau c[oœ]ur de\\b"
+      replace: "au centre de"
 
 - id: C05_pierre_angulaire
   category: metaphores
   severity: high
   pattern: "\\bpierre angulaire\\b"
   suggestion: "Cliché IA typique. Reformuler simplement"
+  rewrites:
+    - pattern: "\\bpierre angulaire\\b"
+      replace: "base"
 
 - id: C05_levier
   category: metaphores
   severity: medium
   pattern: "\\blevier (de|pour|essentiel|stratégique|majeur)\\b"
   suggestion: "Métaphore IA fréquente. Dire 'moyen', 'outil', 'facteur'"
+  rewrites:
+    - pattern: "\\blevier (de|pour)\\b"
+      replace: "moyen \\1"
+    - pattern: "\\blevier (essentiel|stratégique|majeur)\\b"
+      replace: "facteur \\1"
 
 - id: C05_catalyseur
   category: metaphores
   severity: high
   pattern: "\\bcatalyseur\\b"
   suggestion: "Cliché IA. Reformuler : 'accélérateur', 'facteur déclenchant', ou terme précis"
+  rewrites:
+    - pattern: "\\bcatalyseur\\b"
+      replace: "facteur déclenchant"
 
 - id: C05_epine_dorsale
   category: metaphores
   severity: high
   pattern: "\\bépine dorsale\\b"
   suggestion: "Cliché IA. Reformuler simplement"
+  rewrites:
+    - pattern: "\\bépine dorsale\\b"
+      replace: "socle"
 
 - id: C05_ecosystem
   category: metaphores
   severity: medium
   pattern: "\\bécosystème (numérique|digital|technologique)\\b"
   suggestion: "Buzzword IA. Préférer 'environnement', 'infrastructure', 'dispositif'"
+  rewrites:
+    - pattern: "\\bécosystème (numérique|digital|technologique)\\b"
+      replace: "environnement \\1"
 
 - id: C05_paysage
   category: metaphores
   severity: medium
   pattern: "\\bpaysage (numérique|technologique|institutionnel|éducatif)\\b"
   suggestion: "Métaphore IA surutilisée. Dire 'contexte', 'situation', 'état des lieux'"
+  rewrites:
+    - pattern: "\\bpaysage (numérique|technologique|institutionnel|éducatif)\\b"
+      replace: "contexte \\1"
 
 - id: C05_tissu
   category: metaphores
   severity: medium
   pattern: "\\btissu (institutionnel|organisationnel|social|numérique)\\b"
   suggestion: "Métaphore IA. Reformuler plus simplement"
+  rewrites:
+    - pattern: "\\btissu (institutionnel|organisationnel|social|numérique)\\b"
+      replace: "structure \\1e"
 
 # ---------------------------------------------------------------------------
 # CATÉGORIE 6 : CONCLUSIONS ET TRANSITIONS GÉNÉRIQUES
@@ -211,12 +297,18 @@
   severity: high
   pattern: "\\bEn conclusion\\b"
   suggestion: "Tic de conclusion IA. Conclure sans l'annoncer"
+  rewrites:
+    - pattern: "\\bEn conclusion,\\s*"
+      replace: ""
 
 - id: C06_en_definitive
   category: conclusions
   severity: medium
   pattern: "\\bEn définitive\\b"
   suggestion: "Transition IA de conclusion. Varier"
+  rewrites:
+    - pattern: "\\bEn définitive,\\s*"
+      replace: ""
 
 - id: C06_chapitre_suivant
   category: conclusions
@@ -229,6 +321,9 @@
   severity: medium
   pattern: "\\b[Aa]u terme de (cette|ce|cette analyse|cet examen)\\b"
   suggestion: "Formule de conclusion IA. Conclure directement"
+  rewrites:
+    - pattern: "\\b[Aa]u terme de (cette analyse|cet examen),\\s*"
+      replace: ""
 
 # ---------------------------------------------------------------------------
 # CATÉGORIE 7 : VERBES ET TOURNURES POMPEUSES
@@ -238,6 +333,9 @@
   severity: medium
   pattern: "\\b(révèle|révèlent) (que|l'importance|la nécessité|le besoin)\\b"
   suggestion: "Verbe dramatique IA. Préférer 'montre', 'indique', 'fait apparaître'"
+  rewrites:
+    - pattern: "\\b(révèle|révèlent)\\b"
+      replace: "montre"
 
 - id: C07_souligner
   category: verbes
@@ -250,24 +348,38 @@
   severity: medium
   pattern: "\\btémoigne(nt)? de (l'importance|la nécessité|la complexité|la richesse)\\b"
   suggestion: "Tournure IA. Reformuler avec un verbe plus simple"
+  rewrites:
+    - pattern: "\\btémoigne(nt)? de\\b"
+      replace: "traduit"
 
 - id: C07_mettre_en_lumiere
   category: verbes
   severity: high
   pattern: "\\bmet(tre|tent)? en lumière\\b"
   suggestion: "Cliché IA. Dire 'montre', 'révèle', 'fait apparaître'"
+  rewrites:
+    - pattern: "\\bmet(tent)? en lumière\\b"
+      replace: "montre"
+    - pattern: "\\bmettre en lumière\\b"
+      replace: "montrer"
 
 - id: C07_jouer_un_role
   category: verbes
   severity: medium
   pattern: "\\bjoue(nt)? un rôle (crucial|déterminant|central|fondamental|essentiel|clé|majeur|prépondérant|primordial)\\b"
   suggestion: "Formule IA typique. Préciser concrètement quel effet produit l'élément"
+  rewrites:
+    - pattern: "\\bjoue(nt)? un rôle (crucial|déterminant|central|fondamental|essentiel|clé|majeur|prépondérant|primordial)\\b"
+      replace: "influe directement sur"
 
 - id: C07_revetir_importance
   category: verbes
   severity: high
   pattern: "\\brevêt(ir|ent)? une importance (particulière|capitale|majeure|cruciale)\\b"
   suggestion: "Tic IA pompeux. Simplifier"
+  rewrites:
+    - pattern: "\\brevêt(ir|ent)? une importance (particulière|capitale|majeure|cruciale)\\b"
+      replace: "compte"
 
 # ---------------------------------------------------------------------------
 # CATÉGORIE 8 : ADJECTIFS EMPHATIQUES IA
@@ -277,12 +389,24 @@
   severity: medium
   pattern: "\\b(crucial|cruciale|cruciaux|cruciales)\\b"
   suggestion: "Adjectif IA surutilisé. Préférer 'important', 'décisif', 'déterminant'"
+  rewrites:
+    - pattern: "\\bcrucial\\b"
+      replace: "décisif"
+    - pattern: "\\bcruciale\\b"
+      replace: "décisive"
+    - pattern: "\\bcruciaux\\b"
+      replace: "décisifs"
+    - pattern: "\\bcruciales\\b"
+      replace: "décisives"
 
 - id: C08_incontournable
   category: adjectifs
   severity: high
   pattern: "\\bincontournable\\b"
   suggestion: "Cliché IA. Reformuler"
+  rewrites:
+    - pattern: "\\bincontournable\\b"
+      replace: "nécessaire"
 
 - id: C08_primordial
   category: adjectifs
@@ -295,12 +419,18 @@
   severity: high
   pattern: "\\bsans précédent\\b"
   suggestion: "Exagération IA typique. Vraiment sans précédent ? Sinon, reformuler"
+  rewrites:
+    - pattern: "\\bsans précédent\\b"
+      replace: "majeur"
 
 - id: C08_paradigme
   category: adjectifs
   severity: medium
   pattern: "\\bchangement de paradigme\\b"
   suggestion: "Buzzword IA. Préciser ce qui change concrètement"
+  rewrites:
+    - pattern: "\\bchangement de paradigme\\b"
+      replace: "rupture"
 
 # ---------------------------------------------------------------------------
 # CATÉGORIE 9 : INTRODUCTIONS ET CHAPEAUX MÉCANIQUES
@@ -310,24 +440,36 @@
   severity: high
   pattern: "\\b[Dd]ans un (monde|contexte|environnement) (de plus en plus|en constante|en perpétuelle|où)\\b"
   suggestion: "Introduction IA générique par excellence. Commencer par un fait précis"
+  rewrites:
+    - pattern: "\\b[Dd]ans un (monde|contexte|environnement) (de plus en plus|en constante|en perpétuelle) [^,.]+[,.]\\s*"
+      replace: ""
 
 - id: C09_a_lere_du
   category: introductions
   severity: high
   pattern: "\\b[AÀà] l'ère (du|de la|des)\\b"
   suggestion: "Cliché d'introduction IA. Commencer par un fait concret"
+  rewrites:
+    - pattern: "\\b[AÀà] l'ère (du|de la|des) [^,.]+[,.]\\s*"
+      replace: ""
 
 - id: C09_il_ne_fait_aucun_doute
   category: introductions
   severity: high
   pattern: "\\b[Ii]l ne fait aucun doute que\\b"
   suggestion: "Affirmation gratuite IA. Supprimer et affirmer directement avec preuve"
+  rewrites:
+    - pattern: "\\b[Ii]l ne fait aucun doute que\\s*"
+      replace: ""
 
 - id: C09_il_est_indeniable
   category: introductions
   severity: high
   pattern: "\\b[Ii]l est (indéniable|évident|clair) que\\b"
   suggestion: "Si c'est si évident, pas besoin de le dire. Affirmer directement"
+  rewrites:
+    - pattern: "\\b[Ii]l est (indéniable|évident|clair) que\\s*"
+      replace: ""
 
 # ---------------------------------------------------------------------------
 # CATÉGORIE 10 : LONGUEUR ET RÉGULARITÉ DES PHRASES
@@ -347,12 +489,20 @@
   severity: high
   pattern: "\\b(passionnant|fascinant|remarquable|extraordinaire|formidable)\\b"
   suggestion: "Ton promotionnel IA. Un texte académique ne s'enthousiasme pas"
+  rewrites:
+    - pattern: "\\b(passionnant|fascinant)\\b"
+      replace: "notable"
+    - pattern: "\\b(remarquable|extraordinaire|formidable)\\b"
+      replace: "significatif"
 
 - id: C11_offre_des_perspectives
   category: ton
   severity: medium
   pattern: "\\boffre des perspectives (prometteuses|intéressantes|nouvelles|riches)\\b"
   suggestion: "Conclusion vague et enthousiaste IA. Préciser quelles perspectives concrètes"
+  rewrites:
+    - pattern: "\\boffre des perspectives (prometteuses|intéressantes|nouvelles|riches)\\b"
+      replace: "ouvre des pistes"
 
 # ---------------------------------------------------------------------------
 # CATÉGORIE 12 : REDONDANCES ET PLÉONASMES IA

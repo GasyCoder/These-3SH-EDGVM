@@ -1,4 +1,5 @@
 # Audit anti-IA : 06_chapitre6_terrain.md
+**Mode** : detect
 
 **Score IA** : 9/100 
 (Faible risque de détection IA)
@@ -19,7 +20,7 @@
 - **medium** !! : 2
 - **low** ! : 0
 
-## Détails
+## Détails des détections
 
 ### 1. [MED] STAT_monotone_sequence
 - **Match** : `Phrases 14-18: longueurs [12, 9, 12, 11, 10]`
