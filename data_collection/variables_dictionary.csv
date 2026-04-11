@@ -1,0 +1,64 @@
+﻿variable,label,type,measure,values,missing
+ID,Identifiant questionnaire,F4,Nominal,,
+ETAB,Etablissement (UMG ou comparative),A8,Nominal,UMG=UMG; COMP=Universite comparative,
+A1,Sexe,F1,Nominal,1=Masculin; 2=Feminin,
+A2,Tranche d age,F1,Ordinal,1=Moins de 30 ans; 2=30-39 ans; 3=40-49 ans; 4=50 ans et plus,
+A3,Categorie professionnelle,F1,Nominal,1=Enseignant-chercheur; 2=Personnel administratif; 3=Responsable pedagogique; 4=Responsable TIC; 5=Autre,
+A4,Etablissement de rattachement,A10,Nominal,FM=Faculte Medecine; FSTE=FSTE; IUGM=IUGM; IUTAM=IUTAM; ISSTM=ISSTM; IOSTM=IOSTM; ESCD=ESCD; EDSP=EDSP; ET=ET; ELCI=ELCI; EV=EV; EP=EP; ILCSS=ILCSS; UFRSS=UFRSS; SC=Services centraux; AUT=Autres,
+A5,Anciennete dans le poste actuel,F1,Ordinal,1=Moins de 5 ans; 2=5-10 ans; 3=11-20 ans; 4=Plus de 20 ans,
+A6,Niveau d etude le plus eleve,F1,Ordinal,1=Licence; 2=Master; 3=Doctorat; 4=Professorat; 5=Autre,
+B1,Ordinateur fonctionnel,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+B2,Connexion internet fiable,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+B3,Logiciels disponibles et a jour,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+B4,Support technique accessible,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+B5,Alimentation electrique stable,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+B6,Equipements numeriques en salle,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+C1,Inscriptions gerees numeriquement,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+C2,Notes saisies numeriquement,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+C3,Emplois du temps via outils num,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+C4,Suivi parcours par SI,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+C5,Plateformes pedagogiques en ligne,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+C6,Supports de cours partages,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+C7,Deliberations dematerialisees,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+D1,Procedures administratives dematerialisees,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+D2,GRH utilise outils numeriques,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+D3,Suivi budgetaire informatise,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+D4,Courriers par voie numerique,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+D5,Archives numerisees,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+D6,Tracabilite numerique,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+E1,Maitrise logiciels bureautique,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+E2,Formation specifique recue,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+E3,Resolution problemes techniques,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+E4,Aisance plateformes numeriques,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+E5,Ouverture nouveaux outils,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+F1,Roles numeriques clairement definis,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+F2,Hierarchie soutient numerique,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+F3,Regles formelles d usage numerique,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+F4,Budget alloue aux activites numeriques,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+F5,Strategie numerique formalisee,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+G1,Numerique ameliore efficacite,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+G2,Numerique fait gagner du temps,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+G3,Numerique ameliore la qualite,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+G4,Outils numeriques faciles a utiliser,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+G5,Apprentissage non excessif,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+G6,Collegues encouragent l usage,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+G7,Institution valorise l usage,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+G8,Ressources necessaires disponibles,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+G9,Assistance technique disponible,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+G10,Formation adaptee recue,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+G11,Usage quotidien des outils numeriques,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+G12,Methodes de travail adaptees,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+G13,Numerique indispensable,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+H1,Rang besoin formation,F1,Ordinal,1=le plus prioritaire; 6=le moins prioritaire,
+H2,Rang besoin internet,F1,Ordinal,1=le plus prioritaire; 6=le moins prioritaire,
+H3,Rang besoin systeme integre,F1,Ordinal,1=le plus prioritaire; 6=le moins prioritaire,
+H4,Rang besoin accompagnement,F1,Ordinal,1=le plus prioritaire; 6=le moins prioritaire,
+H5,Rang besoin strategie,F1,Ordinal,1=le plus prioritaire; 6=le moins prioritaire,
+H6,Rang besoin equipements,F1,Ordinal,1=le plus prioritaire; 6=le moins prioritaire,
+I1,Coordination efficace,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+I2,Decisions transparentes,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+I3,Suivi et evaluation des projets,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+I4,Implication des acteurs,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+I5,Gestion securisee des donnees,F1,Scale,1=Pas du tout d accord; 2=Pas d accord; 3=Neutre; 4=D accord; 5=Tout a fait d accord,9
+J1,Principaux obstacles,A500,Nominal,,
+J2,Ameliorations proposees,A500,Nominal

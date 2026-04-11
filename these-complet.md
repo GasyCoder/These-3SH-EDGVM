@@ -1075,6 +1075,8 @@ La troisième partie de la thèse présentera les résultats issus de ce disposi
 
 # TROISIÈME PARTIE : RÉSULTATS
 
+\newpage
+
 # CHAPITRE 9 : PROFIL DES RÉPONDANTS ET DONNÉES DESCRIPTIVES
 
 Ce chapitre ouvre la troisième partie de la thèse, consacrée aux résultats. Les données proviennent du questionnaire administré a {{N_TOTAL}} répondants, dont {{N_UMG}} a l'Université de Mahajanga et {{N_COMP}} dans les cinq universités comparatives. Après exclusion des questionnaires incomplets a plus de 20 %, {{N_VALIDE}} questionnaires ont été retenus, soit un taux d'exploitation de {{TAUX_EXPLOIT}} %.
@@ -1122,6 +1124,8 @@ La répartition par établissement (A4) est présentée dans le tableau 22.
 | Services centraux | -- | {{SC_PATS}} | {{SC_RESP}} | {{SC_TOT}} | {{SC_PCT}} |
 | **Total UMG** | **{{TOT_ENS}}** | **{{TOT_PATS}}** | **{{TOT_RESP}}** | **{{N_UMG}}** | **100** |
 
+![Figure 1 : Répartition sociodémographique de l'échantillon (sexe, âge, catégorie, ancienneté)](figures/fig_repartition_socio.png)
+
 ## 9.2 Compétences numériques et formation reçue
 
 La section E du questionnaire mesure les compétences numériques perçues.
@@ -1136,6 +1140,8 @@ La section E du questionnaire mesure les compétences numériques perçues.
 | E4 | Aisance plateformes numériques | {{E4_MOY}} | {{E4_ET}} | {{E4_ACC}} |
 | E5 | Ouverture nouveaux outils | {{E5_MOY}} | {{E5_ET}} | {{E5_ACC}} |
 | **E_SCORE** | **Score composite** | **{{E_MOY}}** | **{{E_ET}}** | |
+
+![Figure 2 : Distribution des compétences numériques perçues (items E1 à E5)](figures/fig_competences.png)
 
 {{COMMENTAIRE_COMPETENCES}}
 
@@ -1154,6 +1160,8 @@ La section B mesure la perception de l'infrastructure et des équipements.
 | B5 | Alimentation électrique stable | {{B5_MOY}} | {{B5_ET}} | {{B5_ACC}} |
 | B6 | Équipements numériques salles | {{B6_MOY}} | {{B6_ET}} | {{B6_ACC}} |
 | **B_SCORE** | **Score composite** | **{{B_MOY}}** | **{{B_ET}}** | |
+
+![Figure 3 : État de l'infrastructure numérique (items B1 à B6)](figures/fig_infrastructure.png)
 
 {{COMMENTAIRE_INFRA}}
 
@@ -1209,6 +1217,8 @@ La cohérence interne de chaque échelle a été vérifiée par l'alpha de Cronb
 
 {{COMMENTAIRE_ANOVA}}
 
+\newpage
+
 # CHAPITRE 10 : PRATIQUES NUMÉRIQUES EN GESTION PÉDAGOGIQUE ET ADMINISTRATIVE
 
 Le chapitre précédent a dressé le profil des répondants et les données descriptives globales. Celui-ci entre dans le détail des pratiques numériques, item par item, en distinguant gestion pédagogique (section C) et gestion administrative (section D). Cette analyse répond directement a Q1 et a OS1.
@@ -1229,6 +1239,8 @@ Le chapitre précédent a dressé le profil des répondants et les données desc
 | C6 | Supports de cours partagés numériquement | {{C6_MOY}} | {{C6_ET}} | {{C6_ACC}} | {{C6_DES}} |
 | C7 | Délibérations et PV dématérialisés | {{C7_MOY}} | {{C7_ET}} | {{C7_ACC}} | {{C7_DES}} |
 | **C_SCORE** | **Score global** | **{{C_MOY}}** | **{{C_ET}}** | | |
+
+![Figure 5 : Pratiques numériques en gestion pédagogique (items C1 à C7)](figures/fig_pedago_items.png)
 
 {{COMMENTAIRE_C}}
 
@@ -1256,6 +1268,8 @@ Le chapitre précédent a dressé le profil des répondants et les données desc
 | D6 | Traçabilité assurée par le numérique | {{D6_MOY}} | {{D6_ET}} | {{D6_ACC}} | {{D6_DES}} |
 | **D_SCORE** | **Score global** | **{{D_MOY}}** | **{{D_ET}}** | | |
 
+![Figure 6 : Pratiques numériques en gestion administrative (items D1 à D6)](figures/fig_admin_items.png)
+
 {{COMMENTAIRE_D}}
 
 ### 10.2.2 Impact sur les délais et couts administratifs
@@ -1280,6 +1294,8 @@ Le chapitre précédent a dressé le profil des répondants et les données desc
 | Services centraux | {{C_SC}} | {{D_SC}} | {{G_SC}} | {{N_SC}} |
 | Autres | {{C_AUT}} | {{D_AUT}} | {{G_AUT}} | {{N_AUT}} |
 
+![Figure 4 : Scores composites par établissement (C_SCORE, D_SCORE, G_SCORE)](figures/fig_scores_etab.png)
+
 {{COMMENTAIRE_ETAB}}
 
 ### 10.3.2 Comparaison UMG vs universités comparatives
@@ -1291,6 +1307,8 @@ Le chapitre précédent a dressé le profil des répondants et les données desc
 | C_SCORE | {{C_UMG}} | {{C_COMP}} | {{T_C}} | {{P_C}} |
 | D_SCORE | {{D_UMG}} | {{D_COMP}} | {{T_D}} | {{P_D}} |
 | B_SCORE | {{B_UMG}} | {{B_COMP}} | {{T_B}} | {{P_B}} |
+
+![Figure 7 : Comparaison UMG vs universités comparatives](figures/fig_comparaison_umg.png)
 
 {{COMMENTAIRE_COMP}}
 
@@ -1309,7 +1327,11 @@ Le chapitre précédent a dressé le profil des répondants et les données desc
 
 *H1 = Formation, H2 = Internet, H3 = Système intégré, H4 = Accompagnement, H5 = Stratégie, H6 = Équipements*
 
+![Figure 8 : Classement des besoins prioritaires par rang moyen](figures/fig_besoins_rang.png)
+
 {{COMMENTAIRE_BESOINS}}
+
+\newpage
 
 # CHAPITRE 11 : ANALYSES STATISTIQUES AVANCÉES ET TEST DES HYPOTHÈSES
 
@@ -1345,6 +1367,8 @@ H1 postule que le numérique transforme d'abord les modes de coordination et les
 | I_SCORE | {{R_BI}} | {{R_CI}} | {{R_DI}} | {{R_EI}} | {{R_FI}} | {{R_GI}} | 1 |
 
 *\*p < 0.05 ; \*\*p < 0.01 ; \*\*\*p < 0.001*
+
+![Figure 9 : Matrice de corrélation entre les scores composites](figures/fig_correlation_matrix.png)
 
 {{COMMENTAIRE_CORR}}
 
@@ -1383,6 +1407,8 @@ H2 postule que les facteurs organisationnels et humains expliquent davantage les
 | E_SCORE | {{B_E_C}} | {{BETA_E_C}} | {{T_E_C}} | {{P_E_C}} |
 | F_SCORE | {{B_F_C}} | {{BETA_F_C}} | {{T_F_C}} | {{P_F_C}} |
 
+![Figure 10 : Régression hiérarchique sur C_SCORE (évolution du R² par bloc)](figures/fig_regression_c.png)
+
 {{COMMENTAIRE_REG_C}}
 
 ### 11.2.3 Régression hiérarchique sur D_SCORE
@@ -1405,6 +1431,8 @@ H2 postule que les facteurs organisationnels et humains expliquent davantage les
 | E_SCORE | {{B_E_D}} | {{BETA_E_D}} | {{T_E_D}} | {{P_E_D}} |
 | F_SCORE | {{B_F_D}} | {{BETA_F_D}} | {{T_F_D}} | {{P_F_D}} |
 
+![Figure 11 : Régression hiérarchique sur D_SCORE (évolution du R² par bloc)](figures/fig_regression_d.png)
+
 {{COMMENTAIRE_REG_D}}
 
 ### 11.2.4 Bilan H2
@@ -1418,6 +1446,8 @@ H2 postule que les facteurs organisationnels et humains expliquent davantage les
 H3 postule que la réussite de la transformation numérique dépend de la clarté des règles, de l'organisation du travail et de l'accompagnement humain, et que cet effet transite par l'appropriation (G_USE_SCORE).
 
 La macro PROCESS de Hayes a été utilisée avec 5000 rééchantillonnages bootstrap et IC a 95 %.
+
+![Figure 12 : Modèle de médiation (chemins a, b, c, c') — G_USE_SCORE comme médiateur](figures/fig_mediation_model.png)
 
 : Tableau 40 : Médiation PROCESS, VD = C_SCORE
 
@@ -1463,6 +1493,8 @@ La macro PROCESS de Hayes a été utilisée avec 5000 rééchantillonnages boots
 
 {{COMMENTAIRE_SYNTHESE}}
 
+\newpage
+
 # CHAPITRE 12 : SYNTHÈSE QUANTITATIVE ET QUALITATIVE
 
 Les trois chapitres précédents ont présenté les résultats de la phase quantitative. Ce chapitre croise ces résultats avec les données qualitatives issues des {{N_ENTRETIENS}} entretiens semi-directifs et des {{N_OBSERVATIONS}} séances d'observation directe. L'analyse suit la procédure de codage thématique de @braun_using_2006.
@@ -1478,6 +1510,8 @@ Les trois chapitres précédents ont présenté les résultats de la phase quant
 | Role de l'appropriation (H3) | {{QUANTI_H3}} | {{QUALI_H3}} | {{TRIANG_H3}} |
 | Besoins prioritaires | {{QUANTI_BES}} | {{QUALI_BES}} | {{TRIANG_BES}} |
 | Disparités inter-établissements | {{QUANTI_DISP}} | {{QUALI_DISP}} | {{TRIANG_DISP}} |
+
+![Figure 13 : Triangulation quali/quanti — convergences et divergences par dimension](figures/fig_triangulation.png)
 
 {{COMMENTAIRE_TRIANGULATION}}
 
@@ -1564,9 +1598,13 @@ Les trois chapitres précédents ont présenté les résultats de la phase quant
 
 ### 12.4.1 Profils types d'acteurs face au numérique
 
+![Figure 14 : Profils types d'acteurs face à la transformation numérique](figures/fig_profils_types.png)
+
 {{PROFILS_TYPES}}
 
 ### 12.4.2 Cartographie synthétique des besoins
+
+![Figure 15 : Cartographie des besoins prioritaires par catégorie d'acteur](figures/fig_cartographie_besoins.png)
 
 {{CARTOGRAPHIE_BESOINS}}
 
@@ -1580,3 +1618,4 @@ Les principaux apports de la triangulation sont :
 4. {{SYNTHESE_4}}
 
 La quatrième partie discutera ces résultats a la lumière du cadre théorique et proposera des recommandations.
+
