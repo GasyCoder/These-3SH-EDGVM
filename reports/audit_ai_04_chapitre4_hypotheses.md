@@ -1,5 +1,5 @@
 # Audit anti-IA : 04_chapitre4_hypotheses.md
-**Mode** : rewrite
+**Mode** : detect
 
 **Score IA** : 1/100 
 (Faible risque de détection IA)

@@ -21,8 +21,5 @@
       "context": "...revient en détail sur ces précautions.  Le chapitre suivant décrit le terrain, la population et les instru...",
       "suggestion": "Transition mécanique. Acceptable en thèse mais vérifier la formulation"
     }
-  ],
-  "rewrite_path": "reports/05_chapitre5_epistemologie_design.rewrite.md",
-  "diff_path": "reports/audit_ai_05_chapitre5_epistemologie_design.diff",
-  "substitutions_count": 1
+  ]
 }

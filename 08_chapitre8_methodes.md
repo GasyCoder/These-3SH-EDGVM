@@ -170,7 +170,7 @@ Une fois les questionnaires collectés, un travail considérable commence. Les d
 
 ### 8.7.1 Saisie et nettoyage des données
 
-Les questionnaires papier seront saisis manuellement dans une base de données. Les questionnaires en ligne seront exportés directement. Les deux sources seront fusionnées dans un fichier unique, sous SPSS v.26.
+Les questionnaires papier seront saisis manuellement dans un classeur tableur (format `.xlsx`). Les questionnaires en ligne seront exportés directement depuis Google Forms ou KoboToolbox au format `.csv`. Les deux sources seront fusionnées en un fichier unique, traité sous Python 3.11 (bibliothèque pandas) et importé ensuite dans Jamovi v.2.6 au format `.omv` pour les analyses interactives.
 
 Le nettoyage comprend la vérification des doublons, le repérage des valeurs aberrantes, le traitement des données manquantes. Les questionnaires incomplets a plus de 20 % seront écartés. Pour les données manquantes ponctuelles (un item oublié sur trente), une imputation par la moyenne de l'échelle sera envisagée, a condition que le taux de données manquantes reste inférieur a 5 % par variable.
 
@@ -194,9 +194,9 @@ Les hypothèses seront testées par des analyses inférentielles. Le tableau 18 
 
 | Hypothèse | Variable(s) testée(s) | Test statistique | Logiciel | Seuil de significativité |
 |:----------|:---------------------|:----------------|:---------|:------------------------|
-| H1 | Scores d'usage : coordination vs. processus formels | Test t apparié ou Wilcoxon | SPSS v.26 | p < 0,05 |
-| H2 | Facteurs organisationnels, humains, réglementaires, matériels -> pratiques | Régression multiple hiérarchique | SPSS v.26 | R² incrémental, p < 0,05 |
-| H3 | Facteurs -> Appropriation -> Transformation | Médiation (PROCESS, modèle 4) | SPSS v.26 + macro PROCESS | IC bootstrap 95 %, 5000 rééchantillonnages |
+| H1 | Scores d'usage : coordination vs. processus formels | Test t apparié ou Wilcoxon | Python (pingouin, scipy.stats) / Jamovi v.2.6 | p < 0,05 |
+| H2 | Facteurs organisationnels, humains, réglementaires, matériels -> pratiques | Régression multiple hiérarchique | Python (statsmodels) / Jamovi v.2.6 (module GAMLj) | R² incrémental, p < 0,05 |
+| H3 | Facteurs -> Appropriation -> Transformation | Médiation (modèle 4 type Hayes) | Python (pingouin.mediation_analysis) / Jamovi v.2.6 (module jAMM) | IC bootstrap 95 %, 5000 rééchantillonnages |
 
 Pour H1 (le numérique transforme d'abord la coordination avant les processus formels), un test de comparaison de moyennes sera utilisé. Le score d'usage du numérique pour la coordination sera comparé au score d'usage pour les processus formels, au sein du meme échantillon. Un test t de Student pour échantillons appariés sera privilégié si les conditions de normalité sont remplies. Sinon, un test de Wilcoxon sera utilisé.
 
@@ -208,11 +208,11 @@ Pour H3 (la réussite dépend de la clarté des règles, de l'organisation et de
 
 L'analyse de médiation constitue le test le plus important du modèle conceptuel. Elle vérifie si l'effet des facteurs organisationnels et humains sur la transformation des pratiques passe effectivement par l'appropriation du numérique, comme le modèle le postule.
 
-La macro PROCESS de Hayes, installée sous SPSS, sera utilisée pour cette analyse. Le modèle 4 (médiation simple) sera testé dans un premier temps. La variable indépendante sera un score composite des facteurs organisationnels et humains. La variable médiatrice sera le score d'appropriation. La variable dépendante sera le score de transformation des pratiques.
+Le modèle 4 de médiation simple, tel que formalisé par @hayes_mediation_2013, sera estimé sans recours à SPSS. Deux outils seront mobilisés en parallèle pour assurer la reproductibilité des résultats. Côté Python, la fonction `mediation_analysis()` de la bibliothèque *pingouin* implémente exactement la procédure de Hayes avec estimation par bootstrap de l'effet indirect. Côté Jamovi v.2.6, le module *jAMM* (Advanced Mediation Models) propose une interface graphique équivalente, validée dans plusieurs travaux récents en sciences sociales. Dans les deux environnements, la variable indépendante sera un score composite des facteurs organisationnels et humains, la variable médiatrice sera le score d'appropriation du numérique, et la variable dépendante sera le score de transformation des pratiques de gestion.
 
 L'effet indirect (a x b) sera estimé par bootstrap, avec 5000 rééchantillonnages et un intervalle de confiance a 95 %. Si l'intervalle de confiance ne contient pas zéro, l'effet indirect sera considéré comme significatif, ce qui confirmera le role médiateur de l'appropriation.
 
-Des analyses complémentaires pourront etre conduites avec les modèles 7 ou 14 de PROCESS si des effets de modération sont suspectés (par exemple, le role modérateur de l'établissement ou de la catégorie d'acteur).
+Des analyses complémentaires pourront etre conduites avec les modèles 7 ou 14 de @hayes_mediation_2013 (médiation modérée), directement disponibles dans le module jAMM de Jamovi v.2.6, si des effets de modération sont suspectés (par exemple, le role modérateur de l'établissement ou de la catégorie d'acteur).
 
 ## 8.8 Analyse qualitative
 
@@ -247,7 +247,7 @@ La triangulation des sources, aussi. Au sein de chaque méthode, les données pr
 
 La triangulation théorique, enfin. Les résultats seront interprétés a la lumière de plusieurs cadres théoriques, ce qui évitera de forcer les données dans un seul moule interprétatif.
 
-@creswell_designing_2018 rappellent que la triangulation ne garantit pas la vérité. Elle réduit le risque d'erreur systématique. C'est un filet de sécurité, pas une preuve absolue. @yin_case_2018 insiste sur la nécessité de constituer une "chaine d'évidence" qui permette au lecteur de retracer le chemin entre les données brutes et les conclusions. Le journal de recherche, les retranscriptions, les fichiers SPSS annotés et les matrices de codage constitueront cette chaine.
+@creswell_designing_2018 rappellent que la triangulation ne garantit pas la vérité. Elle réduit le risque d'erreur systématique. C'est un filet de sécurité, pas une preuve absolue. @yin_case_2018 insiste sur la nécessité de constituer une "chaine d'évidence" qui permette au lecteur de retracer le chemin entre les données brutes et les conclusions. Le journal de recherche, les retranscriptions, les notebooks Python (fichiers `.ipynb`), les fichiers Jamovi (`.omv`) annotés et les matrices de codage constitueront cette chaîne.
 
 ## 8.10 Indicateurs de qualité
 

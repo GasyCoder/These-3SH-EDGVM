@@ -44,7 +44,7 @@ Sur le plan empirique, cette hypothèse sera testée par des modèles de régres
 
 Cette hypothèse prolonge H2 en se focalisant sur les conditions de réussite. Elle s'appuie sur les travaux relatifs à la gouvernance IT [@weill_it_2004 ; @de_haes_exploratory_2009], qui montrent que la performance des systèmes d'information dépend de la clarté des droits décisionnels et des mécanismes de responsabilisation. Kotter [-@kotter_leading_1996] et Autissier et Moutot [-@autissier_methode_2016] soulignent le rôle de l'accompagnement au changement. Nfuka et Rusu [-@nfuka_critical_2010] identifient les facteurs de succès de la gouvernance IT dans le secteur public africain et confirment le poids des facteurs humains et organisationnels.
 
-Sur le plan empirique, cette hypothèse prédit que dans l'analyse de médiation, l'appropriation du numérique (variable médiatrice) sera principalement expliquée par les facteurs organisationnels et humains, et que l'effet indirect de ces facteurs sur la transformation des pratiques (via l'appropriation) sera significatif. Le rôle médiateur de l'appropriation sera testé à l'aide de la macro PROCESS de Hayes [@venkatesh_user_2003 ; @davis_perceived_1989].
+Sur le plan empirique, cette hypothèse prédit que dans l'analyse de médiation, l'appropriation du numérique (variable médiatrice) sera principalement expliquée par les facteurs organisationnels et humains, et que l'effet indirect de ces facteurs sur la transformation des pratiques (via l'appropriation) sera significatif. Le rôle médiateur de l'appropriation sera testé selon la procédure de @hayes_mediation_2013 (modèle 4 de médiation simple), mise en œuvre sous Python via la fonction `mediation_analysis()` de la bibliothèque pingouin et, en parallèle, sous Jamovi v.2.6 via le module jAMM (Advanced Mediation Models).
 
 ## 4.3 Opérationnalisation des hypothèses
 
@@ -64,7 +64,7 @@ Les indicateurs organisationnels incluent : l'existence perçue d'une stratégie
 
 **Opérationnalisation de H3**
 
-La variable indépendante est constituée des facteurs organisationnels et humains (clarté des règles, organisation du travail, accompagnement). La variable médiatrice est l'appropriation du numérique, mesurée par des items sur l'intégration effective des outils dans les routines de travail, le sentiment de maîtrise, l'adaptation des pratiques. La variable dépendante est la transformation des pratiques de gestion (scores pédagogique et administratif). Le test mobilise la macro PROCESS de Hayes (modèle 4, médiation simple) pour estimer l'effet indirect des facteurs organisationnels et humains sur la transformation, via l'appropriation. Les intervalles de confiance bootstrap (5000 rééchantillonnages) permettront de tester la significativité de l'effet indirect.
+La variable indépendante est constituée des facteurs organisationnels et humains (clarté des règles, organisation du travail, accompagnement). La variable médiatrice est l'appropriation du numérique, mesurée par des items sur l'intégration effective des outils dans les routines de travail, le sentiment de maîtrise, l'adaptation des pratiques. La variable dépendante est la transformation des pratiques de gestion (scores pédagogique et administratif). Le test mobilise la procédure de @hayes_mediation_2013 (modèle 4, médiation simple), implémentée sous Python via `pingouin.mediation_analysis()` et sous Jamovi v.2.6 via le module jAMM, pour estimer l'effet indirect des facteurs organisationnels et humains sur la transformation, via l'appropriation. Les intervalles de confiance bootstrap (5000 rééchantillonnages) permettront de tester la significativité de l'effet indirect.
 
 Les indicateurs d'accompagnement incluent : la formation reçue en matière de numérique, l'existence d'un support technique accessible, la présence de personnes-ressources dans le service, la participation à des projets numériques pilotes. Les indicateurs d'appropriation incluent : la fréquence d'usage autonome des outils, la capacité à résoudre les problèmes techniques courants, le sentiment que les outils améliorent le travail, l'adaptation des outils aux besoins spécifiques du poste.
 
@@ -74,6 +74,6 @@ Le tableau suivant résume la correspondance entre questions, objectifs, hypoth�
 |----------|----------|-----------|---------------------|---------------------|
 | Q1 | OS1 | H1 | Statistiques descriptives, comparaison de moyennes | Chap. 8, 9 |
 | Q2 | OS2 | H2 | Régression multiple hiérarchique, entretiens | Chap. 9, 10, 11 |
-| Q3 | OS3 | H3 | Analyse de médiation (PROCESS), triangulation | Chap. 10, 11 |
+| Q3 | OS3 | H3 | Analyse de médiation (modèle 4 de Hayes, pingouin / jAMM), triangulation | Chap. 10, 11 |
 
 Ce dispositif sera détaillé dans la deuxième partie, qui présente les matériels et méthodes de la recherche.

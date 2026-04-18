@@ -1,5 +1,5 @@
 # Audit anti-IA : 02_chapitre2_concepts_modeles.md
-**Mode** : rewrite
+**Mode** : detect
 
 **Score IA** : 4/100 
 (Faible risque de détection IA)

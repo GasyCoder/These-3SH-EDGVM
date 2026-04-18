@@ -105,3 +105,15 @@ Le chapitre précédent a dressé le profil des répondants et les données desc
 *H1 = Formation, H2 = Internet, H3 = Système intégré, H4 = Accompagnement, H5 = Stratégie, H6 = Équipements*
 
 {{COMMENTAIRE_BESOINS}}
+
+## 10.4 Émergence des usages d'intelligence artificielle générative
+
+Le questionnaire principal porte sur les outils numériques institutionnels, mis en place ou appuyés par l'université. Une dimension échappe largement à ce cadre, celle des intelligences artificielles génératives que les étudiants, enseignants et personnels administratifs mobilisent de manière autonome depuis fin 2022. Les observations recueillies lors des entretiens et des échanges informels sur les trois facultés de l'UMG montrent une diffusion rapide et silencieuse de ces outils.
+
+Du côté étudiant, ChatGPT sert à produire des devoirs, à résumer des articles scientifiques, à traduire des supports de cours rédigés en français vers le malgache ou vers l'anglais. Aucune charte, aucune formation, aucun encadrement n'accompagne ces usages. Les étudiants apprennent entre pairs, par le biais de tutoriels vidéo et de réseaux sociaux. Huet [-@huet_intelligence_2024] décrit ce même phénomène dans plusieurs universités africaines, avec une adoption massive qui devance la régulation institutionnelle.
+
+Du côté enseignant, les réactions divergent. Certains refusent l'IA par principe et tentent de modifier leurs modalités d'évaluation (oraux, travaux en présentiel, sujets personnalisés). D'autres tolèrent l'usage si l'étudiant cite la source et reformule. Un petit nombre intègre l'IA comme aide à la préparation de cours ou de supports pédagogiques. Cette hétérogénéité des postures traduit l'absence d'une position institutionnelle claire à l'UMG comme dans les universités comparatives. Ni la présidence ni les directions de faculté n'ont publié à ce jour de charte d'usage ou de guide pédagogique.
+
+Du côté administratif, des expérimentations ponctuelles apparaissent, automatisation partielle du tri de courriels, génération de courriers standards, traduction de documents. Ces usages restent marginaux, portés par des agents individuels sans cadrage hiérarchique. Ils indiquent toutefois le potentiel d'une IA intégrée aux processus administratifs, qui pourrait contribuer à réduire les délais que la section 10.2.2 documente.
+
+Cette configuration donne une version accélérée du décalage gouvernance-terrain que Heeks [-@heeks_information_2002] théorise sous le nom de *design-reality gap*. Avant 2022, aucune de ces questions ne se posait dans les termes actuels. Le questionnaire, conçu en 2023, n'avait pas intégré d'items dédiés à l'IA au moment de son élaboration, ce qui constitue une limite méthodologique assumée. Les entretiens semi-directifs et les observations complémentaires permettent cependant de documenter cette émergence, qui appellera une extension future de l'instrument.

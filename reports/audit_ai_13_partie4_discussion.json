@@ -1,52 +1,6 @@
 {
-  "score": 4,
-  "word_count": 5089,
-  "findings_count": 5,
-  "findings": [
-    {
-      "rule_id": "C09_dans_un_monde",
-      "category": "introductions",
-      "severity": "high",
-      "match": "Dans un contexte où",
-      "line": 236,
-      "context": "...ucture est    secondaire dans l'absolu. Dans un contexte où B_SCORE est très bas    (ce qui est le ...",
-      "suggestion": "Introduction IA générique par excellence. Commencer par un fait précis"
-    },
-    {
-      "rule_id": "C03_particulierement",
-      "category": "adverbes",
-      "severity": "low",
-      "match": "particulièrement",
-      "line": 423,
-      "context": "....** Leur cadre de gouvernance IT est    particulièrement pertinent parce qu'il a été construit p...",
-      "suggestion": "Vérifier la fréquence. Acceptable si ponctuel, tic si systématique"
-    },
-    {
-      "rule_id": "C01_il_convient",
-      "category": "connecteurs",
-      "severity": "high",
-      "match": "il convient de",
-      "line": 742,
-      "context": "...re, direct, sans fioritures.** Pas de « il convient de    souligner », pas de « crucial », pas...",
-      "suggestion": "Tic IA typique. Reformuler en phrase active directe"
-    },
-    {
-      "rule_id": "C05_au_coeur",
-      "category": "metaphores",
-      "severity": "medium",
-      "match": "au cœur de",
-      "line": 743,
-      "context": "...uligner », pas de « crucial », pas de « au cœur de ». Style académique    français classiq...",
-      "suggestion": "Métaphore surutilisée par les IA. Reformuler : 'central dans', 'essentiel pour'"
-    },
-    {
-      "rule_id": "C08_crucial",
-      "category": "adjectifs",
-      "severity": "medium",
-      "match": "crucial",
-      "line": 743,
-      "context": "...il convient de    souligner », pas de « crucial », pas de « au cœur de ». Style académi...",
-      "suggestion": "Adjectif IA surutilisé. Préférer 'important', 'décisif', 'déterminant'"
-    }
-  ]
+  "score": 0,
+  "word_count": 7630,
+  "findings_count": 0,
+  "findings": []
 }

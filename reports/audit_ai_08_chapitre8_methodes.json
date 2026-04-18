@@ -12,8 +12,5 @@
       "context": "Séquence de 5 phrases de longueur quasi identique",
       "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
     }
-  ],
-  "rewrite_path": "reports/08_chapitre8_methodes.rewrite.md",
-  "diff_path": "reports/audit_ai_08_chapitre8_methodes.diff",
-  "substitutions_count": 2
+  ]
 }

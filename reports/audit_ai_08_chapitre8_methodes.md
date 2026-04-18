@@ -1,12 +1,11 @@
 # Audit anti-IA : 08_chapitre8_methodes.md
-**Mode** : rewrite
+**Mode** : detect
 
 **Score IA** : 1/100 
 (Faible risque de détection IA)
 
 **Mots analysés** : 3178
 **Problèmes détectés** : 1
-**Corrections appliquées** : 2
 
 ## Résumé par catégorie
 
@@ -19,13 +18,6 @@
 - **high** !!! : 0
 - **medium** !! : 1
 - **low** ! : 0
-
-## Corrections appliquées
-
-| # | Règle | Ligne | Avant | Après |
-|:-:|:------|:-----:|:------|:------|
-| 1 | C07_reveler | 100 | `révèle` | `montre` |
-| 2 | C07_reveler | 229 | `révèlent` | `montre` |
 
 ## Détails des détections
 

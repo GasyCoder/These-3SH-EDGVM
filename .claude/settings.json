@@ -49,7 +49,10 @@
       "Bash(find . -name \"references.bib\" -exec head -3 {} \\\\;)",
       "Bash(head -5 references/*.bib)",
       "Bash(grep -ln \"H1\\\\|hypoth\" 0[0-9]_*.md)",
-      "Bash(ls *.md)"
+      "Bash(ls *.md)",
+      "Bash(python3 scripts/audit_ai_fr.py 13_partie4_discussion.md)",
+      "Bash(python3 scripts/audit_ai_fr.py --input 13_partie4_discussion.md --mode detect)",
+      "Bash(python3 scripts/audit_ai_fr.py --input these-complet.md --mode detect)"
     ],
     "additionalDirectories": [
       "/home/reinia/projects/theses/filled"

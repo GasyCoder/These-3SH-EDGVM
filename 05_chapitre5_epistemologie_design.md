@@ -57,7 +57,7 @@ Le tableau 1 en détaille les composantes.
 | **Objectif** | Cartographier les pratiques ; tester les hypothèses | Identifier les questions émergentes | Comprendre les logiques d'action ; approfondir les résultats |
 | **Instruments** | Questionnaire structuré (250-385 répondants) | Analyse préliminaire des résultats QUAN | Entretiens semi-directifs (30-40) ; observations (8-12) ; documents |
 | **Terrain** | UMG (principal) + 5 universités (comparatif) | - | UMG (principal) + acteurs clés |
-| **Analyse** | Statistiques descriptives, régressions, médiation (SPSS v.26, PROCESS) | Sélection des cas et thèmes à approfondir | Codage thématique [@braun_using_2006], matrices [@miles_qualitative_2014] |
+| **Analyse** | Statistiques descriptives, régressions, médiation (Python 3.11 : pandas, statsmodels, pingouin ; Jamovi v.2.6 : modules GAMLj et jAMM) | Sélection des cas et thèmes à approfondir | Codage thématique [@braun_using_2006], matrices [@miles_qualitative_2014] |
 | **Questions de recherche** | Q1, Q2, Q3 | - | Q2, Q3 |
 | **Résultat attendu** | Panorama statistique + test du modèle | Guide d'entretien affiné | Compréhension des mécanismes et des processus |
 

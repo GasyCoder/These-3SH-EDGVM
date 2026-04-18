@@ -6,7 +6,7 @@ csl: apa.csl
 
 # CHAPITRE 11 : ANALYSES STATISTIQUES AVANCÉES ET TEST DES HYPOTHÈSES
 
-Les deux chapitres précédents ont présenté les résultats descriptifs. Celui-ci teste les trois hypothèses de recherche par des analyses inférentielles : tests de différence (H1), régression hiérarchique (H2) et analyse de médiation PROCESS (H3).
+Les deux chapitres précédents ont présenté les résultats descriptifs. Celui-ci teste les trois hypothèses de recherche par des analyses inférentielles : tests de différence (H1), régression hiérarchique (H2) et analyse de médiation (modèle 4 de Hayes, H3).
 
 ## 11.1 Tests d'association et de différence
 
@@ -106,13 +106,13 @@ H2 postule que les facteurs organisationnels et humains expliquent davantage les
 
 ## 11.3 Analyse de médiation de l'appropriation numérique
 
-### 11.3.1 Test de H3 : médiation PROCESS (modèle 4)
+### 11.3.1 Test de H3 : médiation (modèle 4 de Hayes)
 
 H3 postule que la réussite de la transformation numérique dépend de la clarté des règles, de l'organisation du travail et de l'accompagnement humain, et que cet effet transite par l'appropriation (G_USE_SCORE).
 
-La macro PROCESS de Hayes a été utilisée avec 5000 rééchantillonnages bootstrap et IC a 95 %.
+La procédure de médiation de @hayes_mediation_2013 (modèle 4) a été mise en œuvre sous Python via `pingouin.mediation_analysis()` et sous Jamovi v.2.6 via le module jAMM, avec 5000 rééchantillonnages bootstrap et intervalles de confiance à 95 %.
 
-: Tableau 40 : Médiation PROCESS, VD = C_SCORE
+: Tableau 40 : Analyse de médiation (modèle 4), VD = C_SCORE
 
 | Chemin | Coeff. | SE | *t* | *p* | IC 95 % |
 |:-------|:------:|:--:|:---:|:---:|:-------:|
@@ -124,7 +124,7 @@ La macro PROCESS de Hayes a été utilisée avec 5000 rééchantillonnages boots
 
 {{COMMENTAIRE_MED_C}}
 
-: Tableau 41 : Médiation PROCESS, VD = D_SCORE
+: Tableau 41 : Analyse de médiation (modèle 4), VD = D_SCORE
 
 | Chemin | Coeff. | SE | *t* | *p* | IC 95 % |
 |:-------|:------:|:--:|:---:|:---:|:-------:|
@@ -152,6 +152,8 @@ La macro PROCESS de Hayes a été utilisée avec 5000 rééchantillonnages boots
 |:----------|:-------|:-----|:---------|:-------|
 | H1 | Coordination > processus formels | Test t / Wilcoxon | {{RES_H1}} | {{STAT_H1}} |
 | H2 | Facteurs org. et humains > matériels | Régression hiérarchique | {{RES_H2}} | {{STAT_H2}} |
-| H3 | Médiation par l'appropriation | PROCESS mod. 4 | {{RES_H3}} | {{STAT_H3}} |
+| H3 | Médiation par l'appropriation | Médiation modèle 4 (pingouin / jAMM) | {{RES_H3}} | {{STAT_H3}} |
 
 {{COMMENTAIRE_SYNTHESE}}
+
+Lue à travers les trois cadres théoriques mobilisés, cette synthèse éclaire le mécanisme de la transformation numérique à l'UMG. L'écart documenté par H1 entre coordination informelle et processus formels illustre ce que Crozier et Friedberg [-@crozier_acteur_1977] nomment le déplacement des zones d'incertitude, le terrain créant ses propres circuits là où la règle formelle n'organise pas la coopération. La domination statistique des facteurs organisationnels sur les facteurs matériels (H2) rejoint l'hypothèse d'alignement stratégique de Henderson et Venkatraman [-@henderson_strategic_1993], qui montre qu'une infrastructure IT disponible ne produit aucun effet si la stratégie institutionnelle et l'infrastructure organisationnelle ne progressent pas en parallèle. La médiation par l'appropriation (H3) prolonge l'UTAUT [-@venkatesh_user_2003] en identifiant le maillon psychologique et pratique qui transforme une dotation en usage effectif. Ces trois lectures convergent pour désigner l'axe managérial comme point critique, où le pôle stratégique (présidence, directions, chefs de service) et le pôle de terrain (enseignants-chercheurs, personnels administratifs, étudiants) doivent disposer d'instances intermédiaires afin que les orientations descendantes et les pratiques ascendantes se rencontrent. La comparaison systématique avec les universités d'Antananarivo, Fianarantsoa, Toamasina, Antsiranana et Toliara, présentée au chapitre 10, confirme que cette lecture dépasse le seul cas de l'UMG et renvoie à une tendance nationale.

@@ -1,12 +1,11 @@
 # Audit anti-IA : 05_chapitre5_epistemologie_design.md
-**Mode** : rewrite
+**Mode** : detect
 
 **Score IA** : 4/100 
 (Faible risque de détection IA)
 
 **Mots analysés** : 1371
 **Problèmes détectés** : 2
-**Corrections appliquées** : 1
 
 ## Résumé par catégorie
 
@@ -20,12 +19,6 @@
 - **high** !!! : 0
 - **medium** !! : 1
 - **low** ! : 1
-
-## Corrections appliquées
-
-| # | Règle | Ligne | Avant | Après |
-|:-:|:------|:-----:|:------|:------|
-| 1 | C07_reveler | 21 | `révèlent` | `montre` |
 
 ## Détails des détections
 

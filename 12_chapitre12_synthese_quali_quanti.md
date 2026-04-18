@@ -113,11 +113,13 @@ Les trois chapitres précédents ont présenté les résultats de la phase quant
 
 ## 12.5 Synthèse du chapitre
 
-Les principaux apports de la triangulation sont :
+Quatre apports majeurs se dégagent de la triangulation.
 
 1. {{SYNTHESE_1}}
 2. {{SYNTHESE_2}}
 3. {{SYNTHESE_3}}
 4. {{SYNTHESE_4}}
 
-La quatrième partie discutera ces résultats a la lumière du cadre théorique et proposera des recommandations.
+Pris ensemble, ces quatre apports dessinent un récit cohérent. Sur l'axe managérial, ils montrent que l'ambition portée par le pôle stratégique (présidence, directions, chefs de service) et les pratiques construites par le pôle de terrain (enseignants-chercheurs, agents administratifs, étudiants) existent toutes deux, mais qu'elles ne se rencontrent pas faute d'instances intermédiaires dédiées. Sur l'axe diachronique, ils font apparaître une superposition entre anciennes pratiques (papier, circulation manuelle, règles implicites) et pratiques numériques récentes, sans substitution complète, avec une charge de travail accrue pour les agents qui portent les deux systèmes en parallèle. Sur l'axe comparatif, ils confirment que les cinq autres universités publiques de Madagascar, Antananarivo, Fianarantsoa, Toamasina, Antsiranana et Toliara, connaissent des configurations proches, ce qui ancre les résultats de l'UMG dans une tendance nationale plutôt que dans une spécificité locale isolée.
+
+La quatrième partie discutera ces résultats à la lumière du cadre théorique et proposera des recommandations.

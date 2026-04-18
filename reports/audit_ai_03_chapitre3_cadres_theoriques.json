@@ -1,17 +1,8 @@
 {
-  "score": 4,
-  "word_count": 2208,
-  "findings_count": 3,
+  "score": 1,
+  "word_count": 2371,
+  "findings_count": 1,
   "findings": [
-    {
-      "rule_id": "STAT_monotone_sequence",
-      "category": "structure_stat",
-      "severity": "medium",
-      "match": "Phrases 38-42: longueurs [15, 18, 20, 20, 22]",
-      "line": 0,
-      "context": "Séquence de 5 phrases de longueur quasi identique",
-      "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
-    },
     {
       "rule_id": "C03_particulierement",
       "category": "adverbes",
@@ -20,15 +11,6 @@
       "line": 23,
       "context": "...tructure rend le pilotage du changement particulièrement délicat : on ne peut pas imposer le num...",
       "suggestion": "Vérifier la fréquence. Acceptable si ponctuel, tic si systématique"
-    },
-    {
-      "rule_id": "C07_souligner",
-      "category": "verbes",
-      "severity": "low",
-      "match": "souligne que",
-      "line": 39,
-      "context": "...tidien.  Kotter [-@kotter_leading_1996] souligne que tout changement organisationnel réussi ...",
-      "suggestion": "Surutilisé par les IA. Varier avec 'insiste sur', 'fait valoir', 'note'"
     }
   ]
 }

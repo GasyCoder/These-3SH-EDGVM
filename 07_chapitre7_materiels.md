@@ -6,7 +6,7 @@ csl: apa.csl
 
 # CHAPITRE 7 : MATÉRIELS
 
-Le chapitre précédent a décrit le terrain d'étude. Celui-ci présente l'ensemble des matériels mobilisés pour la recherche. Dans une thèse en sciences de gestion portant sur la transformation numérique, les matériels ne se limitent pas aux équipements physiques du chercheur. Ils englobent aussi les instruments de collecte de données, les logiciels d'analyse et les ressources d'infrastructure sans lesquels la démarche empirique ne pourrait pas se déployer.
+Le chapitre précédent a décrit le terrain d'étude. Celui-ci présente l'ensemble des matériels mobilisés pour la recherche. Dans cette recherche portant sur la transformation numérique et gouvernance universitaire, les matériels ne se limitent pas aux équipements physiques du chercheur. Ils englobent aussi les instruments de collecte de données, les logiciels d'analyse et les ressources d'infrastructure sans lesquels la démarche empirique ne pourrait pas se déployer.
 
 ## 7.1 Matériels de collecte de données
 
@@ -33,8 +33,9 @@ Le tableau 7 présente les logiciels utilisés pour la collecte, le traitement e
 | Logiciel / Outil | Version | Usage | Phase |
 |:-----------------|:--------|:------|:------|
 | Google Forms / KoboToolbox | En ligne | Conception et administration du questionnaire en ligne | Collecte quantitative |
-| SPSS | v.26 | Saisie, nettoyage, statistiques descriptives, régressions, tests d'hypothèses | Analyse quantitative |
-| Macro PROCESS (Hayes) | v.4.x | Analyse de médiation et de modération (modèles 4, 7, 14) | Analyse quantitative |
+| Python (Anaconda) | 3.11 | Saisie, nettoyage, scores composites, régressions, tests d'hypothèses (bibliothèques pandas, numpy, scipy, statsmodels, pingouin) | Analyse quantitative |
+| Jamovi | v.2.6 | Statistiques descriptives, régressions hiérarchiques (module GAMLj), analyse de médiation et de modération via le module jAMM (Advanced Mediation Models) | Analyse quantitative |
+| Matplotlib / Seaborn | Python 3.11 | Figures, histogrammes, boîtes à moustaches, graphes de médiation | Visualisation quantitative |
 | Microsoft Excel | 2019+ | Préparation des fichiers de données, tableaux croisés préliminaires | Collecte et analyse |
 | NVivo / MAXQDA | Dernière version disponible | Codage thématique des entretiens, construction de matrices | Analyse qualitative |
 | Zotero | v.6+ | Gestion des références bibliographiques, export BibTeX | Rédaction |
