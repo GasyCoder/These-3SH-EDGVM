@@ -67,7 +67,7 @@ Quatre instruments sont mobilisés. Chacun capte un type de données que les aut
 
 | Instrument | Type de données | Cibles | Volume visé | Lien avec les questions de recherche |
 |:-----------|:---------------|:-------|:------------|:-------------------------------------|
-| Questionnaire structuré | Quantitatives (échelles, fréquences) | Enseignants, PATS, responsables | 250-385 répondants | Q1, Q2, Q3 (test des hypothèses) |
+| Questionnaire structuré | Quantitatives (échelles, fréquences) | Enseignants, PAT, étudiants, responsables | 350-485 répondants | Q1, Q2, Q3 (test des hypothèses) |
 | Entretien semi-directif | Qualitatives (discours, récits) | Acteurs sélectionnés | 30-40 entretiens | Q2, Q3 (compréhension des logiques) |
 | Grille d'observation | Qualitatives (pratiques observées) | Services et postes de travail | 8-12 séances | Q1 (pratiques effectives) |
 | Analyse documentaire | Qualitatives (textes, rapports) | Documents institutionnels | Variable | Q1, Q3 (cadre formel et écarts) |

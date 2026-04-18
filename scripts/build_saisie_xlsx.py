@@ -107,6 +107,15 @@ QUESTIONS = [
     # --- J. Commentaires ---
     ("J1", "Principaux obstacles a l'utilisation du numerique", "J", "text"),
     ("J2", "Ameliorations concretes proposees", "J", "text"),
+
+    # --- K. Usages de l'IA generative (Likert 1-5) ---
+    ("K1", "Je connais au moins un outil d'IA generative (ChatGPT, Gemini, Copilot, Claude, etc.)", "K", "likert5"),
+    ("K2", "J'utilise personnellement un outil d'IA generative au moins une fois par semaine", "K", "likert5"),
+    ("K3", "J'utilise l'IA generative dans le cadre de mon travail professionnel ou de mes etudes", "K", "likert5"),
+    ("K4", "Je considere que l'IA generative presente des risques pour la fiabilite des informations produites", "K", "likert5"),
+    ("K5", "La question du plagiat lie a l'IA generative me preoccupe dans le contexte universitaire", "K", "likert5"),
+    ("K6", "Mon etablissement dispose d'une charte ou d'un cadre institutionnel encadrant l'usage de l'IA generative", "K", "likert5"),
+    ("K7", "J'ai beneficie d'une formation ou d'une sensibilisation a l'usage de l'IA generative", "K", "likert5"),
 ]
 
 # =============================================================================
@@ -124,6 +133,7 @@ SECTION_COLORS = {
     "H": "F4B084",     # Orange
     "I": "B4A7D6",     # Violet
     "J": "D9D9D9",     # Gris
+    "K": "E6B8E6",     # Rose (IA generative)
 }
 
 SECTION_NAMES = {
@@ -138,6 +148,7 @@ SECTION_NAMES = {
     "H": "H. Besoins prioritaires (rang)",
     "I": "I. Gouvernance",
     "J": "J. Commentaires libres",
+    "K": "K. IA generative",
 }
 
 # =============================================================================
@@ -146,9 +157,9 @@ SECTION_NAMES = {
 VALIDATIONS = {
     "likert5": '"1,2,3,4,5"',  # 1=Pas du tout d accord a 5=Tout a fait d accord
     "sex":     '"1,2"',          # 1=M, 2=F
-    "age":     '"1,2,3,4"',      # 4 tranches
-    "cat":     '"1,2,3,4,5"',    # 5 categories
-    "anc":     '"1,2,3,4"',      # 4 tranches
+    "age":     '"1,2,3,4,5"',    # 5 tranches
+    "cat":     '"1,2,3,4,5,6"',  # 6 categories
+    "anc":     '"1,2,3,4,5"',    # 5 tranches
     "niveau":  '"1,2,3,4,5"',    # 5 niveaux
     "rang":    '"1,2,3,4,5,6"',  # 6 rangs
     "etab":    '"FM,FSTE,IUGM,IUTAM,ISSTM,IOSTM,ESCD,EDSP,ET,ELCI,EV,EP,ILCSS,UFRSS,SC,AUT"',
@@ -158,9 +169,9 @@ VALIDATIONS = {
 VALIDATION_HELP = {
     "likert5": "1=Pas du tout / 2=Pas d'accord / 3=Neutre / 4=D'accord / 5=Tout a fait",
     "sex": "1=Masculin / 2=Feminin",
-    "age": "1=<30 / 2=30-39 / 3=40-49 / 4=50+",
-    "cat": "1=Enseignant / 2=PATS / 3=Resp pedago / 4=Resp TIC / 5=Autre",
-    "anc": "1=<5 ans / 2=5-10 / 3=11-20 / 4=20+",
+    "age": "1=<25 / 2=25-29 / 3=30-39 / 4=40-49 / 5=50+",
+    "cat": "1=Enseignant-chercheur / 2=Personnel administratif / 3=Responsable pedagogique / 4=Responsable TIC / 5=Etudiant / 6=Autre",
+    "anc": "1=<2 ans (L1-L2) / 2=2-5 ans (L3) / 3=5-10 ans (Master) / 4=11-20 ans (Doctorat) / 5=20+",
     "niveau": "1=Licence / 2=Master / 3=Doctorat / 4=Professorat / 5=Autre",
     "rang": "1=prioritaire a 6=moins prioritaire",
     "etab": "FM/FSTE/IUGM/IUTAM/ISSTM/IOSTM/ESCD/EDSP/ET/ELCI/EV/EP/ILCSS/UFRSS/SC/AUT",

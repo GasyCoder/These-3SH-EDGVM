@@ -10,13 +10,15 @@ Les deux chapitres précédents ont présenté le terrain et les matériels. Ce 
 
 ## 8.1 Population cible
 
-La population cible comprend l'ensemble des acteurs impliqués dans la gestion pédagogique et administrative de l'UMG. Trois catégories sont distinguées, non pas par commodité mais parce qu'elles correspondent a des positions, des contraintes et des logiques d'action différentes face au numérique.
+La population cible comprend l'ensemble des acteurs impliqués dans la gestion pédagogique et administrative de l'UMG. Trois catégories principales sont distinguées (enseignants, personnels administratifs et techniques, étudiants), auxquelles s'ajoute un encadrement institutionnel. Cette distinction ne relève pas de la commodité mais traduit des positions, des contraintes et des logiques d'action nettement différentes face au numérique.
 
 Les enseignants, d'abord. Ils sont au coeur du volet pédagogique. Ce sont eux qui saisissent les notes, qui organisent les cours, qui interagissent avec les étudiants. Leur rapport au numérique est conditionné par leur discipline, leur génération, leur formation, leur charge de travail. Un enseignant en informatique et un enseignant en lettres ne vivent pas le numérique de la meme manière.
 
-Les personnels administratifs et techniques, ensuite. Ils gèrent les inscriptions, traitent les dossiers, assurent la logistique des examens, tiennent les comptes, s'occupent du patrimoine. Leur travail est fait de procédures répétitives qui sont, en théorie, les premières candidates a la numérisation. Mais en pratique, beaucoup de ces agents ont appris leur métier sur papier et n'ont jamais reçu de formation au numérique.
+Les personnels administratifs et techniques (PAT), ensuite. Ils gèrent les inscriptions, traitent les dossiers, assurent la logistique des examens, tiennent les comptes, s'occupent du patrimoine. Leur travail est fait de procédures répétitives qui sont, en théorie, les premières candidates a la numérisation. Mais en pratique, beaucoup de ces agents ont appris leur métier sur papier et n'ont jamais reçu de formation au numérique.
 
-Les responsables institutionnels, enfin. Doyens, directeurs, chefs de service, vice-présidents. Ils prennent les décisions, fixent les priorités, allouent les ressources. Leur vision du numérique détermine en grande partie ce qui se passe dans les services qu'ils dirigent. Un doyen convaincu de l'intéret du numérique peut faire avancer les choses dans sa faculté, meme avec peu de moyens. Un doyen indifférent ou hostile peut bloquer toute initiative, meme quand les outils sont disponibles.
+Les étudiants, enfin, constituent la raison d'etre meme de l'institution universitaire. Une thèse consacrée a la gestion pédagogique dans l'enseignement supérieur ne peut les tenir hors du champ d'observation. Ils sont les destinataires directs des services pédagogiques (inscriptions, emplois du temps, plateformes, notes, délibérations) et des acteurs actifs de la transformation numérique par leurs usages quotidiens des outils grand public et, depuis fin 2022, des IA génératives. Leur rapport au numérique diffère de celui des personnels par une plus grande familiarité avec les applications mobiles et une moindre dépendance aux systèmes institutionnels.
+
+S'y ajoute un encadrement institutionnel composé des doyens, directeurs, chefs de service et vice-présidents. Ils prennent les décisions, fixent les priorités, allouent les ressources. Leur vision du numérique détermine en grande partie ce qui se passe dans les services qu'ils dirigent. Un doyen convaincu de l'intéret du numérique peut faire avancer les choses dans sa faculté, meme avec peu de moyens. Un doyen indifférent ou hostile peut bloquer toute initiative, meme quand les outils sont disponibles.
 
 Le tableau 13 résume les trois catégories de la population cible et leurs caractéristiques.
 
@@ -25,13 +27,14 @@ Le tableau 13 résume les trois catégories de la population cible et leurs cara
 | Catégorie | Effectif estimé (UMG) | Role dans la gestion | Rapport au numérique |
 |:----------|:---------------------:|:---------------------|:---------------------|
 | Enseignants et enseignants-chercheurs | ≈ 500 | Saisie des notes, organisation pédagogique, coordination avec les étudiants | Variable selon discipline, génération et formation |
-| Personnel administratif et technique (PATS) | 547 | Inscriptions, dossiers, logistique des examens, comptabilité, patrimoine | Procédures souvent manuelles ; formation numérique limitée |
+| Personnel administratif et technique (PAT) | 547 | Inscriptions, dossiers, logistique des examens, comptabilité, patrimoine | Procédures souvent manuelles ; formation numérique limitée |
+| Étudiants | ≈ 40 000 | Destinataires des services pédagogiques, usagers des plateformes et des IA génératives | Forte familiarité avec les outils grand public ; faible recours aux systèmes institutionnels |
 | Responsables institutionnels | ≈ 50 | Décisions stratégiques, allocation des ressources, pilotage | Role de facilitateur ou de frein selon la vision individuelle |
-| **Total population cible** | **≈ 1 097** | | |
+| **Total population cible** | **≈ 41 097** | | |
 
 *Source : Données institutionnelles UMG, 2026.*
 
-Cette distinction en trois catégories n'est pas rigide. Certains acteurs cumulent les roles : un enseignant qui est aussi chef de département, un technicien informatique qui fait aussi de l'administration. Le questionnaire et les entretiens tiennent compte de ces chevauchements.
+Cette distinction n'est pas rigide. Certains acteurs cumulent les roles, comme un enseignant qui est aussi chef de département, un technicien informatique qui fait aussi de l'administration, ou un étudiant de niveau doctoral qui exerce parallèlement une fonction de moniteur. Le questionnaire et les entretiens tiennent compte de ces chevauchements.
 
 ## 8.2 Échantillonnage
 
@@ -39,9 +42,9 @@ L'échantillonnage est le point ou la rigueur méthodologique rencontre les cont
 
 ### 8.2.1 Méthode d'échantillonnage et calcul de la taille
 
-Pour le volet quantitatif, la recherche vise 200 a 300 questionnaires a l'UMG et 50 a 100 dans les cinq autres universités. Le calcul de la taille de l'échantillon repose sur des considérations a la fois statistiques et pratiques. Sur le plan statistique, un échantillon de 200 répondants permet de conduire des régressions multiples avec quatre a cinq prédicteurs, ce qui correspond au modèle conceptuel. La règle courante est de disposer d'au moins 15 a 20 observations par variable indépendante. Avec quatre catégories de facteurs et une variable médiatrice, 200 répondants constituent un minimum raisonnable. La marge visée (jusqu'a 300) permet d'absorber les questionnaires incomplets ou inexploitables.
+Pour le volet quantitatif, la recherche vise 300 a 400 questionnaires a l'UMG et 50 a 100 dans les cinq autres universités. Le calcul de la taille de l'échantillon repose sur des considérations a la fois statistiques et pratiques. Sur le plan statistique, un échantillon supérieur a 300 répondants permet de conduire des régressions multiples avec quatre a cinq prédicteurs et des analyses par sous-groupes fiables. La règle courante est de disposer d'au moins 15 a 20 observations par variable indépendante. Avec quatre catégories de facteurs, une variable médiatrice et quatre groupes d'acteurs a comparer (enseignants, PAT, étudiants, responsables), 300 répondants constituent un minimum raisonnable. La marge visée jusqu'a 400 permet d'absorber les questionnaires incomplets ou inexploitables.
 
-La méthode d'échantillonnage est stratifiée non proportionnelle. On ne tire pas les répondants au hasard dans la population totale. On s'assure d'avoir un nombre suffisant de répondants dans chaque catégorie (enseignants, administratifs, responsables) et dans chaque établissement, quitte a surreprésenter les catégories moins nombreuses. Cette surreprésentation sera corrigée par pondération lors de l'analyse.
+La méthode d'échantillonnage est stratifiée non proportionnelle. On ne tire pas les répondants au hasard dans la population totale. On s'assure d'avoir un nombre suffisant de répondants dans chaque catégorie d'acteur (enseignants, PAT, étudiants, responsables) et dans chaque établissement, quitte a surreprésenter les catégories moins nombreuses. La surreprésentation des responsables et la sous-représentation structurelle des étudiants par rapport a leur effectif réel seront corrigées par pondération lors de l'analyse.
 
 Pour le volet qualitatif, la logique est différente. On ne cherche pas la représentativité statistique mais la diversité des situations et la saturation théorique. @miles_qualitative_2014 rappellent que l'échantillonnage qualitatif est intentionnel : on choisit les personnes a interroger en fonction de ce qu'elles peuvent apporter a la compréhension du phénomène.
 
@@ -51,21 +54,21 @@ Le tableau 14 présente la répartition indicative de l'échantillon quantitatif
 
 : Tableau 14 : Répartition indicative de l'échantillon quantitatif (UMG)
 
-| Établissement | Enseignants | PATS | Responsables | Sous-total |
-|:-------------|:----------:|:----:|:------------:|:----------:|
-| Faculté de Médecine | 20 | 10 | 3 | 33 |
-| FSTE | 15 | 8 | 3 | 26 |
-| IUGM | 10 | 6 | 2 | 18 |
-| IUTAM | 10 | 6 | 2 | 18 |
-| ISSTM | 10 | 5 | 2 | 17 |
-| IOSTM / ESCD / EATP | 8 | 5 | 2 | 15 |
-| EDSP / ET / ELCI / EV / EP | 15 | 8 | 3 | 26 |
-| Services centraux (Présidence) | - | 20 | 5 | 25 |
-| ILCSS / UFRSS | 8 | 5 | 2 | 15 |
-| Écoles doctorales (EDGVM, EDEN, EDNES) | 5 | 3 | 2 | 10 |
-| **Total UMG** | **≈ 101** | **≈ 76** | **≈ 26** | **≈ 203** |
+| Établissement | Enseignants | PAT | Étudiants | Responsables | Sous-total |
+|:-------------|:----------:|:---:|:---------:|:------------:|:----------:|
+| Faculté de Médecine | 20 | 10 | 20 | 3 | 53 |
+| FSTE | 15 | 8 | 15 | 3 | 41 |
+| IUGM | 10 | 6 | 10 | 2 | 28 |
+| IUTAM | 10 | 6 | 10 | 2 | 28 |
+| ISSTM | 10 | 5 | 10 | 2 | 27 |
+| IOSTM / ESCD / EATP | 8 | 5 | 8 | 2 | 23 |
+| EDSP / ET / ELCI / EV / EP | 15 | 8 | 15 | 3 | 41 |
+| Services centraux (Présidence) | - | 20 | - | 5 | 25 |
+| ILCSS / UFRSS | 8 | 5 | 8 | 2 | 23 |
+| Écoles doctorales (EDGVM, EDEN, EDNES) | 5 | 3 | 5 | 2 | 15 |
+| **Total UMG** | **≈ 101** | **≈ 76** | **≈ 101** | **≈ 26** | **≈ 304** |
 
-*Note : Répartition indicative, ajustable en fonction des taux de réponse effectifs. La surreprésentation des catégories moins nombreuses (responsables) sera corrigée par pondération.*
+*Note : Répartition indicative, ajustable en fonction des taux de réponse effectifs. La surreprésentation des responsables et la sous-représentation des étudiants par rapport a leur effectif réel seront corrigées par pondération. Les services centraux n'accueillent ni enseignants ni étudiants en situation d'usage des services pédagogiques, d'ou leur absence dans les colonnes correspondantes.*
 
 Pour les cinq universités comparatives, le questionnaire sera administré de manière plus concentrée, en ciblant les services de scolarité, les services administratifs centraux et un échantillon d'enseignants.
 
@@ -91,11 +94,12 @@ Le tableau 16 présente la répartition prévisionnelle des entretiens.
 | Catégorie | Nombre d'entretiens | Critères de sélection |
 |:----------|:-------------------:|:---------------------|
 | Enseignants (UMG) | 10-12 | Diversité de discipline, d'établissement, de génération et de niveau d'usage numérique |
-| PATS (UMG) | 8-10 | Diversité de service (scolarité, RH, finances, patrimoine, TIC) et d'ancienneté |
+| PAT (UMG) | 8-10 | Diversité de service (scolarité, RH, finances, patrimoine, TIC) et d'ancienneté |
+| Étudiants (UMG) | 4-6 | Diversité de niveau (L, M, D), de discipline, d'usage de plateformes et d'IA génératives |
 | Responsables institutionnels (UMG) | 6-8 | Doyens, directeurs, chefs de service ; diversité de posture face au numérique |
 | Acteurs des universités comparatives | 4-6 | Responsables numériques ou administratifs identifiés comme informateurs clés |
 | Acteurs institutionnels nationaux | 2-4 | MESupReS, AUF, partenaires projets numériques |
-| **Total** | **30-40** | |
+| **Total** | **34-46** | |
 
 Le choix des personnes a interroger sera guidé par les résultats de la phase quantitative. Si le questionnaire révèle qu'un service présente un score d'usage anormalement élevé ou anormalement bas, ce service deviendra une cible prioritaire pour les entretiens. Si une catégorie d'acteurs se distingue par des réponses atypiques, des entretiens ciblés permettront de comprendre pourquoi. Cette articulation entre le quantitatif et le qualitatif est au coeur du design séquentiel explicatif [@creswell_designing_2018].
 
@@ -236,7 +240,7 @@ Quatre types de triangulation seront mobilisés, comme le résume le tableau 19.
 |:---------------------|:---------|:-----------------------------------|
 | Triangulation des données | Memes questions, sources différentes | Questionnaire + entretiens + observations sur les memes dimensions |
 | Triangulation des méthodes | Résultats statistiques vs. analyse thématique | Coefficient de régression confronté aux récits des acteurs |
-| Triangulation des sources | Multiplicité des informateurs | Enseignants, PATS, responsables ; différents établissements |
+| Triangulation des sources | Multiplicité des informateurs | Enseignants, PAT, étudiants, responsables ; différents établissements |
 | Triangulation théorique | Pluralité des cadres interprétatifs | TAM/UTAUT, théorie institutionnelle, gouvernance des communs |
 
 La triangulation des données, d'abord. Les memes questions seront abordées par le questionnaire, les entretiens et l'observation. Si les enseignants déclarent dans le questionnaire qu'ils utilisent régulièrement une plateforme pédagogique, les entretiens permettront de vérifier ce que "régulièrement" signifie concrètement, et l'observation de constater si la plateforme est effectivement ouverte sur les postes de travail.

@@ -18,23 +18,27 @@ Les résultats de la section A du questionnaire sont présentés dans le tableau
 |:----------------|:---------|:---:|:---:|
 | **A1. Sexe** | Masculin | {{A1_M_N}} | {{A1_M_PCT}} |
 | | Féminin | {{A1_F_N}} | {{A1_F_PCT}} |
-| **A2. Tranche d'age** | Moins de 30 ans | {{A2_1_N}} | {{A2_1_PCT}} |
-| | 30-39 ans | {{A2_2_N}} | {{A2_2_PCT}} |
-| | 40-49 ans | {{A2_3_N}} | {{A2_3_PCT}} |
-| | 50 ans et plus | {{A2_4_N}} | {{A2_4_PCT}} |
+| **A2. Tranche d'age** | Moins de 25 ans | {{A2_1_N}} | {{A2_1_PCT}} |
+| | 25-29 ans | {{A2_2_N}} | {{A2_2_PCT}} |
+| | 30-39 ans | {{A2_3_N}} | {{A2_3_PCT}} |
+| | 40-49 ans | {{A2_4_N}} | {{A2_4_PCT}} |
+| | 50 ans et plus | {{A2_5_N}} | {{A2_5_PCT}} |
 | **A3. Catégorie** | Enseignant-chercheur | {{A3_1_N}} | {{A3_1_PCT}} |
-| | Personnel administratif | {{A3_2_N}} | {{A3_2_PCT}} |
+| | Personnel administratif (PAT) | {{A3_2_N}} | {{A3_2_PCT}} |
 | | Responsable pédagogique | {{A3_3_N}} | {{A3_3_PCT}} |
 | | Responsable TIC | {{A3_4_N}} | {{A3_4_PCT}} |
-| | Autre | {{A3_5_N}} | {{A3_5_PCT}} |
-| **A5. Ancienneté** | Moins de 5 ans | {{A5_1_N}} | {{A5_1_PCT}} |
-| | 5-10 ans | {{A5_2_N}} | {{A5_2_PCT}} |
-| | 11-20 ans | {{A5_3_N}} | {{A5_3_PCT}} |
-| | Plus de 20 ans | {{A5_4_N}} | {{A5_4_PCT}} |
+| | Étudiant (Licence / Master / Doctorat) | {{A3_5_N}} | {{A3_5_PCT}} |
+| | Autre | {{A3_6_N}} | {{A3_6_PCT}} |
+| **A5. Ancienneté / niveau d'étude** | Moins de 2 ans (ou L1-L2) | {{A5_1_N}} | {{A5_1_PCT}} |
+| | 2-5 ans (ou L3) | {{A5_2_N}} | {{A5_2_PCT}} |
+| | 5-10 ans (ou Master) | {{A5_3_N}} | {{A5_3_PCT}} |
+| | 11-20 ans (ou Doctorat) | {{A5_4_N}} | {{A5_4_PCT}} |
+| | Plus de 20 ans | {{A5_5_N}} | {{A5_5_PCT}} |
 | **A6. Niveau d'étude** | Licence | {{A6_1_N}} | {{A6_1_PCT}} |
 | | Master | {{A6_2_N}} | {{A6_2_PCT}} |
 | | Doctorat | {{A6_3_N}} | {{A6_3_PCT}} |
 | | Professorat | {{A6_4_N}} | {{A6_4_PCT}} |
+| | Autre | {{A6_5_N}} | {{A6_5_PCT}} |
 
 {{COMMENTAIRE_SOCIO}}
 
@@ -42,14 +46,14 @@ La répartition par établissement (A4) est présentée dans le tableau 22.
 
 : Tableau 22 : Répartition par établissement
 
-| Établissement | Enseignants | PATS | Responsables | Total | % |
-|:-------------|:----------:|:----:|:------------:|:-----:|:---:|
-| Faculté de Médecine | {{FM_ENS}} | {{FM_PATS}} | {{FM_RESP}} | {{FM_TOT}} | {{FM_PCT}} |
-| FSTE | {{FSTE_ENS}} | {{FSTE_PATS}} | {{FSTE_RESP}} | {{FSTE_TOT}} | {{FSTE_PCT}} |
-| IUGM | {{IUGM_ENS}} | {{IUGM_PATS}} | {{IUGM_RESP}} | {{IUGM_TOT}} | {{IUGM_PCT}} |
-| Autres établissements | {{AUT_ENS}} | {{AUT_PATS}} | {{AUT_RESP}} | {{AUT_TOT}} | {{AUT_PCT}} |
-| Services centraux | -- | {{SC_PATS}} | {{SC_RESP}} | {{SC_TOT}} | {{SC_PCT}} |
-| **Total UMG** | **{{TOT_ENS}}** | **{{TOT_PATS}}** | **{{TOT_RESP}}** | **{{N_UMG}}** | **100** |
+| Établissement | Enseignants | PAT | Étudiants | Responsables | Total | % |
+|:-------------|:----------:|:---:|:---------:|:------------:|:-----:|:---:|
+| Faculté de Médecine | {{FM_ENS}} | {{FM_PATS}} | {{FM_ETU}} | {{FM_RESP}} | {{FM_TOT}} | {{FM_PCT}} |
+| FSTE | {{FSTE_ENS}} | {{FSTE_PATS}} | {{FSTE_ETU}} | {{FSTE_RESP}} | {{FSTE_TOT}} | {{FSTE_PCT}} |
+| IUGM | {{IUGM_ENS}} | {{IUGM_PATS}} | {{IUGM_ETU}} | {{IUGM_RESP}} | {{IUGM_TOT}} | {{IUGM_PCT}} |
+| Autres établissements | {{AUT_ENS}} | {{AUT_PATS}} | {{AUT_ETU}} | {{AUT_RESP}} | {{AUT_TOT}} | {{AUT_PCT}} |
+| Services centraux | -- | {{SC_PATS}} | -- | {{SC_RESP}} | {{SC_TOT}} | {{SC_PCT}} |
+| **Total UMG** | **{{TOT_ENS}}** | **{{TOT_PATS}}** | **{{TOT_ETU}}** | **{{TOT_RESP}}** | **{{N_UMG}}** | **100** |
 
 ## 9.2 Compétences numériques et formation reçue
 
@@ -126,14 +130,32 @@ La cohérence interne de chaque échelle a été vérifiée par l'alpha de Cronb
 
 : Tableau 27 : Scores moyens par catégorie (ANOVA a un facteur)
 
-| Score | Enseignants | PATS | Responsables | *F* | *p* |
-|:------|:----------:|:----:|:------------:|:---:|:---:|
-| B_SCORE | {{B_ENS}} | {{B_PATS}} | {{B_RESP}} | {{F_B}} | {{P_B}} |
-| C_SCORE | {{C_ENS}} | {{C_PATS}} | {{C_RESP}} | {{F_C}} | {{P_C}} |
-| D_SCORE | {{D_ENS}} | {{D_PATS}} | {{D_RESP}} | {{F_D}} | {{P_D}} |
-| E_SCORE | {{E_ENS}} | {{E_PATS}} | {{E_RESP}} | {{F_E}} | {{P_E}} |
-| G_SCORE | {{G_ENS}} | {{G_PATS}} | {{G_RESP}} | {{F_G}} | {{P_G}} |
+| Score | Enseignants | PAT | Étudiants | Responsables | *F* | *p* |
+|:------|:----------:|:---:|:---------:|:------------:|:---:|:---:|
+| B_SCORE | {{B_ENS}} | {{B_PATS}} | {{B_ETU}} | {{B_RESP}} | {{F_B}} | {{P_B}} |
+| C_SCORE | {{C_ENS}} | {{C_PATS}} | {{C_ETU}} | {{C_RESP}} | {{F_C}} | {{P_C}} |
+| D_SCORE | {{D_ENS}} | {{D_PATS}} | {{D_ETU}} | {{D_RESP}} | {{F_D}} | {{P_D}} |
+| E_SCORE | {{E_ENS}} | {{E_PATS}} | {{E_ETU}} | {{E_RESP}} | {{F_E}} | {{P_E}} |
+| G_SCORE | {{G_ENS}} | {{G_PATS}} | {{G_ETU}} | {{G_RESP}} | {{F_G}} | {{P_G}} |
 
 *Note : Post-hoc de Tukey si p < 0.05.*
 
 {{COMMENTAIRE_ANOVA}}
+
+## 9.5 Usages de l'intelligence artificielle générative
+
+La section K du questionnaire documente la pénétration des outils d'IA générative (ChatGPT, Gemini, Copilot, Claude) dans la population étudiée. Cette section a été ajoutée au questionnaire pour tenir compte d'une évolution technologique majeure survenue depuis fin 2022 et dont l'influence sur les pratiques pédagogiques et administratives ne peut plus etre ignorée.
+
+: Tableau 28 : Usages et perceptions de l'IA générative (Section K, *n* = {{N_UMG}})
+
+| Item | Libellé | Moy. | É.T. | % accord (4+5) |
+|:-----|:--------|:----:|:----:|:---------------:|
+| K1 | Connaissance d'un outil d'IA générative | {{K1_MOY}} | {{K1_ET}} | {{K1_ACC}} |
+| K2 | Usage personnel hebdomadaire | {{K2_MOY}} | {{K2_ET}} | {{K2_ACC}} |
+| K3 | Usage professionnel ou académique | {{K3_MOY}} | {{K3_ET}} | {{K3_ACC}} |
+| K4 | Perception des risques de fiabilité | {{K4_MOY}} | {{K4_ET}} | {{K4_ACC}} |
+| K5 | Préoccupation sur le plagiat | {{K5_MOY}} | {{K5_ET}} | {{K5_ACC}} |
+| K6 | Existence d'une charte institutionnelle | {{K6_MOY}} | {{K6_ET}} | {{K6_ACC}} |
+| K7 | Formation ou sensibilisation reçue | {{K7_MOY}} | {{K7_ET}} | {{K7_ACC}} |
+
+{{COMMENTAIRE_IA}}

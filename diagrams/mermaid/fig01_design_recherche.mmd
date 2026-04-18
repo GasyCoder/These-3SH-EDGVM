@@ -1,0 +1,33 @@
+%% Figure 1 - Architecture du design séquentiel explicatif
+%% Convention: Phase QUAN en gris foncé, QUAL en gris clair, intégration en blanc
+flowchart TB
+    classDef quan fill:#2C3E50,stroke:#1A242F,color:#FFFFFF,stroke-width:1px
+    classDef qual fill:#95A5A6,stroke:#5D6D7E,color:#FFFFFF,stroke-width:1px
+    classDef integr fill:#FFFFFF,stroke:#2C3E50,color:#2C3E50,stroke-width:1.5px
+    classDef start fill:#FFFFFF,stroke:#000000,color:#000000,stroke-width:1.5px,stroke-dasharray:4 2
+
+    Q0["Question de recherche<br/>Q1 Q2 Q3"]:::start
+
+    subgraph PHASE1["Phase 1 - Quantitative QUAN"]
+        direction TB
+        A1["Conception questionnaire<br/>7 dimensions Likert"]:::quan
+        A2["Administration N cible = 200<br/>UMG et 5 universités"]:::quan
+        A3["Analyse statistique<br/>descriptive bivariée multivariée"]:::quan
+        A1 --> A2 --> A3
+    end
+
+    subgraph PHASE2["Phase 2 - Qualitative QUAL"]
+        direction TB
+        B1["Sélection informateurs clés<br/>sur la base des résultats QUAN"]:::qual
+        B2["Entretiens semi-directifs<br/>et observation directe"]:::qual
+        B3["Analyse thématique<br/>Braun et Clarke 2006"]:::qual
+        B1 --> B2 --> B3
+    end
+
+    INT["Intégration mixte<br/>Triangulation convergente<br/>Creswell et Plano Clark"]:::integr
+    R["Résultats consolidés<br/>test des hypothèses H1 H2 H3"]:::integr
+
+    Q0 --> PHASE1
+    PHASE1 --> PHASE2
+    PHASE2 --> INT
+    INT --> R

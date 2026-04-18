@@ -1,0 +1,13 @@
+%% Figure 12 - Modèle de médiation simple (Hayes 2013)
+%% F = facteurs organisationnels; G_USE = appropriation; C/D = pratiques numériques
+flowchart LR
+    classDef var fill:#FFFFFF,stroke:#2C3E50,color:#1C2833,stroke-width:1.5px
+    classDef med fill:#2C3E50,stroke:#1A242F,color:#FFFFFF,stroke-width:1.5px
+
+    F["Facteurs organisationnels<br/>F1 à F5"]:::var
+    M["Appropriation<br/>G_USE items G11-G13"]:::med
+    Y["Pratiques numériques<br/>C_SCORE et D_SCORE"]:::var
+
+    F -- "a" --> M
+    M -- "b" --> Y
+    F -- "c effet total<br/>c prime effet direct" --> Y

@@ -430,11 +430,14 @@ def build_results(df):
     R["TAUX_EXPLOIT"] = fr(taux, 1)
 
     # ------- SECTION A : frequences sociodemographiques (Tableau 21) -------
+    # A2: 1=<25 / 2=25-29 / 3=30-39 / 4=40-49 / 5=50+
+    # A3: 1=Enseignant-chercheur / 2=PAT / 3=Resp pedago / 4=Resp TIC / 5=Etudiant / 6=Autre
+    # A5: 1=<2 ans|L1-L2 / 2=2-5|L3 / 3=5-10|Master / 4=11-20|Doctorat / 5=20+
     freq_defs = {
         "A1": {1: "M", 2: "F"},
-        "A2": {1: "1", 2: "2", 3: "3", 4: "4"},
-        "A3": {1: "1", 2: "2", 3: "3", 4: "4", 5: "5"},
-        "A5": {1: "1", 2: "2", 3: "3", 4: "4"},
+        "A2": {1: "1", 2: "2", 3: "3", 4: "4", 5: "5"},
+        "A3": {1: "1", 2: "2", 3: "3", 4: "4", 5: "5", 6: "6"},
+        "A5": {1: "1", 2: "2", 3: "3", 4: "4", 5: "5"},
         "A6": {1: "1", 2: "2", 3: "3", 4: "4", 5: "5"},
     }
     for var, mapping in freq_defs.items():
@@ -448,7 +451,7 @@ def build_results(df):
             R[f"{var}_{suffix}_N"] = str(cnt)
             R[f"{var}_{suffix}_PCT"] = fr(pct, 1)
 
-    # ------- Items B-G, I : moyenne, ecart-type, % accord (Tableaux 22-27) -------
+    # ------- Items B-G, I, K : moyenne, ecart-type, % accord (Tableaux 22-27) -------
     item_sections = [
         ("B", range(1, 7)),
         ("C", range(1, 8)),
@@ -457,6 +460,7 @@ def build_results(df):
         ("F", range(1, 6)),
         ("G", range(1, 14)),
         ("I", range(1, 6)),
+        ("K", range(1, 8)),
     ]
     for letter, rng in item_sections:
         for i in rng:
@@ -503,27 +507,27 @@ def build_results(df):
             R[f"ALPHA_{letter}"] = fr(alpha, 2)
 
     # ------- Moyennes par categorie d acteur (A3) -------
-    a3_suffix = {1: "ENS", 2: "PATS", 3: "RESP", 4: "RESP", 5: "AUT"}
+    # A3: 1=Enseignant-chercheur / 2=PAT / 3=Resp pedago / 4=Resp TIC / 5=Etudiant / 6=Autre
+    # Pour les analyses agregees (tableaux 22, 27) on regroupe 3+4 sous RESP.
+    a3_groups = {
+        "ENS": lambda s: s == 1,
+        "PATS": lambda s: s == 2,
+        "RESP": lambda s: s.isin([3, 4]),
+        "ETU": lambda s: s == 5,
+        "AUT": lambda s: s == 6,
+    }
     for letter, col in score_map.items():
         if col not in df.columns or "A3" not in df.columns:
             continue
-        for a3_val, suffix in a3_suffix.items():
-            sub = df[df["A3"] == a3_val][col].dropna()
-            if len(sub) > 0:
-                # Si plusieurs A3 partagent le meme suffixe (3 et 4 = RESP),
-                # on regroupe.
-                key = f"{letter}_{suffix}"
-                if suffix == "RESP":
-                    sub = df[df["A3"].isin([3, 4])][col].dropna()
-                if key not in R or R[key] == "":
-                    R[key] = fr(sub.mean(), 2) if len(sub) else ""
+        for suffix, mask_fn in a3_groups.items():
+            sub = df[mask_fn(df["A3"])][col].dropna()
+            R[f"{letter}_{suffix}"] = fr(sub.mean(), 2) if len(sub) else ""
 
-    # Effectifs par categorie pour tableau croise A3xA4 (tableau 21 ou 28)
+    # Effectifs par categorie pour tableau croise A3xA4 (tableau 22 et 28)
     if "A3" in df.columns:
-        for a3_val, suffix in [(1, "ENS"), (2, "PATS"), (5, "AUT")]:
-            sub = df[df["A3"] == a3_val]
+        for suffix, mask_fn in a3_groups.items():
+            sub = df[mask_fn(df["A3"])]
             R[f"TOT_{suffix}"] = str(len(sub))
-        R["TOT_RESP"] = str(int(df["A3"].isin([3, 4]).sum()))
 
     # ------- Moyennes par etablissement (A4) pour C_SCORE, D_SCORE, B_SCORE, G_SCORE -------
     etab_map = {"FM": "FM", "FSTE": "FSTE", "IUGM": "IUGM", "SC": "SC", "AUT": "AUT"}
@@ -540,15 +544,23 @@ def build_results(df):
                 if len(sub) > 0:
                     R[f"{letter}_{suffix}"] = fr(sub.mean(), 2)
 
-    # Effectifs par etablissement
+    # Effectifs par etablissement (tableau 22)
     if "A4" in df.columns:
-        for a4_val in ["FM", "FSTE", "IUGM"]:
-            sub = df[df["A4"] == a4_val]
+        masks_etab = {
+            "FM": df["A4"] == "FM",
+            "FSTE": df["A4"] == "FSTE",
+            "IUGM": df["A4"] == "IUGM",
+            "SC": df["A4"] == "SC",
+            "AUT": ~df["A4"].isin(["FM", "FSTE", "IUGM", "SC"]),
+        }
+        for a4_val, mask in masks_etab.items():
+            sub = df[mask]
             R[f"{a4_val}_TOT"] = str(len(sub))
             if "A3" in df.columns:
                 R[f"{a4_val}_ENS"] = str(int((sub["A3"] == 1).sum()))
                 R[f"{a4_val}_PATS"] = str(int((sub["A3"] == 2).sum()))
                 R[f"{a4_val}_RESP"] = str(int(sub["A3"].isin([3, 4]).sum()))
+                R[f"{a4_val}_ETU"] = str(int((sub["A3"] == 5).sum()))
             if len(df):
                 R[f"{a4_val}_PCT"] = fr(len(sub) / len(df) * 100, 1)
 

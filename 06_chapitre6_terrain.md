@@ -46,18 +46,19 @@ La figure 2 présente la structure institutionnelle de l'UMG sous forme d'organi
 
 ### 6.1.2 Effectifs et gouvernance
 
-En termes d'effectifs, l'UMG accueille environ 40 000 étudiants, encadrés par quelque 500 enseignants et enseignants-chercheurs. Le personnel administratif et technique (PATS) compte 547 agents. L'institution est actuellement dirigée par le Professeur RANDRIANAMBININA Blanchard, onzième président de l'UMG, dont le mandat couvre la période 2022-2028. Le campus principal est situé a Ambondrona, dans la ville de Mahajanga.
+En termes d'effectifs, l'UMG accueille environ 40 000 étudiants, encadrés par quelque 500 enseignants et enseignants-chercheurs. Le personnel administratif et technique (PAT) compte 547 agents. Ces trois catégories forment les acteurs principaux de la recherche, auxquels s'ajoute un encadrement institutionnel d'environ cinquante responsables (présidence, directeurs d'établissement, chefs de service, vice-présidents). L'institution est actuellement dirigée par le Professeur RANDRIANAMBININA Blanchard, onzième président de l'UMG, dont le mandat couvre la période 2022-2028. Le campus principal est situé a Ambondrona, dans la ville de Mahajanga.
 
 Le tableau 4 synthétise les effectifs par catégorie d'acteurs.
 
 : Tableau 4 : Effectifs de l'Université de Mahajanga par catégorie
 
 | Catégorie | Effectif | Observations |
-|:----------|:--------:|:-------------|
-| Étudiants | ≈ 40 000 | Tous niveaux (L, M, D) |
+|:--------|:--------:|:-------------|
+| Étudiants | ≈ 40 000 | Tous niveaux (L, M, D), destinataires directs de la gestion pédagogique |
 | Enseignants et enseignants-chercheurs | ≈ 500 | Permanents et vacataires |
-| Personnel administratif et technique (PATS) | 547 | Services centraux et établissements |
-| **Total personnel** | **≈ 1 047** | Population cible de la recherche |
+| Personnel administratif et technique (PAT) | 547 | Services centraux et établissements |
+| Responsables institutionnels | ≈ 50 | Présidence, directeurs, chefs de service, vice-présidents |
+| **Total population cible** | **≈ 41 097** | Usagers et gestionnaires de la transformation numérique |
 
 *Source : Site officiel de l'UMG, 2026.*
 

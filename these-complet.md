@@ -34,9 +34,9 @@ Reste à savoir comment se situe concrètement une université dans ce mouvement
 
 La situation dans les pays du Sud est encore plus contrastée. Heeks [-@heeks_information_2002] a été parmi les premiers à en mesurer l'ampleur : une grande partie des projets de systèmes d'information n'y atteignent pas leurs objectifs, à cause de ce qu'il a appelé le *design-reality gap*, autrement dit l'écart entre ce que pensent les concepteurs et ce que vivent les utilisateurs au bureau. Ce constat n'a pas beaucoup vieilli. Hanna [-@hanna_mastering_2016] dit la même chose avec d'autres mots : acheter des machines ne suffit pas, il faut former les agents, revoir la gouvernance, accompagner le changement dans la durée. Avgerou [-@avgerou_information_2008] pousse la réflexion plus loin en contestant les approches universalistes : un modèle qui marche en Europe ou en Amérique du Nord ne fonctionne pas forcément ailleurs. Ndou [-@ndou_e-government_2004] fait le tour des obstacles typiques dans le champ de l'e-gouvernement (vide réglementaire, systèmes qui ne communiquent pas, résistances culturelles) et note, ce qui est important, que certains pays arrivent parfois à sauter des étapes grâce au numérique.
 
-Les universités africaines concentrent toutes ces difficultés. Mais la lecture ne peut pas se réduire à une liste de déficits. Ajani [-@ajani_exploring_2024] décrit certes des initiatives dispersées et une dépendance aux financements extérieurs, mais il relève aussi des innovations portées par des acteurs locaux qui n'ont pas attendu les grandes stratégies. Babalola et collaborateurs [-@babalola_managing_2024] se concentrent sur les freins : résistance au changement, déficit de compétences, carence d'infrastructures. Ouma [-@ouma_transforming_2019] déplace la focale et s'intéresse à ce que le numérique fait concrètement à la gouvernance universitaire. Dans ce paysage, l'Agence universitaire de la Francophonie occupe une place active : son programme Africa Digital Campus [@auf_africa_2024] et sa stratégie 2021-2025 [@auf_strategie_2024] tentent d'articuler transformation numérique et gouvernance. La Commission économique des Nations Unies pour l'Afrique [-@uneca_levaluation_2024] propose, de son côté, un bilan des avancées en administration électronique à l'échelle du continent.
+Les universités africaines concentrent toutes ces difficultés. Mais la lecture ne peut pas se réduire à une liste de déficits. Ajani [-@ajani_exploring_2024] décrit certes des initiatives dispersées et une dépendance aux financements extérieurs, mais il relève aussi des innovations portées par des acteurs locaux qui n'ont pas attendu les grandes stratégies. Babalola et collaborateurs [-@babalola_managing_2024] se concentrent sur les freins : résistance au changement, déficit de compétences, carence d'infrastructures. Ouma [-@ouma_transforming_2019] déplace la focale et s'intéresse à ce que le numérique fait concrètement à la gouvernance universitaire. Dans cette configuration continentale, l'Agence universitaire de la Francophonie occupe une place active : son programme Africa Digital Campus [@auf_africa_2024] et sa stratégie 2021-2025 [@auf_strategie_2024] tentent d'articuler transformation numérique et gouvernance. La Commission économique des Nations Unies pour l'Afrique [-@uneca_levaluation_2024] propose, de son côté, un bilan des avancées en administration électronique à l'échelle du continent.
 
-D'un pays à l'autre, ces dynamiques prennent des visages très différents. Madagascar, avec ses six universités publiques et les contraintes qui pèsent sur l'enseignement supérieur, offre un cas où la question se pose avec une intensité peu commune. Le paysage tient en quelques chiffres. Sur le territoire, six universités publiques se partagent les régions. On trouve celles d'Antananarivo, Mahajanga, Fianarantsoa, Toamasina, Antsiranana et Toliara, à raison d'une par chef-lieu de province. Et puis il y a le CNTEMAD [@cntemad_a_2024], qui joue dans une autre catégorie, celle de la formation à distance. Le problème est connu : le système accueille chaque année davantage d'étudiants, sans que les moyens humains, matériels et budgétaires suivent le même rythme. Les amphithéâtres débordent, les enseignants sont trop peu nombreux. Le MESupReS en est conscient, et les États Généraux de l'Enseignement Supérieur [@mesupres_termes_2025] ont été lancés en partie pour répondre à ces tensions. La plateforme curiEXPLORE du Ministère français de l'Enseignement supérieur et de la Recherche propose, de son côté, un état des lieux utile de la politique d'enseignement supérieur malgache [@curiexplore_madagascar_2024], et Rakoto Harimino [-@rakoto_harimino_revoir_2021] plaide pour une refonte de la gouvernance et de la gestion des ressources humaines dans les universités publiques malgaches.
+D'un pays à l'autre, ces dynamiques prennent des visages très différents. Madagascar, avec ses six universités publiques et les contraintes qui pèsent sur l'enseignement supérieur, offre un cas où la question se pose avec une intensité peu commune. Le cadre d'ensemble tient en quelques chiffres. Sur le territoire, six universités publiques se partagent les régions. On trouve celles d'Antananarivo, Mahajanga, Fianarantsoa, Toamasina, Antsiranana et Toliara, à raison d'une par chef-lieu de province. Et puis il y a le CNTEMAD [@cntemad_a_2024], qui joue dans une autre catégorie, celle de la formation à distance. Le problème est connu : le système accueille chaque année davantage d'étudiants, sans que les moyens humains, matériels et budgétaires suivent le même rythme. Les amphithéâtres débordent, les enseignants sont trop peu nombreux. Le MESupReS en est conscient, et les États Généraux de l'Enseignement Supérieur [@mesupres_termes_2025] ont été lancés en partie pour répondre à ces tensions. La plateforme curiEXPLORE du Ministère français de l'Enseignement supérieur et de la Recherche propose, de son côté, un état des lieux utile de la politique d'enseignement supérieur malgache [@curiexplore_madagascar_2024], et Rakoto Harimino [-@rakoto_harimino_revoir_2021] plaide pour une refonte de la gouvernance et de la gestion des ressources humaines dans les universités publiques malgaches.
 
 Face à ces tensions, le gouvernement malgache a fait le pari du numérique. Les annonces se sont enchaînées. En 2022, une convention tripartite AUF–MESupReS–Ministère du Numérique a été signée pour lancer une université numérique à Madagascar [@auf_convention_2022]. L'Université de Mahajanga a été retenue dans le projet DIGIT-Africa [@noauthor_enseignement_2024]. Le Sommet Digit Africa 2025 a placé la digitalisation de l'enseignement supérieur au centre des échanges [@noauthor_sommet_2025]. Le gouvernement a subventionné 664 000 appareils connectés [@noauthor_madagascar_nodate-2], fait installer le Wi-Fi dans plusieurs campus [@ecofin_numerisation_nodate], et annoncé une université virtuelle publique [@madagasikara_enseignement_2026 ; @mathildelaurent49__2026]. La numérisation est affichée comme une priorité nationale [@sagna_madagascar_2026]. Les chiffres de la connectivité racontent pourtant une autre histoire : Madagascar reste l'un des pays les moins connectés du continent, et ce n'est pas un détail. La Banque mondiale [-@banque_mondiale_reduire_2016] a étudié la fracture numérique en milieu rural malgache, et le tableau est sévère. L'Internet Society [-@internet_society_notes_2021] relève des contraintes d'accès qui ne se résoudront pas en quelques mandats gouvernementaux. Razafindrabe [-@razafindrabe_determinants_2023] a identifié les facteurs qui freinent ou favorisent la réduction de cette fracture. Le PNUD [-@pnud_madagascar_madagascar_2024] a conduit un *Digital Readiness Assessment* dont les résultats confirment que le pays n'est pas encore prêt pour les ambitions affichées.
 
@@ -44,7 +44,7 @@ Une dimension nouvelle vient compliquer le tableau. Depuis 2022-2023, l'intellig
 
 Des choses existent pourtant. Le Dispositif de Formation Ouverte et À Distance de l'Université d'Antananarivo tourne depuis plusieurs années. L'AUF accompagne les universités malgaches via son programme PERFORM [@auf_perform_2024]. L'Unité de Gouvernance Digitale a mis en place un système de suivi des parcours étudiants [@unite_de_gouvernance_digitale_digitalisation_2021]. La pandémie de COVID-19 a tout accéléré, mais dans des conditions que personne n'avait anticipées. Rakotomalala [-@rakotomalala_formation_2020] a documenté ce que signifie concrètement basculer vers la formation à distance dans un pays où beaucoup d'étudiants n'ont ni ordinateur ni connexion stable. Ralahady [-@ralahady_changement_nodate] parle d'un « changement radical » des méthodes d'enseignement, subi plus que choisi. Mahaimila [-@mahaimila_tahirimanitra_michaella_enseignement_2024] a étudié l'enseignement hybride dans les universités malgaches et relève un décalage entre ce que les institutions disent faire et ce qui se passe dans les salles. Rafanomezantsoa [-@rafanomezantsoa_towards_2025] travaille à la construction d'une université numérique malgache qui intégrerait les Objectifs de Développement Durable. L'intention est là ; la mise en œuvre reste fragile. Car entre les discours et le terrain, l'écart est parfois un gouffre. On annonce une université 100 % numérique. L'électricité, elle, coupe plusieurs fois par jour. Le Wi-Fi est présenté comme généralisé, sauf que la connexion tombe dès qu'une vingtaine de personnes se branchent en même temps. Les plateformes sont installées, mais personne n'a été formé à leur usage. Le PNUD [-@pnud_madagascar_digitalisation_2024] finit par l'admettre : l'ambition est collective, la réalité reste en construction. Rakoto Harimino et collaborateurs [-@rakoto_harimino_conciliation_2019] décrivent des logiques institutionnelles contradictoires qui compliquent toute réforme. Ce constat rejoint celui de Heeks [-@heeks_information_2002] sur le *design-reality gap*. Le problème n'est pas propre à Madagascar, mais il y prend une forme aiguë.
 
-C'est dans ce paysage que se trouve l'Université de Mahajanga. L'UMG est implantée dans la région Boeny, au nord-ouest du pays. Géographiquement, elle est loin de tout : d'Antananarivo, des centres de décision, des partenaires qui gravitent autour de la capitale. Cette distance n'est pas seulement kilométrique. Elle se traduit par un accès plus difficile aux ressources, à la connectivité, aux financements. L'UMG regroupe plusieurs établissements qui couvrent des champs variés (santé, sciences, gestion, lettres). Comme les autres universités publiques, elle relève du MESupReS et applique le système LMD. Rakoto Harimino et collaborateurs [-@rakoto_harimino_conciliation_2019] ont montré, à partir d'un établissement d'enseignement supérieur malgache, comment des logiques contradictoires coexistent au quotidien dans la gestion. Ce qu'ils décrivent se retrouve à l'UMG [@curiexplore_madagascar_2024]. La gestion s'y organise autour de deux volets qui devraient, en théorie, fonctionner ensemble. Le volet pédagogique : scolarité, cours, inscriptions, examens, notes, emplois du temps, suivi des étudiants. Le volet administratif : présidence, directions, services centraux, finances, ressources humaines, patrimoine, service TIC. Dans la pratique, les deux restent souvent cloisonnés. Un enseignant saisit ses notes dans un tableur personnel sans savoir que le service de scolarité tient un autre fichier, avec un format différent, pour les mêmes données. Mocquet [-@mocquet_gouvernance_2020] a décrit cette tension dans les universités françaises, et ses observations valent aussi pour Madagascar [@mocquet_gouvernance_nodate ; @mocquet_rhizome_2024] : le problème n'est pas l'absence d'outils, c'est l'absence de coordination dans leur usage.
+C'est dans cette configuration nationale que se trouve l'Université de Mahajanga. L'UMG est implantée dans la région Boeny, au nord-ouest du pays. Géographiquement, elle est loin de tout : d'Antananarivo, des centres de décision, des partenaires qui gravitent autour de la capitale. Cette distance n'est pas seulement kilométrique. Elle se traduit par un accès plus difficile aux ressources, à la connectivité, aux financements. L'UMG regroupe plusieurs établissements qui couvrent des champs variés (santé, sciences, gestion, lettres). Comme les autres universités publiques, elle relève du MESupReS et applique le système LMD. Rakoto Harimino et collaborateurs [-@rakoto_harimino_conciliation_2019] ont montré, à partir d'un établissement d'enseignement supérieur malgache, comment des logiques contradictoires coexistent au quotidien dans la gestion. Ce qu'ils décrivent se retrouve à l'UMG [@curiexplore_madagascar_2024]. La gestion s'y organise autour de deux volets qui devraient, en théorie, fonctionner ensemble. Le volet pédagogique : scolarité, cours, inscriptions, examens, notes, emplois du temps, suivi des étudiants. Le volet administratif : présidence, directions, services centraux, finances, ressources humaines, patrimoine, service TIC. Dans la pratique, les deux restent souvent cloisonnés. Un enseignant saisit ses notes dans un tableur personnel sans savoir que le service de scolarité tient un autre fichier, avec un format différent, pour les mêmes données. Mocquet [-@mocquet_gouvernance_2020] a décrit cette tension dans les universités françaises, et ses observations valent aussi pour Madagascar [@mocquet_gouvernance_nodate ; @mocquet_rhizome_2024] : le problème n'est pas l'absence d'outils, c'est l'absence de coordination dans leur usage.
 
 L'UMG n'est pas restée immobile. Sa sélection dans DIGIT-Africa en 2024 [@noauthor_enseignement_2024] reconnaît à la fois ses besoins et ses capacités. Des choses bougent sur le terrain : des services utilisent des tableurs pour les notes, d'autres ont tenté des plateformes e-learning, et WhatsApp joue de fait le rôle d'outil de coordination dans beaucoup de services [@bezara_transformation_nodate ; @moov_madagascar_universites_2025]. Tout cela reste disparate. D'un service à l'autre, les écarts sautent aux yeux. Certains ont informatisé une partie de leurs procédures. D'autres travaillent encore entièrement sur papier. Pas de schéma directeur numérique, pas de politique d'équipement coordonnée, pas de référentiel de compétences numériques pour le personnel. L'UMG dispose d'un Service TIC, ce qui dit bien qu'il y a une volonté institutionnelle, mais les moyens de ce service sont limités et son périmètre d'action n'est pas toujours clair. Ce qui se passe à l'UMG mérite d'être examiné de près, parce que c'est dans les détails du travail quotidien que la transformation prend (ou ne prend pas) forme. De Vaujany [-@de_vaujany_conception_2005] rappelle que l'appropriation du numérique ne se lit pas dans les décisions prises en haut, mais dans ce que les gens font réellement à leur poste. Alter [-@alter_innovation_2000] parle d'innovation ordinaire. Orlikowski [-@orlikowski_using_2000] va dans le même sens ; pour elle, la technologie est d'abord ce que les utilisateurs en font. Tout cela fait de l'UMG un terrain intéressant pour voir ce que la transformation numérique change, concrètement, dans la gestion quotidienne d'une université publique malgache.
 
@@ -61,6 +61,8 @@ Cette question centrale se décline en trois questions spécifiques :
 - **(Q3)** Quels facteurs (organisationnels, humains, réglementaires, matériels) expliquent les différences de pratiques entre les services et les établissements ?
 
 La progression est volontaire : décrire d'abord, comprendre ensuite, expliquer enfin. Cette logique justifie l'approche mixte séquentielle explicative retenue.
+
+Le choix d'enquêter à la fois à l'UMG et dans les cinq autres universités publiques historiques (Antananarivo, Fianarantsoa, Toamasina, Antsiranana, Toliara) répond à une exigence méthodologique explicite. L'UMG constitue le cas principal, examiné en profondeur par entretiens, observations et questionnaire étendu. Les cinq autres universités tiennent lieu de points de comparaison administrés par questionnaire allégé. Cette configuration permet d'isoler la trajectoire propre de l'UMG de la tendance nationale commune aux universités publiques malgaches. Un écart observé à l'UMG qui se retrouve ailleurs renvoie à une dynamique de système, un écart qui n'apparaît qu'à Mahajanga signale une spécificité locale à interpréter dans le contexte régional. Sans ce filtre comparatif, la moindre observation risque d'être lue soit comme un trait national par défaut soit comme une particularité mahajangaise par excès, ce qui appauvrit la portée analytique des résultats.
 
 L'objectif global est de **comprendre les pratiques et les besoins liés au numérique dans la gestion pédagogique et administrative à l'Université de Mahajanga, et d'en tirer un cadre de gouvernance numérique réaliste, adapté au contexte universitaire malgache.** Il ne s'agit pas de proposer un modèle théorique de plus, mais de produire quelque chose d'utilisable par les décideurs de l'UMG et, plus largement, par ceux qui pilotent la politique d'enseignement supérieur à Madagascar.
 
@@ -81,7 +83,7 @@ Outre la présente introduction générale et la conclusion générale qui ferme
 - **La première partie** est consacrée au cadre théorique et conceptuel. Elle présente la revue de littérature sur la transformation numérique dans l'enseignement supérieur (chapitre 1), les concepts clés et les modèles d'adoption technologique mobilisés (chapitre 2), les cadres théoriques structurants et la construction du modèle conceptuel (chapitre 3), ainsi que la formulation et l'opérationnalisation des hypothèses (chapitre 4) ;
 - **La deuxième partie** est consacrée aux matériels utilisés et aux méthodes adoptées. Elle expose la posture épistémologique et le design de recherche (chapitre 5), la présentation du terrain d'étude et du dispositif d'échantillonnage (chapitre 6), les matériels de collecte (questionnaire, guide d'entretien, grille d'observation, analyse documentaire) au chapitre 7, et les méthodes de traitement quantitatif et qualitatif (chapitre 8) ;
 - **La troisième partie** présente les résultats obtenus : profil des répondants et statistiques descriptives (chapitre 9), pratiques numériques en gestion pédagogique et administrative (chapitre 10), analyses statistiques avancées et test des hypothèses (chapitre 11), synthèse quantitative-qualitative et cartographie des besoins prioritaires (chapitre 12) ;
-- **La quatrième partie** est réservée à la discussion des résultats au regard des hypothèses, à leur mise en perspective avec la littérature théorique et avec le paysage comparatif des universités africaines et francophones, à la reconnaissance des limites du travail et à l'ouverture de pistes de recherche, avant la conclusion générale qui répond à la problématique centrale.
+- **La quatrième partie** est réservée à la discussion des résultats au regard des hypothèses, à leur mise en perspective avec la littérature théorique et avec les travaux récents consacrés aux universités africaines et francophones, à la reconnaissance des limites du travail et à l'ouverture de pistes de recherche, avant la conclusion générale qui répond à la problématique centrale.
 
 \newpage
 
@@ -583,18 +585,19 @@ La figure 2 présente la structure institutionnelle de l'UMG sous forme d'organi
 
 ### 6.1.2 Effectifs et gouvernance
 
-En termes d'effectifs, l'UMG accueille environ 40 000 étudiants, encadrés par quelque 500 enseignants et enseignants-chercheurs. Le personnel administratif et technique (PATS) compte 547 agents. L'institution est actuellement dirigée par le Professeur RANDRIANAMBININA Blanchard, onzième président de l'UMG, dont le mandat couvre la période 2022-2028. Le campus principal est situé a Ambondrona, dans la ville de Mahajanga.
+En termes d'effectifs, l'UMG accueille environ 40 000 étudiants, encadrés par quelque 500 enseignants et enseignants-chercheurs. Le personnel administratif et technique (PAT) compte 547 agents. Ces trois catégories forment les acteurs principaux de la recherche, auxquels s'ajoute un encadrement institutionnel d'environ cinquante responsables (présidence, directeurs d'établissement, chefs de service, vice-présidents). L'institution est actuellement dirigée par le Professeur RANDRIANAMBININA Blanchard, onzième président de l'UMG, dont le mandat couvre la période 2022-2028. Le campus principal est situé a Ambondrona, dans la ville de Mahajanga.
 
 Le tableau 4 synthétise les effectifs par catégorie d'acteurs.
 
 : Tableau 4 : Effectifs de l'Université de Mahajanga par catégorie
 
 | Catégorie | Effectif | Observations |
-|:----------|:--------:|:-------------|
-| Étudiants | ≈ 40 000 | Tous niveaux (L, M, D) |
+|:--------|:--------:|:-------------|
+| Étudiants | ≈ 40 000 | Tous niveaux (L, M, D), destinataires directs de la gestion pédagogique |
 | Enseignants et enseignants-chercheurs | ≈ 500 | Permanents et vacataires |
-| Personnel administratif et technique (PATS) | 547 | Services centraux et établissements |
-| **Total personnel** | **≈ 1 047** | Population cible de la recherche |
+| Personnel administratif et technique (PAT) | 547 | Services centraux et établissements |
+| Responsables institutionnels | ≈ 50 | Présidence, directeurs, chefs de service, vice-présidents |
+| **Total population cible** | **≈ 41 097** | Usagers et gestionnaires de la transformation numérique |
 
 *Source : Site officiel de l'UMG, 2026.*
 
@@ -629,7 +632,7 @@ La figure 3 localise les six universités publiques historiques sur le territoir
 
 L'Université d'Antananarivo est la plus grande et la plus ancienne. Elle dispose de davantage de ressources et de partenariats, notamment le Dispositif de Formation Ouverte et A Distance (DFOAD). Les universités de Fianarantsoa, Toamasina, Antsiranana et Toliara partagent avec l'UMG une situation périphérique, avec des contraintes similaires en matière de connectivité et de moyens. La comparaison entre ces établissements permettra de distinguer ce qui relève du contexte national commun et ce qui tient aux spécificités locales de chaque université.
 
-Il convient de noter que le paysage universitaire public malgache s'est élargi depuis 2013, avec la création de nouvelles universités (Vakinankaratra en 2013, Itasy en 2015, et quatre autres en 2025). Toutefois, seules les six universités historiques sont retenues dans le périmètre comparatif de cette recherche, en raison de leur ancienneté, de leur taille et de la maturité relative de leurs structures organisationnelles.
+La carte universitaire publique malgache s'est élargie depuis 2013, avec la création de nouvelles universités (Vakinankaratra en 2013, Itasy en 2015, et quatre autres en 2025). Seules les six universités historiques sont cependant retenues dans le périmètre comparatif de cette recherche, en raison de leur ancienneté, de leur taille et de la maturité relative de leurs structures organisationnelles.
 
 Un questionnaire allégé sera administré dans ces cinq universités, ciblant 50 a 100 répondants au total. Les résultats serviront de base de comparaison pour les analyses inter-établissements. Quelques entretiens exploratoires pourront compléter ces données si les conditions le permettent.
 
@@ -701,7 +704,7 @@ Quatre instruments sont mobilisés. Chacun capte un type de données que les aut
 
 | Instrument | Type de données | Cibles | Volume visé | Lien avec les questions de recherche |
 |:-----------|:---------------|:-------|:------------|:-------------------------------------|
-| Questionnaire structuré | Quantitatives (échelles, fréquences) | Enseignants, PATS, responsables | 250-385 répondants | Q1, Q2, Q3 (test des hypothèses) |
+| Questionnaire structuré | Quantitatives (échelles, fréquences) | Enseignants, PAT, étudiants, responsables | 350-485 répondants | Q1, Q2, Q3 (test des hypothèses) |
 | Entretien semi-directif | Qualitatives (discours, récits) | Acteurs sélectionnés | 30-40 entretiens | Q2, Q3 (compréhension des logiques) |
 | Grille d'observation | Qualitatives (pratiques observées) | Services et postes de travail | 8-12 séances | Q1 (pratiques effectives) |
 | Analyse documentaire | Qualitatives (textes, rapports) | Documents institutionnels | Variable | Q1, Q3 (cadre formel et écarts) |
@@ -787,13 +790,15 @@ Les deux chapitres précédents ont présenté le terrain et les matériels. Ce 
 
 ## 8.1 Population cible
 
-La population cible comprend l'ensemble des acteurs impliqués dans la gestion pédagogique et administrative de l'UMG. Trois catégories sont distinguées, non pas par commodité mais parce qu'elles correspondent a des positions, des contraintes et des logiques d'action différentes face au numérique.
+La population cible comprend l'ensemble des acteurs impliqués dans la gestion pédagogique et administrative de l'UMG. Trois catégories principales sont distinguées (enseignants, personnels administratifs et techniques, étudiants), auxquelles s'ajoute un encadrement institutionnel. Cette distinction ne relève pas de la commodité mais traduit des positions, des contraintes et des logiques d'action nettement différentes face au numérique.
 
 Les enseignants, d'abord. Ils sont au coeur du volet pédagogique. Ce sont eux qui saisissent les notes, qui organisent les cours, qui interagissent avec les étudiants. Leur rapport au numérique est conditionné par leur discipline, leur génération, leur formation, leur charge de travail. Un enseignant en informatique et un enseignant en lettres ne vivent pas le numérique de la meme manière.
 
-Les personnels administratifs et techniques, ensuite. Ils gèrent les inscriptions, traitent les dossiers, assurent la logistique des examens, tiennent les comptes, s'occupent du patrimoine. Leur travail est fait de procédures répétitives qui sont, en théorie, les premières candidates a la numérisation. Mais en pratique, beaucoup de ces agents ont appris leur métier sur papier et n'ont jamais reçu de formation au numérique.
+Les personnels administratifs et techniques (PAT), ensuite. Ils gèrent les inscriptions, traitent les dossiers, assurent la logistique des examens, tiennent les comptes, s'occupent du patrimoine. Leur travail est fait de procédures répétitives qui sont, en théorie, les premières candidates a la numérisation. Mais en pratique, beaucoup de ces agents ont appris leur métier sur papier et n'ont jamais reçu de formation au numérique.
 
-Les responsables institutionnels, enfin. Doyens, directeurs, chefs de service, vice-présidents. Ils prennent les décisions, fixent les priorités, allouent les ressources. Leur vision du numérique détermine en grande partie ce qui se passe dans les services qu'ils dirigent. Un doyen convaincu de l'intéret du numérique peut faire avancer les choses dans sa faculté, meme avec peu de moyens. Un doyen indifférent ou hostile peut bloquer toute initiative, meme quand les outils sont disponibles.
+Les étudiants, enfin, constituent la raison d'etre meme de l'institution universitaire. Une thèse consacrée a la gestion pédagogique dans l'enseignement supérieur ne peut les tenir hors du champ d'observation. Ils sont les destinataires directs des services pédagogiques (inscriptions, emplois du temps, plateformes, notes, délibérations) et des acteurs actifs de la transformation numérique par leurs usages quotidiens des outils grand public et, depuis fin 2022, des IA génératives. Leur rapport au numérique diffère de celui des personnels par une plus grande familiarité avec les applications mobiles et une moindre dépendance aux systèmes institutionnels.
+
+S'y ajoute un encadrement institutionnel composé des doyens, directeurs, chefs de service et vice-présidents. Ils prennent les décisions, fixent les priorités, allouent les ressources. Leur vision du numérique détermine en grande partie ce qui se passe dans les services qu'ils dirigent. Un doyen convaincu de l'intéret du numérique peut faire avancer les choses dans sa faculté, meme avec peu de moyens. Un doyen indifférent ou hostile peut bloquer toute initiative, meme quand les outils sont disponibles.
 
 Le tableau 13 résume les trois catégories de la population cible et leurs caractéristiques.
 
@@ -802,13 +807,14 @@ Le tableau 13 résume les trois catégories de la population cible et leurs cara
 | Catégorie | Effectif estimé (UMG) | Role dans la gestion | Rapport au numérique |
 |:----------|:---------------------:|:---------------------|:---------------------|
 | Enseignants et enseignants-chercheurs | ≈ 500 | Saisie des notes, organisation pédagogique, coordination avec les étudiants | Variable selon discipline, génération et formation |
-| Personnel administratif et technique (PATS) | 547 | Inscriptions, dossiers, logistique des examens, comptabilité, patrimoine | Procédures souvent manuelles ; formation numérique limitée |
+| Personnel administratif et technique (PAT) | 547 | Inscriptions, dossiers, logistique des examens, comptabilité, patrimoine | Procédures souvent manuelles ; formation numérique limitée |
+| Étudiants | ≈ 40 000 | Destinataires des services pédagogiques, usagers des plateformes et des IA génératives | Forte familiarité avec les outils grand public ; faible recours aux systèmes institutionnels |
 | Responsables institutionnels | ≈ 50 | Décisions stratégiques, allocation des ressources, pilotage | Role de facilitateur ou de frein selon la vision individuelle |
-| **Total population cible** | **≈ 1 097** | | |
+| **Total population cible** | **≈ 41 097** | | |
 
 *Source : Données institutionnelles UMG, 2026.*
 
-Cette distinction en trois catégories n'est pas rigide. Certains acteurs cumulent les roles : un enseignant qui est aussi chef de département, un technicien informatique qui fait aussi de l'administration. Le questionnaire et les entretiens tiennent compte de ces chevauchements.
+Cette distinction n'est pas rigide. Certains acteurs cumulent les roles, comme un enseignant qui est aussi chef de département, un technicien informatique qui fait aussi de l'administration, ou un étudiant de niveau doctoral qui exerce parallèlement une fonction de moniteur. Le questionnaire et les entretiens tiennent compte de ces chevauchements.
 
 ## 8.2 Échantillonnage
 
@@ -816,9 +822,9 @@ L'échantillonnage est le point ou la rigueur méthodologique rencontre les cont
 
 ### 8.2.1 Méthode d'échantillonnage et calcul de la taille
 
-Pour le volet quantitatif, la recherche vise 200 a 300 questionnaires a l'UMG et 50 a 100 dans les cinq autres universités. Le calcul de la taille de l'échantillon repose sur des considérations a la fois statistiques et pratiques. Sur le plan statistique, un échantillon de 200 répondants permet de conduire des régressions multiples avec quatre a cinq prédicteurs, ce qui correspond au modèle conceptuel. La règle courante est de disposer d'au moins 15 a 20 observations par variable indépendante. Avec quatre catégories de facteurs et une variable médiatrice, 200 répondants constituent un minimum raisonnable. La marge visée (jusqu'a 300) permet d'absorber les questionnaires incomplets ou inexploitables.
+Pour le volet quantitatif, la recherche vise 300 a 400 questionnaires a l'UMG et 50 a 100 dans les cinq autres universités. Le calcul de la taille de l'échantillon repose sur des considérations a la fois statistiques et pratiques. Sur le plan statistique, un échantillon supérieur a 300 répondants permet de conduire des régressions multiples avec quatre a cinq prédicteurs et des analyses par sous-groupes fiables. La règle courante est de disposer d'au moins 15 a 20 observations par variable indépendante. Avec quatre catégories de facteurs, une variable médiatrice et quatre groupes d'acteurs a comparer (enseignants, PAT, étudiants, responsables), 300 répondants constituent un minimum raisonnable. La marge visée jusqu'a 400 permet d'absorber les questionnaires incomplets ou inexploitables.
 
-La méthode d'échantillonnage est stratifiée non proportionnelle. On ne tire pas les répondants au hasard dans la population totale. On s'assure d'avoir un nombre suffisant de répondants dans chaque catégorie (enseignants, administratifs, responsables) et dans chaque établissement, quitte a surreprésenter les catégories moins nombreuses. Cette surreprésentation sera corrigée par pondération lors de l'analyse.
+La méthode d'échantillonnage est stratifiée non proportionnelle. On ne tire pas les répondants au hasard dans la population totale. On s'assure d'avoir un nombre suffisant de répondants dans chaque catégorie d'acteur (enseignants, PAT, étudiants, responsables) et dans chaque établissement, quitte a surreprésenter les catégories moins nombreuses. La surreprésentation des responsables et la sous-représentation structurelle des étudiants par rapport a leur effectif réel seront corrigées par pondération lors de l'analyse.
 
 Pour le volet qualitatif, la logique est différente. On ne cherche pas la représentativité statistique mais la diversité des situations et la saturation théorique. @miles_qualitative_2014 rappellent que l'échantillonnage qualitatif est intentionnel : on choisit les personnes a interroger en fonction de ce qu'elles peuvent apporter a la compréhension du phénomène.
 
@@ -828,21 +834,21 @@ Le tableau 14 présente la répartition indicative de l'échantillon quantitatif
 
 : Tableau 14 : Répartition indicative de l'échantillon quantitatif (UMG)
 
-| Établissement | Enseignants | PATS | Responsables | Sous-total |
-|:-------------|:----------:|:----:|:------------:|:----------:|
-| Faculté de Médecine | 20 | 10 | 3 | 33 |
-| FSTE | 15 | 8 | 3 | 26 |
-| IUGM | 10 | 6 | 2 | 18 |
-| IUTAM | 10 | 6 | 2 | 18 |
-| ISSTM | 10 | 5 | 2 | 17 |
-| IOSTM / ESCD / EATP | 8 | 5 | 2 | 15 |
-| EDSP / ET / ELCI / EV / EP | 15 | 8 | 3 | 26 |
-| Services centraux (Présidence) | - | 20 | 5 | 25 |
-| ILCSS / UFRSS | 8 | 5 | 2 | 15 |
-| Écoles doctorales (EDGVM, EDEN, EDNES) | 5 | 3 | 2 | 10 |
-| **Total UMG** | **≈ 101** | **≈ 76** | **≈ 26** | **≈ 203** |
+| Établissement | Enseignants | PAT | Étudiants | Responsables | Sous-total |
+|:-------------|:----------:|:---:|:---------:|:------------:|:----------:|
+| Faculté de Médecine | 20 | 10 | 20 | 3 | 53 |
+| FSTE | 15 | 8 | 15 | 3 | 41 |
+| IUGM | 10 | 6 | 10 | 2 | 28 |
+| IUTAM | 10 | 6 | 10 | 2 | 28 |
+| ISSTM | 10 | 5 | 10 | 2 | 27 |
+| IOSTM / ESCD / EATP | 8 | 5 | 8 | 2 | 23 |
+| EDSP / ET / ELCI / EV / EP | 15 | 8 | 15 | 3 | 41 |
+| Services centraux (Présidence) | - | 20 | - | 5 | 25 |
+| ILCSS / UFRSS | 8 | 5 | 8 | 2 | 23 |
+| Écoles doctorales (EDGVM, EDEN, EDNES) | 5 | 3 | 5 | 2 | 15 |
+| **Total UMG** | **≈ 101** | **≈ 76** | **≈ 101** | **≈ 26** | **≈ 304** |
 
-*Note : Répartition indicative, ajustable en fonction des taux de réponse effectifs. La surreprésentation des catégories moins nombreuses (responsables) sera corrigée par pondération.*
+*Note : Répartition indicative, ajustable en fonction des taux de réponse effectifs. La surreprésentation des responsables et la sous-représentation des étudiants par rapport a leur effectif réel seront corrigées par pondération. Les services centraux n'accueillent ni enseignants ni étudiants en situation d'usage des services pédagogiques, d'ou leur absence dans les colonnes correspondantes.*
 
 Pour les cinq universités comparatives, le questionnaire sera administré de manière plus concentrée, en ciblant les services de scolarité, les services administratifs centraux et un échantillon d'enseignants.
 
@@ -868,11 +874,12 @@ Le tableau 16 présente la répartition prévisionnelle des entretiens.
 | Catégorie | Nombre d'entretiens | Critères de sélection |
 |:----------|:-------------------:|:---------------------|
 | Enseignants (UMG) | 10-12 | Diversité de discipline, d'établissement, de génération et de niveau d'usage numérique |
-| PATS (UMG) | 8-10 | Diversité de service (scolarité, RH, finances, patrimoine, TIC) et d'ancienneté |
+| PAT (UMG) | 8-10 | Diversité de service (scolarité, RH, finances, patrimoine, TIC) et d'ancienneté |
+| Étudiants (UMG) | 4-6 | Diversité de niveau (L, M, D), de discipline, d'usage de plateformes et d'IA génératives |
 | Responsables institutionnels (UMG) | 6-8 | Doyens, directeurs, chefs de service ; diversité de posture face au numérique |
 | Acteurs des universités comparatives | 4-6 | Responsables numériques ou administratifs identifiés comme informateurs clés |
 | Acteurs institutionnels nationaux | 2-4 | MESupReS, AUF, partenaires projets numériques |
-| **Total** | **30-40** | |
+| **Total** | **34-46** | |
 
 Le choix des personnes a interroger sera guidé par les résultats de la phase quantitative. Si le questionnaire révèle qu'un service présente un score d'usage anormalement élevé ou anormalement bas, ce service deviendra une cible prioritaire pour les entretiens. Si une catégorie d'acteurs se distingue par des réponses atypiques, des entretiens ciblés permettront de comprendre pourquoi. Cette articulation entre le quantitatif et le qualitatif est au coeur du design séquentiel explicatif [@creswell_designing_2018].
 
@@ -1013,7 +1020,7 @@ Quatre types de triangulation seront mobilisés, comme le résume le tableau 19.
 |:---------------------|:---------|:-----------------------------------|
 | Triangulation des données | Memes questions, sources différentes | Questionnaire + entretiens + observations sur les memes dimensions |
 | Triangulation des méthodes | Résultats statistiques vs. analyse thématique | Coefficient de régression confronté aux récits des acteurs |
-| Triangulation des sources | Multiplicité des informateurs | Enseignants, PATS, responsables ; différents établissements |
+| Triangulation des sources | Multiplicité des informateurs | Enseignants, PAT, étudiants, responsables ; différents établissements |
 | Triangulation théorique | Pluralité des cadres interprétatifs | TAM/UTAUT, théorie institutionnelle, gouvernance des communs |
 
 La triangulation des données, d'abord. Les memes questions seront abordées par le questionnaire, les entretiens et l'observation. Si les enseignants déclarent dans le questionnaire qu'ils utilisent régulièrement une plateforme pédagogique, les entretiens permettront de vérifier ce que "régulièrement" signifie concrètement, et l'observation de constater si la plateforme est effectivement ouverte sur les postes de travail.
@@ -1066,23 +1073,27 @@ Les résultats de la section A du questionnaire sont présentés dans le tableau
 |:----------------|:---------|:---:|:---:|
 | **A1. Sexe** | Masculin | {{A1_M_N}} | {{A1_M_PCT}} |
 | | Féminin | {{A1_F_N}} | {{A1_F_PCT}} |
-| **A2. Tranche d'age** | Moins de 30 ans | {{A2_1_N}} | {{A2_1_PCT}} |
-| | 30-39 ans | {{A2_2_N}} | {{A2_2_PCT}} |
-| | 40-49 ans | {{A2_3_N}} | {{A2_3_PCT}} |
-| | 50 ans et plus | {{A2_4_N}} | {{A2_4_PCT}} |
+| **A2. Tranche d'age** | Moins de 25 ans | {{A2_1_N}} | {{A2_1_PCT}} |
+| | 25-29 ans | {{A2_2_N}} | {{A2_2_PCT}} |
+| | 30-39 ans | {{A2_3_N}} | {{A2_3_PCT}} |
+| | 40-49 ans | {{A2_4_N}} | {{A2_4_PCT}} |
+| | 50 ans et plus | {{A2_5_N}} | {{A2_5_PCT}} |
 | **A3. Catégorie** | Enseignant-chercheur | {{A3_1_N}} | {{A3_1_PCT}} |
-| | Personnel administratif | {{A3_2_N}} | {{A3_2_PCT}} |
+| | Personnel administratif (PAT) | {{A3_2_N}} | {{A3_2_PCT}} |
 | | Responsable pédagogique | {{A3_3_N}} | {{A3_3_PCT}} |
 | | Responsable TIC | {{A3_4_N}} | {{A3_4_PCT}} |
-| | Autre | {{A3_5_N}} | {{A3_5_PCT}} |
-| **A5. Ancienneté** | Moins de 5 ans | {{A5_1_N}} | {{A5_1_PCT}} |
-| | 5-10 ans | {{A5_2_N}} | {{A5_2_PCT}} |
-| | 11-20 ans | {{A5_3_N}} | {{A5_3_PCT}} |
-| | Plus de 20 ans | {{A5_4_N}} | {{A5_4_PCT}} |
+| | Étudiant (Licence / Master / Doctorat) | {{A3_5_N}} | {{A3_5_PCT}} |
+| | Autre | {{A3_6_N}} | {{A3_6_PCT}} |
+| **A5. Ancienneté / niveau d'étude** | Moins de 2 ans (ou L1-L2) | {{A5_1_N}} | {{A5_1_PCT}} |
+| | 2-5 ans (ou L3) | {{A5_2_N}} | {{A5_2_PCT}} |
+| | 5-10 ans (ou Master) | {{A5_3_N}} | {{A5_3_PCT}} |
+| | 11-20 ans (ou Doctorat) | {{A5_4_N}} | {{A5_4_PCT}} |
+| | Plus de 20 ans | {{A5_5_N}} | {{A5_5_PCT}} |
 | **A6. Niveau d'étude** | Licence | {{A6_1_N}} | {{A6_1_PCT}} |
 | | Master | {{A6_2_N}} | {{A6_2_PCT}} |
 | | Doctorat | {{A6_3_N}} | {{A6_3_PCT}} |
 | | Professorat | {{A6_4_N}} | {{A6_4_PCT}} |
+| | Autre | {{A6_5_N}} | {{A6_5_PCT}} |
 
 {{COMMENTAIRE_SOCIO}}
 
@@ -1090,14 +1101,14 @@ La répartition par établissement (A4) est présentée dans le tableau 22.
 
 : Tableau 22 : Répartition par établissement
 
-| Établissement | Enseignants | PATS | Responsables | Total | % |
-|:-------------|:----------:|:----:|:------------:|:-----:|:---:|
-| Faculté de Médecine | {{FM_ENS}} | {{FM_PATS}} | {{FM_RESP}} | {{FM_TOT}} | {{FM_PCT}} |
-| FSTE | {{FSTE_ENS}} | {{FSTE_PATS}} | {{FSTE_RESP}} | {{FSTE_TOT}} | {{FSTE_PCT}} |
-| IUGM | {{IUGM_ENS}} | {{IUGM_PATS}} | {{IUGM_RESP}} | {{IUGM_TOT}} | {{IUGM_PCT}} |
-| Autres établissements | {{AUT_ENS}} | {{AUT_PATS}} | {{AUT_RESP}} | {{AUT_TOT}} | {{AUT_PCT}} |
-| Services centraux | -- | {{SC_PATS}} | {{SC_RESP}} | {{SC_TOT}} | {{SC_PCT}} |
-| **Total UMG** | **{{TOT_ENS}}** | **{{TOT_PATS}}** | **{{TOT_RESP}}** | **{{N_UMG}}** | **100** |
+| Établissement | Enseignants | PAT | Étudiants | Responsables | Total | % |
+|:-------------|:----------:|:---:|:---------:|:------------:|:-----:|:---:|
+| Faculté de Médecine | {{FM_ENS}} | {{FM_PATS}} | {{FM_ETU}} | {{FM_RESP}} | {{FM_TOT}} | {{FM_PCT}} |
+| FSTE | {{FSTE_ENS}} | {{FSTE_PATS}} | {{FSTE_ETU}} | {{FSTE_RESP}} | {{FSTE_TOT}} | {{FSTE_PCT}} |
+| IUGM | {{IUGM_ENS}} | {{IUGM_PATS}} | {{IUGM_ETU}} | {{IUGM_RESP}} | {{IUGM_TOT}} | {{IUGM_PCT}} |
+| Autres établissements | {{AUT_ENS}} | {{AUT_PATS}} | {{AUT_ETU}} | {{AUT_RESP}} | {{AUT_TOT}} | {{AUT_PCT}} |
+| Services centraux | -- | {{SC_PATS}} | -- | {{SC_RESP}} | {{SC_TOT}} | {{SC_PCT}} |
+| **Total UMG** | **{{TOT_ENS}}** | **{{TOT_PATS}}** | **{{TOT_ETU}}** | **{{TOT_RESP}}** | **{{N_UMG}}** | **100** |
 
 ![Figure 1 : Répartition sociodémographique de l'échantillon (sexe, âge, catégorie, ancienneté)](figures/fig_repartition_socio.png)
 
@@ -1180,17 +1191,35 @@ La cohérence interne de chaque échelle a été vérifiée par l'alpha de Cronb
 
 : Tableau 27 : Scores moyens par catégorie (ANOVA a un facteur)
 
-| Score | Enseignants | PATS | Responsables | *F* | *p* |
-|:------|:----------:|:----:|:------------:|:---:|:---:|
-| B_SCORE | {{B_ENS}} | {{B_PATS}} | {{B_RESP}} | {{F_B}} | {{P_B}} |
-| C_SCORE | {{C_ENS}} | {{C_PATS}} | {{C_RESP}} | {{F_C}} | {{P_C}} |
-| D_SCORE | {{D_ENS}} | {{D_PATS}} | {{D_RESP}} | {{F_D}} | {{P_D}} |
-| E_SCORE | {{E_ENS}} | {{E_PATS}} | {{E_RESP}} | {{F_E}} | {{P_E}} |
-| G_SCORE | {{G_ENS}} | {{G_PATS}} | {{G_RESP}} | {{F_G}} | {{P_G}} |
+| Score | Enseignants | PAT | Étudiants | Responsables | *F* | *p* |
+|:------|:----------:|:---:|:---------:|:------------:|:---:|:---:|
+| B_SCORE | {{B_ENS}} | {{B_PATS}} | {{B_ETU}} | {{B_RESP}} | {{F_B}} | {{P_B}} |
+| C_SCORE | {{C_ENS}} | {{C_PATS}} | {{C_ETU}} | {{C_RESP}} | {{F_C}} | {{P_C}} |
+| D_SCORE | {{D_ENS}} | {{D_PATS}} | {{D_ETU}} | {{D_RESP}} | {{F_D}} | {{P_D}} |
+| E_SCORE | {{E_ENS}} | {{E_PATS}} | {{E_ETU}} | {{E_RESP}} | {{F_E}} | {{P_E}} |
+| G_SCORE | {{G_ENS}} | {{G_PATS}} | {{G_ETU}} | {{G_RESP}} | {{F_G}} | {{P_G}} |
 
 *Note : Post-hoc de Tukey si p < 0.05.*
 
 {{COMMENTAIRE_ANOVA}}
+
+## 9.5 Usages de l'intelligence artificielle générative
+
+La section K du questionnaire documente la pénétration des outils d'IA générative (ChatGPT, Gemini, Copilot, Claude) dans la population étudiée. Cette section a été ajoutée au questionnaire pour tenir compte d'une évolution technologique majeure survenue depuis fin 2022 et dont l'influence sur les pratiques pédagogiques et administratives ne peut plus etre ignorée.
+
+: Tableau 28 : Usages et perceptions de l'IA générative (Section K, *n* = {{N_UMG}})
+
+| Item | Libellé | Moy. | É.T. | % accord (4+5) |
+|:-----|:--------|:----:|:----:|:---------------:|
+| K1 | Connaissance d'un outil d'IA générative | {{K1_MOY}} | {{K1_ET}} | {{K1_ACC}} |
+| K2 | Usage personnel hebdomadaire | {{K2_MOY}} | {{K2_ET}} | {{K2_ACC}} |
+| K3 | Usage professionnel ou académique | {{K3_MOY}} | {{K3_ET}} | {{K3_ACC}} |
+| K4 | Perception des risques de fiabilité | {{K4_MOY}} | {{K4_ET}} | {{K4_ACC}} |
+| K5 | Préoccupation sur le plagiat | {{K5_MOY}} | {{K5_ET}} | {{K5_ACC}} |
+| K6 | Existence d'une charte institutionnelle | {{K6_MOY}} | {{K6_ET}} | {{K6_ACC}} |
+| K7 | Formation ou sensibilisation reçue | {{K7_MOY}} | {{K7_ET}} | {{K7_ACC}} |
+
+{{COMMENTAIRE_IA}}
 
 \newpage
 
@@ -1434,7 +1463,7 @@ H3 postule que la réussite de la transformation numérique dépend de la clart�
 
 La procédure de médiation de @hayes_mediation_2013 (modèle 4) a été mise en œuvre sous Python via `pingouin.mediation_analysis()` et sous Jamovi v.2.6 via le module jAMM, avec 5000 rééchantillonnages bootstrap et intervalles de confiance à 95 %.
 
-![Figure 12 : Modèle de médiation (chemins a, b, c, c') avec G_USE_SCORE comme médiateur](figures/fig_mediation_model.png)
+![Figure 12 : Modèle de médiation (chemins a, b, c, c') — G_USE_SCORE comme médiateur](figures/fig_mediation_model.png)
 
 : Tableau 40 : Analyse de médiation (modèle 4), VD = C_SCORE
 
@@ -1480,6 +1509,8 @@ La procédure de médiation de @hayes_mediation_2013 (modèle 4) a été mise en
 
 {{COMMENTAIRE_SYNTHESE}}
 
+Lue à travers les trois cadres théoriques mobilisés, cette synthèse éclaire le mécanisme de la transformation numérique à l'UMG. L'écart documenté par H1 entre coordination informelle et processus formels illustre ce que Crozier et Friedberg [-@crozier_acteur_1977] nomment le déplacement des zones d'incertitude, le terrain créant ses propres circuits là où la règle formelle n'organise pas la coopération. La domination statistique des facteurs organisationnels sur les facteurs matériels (H2) rejoint l'hypothèse d'alignement stratégique de Henderson et Venkatraman [-@henderson_strategic_1993], qui montre qu'une infrastructure IT disponible ne produit aucun effet si la stratégie institutionnelle et l'infrastructure organisationnelle ne progressent pas en parallèle. La médiation par l'appropriation (H3) prolonge l'UTAUT [-@venkatesh_user_2003] en identifiant le maillon psychologique et pratique qui transforme une dotation en usage effectif. Ces trois lectures convergent pour désigner l'axe managérial comme point critique, où le pôle stratégique (présidence, directions, chefs de service) et le pôle de terrain (enseignants-chercheurs, personnels administratifs, étudiants) doivent disposer d'instances intermédiaires afin que les orientations descendantes et les pratiques ascendantes se rencontrent. La comparaison systématique avec les universités d'Antananarivo, Fianarantsoa, Toamasina, Antsiranana et Toliara, présentée au chapitre 10, confirme que cette lecture dépasse le seul cas de l'UMG et renvoie à une tendance nationale.
+
 \newpage
 
 # CHAPITRE 12 : SYNTHÈSE QUANTITATIVE ET QUALITATIVE
@@ -1498,7 +1529,7 @@ Les trois chapitres précédents ont présenté les résultats de la phase quant
 | Besoins prioritaires | {{QUANTI_BES}} | {{QUALI_BES}} | {{TRIANG_BES}} |
 | Disparités inter-établissements | {{QUANTI_DISP}} | {{QUALI_DISP}} | {{TRIANG_DISP}} |
 
-![Figure 13 : Triangulation quali/quanti, convergences et divergences par dimension](figures/fig_triangulation.png)
+![Figure 13 : Triangulation quali/quanti — convergences et divergences par dimension](figures/fig_triangulation.png)
 
 {{COMMENTAIRE_TRIANGULATION}}
 
@@ -1597,21 +1628,23 @@ Les trois chapitres précédents ont présenté les résultats de la phase quant
 
 ## 12.5 Synthèse du chapitre
 
-Les principaux apports de la triangulation sont :
+Quatre apports majeurs se dégagent de la triangulation.
 
 1. {{SYNTHESE_1}}
 2. {{SYNTHESE_2}}
 3. {{SYNTHESE_3}}
 4. {{SYNTHESE_4}}
 
-La quatrième partie discutera ces résultats a la lumière du cadre théorique et proposera des recommandations.
+Pris ensemble, ces quatre apports dessinent un récit cohérent. Sur l'axe managérial, ils montrent que l'ambition portée par le pôle stratégique (présidence, directions, chefs de service) et les pratiques construites par le pôle de terrain (enseignants-chercheurs, agents administratifs, étudiants) existent toutes deux, mais qu'elles ne se rencontrent pas faute d'instances intermédiaires dédiées. Sur l'axe diachronique, ils font apparaître une superposition entre anciennes pratiques (papier, circulation manuelle, règles implicites) et pratiques numériques récentes, sans substitution complète, avec une charge de travail accrue pour les agents qui portent les deux systèmes en parallèle. Sur l'axe comparatif, ils confirment que les cinq autres universités publiques de Madagascar, Antananarivo, Fianarantsoa, Toamasina, Antsiranana et Toliara, connaissent des configurations proches, ce qui ancre les résultats de l'UMG dans une tendance nationale plutôt que dans une spécificité locale isolée.
+
+La quatrième partie discutera ces résultats à la lumière du cadre théorique et proposera des recommandations.
 
 
 # QUATRIÈME PARTIE : DISCUSSION
 
 Trois hypothèses ont été formulées au chapitre 4 pour rendre compte de la transformation numérique dans la gestion pédagogique et administrative de l'Université de Mahajanga. La première postulait que les usages numériques émergent d'abord dans les pratiques de coordination quotidiennes avant de toucher les processus formels de gestion. La deuxième avançait que les écarts observés entre services s'expliquent davantage par les conditions organisationnelles et par les choix d'adaptation des acteurs que par les différences d'équipement matériel. La troisième supposait que la transformation effective des pratiques repose sur un mécanisme d'appropriation qui relie les facteurs organisationnels à l'usage réel des outils. Ces hypothèses ont été mises à l'épreuve sur un échantillon de {{N_VALIDE}} questionnaires exploitables, dont {{N_UMG}} recueillis auprès d'agents et d'enseignants de l'UMG et {{N_COMP}} dans cinq universités malgaches retenues pour la comparaison, soit un taux d'exploitation de {{TAUX_EXPLOIT}} pour cent. Les données quantitatives ont été complétées par une série d'entretiens semi-directifs conduits auprès de responsables et d'utilisateurs clés, ainsi que par des séquences d'observation directe dans plusieurs services de l'UMG.
 
-Les pages qui suivent discutent ces résultats dans l'ordre suivant. Nous revenons sur chacune des trois hypothèses en confrontant les chiffres obtenus à la littérature théorique mobilisée dans la première partie. Nous examinons ensuite la cohérence interne entre les données quantitatives et les matériaux qualitatifs, qui constitue la validation croisée du dispositif mixte. Nous situons les résultats de l'UMG dans le paysage des travaux menés récemment sur d'autres universités africaines, en particulier francophones, pour dégager ce qui relève de la spécificité malgache et ce qui relève d'une dynamique plus large. Nous explicitons les apports de la thèse sur le plan théorique, méthodologique et pratique, avant de reconnaître sans détour les limites du travail et d'esquisser quelques ouvertures que ces limites rendent nécessaires.
+Les pages qui suivent discutent ces résultats dans l'ordre suivant. Nous revenons sur chacune des trois hypothèses en confrontant les chiffres obtenus à la littérature théorique mobilisée dans la première partie. Nous examinons ensuite la cohérence interne entre les données quantitatives et les matériaux qualitatifs, qui constitue la validation croisée du dispositif mixte. Nous situons les résultats de l'UMG au regard des travaux menés récemment sur d'autres universités africaines, en particulier francophones, pour dégager ce qui relève de la spécificité malgache et ce qui relève d'une dynamique plus large. Nous explicitons les apports de la thèse sur le plan théorique, méthodologique et pratique, avant de reconnaître sans détour les limites du travail et d'esquisser quelques ouvertures que ces limites rendent nécessaires.
 
 Le premier résultat appelle un commentaire nourri. La comparaison intra-sujet entre le score de pratiques pédagogiques et de coordination ({{C_MOY}}) et le score de pratiques administratives formelles ({{D_MOY}}) fait ressortir un écart de {{DIFF_H1}} point sur une échelle de Likert en cinq points, test apparié {{STAT_H1}} avec une probabilité associée inférieure à {{P_H1}} et une taille d'effet de Cohen de {{D_H1}}. Ce résultat n'est pas un artefact statistique. Il décrit une réalité que chacun peut toucher du doigt en arpentant les couloirs de l'UMG : les agents échangent des documents de travail sur des applications de messagerie, partagent des fichiers par courrier électronique personnel, tiennent des tableurs collaboratifs pour planifier les emplois du temps ou suivre les notes, alors que la procédure officielle d'inscription, la gestion des dossiers étudiants et le parapheur administratif fonctionnent pour l'essentiel sur papier. La coordination est déjà numérique, la gestion formelle ne l'est pas. {{COMMENTAIRE_H1}}
 
@@ -1640,6 +1673,8 @@ Hanna, dans son ouvrage sur la maîtrise de la transformation numérique dans le
 L'étude plus récente de Bayaga et du Plessis [-@bayaga_ramifications_2024] sur les universités sud-africaines fournit une comparaison utile parce que les conditions matérielles y sont meilleures qu'à Madagascar. Les auteurs montrent que, même lorsque l'infrastructure est relativement acquise, les conditions facilitatrices organisationnelles (au sens que leur donne le modèle UTAUT) restent le prédicteur principal de l'usage effectif. Le résultat transposé à notre terrain prend un sens supplémentaire : si le poids des facteurs organisationnels domine déjà là où l'infrastructure ne manque pas, il ne saurait être moindre là où elle manque. Autrement dit, l'argument selon lequel le retard numérique de l'UMG tiendrait au seul manque d'équipement ne résiste ni à la littérature ni à nos propres chiffres.
 
 Nfuka et Rusu, dans leur étude sur les facteurs critiques de la gouvernance informatique dans le secteur public tanzanien [-@nfuka_critical_2010], identifient sept conditions sans lesquelles la gouvernance ne produit rien : l'implication du plus haut niveau hiérarchique, l'alignement stratégique entre les objectifs métier et les choix informatiques, l'allocation effective des ressources, la clarté des rôles et des responsabilités, la gestion des projets, la communication interne autour des chantiers numériques et la formation continue des agents. Ces sept conditions sont toutes d'ordre organisationnel. Aucune n'est technologique. Quand nous regardons la distribution des réponses aux items F de notre questionnaire, nous retrouvons exactement les sept points critiques tanzaniens dans les items les plus bas : F2 sur le soutien hiérarchique, F3 sur les règles formelles d'usage, F4 sur le budget alloué aux activités numériques, F5 sur la stratégie numérique formalisée. La transposition entre le cas tanzanien et le cas malgache est directe, et elle donne au travail de Nfuka et Rusu une portée qui dépasse l'Afrique de l'Est. {{VERBATIM_2_1}}
+
+La lecture de ces résultats gagne encore en précision lorsqu'on mobilise l'analyse stratégique de Crozier et Friedberg [-@crozier_acteur_1977]. La persistance du papier dans les services administratifs de l'UMG ne s'explique pas, ou pas d'abord, par un déficit de formation des agents. Nos entretiens décrivent des personnels administratifs qui maîtrisent parfaitement le tableur, la messagerie et le traitement de texte dans leur vie personnelle, et qui mobilisent ces mêmes outils pour leurs usages informels au bureau. L'attachement au dossier papier, au parapheur relié et à la signature circulante n'est donc pas un résidu de compétence manquante. Il relève d'une stratégie rationnelle de préservation de ressources de pouvoir. Avant la bascule numérique, la maîtrise tacite des circuits, la connaissance des règles implicites, la capacité à interpréter un dossier incomplet ou à débloquer un parapheur constituaient autant de zones d'incertitude que l'agent administratif contrôlait et qui lui conféraient une expertise reconnue à l'échelle de son service. La dématérialisation rend ces circuits traçables, partiellement automatisables et moins dépendants de la connaissance personnelle. Elle érode, sans le dire, une expertise historiquement accumulée. La résistance observée prend alors la forme d'un attachement à l'ancien support qui protège l'acteur contre la réduction de sa marge de manœuvre. Le même schéma apparaît dans les entretiens conduits dans les universités comparées, ce qui conforte la portée structurelle de la lecture. Cette analyse appelle une conséquence opérationnelle. Une politique qui traiterait cette résistance comme un simple problème de formation manquerait sa cible. Tant que la numérisation n'offre aucune compensation symbolique ou fonctionnelle aux agents dont elle réduit les zones d'incertitude, la coexistence de l'ancien papier et du nouveau numérique continuera de peser sur la charge de travail sans produire de gain perceptible pour ceux qui la portent.
 
 Un autre prolongement, plus récent, se trouve chez Tahifa [-@tahifa_transformation_2025] pour le Maghreb, chez Ajani [-@ajani_exploring_2024] pour le Nigeria, chez Kayanja [-@kayanja_exploring_2025] pour l'Afrique de l'Est et chez Babalola [-@babalola_managing_2024] pour les pratiques de management numérique dans les administrations africaines. Tous aboutissent à un constat voisin. L'écart ne se joue pas sur le terrain de l'équipement mais sur celui de la gouvernance et de l'accompagnement humain. Cette convergence d'études menées dans des contextes nationaux et linguistiques différents donne à notre résultat une portée qui n'est plus seulement locale. L'UMG n'est pas un cas atypique, elle est un cas typique d'une classe de situations que les études africaines commencent à documenter sérieusement. Notre contribution consiste à ajouter à cette série un cas malgache qui manquait.
 
@@ -1676,6 +1711,10 @@ La comparaison avec les travaux francophones sur la gouvernance numérique unive
 Le pilotage de la transformation, dans cette lecture comparative, se joue le long d'un axe managérial qui oppose un pôle stratégique (présidence, directions, chefs de service) à un pôle de terrain (enseignants-chercheurs, agents administratifs, étudiants). La cartographie AUF et les constats du Lab'UA convergent pour indiquer que les établissements dans lesquels le numérique avance sont ceux dans lesquels les deux pôles se parlent : une direction qui écoute les pratiques du terrain, un terrain qui participe à la construction des outils plutôt que de les subir. Nos entretiens à l'UMG décrivent un axe managérial cassé : le pôle stratégique formule des orientations qui ne touchent pas le terrain, et le pôle de terrain construit des pratiques qui ne remontent pas à la stratégie. Cette rupture n'est pas une fatalité culturelle, elle est un effet de l'absence d'instances intermédiaires qui feraient circuler l'information dans les deux sens.
 
 Une troisième dimension, transversale aux hypothèses précédentes, mérite une mention explicite : la trajectoire temporelle dans laquelle la transformation s'inscrit. Nos matériaux décrivent un passage des anciennes pratiques (gestion papier, fichiers analogiques, circulation physique des dossiers, réunions présentielles) vers de nouvelles pratiques (gestion numérique, stockage dématérialisé, circulation électronique, coordination hybride) qui se superposent sans se substituer. Cette superposition produit une charge de travail accrue plutôt qu'un gain d'efficacité, aussi longtemps que les anciennes pratiques restent requises par les règles administratives. L'arrivée progressive des outils d'intelligence artificielle générative ajoute un troisième étage à cet empilement. Là où les ambitions stratégiques portent déjà sur ce troisième étage (discours institutionnels sur l'innovation et sur l'intelligence artificielle), le terrain en est encore au premier et au deuxième. L'IA ne constitue donc pas, à l'UMG, une question isolée. Elle agit en révélateur transversal qui expose et accentue le décalage déjà mesuré entre les ambitions de gouvernance et les pratiques réelles. La section 10.4 documente cette émergence dans les trois facultés de l'UMG et montre que les usages étudiants devancent toute régulation institutionnelle, ce qui illustre directement le *design-reality gap* théorisé par Heeks [-@heeks_information_2002]. Une politique qui investirait dans l'IA sans avoir d'abord stabilisé la transformation des deux premiers étages ne produirait ni appropriation ni gains mesurables, elle produirait de la communication institutionnelle et un surcroît d'inégalité entre les agents déjà à l'aise avec le numérique et ceux qui ne le sont pas encore.
+
+L'analyse gagne en profondeur lorsqu'on applique à ce troisième étage le modèle d'alignement stratégique de Henderson et Venkatraman [-@henderson_strategic_1993]. Leur grille distingue quatre domaines, la stratégie métier, la stratégie informatique, l'infrastructure et les processus métier, l'infrastructure et les processus informatiques. Un alignement effectif suppose que ces quatre domaines évoluent en cohérence. L'arrivée de l'intelligence artificielle générative dans les amphithéâtres malgaches crée une désynchronisation immédiate entre les quatre quadrants. La stratégie métier, c'est-à-dire les orientations pédagogiques de l'UMG, n'a pas intégré l'IA comme variable d'enseignement ni d'évaluation. La stratégie informatique, entendue comme politique numérique formalisée de l'établissement, ne comporte aucune charte d'usage, aucune ligne directrice sur l'intégrité académique assistée par IA, aucun dispositif de régulation. Les processus métier (modalités d'examen, consignes de mémoire, grilles d'évaluation) restent calibrés sur des productions supposées humaines. Les processus informatiques mis à disposition des enseignants et des étudiants n'intègrent aucune ressource officielle ni aucun accompagnement formation. Dans ce quadrillage vacant, un acteur tiers est entré sans autorisation, l'étudiant qui utilise ChatGPT, Gemini ou Claude pour produire devoirs et mémoires. L'IA ne désaligne pas le système universitaire malgache, elle expose et accélère un désalignement antérieur que la gouvernance n'avait pas eu à nommer tant que le choc technologique restait mesuré.
+
+Pour les enseignants-chercheurs, cette désynchronisation prend la forme d'un défi d'évaluation inédit. Un cours construit sur une dissertation comme mode d'évaluation perd une partie de son sens lorsque n'importe quelle dissertation peut transiter par un modèle de langage en quelques secondes. L'enseignant se trouve placé devant un triple choix qu'il doit arbitrer seul, faute de cadre institutionnel. Renforcer les modalités de contrôle synchrone et orales, accepter l'IA comme outil d'aide et reconfigurer les consignes en conséquence, ou maintenir les modalités existantes en feignant d'ignorer le phénomène. Les trois choix modifient silencieusement les processus métier, ce qui accentue encore la rupture d'alignement avec la stratégie institutionnelle qui, elle, n'a pas changé. L'IA devient alors un accélérateur de disruption stratégique. Elle ne crée pas la rupture entre pôle stratégique et pôle de terrain, elle comprime dans un intervalle de quelques mois un désalignement que la gestion papier avait dilué sur plusieurs décennies. Huet [-@huet_intelligence_2024] fait exactement ce constat pour l'enseignement supérieur africain, une opportunité de renforcement de la formation et de la gestion universitaires qui se retourne en facteur d'aggravation du *design-reality gap* tant que la gouvernance tarde à se saisir du sujet.
 
 Ces spécificités sont de trois ordres. Les contraintes matérielles malgaches pèsent plus lourd que dans la plupart des cas comparables. Le score {{B5_MOY}} sur l'alimentation électrique et le score {{B2_MOY}} sur la connexion internet mesurent une précarité que les études maghrébines ou ouest-africaines récentes ne connaissent pas au même degré. {{VERBATIM_2_3}} La fragmentation institutionnelle entre le ministère de l'Enseignement supérieur, la présidence d'université et les composantes de l'établissement produit ensuite une diffusion lente et parfois contradictoire des décisions numériques. Enfin, le coût relatif de l'accès aux outils numériques, rapporté au pouvoir d'achat du personnel universitaire, continue de freiner une partie des usages que d'autres contextes francophones considèrent comme acquis. Ces trois contraintes n'invalident pas nos résultats, elles en modulent la portée : ce que nous décrivons est un cas limite sur lequel les principes théoriques se vérifient avec encore plus d'acuité qu'ailleurs.
 
