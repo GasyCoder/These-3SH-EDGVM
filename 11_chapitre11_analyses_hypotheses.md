@@ -12,14 +12,14 @@ Les deux chapitres précédents ont présenté les résultats descriptifs. Celui
 
 ### 11.1.1 Test de H1 : gestion pédagogique vs administrative
 
-H1 postule que le numérique transforme d'abord les modes de coordination et les pratiques de travail quotidiennes, avant de modifier les processus formels. Les scores C_SCORE et D_SCORE ont été comparés au sein du meme échantillon.
+H1 postule que le numérique transforme d'abord les modes de coordination et les pratiques de travail quotidiennes, avant de modifier les processus formels. Les scores Score pédagogique et Score administratif ont été comparés au sein du meme échantillon.
 
-: Tableau 33 : Comparaison C_SCORE vs D_SCORE (test apparié)
+: Tableau 33 : Comparaison Score pédagogique vs Score administratif (test apparié)
 
 | Score | Moy. | É.T. | Diff. | Test | Stat. | *p* | *d* |
 |:------|:----:|:----:|:-----:|:-----|:-----:|:---:|:---:|
-| C_SCORE (pédagogique) | {{C_MOY}} | {{C_ET}} | | | | | |
-| D_SCORE (administrative) | {{D_MOY}} | {{D_ET}} | {{DIFF_H1}} | {{TEST_H1}} | {{STAT_H1}} | {{P_H1}} | {{D_H1}} |
+| Score pédagogique (pédagogique) | {{C_MOY}} | {{C_ET}} | | | | | |
+| Score administratif (administrative) | {{D_MOY}} | {{D_ET}} | {{DIFF_H1}} | {{TEST_H1}} | {{STAT_H1}} | {{P_H1}} | {{D_H1}} |
 
 {{COMMENTAIRE_H1}}
 
@@ -29,13 +29,13 @@ H1 postule que le numérique transforme d'abord les modes de coordination et les
 
 | | B | C | D | E | F | G | I |
 |:--|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| B_SCORE | 1 | | | | | | |
-| C_SCORE | {{R_BC}} | 1 | | | | | |
-| D_SCORE | {{R_BD}} | {{R_CD}} | 1 | | | | |
-| E_SCORE | {{R_BE}} | {{R_CE}} | {{R_DE}} | 1 | | | |
-| F_SCORE | {{R_BF}} | {{R_CF}} | {{R_DF}} | {{R_EF}} | 1 | | |
-| G_SCORE | {{R_BG}} | {{R_CG}} | {{R_DG}} | {{R_EG}} | {{R_FG}} | 1 | |
-| I_SCORE | {{R_BI}} | {{R_CI}} | {{R_DI}} | {{R_EI}} | {{R_FI}} | {{R_GI}} | 1 |
+| Score infrastructure | 1 | | | | | | |
+| Score pédagogique | {{R_BC}} | 1 | | | | | |
+| Score administratif | {{R_BD}} | {{R_CD}} | 1 | | | | |
+| Score compétences | {{R_BE}} | {{R_CE}} | {{R_DE}} | 1 | | | |
+| Score organisationnel | {{R_BF}} | {{R_CF}} | {{R_DF}} | {{R_EF}} | 1 | | |
+| Score appropriation | {{R_BG}} | {{R_CG}} | {{R_DG}} | {{R_EG}} | {{R_FG}} | 1 | |
+| Score gouvernance | {{R_BI}} | {{R_CI}} | {{R_DI}} | {{R_EI}} | {{R_FI}} | {{R_GI}} | 1 |
 
 *\*p < 0.05 ; \*\*p < 0.01 ; \*\*\*p < 0.001*
 
@@ -54,49 +54,49 @@ H1 postule que le numérique transforme d'abord les modes de coordination et les
 | Multicolinéarité | VIF | {{VIF}} | {{VIF_V}} |
 | Indépendance résidus | Durbin-Watson | {{DW}} | {{DW_V}} |
 
-### 11.2.2 Test de H2 : régression hiérarchique sur C_SCORE
+### 11.2.2 Test de H2 : régression hiérarchique sur Score pédagogique
 
 H2 postule que les facteurs organisationnels et humains expliquent davantage les variations de pratiques que les facteurs matériels.
 
-: Tableau 36 : Régression hiérarchique, VD = C_SCORE
+: Tableau 36 : Régression hiérarchique, VD = Score pédagogique
 
 | Bloc | Variables | R² | ΔR² | ΔF | *p* (ΔF) |
 |:-----|:---------|:---:|:---:|:--:|:---------:|
 | 1 | Controle (A1, A2, A5) | {{R2_1C}} | {{DR2_1C}} | {{DF_1C}} | {{PF_1C}} |
-| 2 | + B_SCORE (matériels) | {{R2_2C}} | {{DR2_2C}} | {{DF_2C}} | {{PF_2C}} |
-| 3 | + E_SCORE (humains) | {{R2_3C}} | {{DR2_3C}} | {{DF_3C}} | {{PF_3C}} |
-| 4 | + F_SCORE (organisationnels) | {{R2_4C}} | {{DR2_4C}} | {{DF_4C}} | {{PF_4C}} |
+| 2 | + Score infrastructure (matériels) | {{R2_2C}} | {{DR2_2C}} | {{DF_2C}} | {{PF_2C}} |
+| 3 | + Score compétences (humains) | {{R2_3C}} | {{DR2_3C}} | {{DF_3C}} | {{PF_3C}} |
+| 4 | + Score organisationnel (organisationnels) | {{R2_4C}} | {{DR2_4C}} | {{DF_4C}} | {{PF_4C}} |
 
-: Tableau 37 : Coefficients du modèle final (VD = C_SCORE)
+: Tableau 37 : Coefficients du modèle final (VD = Score pédagogique)
 
 | Prédicteur | B | β | *t* | *p* |
 |:-----------|:---:|:---:|:---:|:---:|
 | (Constante) | {{B0_C}} | | {{T0_C}} | {{P0_C}} |
-| B_SCORE | {{B_B_C}} | {{BETA_B_C}} | {{T_B_C}} | {{P_B_C}} |
-| E_SCORE | {{B_E_C}} | {{BETA_E_C}} | {{T_E_C}} | {{P_E_C}} |
-| F_SCORE | {{B_F_C}} | {{BETA_F_C}} | {{T_F_C}} | {{P_F_C}} |
+| Score infrastructure | {{B_B_C}} | {{BETA_B_C}} | {{T_B_C}} | {{P_B_C}} |
+| Score compétences | {{B_E_C}} | {{BETA_E_C}} | {{T_E_C}} | {{P_E_C}} |
+| Score organisationnel | {{B_F_C}} | {{BETA_F_C}} | {{T_F_C}} | {{P_F_C}} |
 
 {{COMMENTAIRE_REG_C}}
 
-### 11.2.3 Régression hiérarchique sur D_SCORE
+### 11.2.3 Régression hiérarchique sur Score administratif
 
-: Tableau 38 : Régression hiérarchique, VD = D_SCORE
+: Tableau 38 : Régression hiérarchique, VD = Score administratif
 
 | Bloc | Variables | R² | ΔR² | ΔF | *p* (ΔF) |
 |:-----|:---------|:---:|:---:|:--:|:---------:|
 | 1 | Controle (A1, A2, A5) | {{R2_1D}} | {{DR2_1D}} | {{DF_1D}} | {{PF_1D}} |
-| 2 | + B_SCORE | {{R2_2D}} | {{DR2_2D}} | {{DF_2D}} | {{PF_2D}} |
-| 3 | + E_SCORE | {{R2_3D}} | {{DR2_3D}} | {{DF_3D}} | {{PF_3D}} |
-| 4 | + F_SCORE | {{R2_4D}} | {{DR2_4D}} | {{DF_4D}} | {{PF_4D}} |
+| 2 | + Score infrastructure | {{R2_2D}} | {{DR2_2D}} | {{DF_2D}} | {{PF_2D}} |
+| 3 | + Score compétences | {{R2_3D}} | {{DR2_3D}} | {{DF_3D}} | {{PF_3D}} |
+| 4 | + Score organisationnel | {{R2_4D}} | {{DR2_4D}} | {{DF_4D}} | {{PF_4D}} |
 
-: Tableau 39 : Coefficients du modèle final (VD = D_SCORE)
+: Tableau 39 : Coefficients du modèle final (VD = Score administratif)
 
 | Prédicteur | B | β | *t* | *p* |
 |:-----------|:---:|:---:|:---:|:---:|
 | (Constante) | {{B0_D}} | | {{T0_D}} | {{P0_D}} |
-| B_SCORE | {{B_B_D}} | {{BETA_B_D}} | {{T_B_D}} | {{P_B_D}} |
-| E_SCORE | {{B_E_D}} | {{BETA_E_D}} | {{T_E_D}} | {{P_E_D}} |
-| F_SCORE | {{B_F_D}} | {{BETA_F_D}} | {{T_F_D}} | {{P_F_D}} |
+| Score infrastructure | {{B_B_D}} | {{BETA_B_D}} | {{T_B_D}} | {{P_B_D}} |
+| Score compétences | {{B_E_D}} | {{BETA_E_D}} | {{T_E_D}} | {{P_E_D}} |
+| Score organisationnel | {{B_F_D}} | {{BETA_F_D}} | {{T_F_D}} | {{P_F_D}} |
 
 {{COMMENTAIRE_REG_D}}
 
@@ -108,11 +108,11 @@ H2 postule que les facteurs organisationnels et humains expliquent davantage les
 
 ### 11.3.1 Test de H3 : médiation (modèle 4 de Hayes)
 
-H3 postule que la réussite de la transformation numérique dépend de la clarté des règles, de l'organisation du travail et de l'accompagnement humain, et que cet effet transite par l'appropriation (G_USE_SCORE).
+H3 postule que la réussite de la transformation numérique dépend de la clarté des règles, de l'organisation du travail et de l'accompagnement humain, et que cet effet transite par l'appropriation (Score d'usage).
 
 La procédure de médiation de @hayes_mediation_2013 (modèle 4) a été mise en œuvre sous Python via `pingouin.mediation_analysis()` et sous Jamovi v.2.6 via le module jAMM, avec 5000 rééchantillonnages bootstrap et intervalles de confiance à 95 %.
 
-: Tableau 40 : Analyse de médiation (modèle 4), VD = C_SCORE
+: Tableau 40 : Analyse de médiation (modèle 4), VD = Score pédagogique
 
 | Chemin | Coeff. | SE | *t* | *p* | IC 95 % |
 |:-------|:------:|:--:|:---:|:---:|:-------:|
@@ -124,7 +124,7 @@ La procédure de médiation de @hayes_mediation_2013 (modèle 4) a été mise en
 
 {{COMMENTAIRE_MED_C}}
 
-: Tableau 41 : Analyse de médiation (modèle 4), VD = D_SCORE
+: Tableau 41 : Analyse de médiation (modèle 4), VD = Score administratif
 
 | Chemin | Coeff. | SE | *t* | *p* | IC 95 % |
 |:-------|:------:|:--:|:---:|:---:|:-------:|

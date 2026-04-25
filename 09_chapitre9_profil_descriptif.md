@@ -68,7 +68,7 @@ La section E du questionnaire mesure les compétences numériques perçues.
 | E3 | Résolution problèmes techniques | {{E3_MOY}} | {{E3_ET}} | {{E3_ACC}} |
 | E4 | Aisance plateformes numériques | {{E4_MOY}} | {{E4_ET}} | {{E4_ACC}} |
 | E5 | Ouverture nouveaux outils | {{E5_MOY}} | {{E5_ET}} | {{E5_ACC}} |
-| **E_SCORE** | **Score composite** | **{{E_MOY}}** | **{{E_ET}}** | |
+| **Score compétences** | **Score composite** | **{{E_MOY}}** | **{{E_ET}}** | |
 
 {{COMMENTAIRE_COMPETENCES}}
 
@@ -86,7 +86,7 @@ La section B mesure la perception de l'infrastructure et des équipements.
 | B4 | Support technique accessible | {{B4_MOY}} | {{B4_ET}} | {{B4_ACC}} |
 | B5 | Alimentation électrique stable | {{B5_MOY}} | {{B5_ET}} | {{B5_ACC}} |
 | B6 | Équipements numériques salles | {{B6_MOY}} | {{B6_ET}} | {{B6_ACC}} |
-| **B_SCORE** | **Score composite** | **{{B_MOY}}** | **{{B_ET}}** | |
+| **Score infrastructure** | **Score composite** | **{{B_MOY}}** | **{{B_ET}}** | |
 
 {{COMMENTAIRE_INFRA}}
 
@@ -116,13 +116,13 @@ La cohérence interne de chaque échelle a été vérifiée par l'alpha de Cronb
 
 | Score | Moy. | É.T. | Méd. | Min. | Max. |
 |:------|:----:|:----:|:----:|:----:|:----:|
-| B_SCORE (infrastructure) | {{B_MOY}} | {{B_ET}} | {{B_MED}} | {{B_MIN}} | {{B_MAX}} |
-| C_SCORE (gestion pédagogique) | {{C_MOY}} | {{C_ET}} | {{C_MED}} | {{C_MIN}} | {{C_MAX}} |
-| D_SCORE (gestion administrative) | {{D_MOY}} | {{D_ET}} | {{D_MED}} | {{D_MIN}} | {{D_MAX}} |
-| E_SCORE (compétences) | {{E_MOY}} | {{E_ET}} | {{E_MED}} | {{E_MIN}} | {{E_MAX}} |
-| F_SCORE (organisationnels) | {{F_MOY}} | {{F_ET}} | {{F_MED}} | {{F_MIN}} | {{F_MAX}} |
-| G_SCORE (appropriation) | {{G_MOY}} | {{G_ET}} | {{G_MED}} | {{G_MIN}} | {{G_MAX}} |
-| I_SCORE (gouvernance) | {{I_MOY}} | {{I_ET}} | {{I_MED}} | {{I_MIN}} | {{I_MAX}} |
+| Score infrastructure (infrastructure) | {{B_MOY}} | {{B_ET}} | {{B_MED}} | {{B_MIN}} | {{B_MAX}} |
+| Score pédagogique (gestion pédagogique) | {{C_MOY}} | {{C_ET}} | {{C_MED}} | {{C_MIN}} | {{C_MAX}} |
+| Score administratif (gestion administrative) | {{D_MOY}} | {{D_ET}} | {{D_MED}} | {{D_MIN}} | {{D_MAX}} |
+| Score compétences (compétences) | {{E_MOY}} | {{E_ET}} | {{E_MED}} | {{E_MIN}} | {{E_MAX}} |
+| Score organisationnel (organisationnels) | {{F_MOY}} | {{F_ET}} | {{F_MED}} | {{F_MIN}} | {{F_MAX}} |
+| Score appropriation (appropriation) | {{G_MOY}} | {{G_ET}} | {{G_MED}} | {{G_MIN}} | {{G_MAX}} |
+| Score gouvernance (gouvernance) | {{I_MOY}} | {{I_ET}} | {{I_MED}} | {{I_MIN}} | {{I_MAX}} |
 
 {{COMMENTAIRE_SCORES}}
 
@@ -132,11 +132,11 @@ La cohérence interne de chaque échelle a été vérifiée par l'alpha de Cronb
 
 | Score | Enseignants | PAT | Étudiants | Responsables | *F* | *p* |
 |:------|:----------:|:---:|:---------:|:------------:|:---:|:---:|
-| B_SCORE | {{B_ENS}} | {{B_PATS}} | {{B_ETU}} | {{B_RESP}} | {{F_B}} | {{P_B}} |
-| C_SCORE | {{C_ENS}} | {{C_PATS}} | {{C_ETU}} | {{C_RESP}} | {{F_C}} | {{P_C}} |
-| D_SCORE | {{D_ENS}} | {{D_PATS}} | {{D_ETU}} | {{D_RESP}} | {{F_D}} | {{P_D}} |
-| E_SCORE | {{E_ENS}} | {{E_PATS}} | {{E_ETU}} | {{E_RESP}} | {{F_E}} | {{P_E}} |
-| G_SCORE | {{G_ENS}} | {{G_PATS}} | {{G_ETU}} | {{G_RESP}} | {{F_G}} | {{P_G}} |
+| Score infrastructure | {{B_ENS}} | {{B_PATS}} | {{B_ETU}} | {{B_RESP}} | {{F_B}} | {{P_B}} |
+| Score pédagogique | {{C_ENS}} | {{C_PATS}} | {{C_ETU}} | {{C_RESP}} | {{F_C}} | {{P_C}} |
+| Score administratif | {{D_ENS}} | {{D_PATS}} | {{D_ETU}} | {{D_RESP}} | {{F_D}} | {{P_D}} |
+| Score compétences | {{E_ENS}} | {{E_PATS}} | {{E_ETU}} | {{E_RESP}} | {{F_E}} | {{P_E}} |
+| Score appropriation | {{G_ENS}} | {{G_PATS}} | {{G_ETU}} | {{G_RESP}} | {{F_G}} | {{P_G}} |
 
 *Note : Post-hoc de Tukey si p < 0.05.*
 

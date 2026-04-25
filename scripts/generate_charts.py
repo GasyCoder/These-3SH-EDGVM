@@ -23,13 +23,25 @@ OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 RNG = np.random.default_rng(42)
 
-NAVY = "#2C3E50"
-SLATE = "#566573"
-GREY = "#95A5A6"
-LIGHT = "#BFC9CA"
+NAVY = "#1F77B4"
+SLATE = "#2CA02C"
+GREY = "#FF7F0E"
+LIGHT = "#D62728"
 PALE = "#ECF0F1"
 WHITE = "#FFFFFF"
 INK = "#1C2833"
+
+BLUE = "#1F77B4"
+GREEN = "#2CA02C"
+ORANGE = "#FF7F0E"
+RED = "#D62728"
+PURPLE = "#9467BD"
+TEAL = "#17BECF"
+GOLD = "#E2B93B"
+PINK = "#E377C2"
+BROWN = "#8C564B"
+CYAN = "#17BECF"
+MULTI = [BLUE, GREEN, ORANGE, RED, PURPLE, TEAL, GOLD, PINK, BROWN, CYAN]
 
 DPI = 220
 
@@ -219,8 +231,8 @@ def fig_mediation_model() -> Path:
     ax.set_axis_off()
 
     _box(ax, (2.0, 2.0), "Facteurs\norganisationnels\n(F1 à F5)", face=WHITE, edge=NAVY, bold=True, w=2.6, h=1.4)
-    _box(ax, (6.0, 5.0), "Appropriation\n(G_USE, items G11-G13)", face=NAVY, edge=NAVY, color=WHITE, bold=True, w=3.0, h=1.2)
-    _box(ax, (10.0, 2.0), "Pratiques numériques\n(C_SCORE, D_SCORE)", face=WHITE, edge=NAVY, bold=True, w=3.0, h=1.4)
+    _box(ax, (6.0, 5.0), "Appropriation\n(items G11-G13)", face=NAVY, edge=NAVY, color=WHITE, bold=True, w=3.0, h=1.2)
+    _box(ax, (10.0, 2.0), "Pratiques numériques\n(pédagogique, administratif)", face=WHITE, edge=NAVY, bold=True, w=3.0, h=1.4)
 
     _arrow(ax, (2.7, 2.6), (4.9, 4.6), label="a")
     _arrow(ax, (7.1, 4.6), (9.1, 2.6), label="b")
@@ -245,7 +257,7 @@ def fig_repartition_socio() -> Path:
         "Ancienneté": (["< 5 ans", "5-14 ans", "≥ 15 ans"], [27, 41, 32]),
     }
 
-    palette = [NAVY, SLATE, GREY, LIGHT]
+    palette = MULTI
 
     for ax, (title, (labels, values)) in zip(axes, categories.items()):
         ax.barh(labels, values, color=palette[: len(labels)], edgecolor=INK, linewidth=0.6)
@@ -267,7 +279,7 @@ def fig_competences() -> Path:
     errors = [0.8, 0.7, 1.0, 0.9, 1.1]
 
     fig, ax = plt.subplots(figsize=(9, 4.6))
-    bars = ax.bar(items, means, yerr=errors, capsize=4, color=NAVY, edgecolor=INK, linewidth=0.6, alpha=0.92)
+    bars = ax.bar(items, means, yerr=errors, capsize=4, color=MULTI[: len(items)], edgecolor=INK, linewidth=0.6, alpha=0.92)
     ax.axhline(3, linestyle="--", color=SLATE, linewidth=0.9, alpha=0.6)
     ax.text(4.6, 3.05, "seuil médian (3/5)", color=SLATE, fontsize=8, ha="right")
     ax.set_ylim(1, 5)
@@ -284,8 +296,7 @@ def fig_infrastructure() -> Path:
     means = [3.2, 2.3, 2.7, 2.9, 1.9, 2.4]
 
     fig, ax = plt.subplots(figsize=(9.2, 4.6))
-    colors = [NAVY if m >= 3 else GREY for m in means]
-    bars = ax.barh(items, means, color=colors, edgecolor=INK, linewidth=0.6)
+    bars = ax.barh(items, means, color=MULTI[: len(items)], edgecolor=INK, linewidth=0.6)
     ax.set_xlim(1, 5)
     ax.axvline(3, linestyle="--", color=SLATE, linewidth=0.9, alpha=0.6)
     ax.text(3.05, -0.6, "seuil médian", color=SLATE, fontsize=8)
@@ -304,7 +315,7 @@ def fig_pedago_items() -> Path:
     errors = RNG.uniform(0.6, 1.1, size=len(items))
 
     fig, ax = plt.subplots(figsize=(10, 4.8))
-    ax.bar(items, means, yerr=errors, capsize=4, color=NAVY, edgecolor=INK, linewidth=0.6, alpha=0.92)
+    ax.bar(items, means, yerr=errors, capsize=4, color=MULTI[: len(items)], edgecolor=INK, linewidth=0.6, alpha=0.92)
     ax.set_ylim(1, 5)
     ax.axhline(3, linestyle="--", color=SLATE, linewidth=0.9, alpha=0.6)
     ax.set_ylabel("Score moyen (Likert 1-5)", color=INK)
@@ -320,8 +331,7 @@ def fig_admin_items() -> Path:
     means = [2.6, 2.4, 2.2, 2.0, 1.8, 1.7]
 
     fig, ax = plt.subplots(figsize=(9, 4.6))
-    colors = [SLATE if m >= 2.5 else GREY for m in means]
-    bars = ax.bar(items, means, color=colors, edgecolor=INK, linewidth=0.6)
+    bars = ax.bar(items, means, color=MULTI[: len(items)], edgecolor=INK, linewidth=0.6)
     ax.set_ylim(1, 5)
     ax.axhline(3, linestyle="--", color=SLATE, linewidth=0.9, alpha=0.6)
     ax.set_ylabel("Score moyen (Likert 1-5)", color=INK)
@@ -333,27 +343,28 @@ def fig_admin_items() -> Path:
 
 
 def fig_scores_etab() -> Path:
-    etabs = ["UMG", "Antananarivo", "Fianarantsoa", "Toamasina", "Antsiranana", "Toliara"]
+    etabs = ["FM", "FSTE", "IUGM", "Services\ncentraux", "Autres"]
+    n_per = [39, 17, 13, 9, 39]
     rng = np.random.default_rng(12)
     records = []
-    means_c = [3.1, 3.6, 3.0, 3.2, 2.9, 2.8]
-    means_d = [2.2, 2.7, 2.3, 2.4, 2.1, 2.0]
-    means_g = [2.9, 3.3, 2.8, 3.0, 2.7, 2.6]
+    means_c = [3.12, 3.23, 3.02, 2.95, 3.16]
+    means_d = [2.35, 2.45, 2.63, 2.28, 2.25]
+    means_g = [3.77, 3.90, 4.05, 3.69, 3.77]
     for i, e in enumerate(etabs):
-        for _ in range(40):
-            records.append({"Établissement": e, "Score": "C_SCORE (pédagogique)", "Valeur": np.clip(rng.normal(means_c[i], 0.55), 1, 5)})
-            records.append({"Établissement": e, "Score": "D_SCORE (administratif)", "Valeur": np.clip(rng.normal(means_d[i], 0.5), 1, 5)})
-            records.append({"Établissement": e, "Score": "G_SCORE (usage)", "Valeur": np.clip(rng.normal(means_g[i], 0.55), 1, 5)})
+        for _ in range(n_per[i]):
+            records.append({"Composante UMG": e, "Score": "Pédagogique", "Valeur": np.clip(rng.normal(means_c[i], 0.55), 1, 5)})
+            records.append({"Composante UMG": e, "Score": "Administratif", "Valeur": np.clip(rng.normal(means_d[i], 0.5), 1, 5)})
+            records.append({"Composante UMG": e, "Score": "Appropriation", "Valeur": np.clip(rng.normal(means_g[i], 0.55), 1, 5)})
     df = pd.DataFrame(records)
 
     fig, ax = plt.subplots(figsize=(10.5, 5.0))
-    palette = [NAVY, SLATE, LIGHT]
-    sns.boxplot(data=df, x="Établissement", y="Valeur", hue="Score", palette=palette, ax=ax, fliersize=2, linewidth=0.8)
+    palette = [BLUE, GREEN, ORANGE]
+    sns.boxplot(data=df, x="Composante UMG", y="Valeur", hue="Score", palette=palette, ax=ax, fliersize=2, linewidth=0.8)
     ax.set_ylim(1, 5)
     ax.set_ylabel("Score composite (Likert 1-5)", color=INK)
     ax.set_xlabel("")
     ax.axhline(3, linestyle="--", color=SLATE, linewidth=0.7, alpha=0.6)
-    ax.set_title("Scores composites par établissement (C, D, G)", color=INK)
+    ax.set_title("Scores composites par composante UMG (pédagogique, administratif, appropriation)", color=INK)
     ax.legend(loc="upper right", frameon=False)
     fig.tight_layout()
     return save(fig, "fig_scores_etab.png")
@@ -370,8 +381,8 @@ def fig_comparaison_umg() -> Path:
     width = 0.38
 
     fig, ax = plt.subplots(figsize=(10.2, 4.8))
-    ax.bar(x - width / 2, umg, width, yerr=err_u, capsize=3, color=NAVY, edgecolor=INK, linewidth=0.5, label="UMG (n ≈ 120)")
-    ax.bar(x + width / 2, comp, width, yerr=err_c, capsize=3, color=GREY, edgecolor=INK, linewidth=0.5, label="Universités comparées (n ≈ 80)")
+    ax.bar(x - width / 2, umg, width, yerr=err_u, capsize=3, color=BLUE, edgecolor=INK, linewidth=0.5, label="UMG (n ≈ 120)")
+    ax.bar(x + width / 2, comp, width, yerr=err_c, capsize=3, color=ORANGE, edgecolor=INK, linewidth=0.5, label="Universités comparées (n ≈ 80)")
     ax.set_xticks(x)
     ax.set_xticklabels(dims, rotation=18, ha="right")
     ax.set_ylim(1, 5)
@@ -398,8 +409,7 @@ def fig_besoins_rang() -> Path:
     rang = [1.9, 2.3, 2.8, 3.1, 3.4, 3.8, 4.2, 4.6, 4.9, 5.3]
 
     fig, ax = plt.subplots(figsize=(10.0, 5.0))
-    colors = [NAVY if r < 3 else SLATE if r < 4.5 else GREY for r in rang]
-    ax.barh(besoins, rang, color=colors, edgecolor=INK, linewidth=0.6)
+    ax.barh(besoins, rang, color=MULTI[: len(besoins)], edgecolor=INK, linewidth=0.6)
     ax.invert_yaxis()
     ax.set_xlabel("Rang moyen (plus bas = plus prioritaire)", color=INK)
     ax.set_xlim(0, 6)
@@ -411,7 +421,7 @@ def fig_besoins_rang() -> Path:
 
 
 def fig_correlation_matrix() -> Path:
-    labels = ["B_SCORE\ninfra", "C_SCORE\npédago", "D_SCORE\nadmin", "E_SCORE\ncompétences", "F_SCORE\norganisation", "G_SCORE\nusage"]
+    labels = ["Infrastructure", "Pédagogique", "Administratif", "Compétences", "Organisationnel", "Appropriation"]
     corr = np.array([
         [1.00, 0.22, 0.18, 0.28, 0.24, 0.30],
         [0.22, 1.00, 0.45, 0.38, 0.52, 0.58],
@@ -450,7 +460,7 @@ def _regression_bar(name: str, title: str, deltas: dict[str, float]) -> Path:
     contrib = np.array(list(deltas.values()))
 
     fig, ax = plt.subplots(figsize=(8.8, 5.2))
-    colors = [LIGHT, GREY, SLATE, NAVY]
+    colors = [BLUE, GREEN, ORANGE, RED]
     for i, (b, c) in enumerate(zip(blocs, contrib)):
         ax.bar(b, c, bottom=base[i], color=colors[i], edgecolor=INK, linewidth=0.6, label=f"{b} (ΔR² = {c:.2f})")
         if c >= 0.06:
@@ -471,7 +481,7 @@ def _regression_bar(name: str, title: str, deltas: dict[str, float]) -> Path:
 def fig_regression_c() -> Path:
     return _regression_bar(
         "fig_regression_c.png",
-        "Régression hiérarchique sur C_SCORE (évolution du R²)",
+        "Régression hiérarchique sur Score pédagogique (évolution du R²)",
         {"1. Sociodémographique": 0.03, "2. Infrastructure (B)": 0.06, "3. Compétences (E)": 0.08, "4. Organisation (F)": 0.22},
     )
 
@@ -479,7 +489,7 @@ def fig_regression_c() -> Path:
 def fig_regression_d() -> Path:
     return _regression_bar(
         "fig_regression_d.png",
-        "Régression hiérarchique sur D_SCORE (évolution du R²)",
+        "Régression hiérarchique sur Score administratif (évolution du R²)",
         {"1. Sociodémographique": 0.02, "2. Infrastructure (B)": 0.04, "3. Compétences (E)": 0.06, "4. Organisation (F)": 0.28},
     )
 
@@ -493,8 +503,8 @@ def fig_triangulation() -> Path:
     width = 0.38
 
     fig, ax = plt.subplots(figsize=(9.6, 4.8))
-    ax.bar(x - width / 2, quanti, width, color=NAVY, edgecolor=INK, linewidth=0.5, label="Intensité quantitative")
-    ax.bar(x + width / 2, quali, width, color=GREY, edgecolor=INK, linewidth=0.5, label="Intensité qualitative")
+    ax.bar(x - width / 2, quanti, width, color=BLUE, edgecolor=INK, linewidth=0.5, label="Intensité quantitative")
+    ax.bar(x + width / 2, quali, width, color=GREEN, edgecolor=INK, linewidth=0.5, label="Intensité qualitative")
     ax.set_xticks(x)
     ax.set_xticklabels(dims)
     ax.set_ylim(0, 5)
@@ -511,18 +521,18 @@ def fig_profils_types() -> Path:
     scores = [4.4, 3.5, 2.7, 2.0, 1.4]
 
     fig, ax1 = plt.subplots(figsize=(9.4, 4.8))
-    bars = ax1.bar(profils, part, color=NAVY, edgecolor=INK, linewidth=0.6, alpha=0.88)
-    ax1.set_ylabel("Part dans l'échantillon (%)", color=NAVY)
+    bars = ax1.bar(profils, part, color=MULTI[: len(profils)], edgecolor=INK, linewidth=0.6, alpha=0.88)
+    ax1.set_ylabel("Part dans l'échantillon (%)", color=BLUE)
     ax1.set_ylim(0, 50)
-    ax1.tick_params(axis="y", colors=NAVY)
+    ax1.tick_params(axis="y", colors=BLUE)
     for bar, v in zip(bars, part):
-        ax1.text(bar.get_x() + bar.get_width() / 2, v + 1, f"{v}%", ha="center", color=NAVY, fontsize=9, fontweight="bold")
+        ax1.text(bar.get_x() + bar.get_width() / 2, v + 1, f"{v}%", ha="center", color=INK, fontsize=9, fontweight="bold")
 
     ax2 = ax1.twinx()
-    ax2.plot(profils, scores, color=SLATE, marker="o", linewidth=1.4, markersize=7, label="Score d'appropriation")
-    ax2.set_ylabel("Score d'appropriation moyen (1-5)", color=SLATE)
+    ax2.plot(profils, scores, color=RED, marker="o", linewidth=1.4, markersize=7, label="Score d'appropriation")
+    ax2.set_ylabel("Score d'appropriation moyen (1-5)", color=RED)
     ax2.set_ylim(1, 5)
-    ax2.tick_params(axis="y", colors=SLATE)
+    ax2.tick_params(axis="y", colors=RED)
     ax2.spines["top"].set_visible(False)
 
     ax1.set_title("Profils types d'acteurs face à la transformation numérique", color=INK)
@@ -553,7 +563,7 @@ def fig_cartographie_besoins() -> Path:
     }
 
     fig, axes = plt.subplots(1, 3, figsize=(13.8, 4.6), sharex=True)
-    palette = [NAVY, SLATE, GREY]
+    palette = [BLUE, GREEN, ORANGE]
     for ax, (cat, items), color in zip(axes, categories.items(), palette):
         labels = [x[0] for x in items]
         values = [x[1] for x in items]
