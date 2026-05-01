@@ -1,0 +1,36 @@
+%% fig16 - Design reality gap UMG
+%% Source : adapté de Heeks (cadre canonique), Gkrimpizi 2022, Nurhas 2022, Ruhmland 2023
+flowchart TB
+    classDef design fill:#cfe2f3,stroke:#0b5394,color:#000
+    classDef reality fill:#f4cccc,stroke:#990000,color:#000
+    classDef gap fill:#fff2cc,stroke:#bf9000,color:#000
+
+    subgraph DSGN[Design prescrit]
+        D1[Plan strategique numerique 2023 2028]:::design
+        D2[Schema directeur DTIC]:::design
+        D3[Politique de competences numeriques]:::design
+        D4[ERP scolarite et bourses]:::design
+        D5[Reglementation MESUPRES]:::design
+    end
+
+    subgraph REAL[Realite UMG]
+        R1[Equipements heterogenes]:::reality
+        R2[Procedures bricolees]:::reality
+        R3[Competences variables]:::reality
+        R4[Outils peu interoperables]:::reality
+        R5[Ressources budgetaires limitees]:::reality
+    end
+
+    subgraph GAP[Ecart de design realite]
+        G1[Information : prescrit vs disponible]:::gap
+        G2[Technologie : standard vs deploye]:::gap
+        G3[Processus : decrit vs vecu]:::gap
+        G4[Objectifs : strategique vs operationnel]:::gap
+        G5[Personnel : forme vs disponible]:::gap
+        G6[Management : centralise vs reparti]:::gap
+        G7[Autres ressources : prevues vs accessibles]:::gap
+    end
+
+    DSGN --> GAP
+    REAL --> GAP
+    GAP --> ACTION[Actions prioritaires<br/>support proximite<br/>formation continue<br/>tableau de bord]

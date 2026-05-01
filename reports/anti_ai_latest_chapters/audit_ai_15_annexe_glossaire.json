@@ -1,0 +1,34 @@
+{
+  "score": 12,
+  "word_count": 840,
+  "findings_count": 3,
+  "findings": [
+    {
+      "rule_id": "VOCAB_notamment",
+      "category": "vocabulaire",
+      "severity": "medium",
+      "match": "'notamment' : 2x (3.7‰)",
+      "line": 0,
+      "context": "Sur 545 mots analysés",
+      "suggestion": "Le mot 'notamment' apparaît 2 fois (3.7 pour mille). Un humain varie davantage ses connecteurs."
+    },
+    {
+      "rule_id": "C01_en_effet",
+      "category": "connecteurs",
+      "severity": "low",
+      "match": "en effet",
+      "line": 21,
+      "context": "...ndépendante sur une variable dépendante en effet direct et effet indirect, ce dernier tr...",
+      "suggestion": "Acceptable ponctuellement mais surutilisé par les IA. Vérifier la fréquence"
+    },
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 33,
+      "context": "...nkatesh_user_2003]. Le modèle distingue par ailleurs quatre variables modératrices (genre, â...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    }
+  ]
+}

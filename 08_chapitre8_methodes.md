@@ -101,6 +101,10 @@ Le tableau 16 présente la répartition prévisionnelle des entretiens.
 | Acteurs institutionnels nationaux | 2-4 | MESupReS, AUF, partenaires projets numériques |
 | **Total** | **34-46** | |
 
+La figure M3 représente la logique d'échantillonnage mixte. Elle distingue la stratification du volet quantitatif et la sélection intentionnelle du volet qualitatif, tout en montrant le rôle des universités comparatives.
+
+![Figure M3 : Plan d'échantillonnage mixte](figures/fig_methodes_echantillonnage_mixte.png){width=100%}
+
 Le choix des personnes a interroger sera guidé par les résultats de la phase quantitative. Si le questionnaire révèle qu'un service présente un score d'usage anormalement élevé ou anormalement bas, ce service deviendra une cible prioritaire pour les entretiens. Si une catégorie d'acteurs se distingue par des réponses atypiques, des entretiens ciblés permettront de comprendre pourquoi. Cette articulation entre le quantitatif et le qualitatif est au coeur du design séquentiel explicatif [@creswell_designing_2018].
 
 ## 8.3 Pré-test et validation des instruments
@@ -117,7 +121,7 @@ La grille d'observation sera testée dans deux ou trois services pour vérifier 
 
 La collecte de données se déroule en deux phases principales, conformément au design séquentiel explicatif [@creswell_designing_2018].
 
-La première phase est quantitative. Elle commence par le pré-test du questionnaire, suivi de l'administration a grande échelle a l'UMG (200 a 300 répondants) puis dans les cinq autres universités (50 a 100 répondants). Cette phase doit durer entre deux et trois mois, en tenant compte des contraintes du calendrier universitaire. Il faut éviter les périodes d'examens, ou les enseignants et les administratifs sont débordés, et les vacances, ou une partie du personnel est absente.
+La première phase est quantitative. Elle commence par le pré-test du questionnaire, suivi de l'administration a grande échelle a l'UMG (300 a 400 répondants) puis dans les cinq autres universités (50 a 100 répondants). Cette phase doit durer entre deux et trois mois, en tenant compte des contraintes du calendrier universitaire. Il faut éviter les périodes d'examens, ou les enseignants et les administratifs sont débordés, et les vacances, ou une partie du personnel est absente.
 
 La deuxième phase est qualitative. Elle intervient après une première analyse des résultats quantitatifs, ce qui laisse un délai d'un a deux mois entre les deux phases. Les entretiens semi-directifs (30 a 40) et les observations sont conduits sur une période de deux a trois mois.
 
@@ -132,7 +136,7 @@ Le tableau 17 présente le chronogramme prévisionnel de la collecte de données
 | **Préparation** | Finalisation du questionnaire et du guide d'entretien | Mois 1 | 4 semaines |
 | | Pré-test des instruments (20 questionnaires, 3-5 entretiens pilotes) | Mois 2 | 3 semaines |
 | | Ajustement des instruments après pré-test | Mois 2 | 1 semaine |
-| **Phase 1 : Quantitative** | Administration du questionnaire a l'UMG (200-300 répondants) | Mois 3-4 | 6-8 semaines |
+| **Phase 1 : Quantitative** | Administration du questionnaire a l'UMG (300-400 répondants) | Mois 3-4 | 6-8 semaines |
 | | Administration du questionnaire dans les 5 universités comparatives (50-100 répondants) | Mois 4-5 | 4-6 semaines |
 | | Saisie, nettoyage et premières analyses descriptives | Mois 5-6 | 4 semaines |
 | **Transition** | Analyse des résultats quantitatifs et ajustement du guide d'entretien | Mois 6-7 | 3-4 semaines |
@@ -144,6 +148,10 @@ Le tableau 17 présente le chronogramme prévisionnel de la collecte de données
 
 *Note : Les mois sont indicatifs et seront ajustés en fonction du calendrier universitaire de l'UMG.*
 
+La figure M4 traduit ce chronogramme sous forme graphique. Elle rend visible la séquence QUAN -> QUAL et le caractère transversal de l'analyse documentaire.
+
+![Figure M4 : Chronogramme graphique de collecte et de traitement des données](figures/fig_methodes_chronogramme.png){width=100%}
+
 ## 8.5 Modalités d'administration
 
 L'administration du questionnaire pose des défis pratiques qu'il ne faut pas sous-estimer. Tous les répondants n'ont pas un ordinateur. Tous n'ont pas une connexion internet fiable. Certains n'ont pas d'adresse e-mail professionnelle. Proposer un questionnaire uniquement en ligne reviendrait a exclure une partie de la population cible, ce qui biaiserait les résultats.
@@ -152,7 +160,7 @@ La solution retenue est un mode d'administration mixte. Le questionnaire sera di
 
 A l'UMG, le questionnaire sera distribué par établissement, en coordination avec les responsables administratifs de chaque faculté ou école. Des créneaux seront prévus pour le remplissage assisté, dans les cas ou un répondant aurait besoin d'aide pour comprendre une question. Le chercheur, en sa qualité de membre de l'institution, mobilisera les relais institutionnels disponibles pour faciliter la distribution. Toutefois, la posture de recherche endogène impose une vigilance particulière. Un questionnaire distribué par un acteur interne pourrait inciter les répondants a surévaluer leurs pratiques numériques, par désirabilité sociale. Pour atténuer ce biais, le questionnaire sera anonyme et la confidentialité des réponses sera explicitement garantie dans le formulaire de consentement.
 
-Dans les cinq autres universités, l'administration sera coordonnée a distance, en s'appuyant sur des contacts institutionnels identifiés au préalable. Le questionnaire sera le meme que celui utilisé a l'UMG, avec quelques ajustements mineurs pour tenir compte des spécificités de chaque établissement.
+Dans les cinq autres universités, la procédure sera plus légère. L'administration sera coordonnée a distance, en s'appuyant sur des contacts institutionnels identifiés au préalable. Le questionnaire restera proche de celui utilisé a l'UMG ; seuls quelques ajustements tiendront compte des spécificités de chaque établissement.
 
 Les entretiens seront conduits en face a face, dans un lieu choisi par la personne interrogée, de préférence calme et confidentiel. Chaque entretien durera entre 45 minutes et une heure. Avec l'accord du participant, l'entretien sera enregistré et retranscrit intégralement. Si la personne refuse l'enregistrement, une prise de notes détaillée sera réalisée pendant l'entretien, complétée immédiatement après par un compte rendu étendu.
 
@@ -217,6 +225,10 @@ Le modèle 4 de médiation simple, tel que formalisé par @hayes_mediation_2013,
 L'effet indirect (a x b) sera estimé par bootstrap, avec 5000 rééchantillonnages et un intervalle de confiance a 95 %. Si l'intervalle de confiance ne contient pas zéro, l'effet indirect sera considéré comme significatif, ce qui confirmera le role médiateur de l'appropriation.
 
 Des analyses complémentaires pourront etre conduites avec les modèles 7 ou 14 de @hayes_mediation_2013 (médiation modérée), directement disponibles dans le module jAMM de Jamovi v.2.6, si des effets de modération sont suspectés (par exemple, le role modérateur de l'établissement ou de la catégorie d'acteur).
+
+La figure M5 synthétise le pipeline de traitement des données. Elle explicite la chaîne d'évidence qui relie les données brutes, les analyses quantitatives et qualitatives, puis la triangulation finale.
+
+![Figure M5 : Pipeline de traitement, d'analyse et de triangulation des données](figures/fig_methodes_pipeline_analyse.png){width=100%}
 
 ## 8.8 Analyse qualitative
 

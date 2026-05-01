@@ -1,0 +1,29 @@
+%% fig15 - Modèle de maturité numérique UMG (5 niveaux)
+%% Source : adapté de Tomte 2019, Fernandez 2023, Gkrimpizi 2022, Mukul 2023
+flowchart LR
+    classDef n1 fill:#fff2cc,stroke:#bf9000,color:#000
+    classDef n2 fill:#fce5cd,stroke:#b45f06,color:#000
+    classDef n3 fill:#dae8fc,stroke:#1c4587,color:#000
+    classDef n4 fill:#d9ead3,stroke:#274e13,color:#000
+    classDef n5 fill:#cfe2f3,stroke:#0b5394,color:#000
+
+    N1[Niveau 1<br/>Amorcage<br/>Usages disperses]:::n1 --> N2
+    N2[Niveau 2<br/>Structuration<br/>Coordination minimale]:::n2 --> N3
+    N3[Niveau 3<br/>Integration<br/>Processus documentes]:::n3 --> N4
+    N4[Niveau 4<br/>Pilotage<br/>Systemes interoperables]:::n4 --> N5
+    N5[Niveau 5<br/>Transformation<br/>Pilotage par les donnees]:::n5
+
+    subgraph DIM[Dimensions cles]
+        D1[Pedagogie]
+        D2[Administration]
+        D3[Gouvernance]
+        D4[Infrastructures]
+        D5[Competences]
+        D6[Donnees et qualite]
+    end
+
+    N1 -.evalue.-> DIM
+    N2 -.evalue.-> DIM
+    N3 -.evalue.-> DIM
+    N4 -.evalue.-> DIM
+    N5 -.evalue.-> DIM

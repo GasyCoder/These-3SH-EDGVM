@@ -1,0 +1,71 @@
+%% fig13 - Écosystème des acteurs de la transformation numérique de l'UMG
+%% Source : adapté de Mocquet 2014, AUF 2014, PNUD 2025, MESUPRES 2022
+flowchart TB
+    classDef pol fill:#fff2cc,stroke:#bf9000,stroke-width:1px,color:#000
+    classDef etab fill:#dae8fc,stroke:#1c4587,stroke-width:1px,color:#000
+    classDef serv fill:#d9ead3,stroke:#274e13,stroke-width:1px,color:#000
+    classDef usag fill:#f4cccc,stroke:#990000,stroke-width:1px,color:#000
+    classDef part fill:#e0d7f5,stroke:#5b3aa2,stroke-width:1px,color:#000
+
+    subgraph POL[Niveau politique national]
+        MESUPRES[MESUPRES]:::pol
+        MNUM[Ministère du Développement numérique]:::pol
+        PRESID[Présidence de la République]:::pol
+    end
+
+    subgraph ETAB[Niveau établissement UMG]
+        PRESUMG[Présidence UMG]:::etab
+        DTIC[Direction TIC UMG]:::etab
+        FAC[Facultés et écoles]:::etab
+        SCOL[Scolarités centrales et facultaires]:::etab
+        BIB[Bibliothèque universitaire]:::etab
+    end
+
+    subgraph SERV[Services et relais]
+        RTIC[Relais TIC de proximité]:::serv
+        REFP[Référents pédagogiques]:::serv
+        QUAL[Cellule qualité et démarche projet]:::serv
+        SECU[Cellule sécurité des SI]:::serv
+    end
+
+    subgraph USAG[Usagers]
+        ENS[Enseignants chercheurs]:::usag
+        ADM[Personnels administratifs]:::usag
+        ETU[Étudiants]:::usag
+    end
+
+    subgraph PART[Partenaires externes]
+        AUF[AUF iRENALA]:::part
+        AFD[AFD]:::part
+        PNUD[PNUD]:::part
+        BM[Banque mondiale]:::part
+        CAMES[CAMES]:::part
+        UNESCO[UNESCO]:::part
+        OPER[Opérateurs Orange Telma Airtel]:::part
+    end
+
+    PRESID --> MESUPRES
+    PRESID --> MNUM
+    MESUPRES --> PRESUMG
+    MNUM --> PRESUMG
+    PRESUMG --> DTIC
+    PRESUMG --> FAC
+    PRESUMG --> SCOL
+    PRESUMG --> BIB
+    DTIC --> RTIC
+    DTIC --> SECU
+    FAC --> REFP
+    SCOL --> QUAL
+    RTIC --> ENS
+    RTIC --> ADM
+    REFP --> ENS
+    QUAL --> ADM
+    SCOL --> ETU
+    BIB --> ETU
+    AUF --> DTIC
+    AFD --> PRESUMG
+    PNUD --> MESUPRES
+    BM --> MESUPRES
+    CAMES --> MESUPRES
+    UNESCO --> MESUPRES
+    OPER --> DTIC

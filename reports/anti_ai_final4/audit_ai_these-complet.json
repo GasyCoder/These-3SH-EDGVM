@@ -1,0 +1,16 @@
+{
+  "score": 0,
+  "word_count": 43677,
+  "findings_count": 1,
+  "findings": [
+    {
+      "rule_id": "STAT_monotone_sequence",
+      "category": "structure_stat",
+      "severity": "medium",
+      "match": "Phrases 1098-1102: longueurs [22, 17, 19, 15, 20]",
+      "line": 0,
+      "context": "Séquence de 5 phrases de longueur quasi identique",
+      "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
+    }
+  ]
+}

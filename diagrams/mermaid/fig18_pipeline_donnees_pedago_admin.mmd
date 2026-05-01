@@ -1,0 +1,72 @@
+%% fig18 - Pipeline de données pédagogiques et administratives UMG
+%% Source : adapté de Mocquet 2014, AUF 2014 (PGI Cocktail), Mission Laforgue 2011, Dudezert 2021
+flowchart LR
+    classDef ent fill:#fff2cc,stroke:#bf9000,color:#000
+    classDef proc fill:#dae8fc,stroke:#1c4587,color:#000
+    classDef stor fill:#d9ead3,stroke:#274e13,color:#000
+    classDef sec fill:#f4cccc,stroke:#990000,color:#000
+    classDef out fill:#cfe2f3,stroke:#0b5394,color:#000
+
+    subgraph IN[Entrees]
+        E1[Inscription etudiante]:::ent
+        E2[Donnees enseignants]:::ent
+        E3[Notes et examens]:::ent
+        E4[Bourses]:::ent
+        E5[RH agents]:::ent
+        E6[Finances]:::ent
+        E7[Bibliotheque et plateformes]:::ent
+    end
+
+    subgraph PRC[Traitements]
+        P1[Validation referentiel]:::proc
+        P2[Calcul moyennes et UE]:::proc
+        P3[Generation diplomes]:::proc
+        P4[Liquidation bourses]:::proc
+        P5[Paye et carriere]:::proc
+        P6[Comptabilite analytique]:::proc
+    end
+
+    subgraph ST[Stockage]
+        D1[(Dossier etudiant)]:::stor
+        D2[(Dossier RH)]:::stor
+        D3[(Coffre numerique diplomes)]:::stor
+        D4[(Donnees pedagogiques)]:::stor
+        D5[(Sauvegardes chiffrees)]:::stor
+    end
+
+    subgraph SEC[Securite et qualite]
+        S1[PSSI]:::sec
+        S2[Tracabilite logs]:::sec
+        S3[Anonymisation et RGPD compatibles]:::sec
+    end
+
+    subgraph OUTP[Sorties]
+        O1[Tableau de bord pilotage]:::out
+        O2[Reporting MESUPRES]:::out
+        O3[Acces etudiant ENT]:::out
+        O4[Restitutions enseignants]:::out
+    end
+
+    E1 --> P1 --> D1
+    E2 --> P5 --> D2
+    E3 --> P2 --> D4
+    E4 --> P4 --> D1
+    E5 --> P5 --> D2
+    E6 --> P6 --> D2
+    E7 --> P1 --> D4
+    D1 --> P3 --> D3
+    D1 --> O3
+    D4 --> O4
+    D1 --> O1
+    D2 --> O1
+    D3 --> O2
+    D4 --> O2
+
+    SEC --- D1
+    SEC --- D2
+    SEC --- D3
+    SEC --- D4
+    D5 --- D1
+    D5 --- D2
+    D5 --- D3
+    D5 --- D4

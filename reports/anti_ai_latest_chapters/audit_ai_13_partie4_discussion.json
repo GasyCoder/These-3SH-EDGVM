@@ -1,0 +1,34 @@
+{
+  "score": 1,
+  "word_count": 10432,
+  "findings_count": 3,
+  "findings": [
+    {
+      "rule_id": "STAT_monotone_sequence",
+      "category": "structure_stat",
+      "severity": "medium",
+      "match": "Phrases 143-147: longueurs [28, 29, 30, 25, 32]",
+      "line": 0,
+      "context": "Séquence de 5 phrases de longueur quasi identique",
+      "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
+    },
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 81,
+      "context": "...ans la littérature managériale rappelle par ailleurs que 85 % des emplois de 2030 n'existent...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    },
+    {
+      "rule_id": "C03_particulierement",
+      "category": "adverbes",
+      "severity": "low",
+      "match": "particulièrement",
+      "line": 139,
+      "context": "...rapidité des évolutions technologiques, particulièrement depuis l'arrivée de l'IA générative. Un...",
+      "suggestion": "Vérifier la fréquence. Acceptable si ponctuel, tic si systématique"
+    }
+  ]
+}

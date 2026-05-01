@@ -1,52 +1,6 @@
 {
-  "score": 8,
-  "word_count": 2109,
-  "findings_count": 5,
-  "findings": [
-    {
-      "rule_id": "STAT_monotone_sequence",
-      "category": "structure_stat",
-      "severity": "medium",
-      "match": "Phrases 26-30: longueurs [19, 26, 25, 20, 22]",
-      "line": 0,
-      "context": "Séquence de 5 phrases de longueur quasi identique",
-      "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
-    },
-    {
-      "rule_id": "C04_dune_part_dautre_part",
-      "category": "structure",
-      "severity": "low",
-      "match": "d'une part, et les systèmes d'évaluation et de suivi des parcours, d'autre part",
-      "line": 25,
-      "context": "... d'enseignement à distance et hybrides, d'une part, et les systèmes d'évaluation et de suivi des parcours, d'autre part.  ### 1.2.1 Enseignement à distance et ...",
-      "suggestion": "Acceptable si naturel. Vérifier que ce n'est pas systématique"
-    },
-    {
-      "rule_id": "C05_ecosystem",
-      "category": "metaphores",
-      "severity": "medium",
-      "match": "écosystème numérique",
-      "line": 33,
-      "context": "...antsoa_ecosysteme_nodate] proposent un \"écosystème numérique adaptatif\" pour la DFOAD, reconnaissant...",
-      "suggestion": "Buzzword IA. Préférer 'environnement', 'infrastructure', 'dispositif'"
-    },
-    {
-      "rule_id": "C07_souligner",
-      "category": "verbes",
-      "severity": "low",
-      "match": "soulignent que",
-      "line": 53,
-      "context": "...apier\" dans l'enseignement supérieur et soulignent que la transition est autant organisationne...",
-      "suggestion": "Surutilisé par les IA. Varier avec 'insiste sur', 'fait valoir', 'note'"
-    },
-    {
-      "rule_id": "C05_levier",
-      "category": "metaphores",
-      "severity": "medium",
-      "match": "levier de",
-      "line": 67,
-      "context": "... intégrant la dimension numérique comme levier de transparence. La question qui se pose e...",
-      "suggestion": "Métaphore IA fréquente. Dire 'moyen', 'outil', 'facteur'"
-    }
-  ]
+  "score": 0,
+  "word_count": 3458,
+  "findings_count": 0,
+  "findings": []
 }

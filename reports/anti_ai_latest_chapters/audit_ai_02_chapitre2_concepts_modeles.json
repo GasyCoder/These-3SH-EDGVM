@@ -1,0 +1,61 @@
+{
+  "score": 5,
+  "word_count": 3204,
+  "findings_count": 6,
+  "findings": [
+    {
+      "rule_id": "STAT_monotone_sequence",
+      "category": "structure_stat",
+      "severity": "medium",
+      "match": "Phrases 129-133: longueurs [17, 17, 15, 15, 18]",
+      "line": 0,
+      "context": "Séquence de 5 phrases de longueur quasi identique",
+      "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
+    },
+    {
+      "rule_id": "C03_particulierement",
+      "category": "adverbes",
+      "severity": "low",
+      "match": "particulièrement",
+      "line": 17,
+      "context": "... Cette distinction en trois niveaux est particulièrement éclairante pour les universités malgach...",
+      "suggestion": "Vérifier la fréquence. Acceptable si ponctuel, tic si systématique"
+    },
+    {
+      "rule_id": "C07_souligner",
+      "category": "verbes",
+      "severity": "low",
+      "match": "soulignent que",
+      "line": 21,
+      "context": "...ld et al. [-@fitzgerald_embracing_2014] soulignent que la transformation numérique est devenue...",
+      "suggestion": "Surutilisé par les IA. Varier avec 'insiste sur', 'fait valoir', 'note'"
+    },
+    {
+      "rule_id": "C07_souligner",
+      "category": "verbes",
+      "severity": "low",
+      "match": "souligne l'importance",
+      "line": 37,
+      "context": "... sous l'angle économique et managérial, souligne l'importance des instruments de pilotage partagés en...",
+      "suggestion": "Surutilisé par les IA. Varier avec 'insiste sur', 'fait valoir', 'note'"
+    },
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 63,
+      "context": "...es représentations du numérique varient par ailleurs selon les positions occupées dans l'ins...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    },
+    {
+      "rule_id": "C03_particulierement",
+      "category": "adverbes",
+      "severity": "low",
+      "match": "particulièrement",
+      "line": 67,
+      "context": "... organisationnels. Trois approches sont particulièrement pertinentes pour cette recherche : le T...",
+      "suggestion": "Vérifier la fréquence. Acceptable si ponctuel, tic si systématique"
+    }
+  ]
+}

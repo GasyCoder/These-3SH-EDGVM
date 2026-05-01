@@ -1,0 +1,16 @@
+{
+  "score": 5,
+  "word_count": 804,
+  "findings_count": 1,
+  "findings": [
+    {
+      "rule_id": "VOCAB_également",
+      "category": "vocabulaire",
+      "severity": "medium",
+      "match": "'également' : 2x (3.7‰)",
+      "line": 0,
+      "context": "Sur 541 mots analysés",
+      "suggestion": "Le mot 'également' apparaît 2 fois (3.7 pour mille). Un humain varie davantage ses connecteurs."
+    }
+  ]
+}

@@ -42,6 +42,10 @@ Le tableau 7 présente les logiciels utilisés pour la collecte, le traitement e
 | Pandoc + citeproc | v.3.x | Conversion Markdown vers DOCX avec citations APA 7 | Rédaction |
 | Audacity | Libre | Nettoyage audio des enregistrements si nécessaire | Retranscription |
 
+La figure M1 synthétise l'écosystème matériel et logiciel mobilisé. Elle montre que les outils ne sont pas juxtaposés mais organisés en chaîne : collecte, stockage sécurisé, analyse et restitution.
+
+![Figure M1 : Écosystème des matériels et outils de recherche](figures/fig_methodes_ecosysteme_outils.png){width=100%}
+
 ## 7.3 Ressources de connectivité et infrastructure
 
 La conduite de la recherche dans le contexte de l'UMG suppose un accès régulier a internet pour l'administration du questionnaire en ligne, la synchronisation des données et les communications avec les universités comparatives. Le réseau de l'UMG sera utilisé en priorité, complété si nécessaire par une connexion mobile (4G). Les données seront sauvegardées quotidiennement sur un support externe et sur un espace de stockage en cloud sécurisé (Google Drive ou équivalent), afin de prévenir toute perte accidentelle.
@@ -62,6 +66,10 @@ Le tableau 8 résume la stratégie de sauvegarde et de sécurisation des donnée
 Quatre instruments sont mobilisés. Chacun capte un type de données que les autres ne peuvent pas capter. C'est leur complémentarité qui fait la force du dispositif. La figure 4 illustre la répartition de l'échantillon et la mobilisation des instruments par question de recherche. Le tableau 9 en donne une vue synoptique.
 
 ![Figure 4 : (a) Population cible vs. échantillon visé ; (b) Instruments par question de recherche](figures/fig_echantillon_instruments.png){width=100%}
+
+La figure M2 précise la complémentarité des instruments. Le questionnaire produit des scores et des fréquences ; les entretiens, les observations et les documents permettent d'expliquer ces scores et de vérifier les pratiques déclarées.
+
+![Figure M2 : Articulation des instruments de collecte et des données produites](figures/fig_methodes_instruments_donnees.png){width=100%}
 
 : Tableau 9 : Synthèse des instruments de collecte
 
@@ -99,7 +107,7 @@ Le questionnaire utilise des échelles de Likert a cinq points pour la plupart d
 
 Le guide d'entretien est conçu pour explorer ce que le questionnaire ne peut pas saisir : les raisonnements, les expériences vécues, les frustrations, les stratégies d'adaptation. Il est semi-directif, c'est-a-dire qu'il propose des thèmes a aborder mais laisse la personne s'exprimer librement a l'intérieur de chaque thème.
 
-Les thèmes couvrent les memes dimensions que le questionnaire, mais sous un angle différent. On ne demande pas a la personne de noter son niveau de satisfaction sur une échelle. On lui demande de raconter comment se passe concrètement son travail, quels outils elle utilise et pourquoi, ce qui la gene, ce qu'elle aimerait voir changer. @paille_analyse_2016 soulignent l'importance de cette posture d'écoute dans l'entretien de recherche.
+Les thèmes couvrent les memes dimensions que le questionnaire, mais sous un angle différent. On ne demande pas a la personne de noter son niveau de satisfaction sur une échelle. On lui demande de raconter comment se passe concrètement son travail, quels outils elle utilise et pourquoi, ce qui la gene, ce qu'elle aimerait voir changer. @paille_analyse_2016 insistent sur l'importance de cette posture d'écoute dans l'entretien de recherche.
 
 Le guide sera finalisé après l'analyse des résultats quantitatifs. Les thèmes seront affinés en fonction des questions que les données statistiques soulèvent sans y répondre. Des relances spécifiques seront prévues pour les points qui surprennent ou qui contredisent les hypothèses.
 
@@ -142,4 +150,4 @@ Le tableau 12 présente les catégories de documents visés.
 
 Les documents seront collectés auprès des services concernés, avec l'autorisation de la hiérarchie. Ils seront analysés en complément des autres sources de données, pour repérer les décalages entre ce que les textes prévoient et ce que les acteurs font réellement.
 
-Le chapitre suivant décrit les méthodes de collecte et d'analyse des données.
+La suite présente les méthodes de collecte et d'analyse des données.

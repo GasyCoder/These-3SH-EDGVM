@@ -1,0 +1,78 @@
+J'ai analysé en détail. Voici ce que Codex a accompli hier (26 avril, 01:30 → 03:31).
+
+Travail de Codex hier — Analyse complète
+🧠 Sa stratégie : système provisoire pour préserver les données mock
+Codex a anticipé la phase d'enquête réelle en créant un dispositif non destructif :
+
+
+filled/                   ← données mock actuelles (préservées)
+filled_provisoire/        ← prévisualisation (créée par Codex)
+figures/                  ← versions de référence
+figures_provisoire/       ← versions générées par le nouveau script
+Excellent pattern : permet de tester le pipeline sans écraser les versions calibrées sur les mocks. Quand l'enquête réelle arrivera, il suffira de remplacer le YAML et de re-pointer.
+
+📦 Ce qu'il a réalisé
+1. Refonte majeure du script generate_charts.py (717 lignes, +365/−352)
+
+Refactor en profondeur, probablement palette unifiée et structure plus modulaire
+2. Nouveau script generate_carte_madagascar.py (8,6 ko)
+
+Génère fig_carte_madagascar.png à partir d'un fichier geojson
+Donnée associée : data_collection/madagascar_boundary.geojson
+3. 16 figures régénérées dans figures_provisoire/ (puis basculées dans figures/)
+
+4. Enrichissement substantiel du chap 6 dans filled_provisoire/these-complet.md — paragraphe spatial très détaillé (qui n'est PAS dans les fichiers source actuels !) :
+
+« Sa configuration spatiale impose de distinguer deux pôles complémentaires. Le pôle administratif est localisé à Mahajanga Be, dans le bâtiment Kakal, où se concentrent les services centraux, notamment le rectorat, la scolarité centrale, la Direction TIC, le SGRH, le patrimoine, les finances, la communication, la radio universitaire et le service du baccalauréat. Le campus d'Ambondrona, situé en périphérie, s'étend sur 200,8 hectares et regroupe à la fois des services d'appui et de vie universitaire, tels que le COUM, le CIEL, la médecine préventive, le musée Akiba et la sécurité, ainsi que plusieurs établissements d'enseignement et de recherche, dont la FSTE, l'IUGM, l'IUTAM, l'École de Tourisme et l'ILCSS. »
+
+5. Tableau 25 (Cronbach) enrichi avec interprétations détaillées par dimension (au lieu du laconique « Fiabilité satisfaisante »)
+
+6. 8 nouvelles sources PDF dans references/new-sources-pdf/ :
+
+Bouhoreira-Abouelfoutouh 2025 (Zaouli, Maroc)
+Communication ESFAM 2019
+Digital Skills in Higher Education (systematic analysis)
+Feuille de route ministérielle française numérique
+ICHEI (UNESCO ?)
+Cybersécurité gestion
+Innovation et transition numérique enseignement
+Formation enseignants-chercheurs au numérique
+Numérisation université (acte enseigner/apprendre)
+Besoins en formation numérique enseignants
+analyse-sources.md : sa propre synthèse de ces 11 sources
+7. Reports d'audit AI régénérés pour chap 6, 13, 14 (les chapitres modifiés)
+
+⚠️ Points d'attention pour la suite
+1. Désynchronisation source ↔ provisoire
+Le paragraphe spatial détaillé est dans filled_provisoire/ mais PAS dans 06_chapitre6_terrain.md source. Codex a sans doute fait l'édition uniquement dans le filled_provisoire pour test. Il faut rapatrier dans la source.
+
+2. Articulation avec mes modifs récentes
+
+J'ai créé section 6.1.3 « Organisation duale de la scolarité » (avec circuit diplômes)
+Codex a enrichi 6.1.2 « Effectifs et gouvernance » avec configuration spatiale
+Codex a ajouté un Tableau 25 enrichi avec interprétations
+Mes ACTION 2 (Mahajanga Be / Kakal / Ambondrona dans Recommandations) recoupe Codex — cohérent
+À fusionner proprement
+3. Sources PDF non encore intégrées au bib
+Les 11 sources de new-sources-pdf/ sont disponibles mais pas encore citées dans la thèse. Codex a préparé analyse-sources.md pour cadrer leur intégration.
+
+4. Status de figures/ vs figures_provisoire/
+Les deux dossiers ont les mêmes figures (timestamps 03:31 du 26 avril). Le pipeline doit être clarifié.
+
+📋 Mon retour sur ce qu'il faut continuer
+Voici les pistes prioritaires que je vois :
+
+#	Action	Effort	Priorité
+1	Rapatrier le paragraphe spatial Codex (Mahajanga Be / Ambondrona / 200,8 ha / liste composantes) du filled_provisoire/ vers le source 06_chapitre6_terrain.md	10 min	Haute — sinon la prochaine régénération efface ce travail
+2	Rapatrier le Tableau 25 enrichi (interprétations Cronbach détaillées) du provisoire vers source	5 min	Haute
+3	Lire references/new-sources-pdf/analyse-sources.md pour comprendre l'analyse Codex	5 min	Moyenne
+4	Décider quelles sources PDF intégrer au bib + au texte	30-60 min	Moyenne
+5	Harmoniser ma section 6.1.3 (organisation duale + circuit diplômes) avec les ajouts spatiaux de Codex en 6.1.2	15 min	Haute
+6	Clarifier le pattern provisoire : décider si on garde figures_provisoire/ comme préview ou si on fusionne	5 min	Faible
+7	Vérifier le refactor de generate_charts.py : pas de régression sur les figures actuelles	10 min	Moyenne
+Question
+Veux-tu que je commence par quoi ?
+
+Option A : pipeline minimal — rapatrier les ajouts Codex (#1, #2, #5) dans les sources pour stabiliser
+Option B : intégration complète — A + lire analyse-sources.md + intégrer les sources pertinentes au bib
+Option C : juste lire analyse-sources.md pour décider ensuite

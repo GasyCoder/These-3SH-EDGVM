@@ -1,16 +1,6 @@
 {
-  "score": 1,
-  "word_count": 2371,
-  "findings_count": 1,
-  "findings": [
-    {
-      "rule_id": "C03_particulierement",
-      "category": "adverbes",
-      "severity": "low",
-      "match": "particulièrement",
-      "line": 23,
-      "context": "...tructure rend le pilotage du changement particulièrement délicat : on ne peut pas imposer le num...",
-      "suggestion": "Vérifier la fréquence. Acceptable si ponctuel, tic si systématique"
-    }
-  ]
+  "score": 0,
+  "word_count": 2603,
+  "findings_count": 0,
+  "findings": []
 }

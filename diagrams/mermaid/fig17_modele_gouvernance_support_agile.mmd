@@ -1,0 +1,50 @@
+%% fig17 - Modèle de gouvernance et support agile UMG
+%% Source : adapté de Mocquet 2014/2015, Ruhmland 2023, Al-Qaimari & Khan 2025
+flowchart TB
+    classDef strat fill:#cfe2f3,stroke:#0b5394,color:#000
+    classDef tact fill:#dae8fc,stroke:#1c4587,color:#000
+    classDef ope fill:#d9ead3,stroke:#274e13,color:#000
+    classDef remont fill:#fff2cc,stroke:#bf9000,color:#000
+
+    subgraph STRAT[Strategique]
+        CS[Comite strategique du numerique]:::strat
+        PRES[Presidence UMG]:::strat
+    end
+
+    subgraph TACT[Tactique]
+        DTIC[Direction TIC centrale]:::tact
+        PO[Product owners par processus]:::tact
+        QUAL[Cellule qualite et conformite]:::tact
+    end
+
+    subgraph OP[Operationnel]
+        RTIC[Responsables TIC de proximite]:::ope
+        REFP[Referents pedagogiques]:::ope
+        SCOL[Responsables scolarite]:::ope
+        SUPP[Support utilisateur]:::ope
+    end
+
+    subgraph REM[Remontees terrain]
+        BES[Besoins exprimes]:::remont
+        INC[Incidents et anomalies]:::remont
+        IDEE[Idees d innovation]:::remont
+    end
+
+    PRES --> CS
+    CS --> DTIC
+    DTIC --> PO
+    DTIC --> QUAL
+    PO --> RTIC
+    PO --> REFP
+    PO --> SCOL
+    QUAL --> SUPP
+    RTIC --> BES
+    REFP --> BES
+    SCOL --> INC
+    SUPP --> INC
+    BES --> PO
+    INC --> DTIC
+    IDEE --> CS
+
+    CS --> CYCLE[Cycle test learn trimestriel]
+    CYCLE --> CS

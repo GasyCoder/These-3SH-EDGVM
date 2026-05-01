@@ -1,0 +1,295 @@
+{
+  "score": 2,
+  "word_count": 43732,
+  "findings_count": 32,
+  "findings": [
+    {
+      "rule_id": "STAT_monotone_sequence",
+      "category": "structure_stat",
+      "severity": "medium",
+      "match": "Phrases 118-122: longueurs [11, 14, 14, 11, 11]",
+      "line": 0,
+      "context": "Séquence de 5 phrases de longueur quasi identique",
+      "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
+    },
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 68,
+      "context": "...uent pas, résistances culturelles) sont par ailleurs documentés, avec un point important, ce...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    },
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 74,
+      "context": "...*Digital Readiness Assessment* confirme par ailleurs que le pays n'est pas encore prêt pour ...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    },
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 78,
+      "context": "...titutionnelles contradictoires viennent par ailleurs compliquer toute réforme [@rakoto_harim...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    },
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 86,
+      "context": "..._information_2002]. L'appropriation est par ailleurs un processus long, incertain, qu'on ne ...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    },
+    {
+      "rule_id": "C04_dune_part_dautre_part",
+      "category": "structure",
+      "severity": "low",
+      "match": "d'une part, et les systèmes d'évaluation et de suivi des parcours, d'autre part",
+      "line": 143,
+      "context": "... d'enseignement à distance et hybrides, d'une part, et les systèmes d'évaluation et de suivi des parcours, d'autre part.  ### 1.2.1 Enseignement à distance et ...",
+      "suggestion": "Acceptable si naturel. Vérifier que ce n'est pas systématique"
+    },
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 149,
+      "context": "...tte en contexte universitaire se heurte par ailleurs à des résistances tenaces, nourries par...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    },
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 153,
+      "context": "... pèsent sur la formation à distance ont par ailleurs été documentées dès la pandémie de 2020...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    },
+    {
+      "rule_id": "C05_ecosystem",
+      "category": "metaphores",
+      "severity": "medium",
+      "match": "écosystème numérique",
+      "line": 153,
+      "context": "...anitra_michaella_enseignement_2024]. Un écosystème numérique adaptatif est proposé pour la DFOAD mal...",
+      "suggestion": "Buzzword IA. Préférer 'environnement', 'infrastructure', 'dispositif'"
+    },
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 155,
+      "context": "...puyée sur des stratégies numériques est par ailleurs présentée comme une voie crédible pour ...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    },
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 157,
+      "context": "... notion d'innovation pédagogique invite par ailleurs à distinguer les pratiques qui transfor...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    },
+    {
+      "rule_id": "C07_souligner",
+      "category": "verbes",
+      "severity": "low",
+      "match": "soulignent que",
+      "line": 175,
+      "context": "...apier\" dans l'enseignement supérieur et soulignent que la transition est autant organisationne...",
+      "suggestion": "Surutilisé par les IA. Varier avec 'insiste sur', 'fait valoir', 'note'"
+    },
+    {
+      "rule_id": "C05_levier",
+      "category": "metaphores",
+      "severity": "medium",
+      "match": "levier de",
+      "line": 189,
+      "context": "... intégrant la dimension numérique comme levier de transparence. La question qui se pose e...",
+      "suggestion": "Métaphore IA fréquente. Dire 'moyen', 'outil', 'facteur'"
+    },
+    {
+      "rule_id": "C03_particulierement",
+      "category": "adverbes",
+      "severity": "low",
+      "match": "particulièrement",
+      "line": 219,
+      "context": "...derson_strategic_1993] offre une grille particulièrement utile pour lire les décalages entre str...",
+      "suggestion": "Vérifier la fréquence. Acceptable si ponctuel, tic si systématique"
+    },
+    {
+      "rule_id": "C03_particulierement",
+      "category": "adverbes",
+      "severity": "low",
+      "match": "particulièrement",
+      "line": 236,
+      "context": "... Cette distinction en trois niveaux est particulièrement éclairante pour les universités malgach...",
+      "suggestion": "Vérifier la fréquence. Acceptable si ponctuel, tic si systématique"
+    },
+    {
+      "rule_id": "C07_souligner",
+      "category": "verbes",
+      "severity": "low",
+      "match": "soulignent que",
+      "line": 240,
+      "context": "...ld et al. [-@fitzgerald_embracing_2014] soulignent que la transformation numérique est devenue...",
+      "suggestion": "Surutilisé par les IA. Varier avec 'insiste sur', 'fait valoir', 'note'"
+    },
+    {
+      "rule_id": "C07_souligner",
+      "category": "verbes",
+      "severity": "low",
+      "match": "souligne l'importance",
+      "line": 256,
+      "context": "... sous l'angle économique et managérial, souligne l'importance des instruments de pilotage partagés en...",
+      "suggestion": "Surutilisé par les IA. Varier avec 'insiste sur', 'fait valoir', 'note'"
+    },
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 282,
+      "context": "...es représentations du numérique varient par ailleurs selon les positions occupées dans l'ins...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    },
+    {
+      "rule_id": "C03_particulierement",
+      "category": "adverbes",
+      "severity": "low",
+      "match": "particulièrement",
+      "line": 286,
+      "context": "... organisationnels. Trois approches sont particulièrement pertinentes pour cette recherche : le T...",
+      "suggestion": "Vérifier la fréquence. Acceptable si ponctuel, tic si systématique"
+    },
+    {
+      "rule_id": "C01_en_outre",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "en outre",
+      "line": 302,
+      "context": "...'El Jamyly, Jamoud et Amsidder montrent en outre que les déterminants UTAUT restent pert...",
+      "suggestion": "Varier : 'De plus', 'Ajoutons que', ou supprimer si le lien est évident"
+    },
+    {
+      "rule_id": "C03_particulierement",
+      "category": "adverbes",
+      "severity": "low",
+      "match": "particulièrement",
+      "line": 341,
+      "context": "...tructure rend le pilotage du changement particulièrement délicat : on ne peut pas imposer le num...",
+      "suggestion": "Vérifier la fréquence. Acceptable si ponctuel, tic si systématique"
+    },
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 385,
+      "context": "...ques dans l'enseignement supérieur sont par ailleurs documentées de manière récente, un méti...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    },
+    {
+      "rule_id": "C03_significativement",
+      "category": "adverbes",
+      "severity": "low",
+      "match": "significativement",
+      "line": 450,
+      "context": "...tage de fichiers, planification) seront significativement plus élevés que les scores d'usage pour...",
+      "suggestion": "En statistiques OK. Sinon, tic IA. Préciser le degré"
+    },
+    {
+      "rule_id": "C06_chapitre_suivant",
+      "category": "conclusions",
+      "severity": "low",
+      "match": "Le chapitre suivant décrit",
+      "line": 578,
+      "context": "...revient en détail sur ces précautions.  Le chapitre suivant décrit le terrain, la population et les instru...",
+      "suggestion": "Transition mécanique. Acceptable en thèse mais vérifier la formulation"
+    },
+    {
+      "rule_id": "C01_il_convient",
+      "category": "connecteurs",
+      "severity": "high",
+      "match": "il convient de",
+      "line": 585,
+      "context": "...es matériels et les méthodes mobilisés, il convient de présenter le terrain sur lequel la rech...",
+      "suggestion": "Tic IA typique. Reformuler en phrase active directe"
+    },
+    {
+      "rule_id": "C06_chapitre_suivant",
+      "category": "conclusions",
+      "severity": "low",
+      "match": "Le chapitre suivant présente",
+      "line": 682,
+      "context": "...nnées si les conditions le permettent.  Le chapitre suivant présente les matériels mobilisés pour la collect...",
+      "suggestion": "Transition mécanique. Acceptable en thèse mais vérifier la formulation"
+    },
+    {
+      "rule_id": "C07_souligner",
+      "category": "verbes",
+      "severity": "low",
+      "match": "soulignent l'importance",
+      "line": 782,
+      "context": "...rait voir changer. @paille_analyse_2016 soulignent l'importance de cette posture d'écoute dans l'entret...",
+      "suggestion": "Surutilisé par les IA. Varier avec 'insiste sur', 'fait valoir', 'note'"
+    },
+    {
+      "rule_id": "C06_chapitre_suivant",
+      "category": "conclusions",
+      "severity": "low",
+      "match": "Le chapitre suivant décrit",
+      "line": 825,
+      "context": "...et ce que les acteurs font réellement.  Le chapitre suivant décrit les méthodes de collecte et d'analyse d...",
+      "suggestion": "Transition mécanique. Acceptable en thèse mais vérifier la formulation"
+    },
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 1772,
+      "context": "...ans la littérature managériale rappelle par ailleurs que 85 % des emplois de 2030 n'existent...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    },
+    {
+      "rule_id": "C03_particulierement",
+      "category": "adverbes",
+      "severity": "low",
+      "match": "particulièrement",
+      "line": 1830,
+      "context": "...rapidité des évolutions technologiques, particulièrement depuis l'arrivée de l'IA générative. Un...",
+      "suggestion": "Vérifier la fréquence. Acceptable si ponctuel, tic si systématique"
+    },
+    {
+      "rule_id": "C01_en_effet",
+      "category": "connecteurs",
+      "severity": "low",
+      "match": "en effet",
+      "line": 1908,
+      "context": "...ndépendante sur une variable dépendante en effet direct et effet indirect, ce dernier tr...",
+      "suggestion": "Acceptable ponctuellement mais surutilisé par les IA. Vérifier la fréquence"
+    },
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 1920,
+      "context": "...nkatesh_user_2003]. Le modèle distingue par ailleurs quatre variables modératrices (genre, â...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    }
+  ]
+}

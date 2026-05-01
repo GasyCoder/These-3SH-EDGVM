@@ -1,0 +1,25 @@
+{
+  "score": 2,
+  "word_count": 2553,
+  "findings_count": 2,
+  "findings": [
+    {
+      "rule_id": "C03_particulierement",
+      "category": "adverbes",
+      "severity": "low",
+      "match": "particulièrement",
+      "line": 23,
+      "context": "...tructure rend le pilotage du changement particulièrement délicat : on ne peut pas imposer le num...",
+      "suggestion": "Vérifier la fréquence. Acceptable si ponctuel, tic si systématique"
+    },
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 67,
+      "context": "...ques dans l'enseignement supérieur sont par ailleurs documentées de manière récente, un méti...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    }
+  ]
+}

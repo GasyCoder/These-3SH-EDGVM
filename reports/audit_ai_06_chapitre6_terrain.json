@@ -1,25 +1,6 @@
 {
-  "score": 9,
-  "word_count": 875,
-  "findings_count": 2,
-  "findings": [
-    {
-      "rule_id": "STAT_monotone_sequence",
-      "category": "structure_stat",
-      "severity": "medium",
-      "match": "Phrases 14-18: longueurs [12, 9, 12, 11, 10]",
-      "line": 0,
-      "context": "Séquence de 5 phrases de longueur quasi identique",
-      "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
-    },
-    {
-      "rule_id": "VOCAB_notamment",
-      "category": "vocabulaire",
-      "severity": "medium",
-      "match": "'notamment' : 2x (4.0‰)",
-      "line": 0,
-      "context": "Sur 497 mots analysés",
-      "suggestion": "Le mot 'notamment' apparaît 2 fois (4.0 pour mille). Un humain varie davantage ses connecteurs."
-    }
-  ]
+  "score": 0,
+  "word_count": 1694,
+  "findings_count": 0,
+  "findings": []
 }

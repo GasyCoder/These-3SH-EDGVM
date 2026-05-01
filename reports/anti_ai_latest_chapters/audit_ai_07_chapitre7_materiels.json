@@ -1,0 +1,25 @@
+{
+  "score": 4,
+  "word_count": 973,
+  "findings_count": 2,
+  "findings": [
+    {
+      "rule_id": "C07_souligner",
+      "category": "verbes",
+      "severity": "low",
+      "match": "soulignent l'importance",
+      "line": 102,
+      "context": "...rait voir changer. @paille_analyse_2016 soulignent l'importance de cette posture d'écoute dans l'entret...",
+      "suggestion": "Surutilisé par les IA. Varier avec 'insiste sur', 'fait valoir', 'note'"
+    },
+    {
+      "rule_id": "C06_chapitre_suivant",
+      "category": "conclusions",
+      "severity": "low",
+      "match": "Le chapitre suivant décrit",
+      "line": 145,
+      "context": "...et ce que les acteurs font réellement.  Le chapitre suivant décrit les méthodes de collecte et d'analyse d...",
+      "suggestion": "Transition mécanique. Acceptable en thèse mais vérifier la formulation"
+    }
+  ]
+}

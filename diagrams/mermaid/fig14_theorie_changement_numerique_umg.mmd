@@ -1,0 +1,53 @@
+%% fig14 - Théorie du changement numérique UMG
+%% Source : adapté de Mocquet 2015, Fernandez 2023, PNUD 2025
+flowchart LR
+    classDef intrant fill:#fff2cc,stroke:#bf9000,color:#000
+    classDef activ fill:#dae8fc,stroke:#1c4587,color:#000
+    classDef sortie fill:#d9ead3,stroke:#274e13,color:#000
+    classDef effet fill:#f9cb9c,stroke:#b45f06,color:#000
+    classDef impact fill:#f4cccc,stroke:#990000,color:#000
+
+    subgraph IN[Intrants]
+        I1[Budget et investissements]:::intrant
+        I2[Infrastructure réseau et serveurs]:::intrant
+        I3[Plateformes pédagogiques]:::intrant
+        I4[Référentiel de compétences]:::intrant
+        I5[Cadre réglementaire MESUPRES]:::intrant
+        I6[Capital humain TIC]:::intrant
+    end
+
+    subgraph ACT[Activités]
+        A1[Plan stratégique numérique 2023 2028]:::activ
+        A2[Schéma directeur SI UMG]:::activ
+        A3[Formation des enseignants]:::activ
+        A4[Dématérialisation scolarité]:::activ
+        A5[Pilotage par les données]:::activ
+        A6[Support de proximité]:::activ
+    end
+
+    subgraph OUT[Sorties]
+        S1[Comité de pilotage actif]:::sortie
+        S2[Modules de cours numériques]:::sortie
+        S3[Dossier étudiant numérique]:::sortie
+        S4[Certificats numériques signés]:::sortie
+        S5[Tableaux de bord institutionnels]:::sortie
+    end
+
+    subgraph EFF[Effets]
+        E1[Compétences numériques renforcées]:::effet
+        E2[Processus administratifs tracés]:::effet
+        E3[Qualité pédagogique améliorée]:::effet
+        E4[Confiance institutionnelle]:::effet
+    end
+
+    subgraph IMP[Impacts]
+        IM1[Massification soutenable]:::impact
+        IM2[Insertion professionnelle accrue]:::impact
+        IM3[Rayonnement national et régional]:::impact
+        IM4[Souveraineté numérique universitaire]:::impact
+    end
+
+    IN --> ACT
+    ACT --> OUT
+    OUT --> EFF
+    EFF --> IMP
