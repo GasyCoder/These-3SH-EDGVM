@@ -6,13 +6,21 @@ csl: apa.csl
 
 # CHAPITRE 9 : PROFIL DES RÉPONDANTS ET DONNÉES DESCRIPTIVES
 
-Ce chapitre ouvre la troisième partie de la thèse, consacrée aux résultats. Les données proviennent du questionnaire administré a {{N_TOTAL}} répondants, dont {{N_UMG}} a l'Université de Mahajanga et {{N_COMP}} dans les cinq universités comparatives. Après exclusion des questionnaires incomplets a plus de 20 %, {{N_VALIDE}} questionnaires ont été retenus, soit un taux d'exploitation de {{TAUX_EXPLOIT}} %.
+Ce chapitre ouvre la troisième partie de la thèse, consacrée aux résultats. Les données proviennent du questionnaire administré a {{N_TOTAL}} répondants, dont {{N_UMG}} a l'Université de Mahajanga et {{N_COMP}} dans les cinq universités de cadrage externe. Après exclusion des questionnaires incomplets a plus de 20 %, {{N_VALIDE}} questionnaires ont été retenus, soit un taux d'exploitation de {{TAUX_EXPLOIT}} %.
 
-## 9.1 Caractéristiques sociodémographiques
+L'échantillon réalisé doit être lu au regard de la cible initiale présentée au chapitre 8, qui visait 350 a 485 questionnaires exploitables. Cet objectif n'a pas été atteint. L'écart tient aux contraintes ordinaires du terrain universitaire : dispersion géographique des sites, calendrier académique, disponibilité inégale des enseignants et des agents, faible retour de certaines universités de cadrage externe, absence de liste nominative stabilisée pour certains groupes et refus ou non-réponses inhérents à une enquête fondée sur le consentement volontaire. Les questionnaires trop incomplets ont par ailleurs été exclus afin de préserver la qualité des scores composites.
 
-Les résultats de la section A du questionnaire sont présentés dans le tableau 21.
+Ce choix méthodologique limite la portée de certaines analyses sans invalider les tests centraux. L'effectif de {{N_VALIDE}} questionnaires exploitables permet de tester l'écart pédagogique-administratif, les régressions sur scores composites et la médiation simple retenue dans le modèle. En revanche, les comparaisons par sous-groupes, par année d'étude ou par établissement de cadrage externe doivent être interprétées avec prudence. Elles servent à repérer des tendances, non à établir une représentativité nationale. Cette précision vaut particulièrement pour les {{N_COMP}} réponses issues des universités de cadrage externe, qui éclairent le cas UMG sans constituer un échantillon national autonome.
 
-: Tableau 21 : Caractéristiques sociodémographiques de l'échantillon
+La stratification non proportionnelle implique une lecture prudente des résultats bruts. Les responsables sont volontairement surreprésentés afin de documenter les processus de décision, tandis que les étudiants restent structurellement sous-représentés au regard de leur poids réel dans la population universitaire. Les analyses principales seront donc contrôlées par une pondération de redressement lorsque le test le permet. Le manuscrit signalera les écarts éventuels entre résultats pondérés et non pondérés, sans présenter la pondération comme une correction parfaite de la représentativité.
+
+Les données descriptives de ce chapitre ne mesurent pas directement le Shadow IT comme variable indépendante. Elles situent toutefois les conditions sociales et matérielles dans lesquelles il peut apparaître : catégories d'acteurs, compétences numériques, accès aux infrastructures, usages de l'IA générative et différences entre établissements. Cette lecture prépare les chapitres 10 à 12, où les circuits numériques parallèles sont analysés comme des pratiques de Shadow IT lorsqu'ils soutiennent la gestion pédagogique ou administrative hors du SI officiel.
+
+## 9.1. Caractéristiques sociodémographiques
+
+Les résultats de la section A du questionnaire sont présentés dans le tableau 22.
+
+: Tableau 22 : Caractéristiques sociodémographiques de l'échantillon
 
 | Variable (item) | Modalité | *n* | % |
 |:----------------|:---------|:---:|:---:|
@@ -42,9 +50,9 @@ Les résultats de la section A du questionnaire sont présentés dans le tableau
 
 {{COMMENTAIRE_SOCIO}}
 
-La répartition par établissement (A4) est présentée dans le tableau 22.
+La répartition par établissement (A4) est présentée dans le tableau 23.
 
-: Tableau 22 : Répartition par établissement
+: Tableau 23 : Répartition par établissement
 
 | Établissement | Enseignants | PAT | Étudiants | Responsables | Total | % |
 |:-------------|:----------:|:---:|:---------:|:------------:|:-----:|:---:|
@@ -55,11 +63,13 @@ La répartition par établissement (A4) est présentée dans le tableau 22.
 | Services centraux | -- | {{SC_PATS}} | -- | {{SC_RESP}} | {{SC_TOT}} | {{SC_PCT}} |
 | **Total UMG** | **{{TOT_ENS}}** | **{{TOT_PATS}}** | **{{TOT_ETU}}** | **{{TOT_RESP}}** | **{{N_UMG}}** | **100** |
 
-## 9.2 Compétences numériques et formation reçue
+## 9.2. Compétences numériques et formation reçue
 
 La section E du questionnaire mesure les compétences numériques perçues.
 
-: Tableau 23 : Compétences numériques (Section E, *n* = {{N_UMG}})
+Le tableau 24 présente les éléments suivants : Compétences numériques (Section E, *n* = {{N_UMG}}).
+
+: Tableau 24 : Compétences numériques (Section E, *n* = {{N_UMG}})
 
 | Item | Libellé | Moy. | É.T. | % accord (4+5) |
 |:-----|:--------|:----:|:----:|:---------------:|
@@ -72,11 +82,13 @@ La section E du questionnaire mesure les compétences numériques perçues.
 
 {{COMMENTAIRE_COMPETENCES}}
 
-## 9.3 Disponibilité et qualité des infrastructures
+## 9.3. Disponibilité et qualité des infrastructures
 
 La section B mesure la perception de l'infrastructure et des équipements.
 
-: Tableau 24 : Infrastructure et équipements (Section B, *n* = {{N_UMG}})
+Le tableau 25 présente les éléments suivants : Infrastructure et équipements (Section B, *n* = {{N_UMG}}).
+
+: Tableau 25 : Infrastructure et équipements (Section B, *n* = {{N_UMG}})
 
 | Item | Libellé | Moy. | É.T. | % accord (4+5) |
 |:-----|:--------|:----:|:----:|:---------------:|
@@ -90,13 +102,15 @@ La section B mesure la perception de l'infrastructure et des équipements.
 
 {{COMMENTAIRE_INFRA}}
 
-## 9.4 Scores par dimension et distributions
+## 9.4. Scores par dimension et distributions
 
-### 9.4.1 Fiabilité des échelles
+### 9.4.1. Fiabilité des échelles
 
 La cohérence interne de chaque échelle a été vérifiée par l'alpha de Cronbach (seuil retenu : α ≥ 0,70).
 
-: Tableau 25 : Fiabilité des échelles (alpha de Cronbach)
+Le tableau 26 présente les éléments suivants : Fiabilité des échelles (alpha de Cronbach).
+
+: Tableau 26 : Fiabilité des échelles (alpha de Cronbach)
 
 | Échelle | Section | Items | α | Verdict |
 |:--------|:--------|:-----:|:---:|:--------|
@@ -110,9 +124,11 @@ La cohérence interne de chaque échelle a été vérifiée par l'alpha de Cronb
 
 {{COMMENTAIRE_ALPHA}}
 
-### 9.4.2 Statistiques descriptives des scores composites
+### 9.4.2. Statistiques descriptives des scores composites
 
-: Tableau 26 : Statistiques descriptives des scores composites (*n* = {{N_UMG}})
+Le tableau 27 présente les éléments suivants : Statistiques descriptives des scores composites (*n* = {{N_UMG}}).
+
+: Tableau 27 : Statistiques descriptives des scores composites (*n* = {{N_UMG}})
 
 | Score | Moy. | É.T. | Méd. | Min. | Max. |
 |:------|:----:|:----:|:----:|:----:|:----:|
@@ -126,9 +142,11 @@ La cohérence interne de chaque échelle a été vérifiée par l'alpha de Cronb
 
 {{COMMENTAIRE_SCORES}}
 
-### 9.4.3 Scores par catégorie d'acteur
+### 9.4.3. Scores par catégorie d'acteur
 
-: Tableau 27 : Scores moyens par catégorie (ANOVA a un facteur)
+Le tableau 28 présente les éléments suivants : Scores moyens par catégorie (ANOVA a un facteur).
+
+: Tableau 28 : Scores moyens par catégorie (ANOVA a un facteur)
 
 | Score | Enseignants | PAT | Étudiants | Responsables | *F* | *p* |
 |:------|:----------:|:---:|:---------:|:------------:|:---:|:---:|
@@ -142,11 +160,13 @@ La cohérence interne de chaque échelle a été vérifiée par l'alpha de Cronb
 
 {{COMMENTAIRE_ANOVA}}
 
-## 9.5 Usages de l'intelligence artificielle générative
+## 9.5. Usages de l'intelligence artificielle générative
 
 La section K du questionnaire documente la pénétration des outils d'IA générative (ChatGPT, Gemini, Copilot, Claude) dans la population étudiée. Cette section a été ajoutée au questionnaire pour tenir compte d'une évolution technologique majeure survenue depuis fin 2022 et dont l'influence sur les pratiques pédagogiques et administratives ne peut plus etre ignorée.
 
-: Tableau 28 : Usages et perceptions de l'IA générative (Section K, *n* = {{N_UMG}})
+Le tableau 29 présente les éléments suivants : Usages et perceptions de l'IA générative (Section K, *n* = {{N_UMG}}).
+
+: Tableau 29 : Usages et perceptions de l'IA générative (Section K, *n* = {{N_UMG}})
 
 | Item | Libellé | Moy. | É.T. | % accord (4+5) |
 |:-----|:--------|:----:|:----:|:---------------:|

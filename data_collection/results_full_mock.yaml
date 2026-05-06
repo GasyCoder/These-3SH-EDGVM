@@ -242,11 +242,10 @@ COMMENTAIRE_ETAB: Les ecarts inter-etablissements ne remettaient pas en cause la
   presentaient des scores administratifs plus homogenes. Ces variations tenaient davantage
   a la culture de service qu'a des ecarts d'equipement.
 COMMENTAIRE_H1: 'Le test apparie sur Score pédagogique et Score administratif confirmait
-  H1: les pratiques pedagogiques etaient statistiquement superieures aux pratiques
-  administratives. L''ecart demeurait stable apres controle par la categorie d''acteur
-  et l''anciennete, ce qui renforcait sa robustesse. La transformation numerique commencait
-  bien par les pratiques quotidiennes de coordination avant de toucher les processus
-  formels.'
+  H1: a un instant T0, l''intensite d''usage du numerique pour la coordination informelle
+  etait statistiquement superieure a celle observee pour les processus formels de
+  gestion. L''ecart demeurait stable apres controle par la categorie d''acteur et
+  l''anciennete, ce qui renforcait sa robustesse sans etablir une sequence temporelle.'
 COMMENTAIRE_IA: Les usages de l'intelligence artificielle generative presentaient
   un profil contraste. Les etudiants declaraient un recours eleve aux assistants conversationnels
   pour la redaction et la recherche documentaire, tandis que les enseignants exprimaient

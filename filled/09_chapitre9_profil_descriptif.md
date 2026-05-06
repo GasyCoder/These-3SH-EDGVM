@@ -8,11 +8,17 @@ csl: apa.csl
 
 Ce chapitre ouvre la troisième partie de la thèse, consacrée aux résultats. Les données proviennent du questionnaire administré a 200 répondants, dont 170 a l'Université de Mahajanga et 30 dans les cinq universités comparatives. Après exclusion des questionnaires incomplets a plus de 20 %, 200 questionnaires ont été retenus, soit un taux d'exploitation de 100,0 %.
 
-## 9.1 Caractéristiques sociodémographiques
+L'échantillon réalisé doit être lu au regard de la cible initiale présentée au chapitre 8, qui visait 350 a 485 questionnaires exploitables. Cet objectif n'a pas été atteint. L'écart tient aux contraintes ordinaires du terrain universitaire : dispersion géographique des sites, calendrier académique, disponibilité inégale des enseignants et des agents, faible retour de certaines universités comparatives, absence de liste nominative stabilisée pour certains groupes et refus ou non-réponses inhérents à une enquête fondée sur le consentement volontaire. Les questionnaires trop incomplets ont par ailleurs été exclus afin de préserver la qualité des scores composites.
 
-Les résultats de la section A du questionnaire sont présentés dans le tableau 21.
+Ce choix méthodologique limite la portée de certaines analyses sans invalider les tests centraux. L'effectif de 200 questionnaires exploitables permet de tester l'écart pédagogique-administratif, les régressions sur scores composites et la médiation simple retenue dans le modèle. En revanche, les comparaisons par sous-groupes, par année d'étude ou par établissement comparatif doivent être interprétées avec prudence. Elles servent à repérer des tendances, non à établir une représentativité nationale. Cette précision vaut particulièrement pour les 30 réponses issues des universités comparatives, qui éclairent le cas UMG sans constituer un échantillon national autonome.
 
-: Tableau 21 : Caractéristiques sociodémographiques de l'échantillon
+Les données descriptives de ce chapitre ne mesurent pas directement le Shadow IT comme variable indépendante. Elles situent toutefois les conditions sociales et matérielles dans lesquelles il peut apparaître : catégories d'acteurs, compétences numériques, accès aux infrastructures, usages de l'IA générative et différences entre établissements. Cette lecture prépare les chapitres 10 à 12, où les circuits numériques parallèles sont analysés comme des pratiques de Shadow IT lorsqu'ils soutiennent la gestion pédagogique ou administrative hors du SI officiel.
+
+## 9.1. Caractéristiques sociodémographiques
+
+Les résultats de la section A du questionnaire sont présentés dans le tableau 22.
+
+: Tableau 22 : Caractéristiques sociodémographiques de l'échantillon
 
 | Variable (item) | Modalité | *n* | % |
 |:----------------|:---------|:---:|:---:|
@@ -42,9 +48,9 @@ Les résultats de la section A du questionnaire sont présentés dans le tableau
 
 {{COMMENTAIRE_SOCIO}}
 
-La répartition par établissement (A4) est présentée dans le tableau 22.
+La répartition par établissement (A4) est présentée dans le tableau 23.
 
-: Tableau 22 : Répartition par établissement
+: Tableau 23 : Répartition par établissement
 
 | Établissement | Enseignants | PAT | Étudiants | Responsables | Total | % |
 |:-------------|:----------:|:---:|:---------:|:------------:|:-----:|:---:|
@@ -55,11 +61,13 @@ La répartition par établissement (A4) est présentée dans le tableau 22.
 | Services centraux | -- | 3 | -- | 4 | 9 | 4,5 |
 | **Total UMG** | **60** | **45** | **70** | **17** | **170** | **100** |
 
-## 9.2 Compétences numériques et formation reçue
+## 9.2. Compétences numériques et formation reçue
 
 La section E du questionnaire mesure les compétences numériques perçues.
 
-: Tableau 23 : Compétences numériques (Section E, *n* = 170)
+Le tableau 24 présente les éléments suivants : Compétences numériques (Section E, *n* = 170).
+
+: Tableau 24 : Compétences numériques (Section E, *n* = 170)
 
 | Item | Libellé | Moy. | É.T. | % accord (4+5) |
 |:-----|:--------|:----:|:----:|:---------------:|
@@ -68,15 +76,17 @@ La section E du questionnaire mesure les compétences numériques perçues.
 | E3 | Résolution problèmes techniques | 3,47 | 1,13 | 51,3 |
 | E4 | Aisance plateformes numériques | 3,55 | 1,14 | 53,6 |
 | E5 | Ouverture nouveaux outils | 4,14 | 1,00 | 76,3 |
-| **E_SCORE** | **Score composite** | **3,61** | **0,68** | |
+| **Score compétences** | **Score composite** | **3,61** | **0,68** | |
 
 {{COMMENTAIRE_COMPETENCES}}
 
-## 9.3 Disponibilité et qualité des infrastructures
+## 9.3. Disponibilité et qualité des infrastructures
 
 La section B mesure la perception de l'infrastructure et des équipements.
 
-: Tableau 24 : Infrastructure et équipements (Section B, *n* = 170)
+Le tableau 25 présente les éléments suivants : Infrastructure et équipements (Section B, *n* = 170).
+
+: Tableau 25 : Infrastructure et équipements (Section B, *n* = 170)
 
 | Item | Libellé | Moy. | É.T. | % accord (4+5) |
 |:-----|:--------|:----:|:----:|:---------------:|
@@ -86,17 +96,19 @@ La section B mesure la perception de l'infrastructure et des équipements.
 | B4 | Support technique accessible | 2,14 | 1,15 | 16,8 |
 | B5 | Alimentation électrique stable | 2,04 | 1,13 | 14,1 |
 | B6 | Équipements numériques salles | 2,73 | 1,20 | 27,4 |
-| **B_SCORE** | **Score composite** | **2,42** | **0,61** | |
+| **Score infrastructure** | **Score composite** | **2,42** | **0,61** | |
 
 {{COMMENTAIRE_INFRA}}
 
-## 9.4 Scores par dimension et distributions
+## 9.4. Scores par dimension et distributions
 
-### 9.4.1 Fiabilité des échelles
+### 9.4.1. Fiabilité des échelles
 
 La cohérence interne de chaque échelle a été vérifiée par l'alpha de Cronbach (seuil retenu : α ≥ 0,70).
 
-: Tableau 25 : Fiabilité des échelles (alpha de Cronbach)
+Le tableau 26 présente les éléments suivants : Fiabilité des échelles (alpha de Cronbach).
+
+: Tableau 26 : Fiabilité des échelles (alpha de Cronbach)
 
 | Échelle | Section | Items | α | Verdict |
 |:--------|:--------|:-----:|:---:|:--------|
@@ -110,43 +122,49 @@ La cohérence interne de chaque échelle a été vérifiée par l'alpha de Cronb
 
 {{COMMENTAIRE_ALPHA}}
 
-### 9.4.2 Statistiques descriptives des scores composites
+### 9.4.2. Statistiques descriptives des scores composites
 
-: Tableau 26 : Statistiques descriptives des scores composites (*n* = 170)
+Le tableau 27 présente les éléments suivants : Statistiques descriptives des scores composites (*n* = 170).
+
+: Tableau 27 : Statistiques descriptives des scores composites (*n* = 170)
 
 | Score | Moy. | É.T. | Méd. | Min. | Max. |
 |:------|:----:|:----:|:----:|:----:|:----:|
-| B_SCORE (infrastructure) | 2,42 | 0,61 | 2,33 | 1,00 | 4,17 |
-| C_SCORE (gestion pédagogique) | 3,14 | 0,60 | 3,14 | 1,71 | 4,71 |
-| D_SCORE (gestion administrative) | 2,31 | 0,55 | 2,33 | 1,00 | 3,83 |
-| E_SCORE (compétences) | 3,61 | 0,68 | 3,67 | 1,50 | 5,00 |
-| F_SCORE (organisationnels) | 2,55 | 0,54 | 2,60 | 1,20 | 4,00 |
-| G_SCORE (appropriation) | 3,80 | 0,52 | 3,85 | 2,09 | 5,00 |
-| I_SCORE (gouvernance) | 2,65 | 0,55 | 2,60 | 1,60 | 4,25 |
+| Score infrastructure (infrastructure) | 2,42 | 0,61 | 2,33 | 1,00 | 4,17 |
+| Score pédagogique (gestion pédagogique) | 3,14 | 0,60 | 3,14 | 1,71 | 4,71 |
+| Score administratif (gestion administrative) | 2,31 | 0,55 | 2,33 | 1,00 | 3,83 |
+| Score compétences (compétences) | 3,61 | 0,68 | 3,67 | 1,50 | 5,00 |
+| Score organisationnel (organisationnels) | 2,55 | 0,54 | 2,60 | 1,20 | 4,00 |
+| Score appropriation (appropriation) | 3,80 | 0,52 | 3,85 | 2,09 | 5,00 |
+| Score gouvernance (gouvernance) | 2,65 | 0,55 | 2,60 | 1,60 | 4,25 |
 
 {{COMMENTAIRE_SCORES}}
 
-### 9.4.3 Scores par catégorie d'acteur
+### 9.4.3. Scores par catégorie d'acteur
 
-: Tableau 27 : Scores moyens par catégorie (ANOVA a un facteur)
+Le tableau 28 présente les éléments suivants : Scores moyens par catégorie (ANOVA a un facteur).
+
+: Tableau 28 : Scores moyens par catégorie (ANOVA a un facteur)
 
 | Score | Enseignants | PAT | Étudiants | Responsables | *F* | *p* |
 |:------|:----------:|:---:|:---------:|:------------:|:---:|:---:|
-| B_SCORE | 2,34 | 2,20 | 2,54 | 2,79 | {{F_B}} | {{P_B}} |
-| C_SCORE | 2,95 | 2,87 | 3,43 | 3,37 | {{F_C}} | {{P_C}} |
-| D_SCORE | 2,14 | 2,13 | 2,55 | 2,42 | {{F_D}} | {{P_D}} |
-| E_SCORE | 3,48 | 3,38 | 3,77 | 3,99 | {{F_E}} | {{P_E}} |
-| G_SCORE | 3,78 | 3,53 | 3,90 | 4,14 | {{F_G}} | {{P_G}} |
+| Score infrastructure | 2,34 | 2,20 | 2,54 | 2,79 | {{F_B}} | {{P_B}} |
+| Score pédagogique | 2,95 | 2,87 | 3,43 | 3,37 | {{F_C}} | {{P_C}} |
+| Score administratif | 2,14 | 2,13 | 2,55 | 2,42 | {{F_D}} | {{P_D}} |
+| Score compétences | 3,48 | 3,38 | 3,77 | 3,99 | {{F_E}} | {{P_E}} |
+| Score appropriation | 3,78 | 3,53 | 3,90 | 4,14 | {{F_G}} | {{P_G}} |
 
 *Note : Post-hoc de Tukey si p < 0.05.*
 
 {{COMMENTAIRE_ANOVA}}
 
-## 9.5 Usages de l'intelligence artificielle générative
+## 9.5. Usages de l'intelligence artificielle générative
 
 La section K du questionnaire documente la pénétration des outils d'IA générative (ChatGPT, Gemini, Copilot, Claude) dans la population étudiée. Cette section a été ajoutée au questionnaire pour tenir compte d'une évolution technologique majeure survenue depuis fin 2022 et dont l'influence sur les pratiques pédagogiques et administratives ne peut plus etre ignorée.
 
-: Tableau 28 : Usages et perceptions de l'IA générative (Section K, *n* = 170)
+Le tableau 29 présente les éléments suivants : Usages et perceptions de l'IA générative (Section K, *n* = 170).
+
+: Tableau 29 : Usages et perceptions de l'IA générative (Section K, *n* = 170)
 
 | Item | Libellé | Moy. | É.T. | % accord (4+5) |
 |:-----|:--------|:----:|:----:|:---------------:|

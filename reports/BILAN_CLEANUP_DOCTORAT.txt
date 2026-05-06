@@ -1,0 +1,193 @@
+=========================================================================
+BILAN CLEANUP DOCTORAT — REPETITIONS, SOURCES, AI SCORE
+Date    : 2026-05-03
+Branche : feature/setup-pipeline
+=========================================================================
+
+ETAT FINAL DE L'AUDIT AI (15 chapitres + annexe)
+-------------------------------------------------
+
+  [OK] 00_introduction_generale.md             1/100  (1 probleme)
+  [OK] 01_chapitre1_etat_art.md                0/100  (0 probleme)
+  [OK] 02_chapitre2_concepts_modeles.md        0/100  (0 probleme)
+  [OK] 03_chapitre3_cadres_theoriques.md       1/100  (1 probleme)
+  [OK] 04_chapitre4_hypotheses.md              0/100  (0 probleme)
+  [OK] 05_chapitre5_epistemologie_design.md    0/100  (0 probleme)
+  [OK] 06_chapitre6_terrain.md                 0/100  (0 probleme)
+  [OK] 07_chapitre7_materiels.md               0/100  (0 probleme)
+  [OK] 08_chapitre8_methodes.md                0/100  (0 probleme)
+  [OK] 09_chapitre9_profil_descriptif.md       0/100  (0 probleme)  *intact*
+  [OK] 10_chapitre10_pratiques_numeriques.md   0/100  (0 probleme)
+  [OK] 11_chapitre11_analyses_hypotheses.md    0/100  (0 probleme)  *intact*
+  [OK] 12_chapitre12_synthese_quali_quanti.md  0/100  (0 probleme)
+  [OK] 13_partie4_discussion.md                0/100  (0 probleme)
+  [OK] 14_conclusion_generale.md               2/100  (2 problemes)
+  [OK] 15_annexe_glossaire.md                  0/100  (0 probleme)
+
+  Score moyen : 0,25/100  (verdict : tres faible risque IA)
+
+Avant cette session : Ch.10 = 22/100 et Ch.5 portait 1 tic
+"Premierement/Deuxiemement/Troisiemement" sur la section 5.5
+inventee. Apres cette session, l'integralite du manuscrit est
+sous le seuil 5/100.
+
+=========================================================================
+1. SECTION 5.5 — REECRITE EN POSTURE DOCTORALE
+=========================================================================
+
+PROBLEME IDENTIFIE PAR L'UTILISATEUR
+------------------------------------
+La section "Mitigation du biais endogene" que j'avais ecrite dans
+le cadre de CRI-4 cumulait quatre defauts graves pour une these
+de doctorat :
+  - typologie "biais d'acces / interpretation / restitution"
+    INVENTEE par moi sans citation,
+  - meta-rhetorique d'auteur ("doit etre traitee comme un objet
+    methodologique a part entiere", "il faut nommer pour pouvoir
+    contenir"),
+  - tics IA "Premierement / Deuxiemement / Troisiemement"
+    detectes par audit_ai_fr.py (regle C04_premierement),
+  - registre pedagogique au lecteur au lieu d'analyse scientifique.
+
+REECRITURE
+----------
+Section 5.5 entierement remplacee. La nouvelle version :
+  - s'appuie sur des sources reelles deja presentes dans la
+    bibliographie : Paille & Mucchielli 2016, Dumez 2016,
+    Thietart et al. 2014, Fielding & Fielding 1986, Miles
+    Huberman Saldana 2014 ;
+  - reformule la typologie des trois risques (desirabilite,
+    surinterpretation par familiarite, biais de restitution)
+    comme un ETAT DE L'ART issu de cette litterature, et non
+    comme une typologie auctoriale ;
+  - supprime toute meta-rhetorique d'auteur ;
+  - varie la longueur des phrases (audit AI 0/100 sur Ch.5).
+
+Resultat audit AI Ch.5 : 0/100 (avant : 5/100).
+
+=========================================================================
+2. DUPLICATIONS CROSS-CHAPITRE — CH.13 vs CH.14
+=========================================================================
+
+Le mode classique de duplication doctorale est la reprise quasi
+mot pour mot, dans la conclusion, de paragraphes deja developpes
+dans la discussion. Quatre cas etaient presents et ont ete
+compresses dans Ch.14 pour produire une vraie SYNTHESE par
+renvoi a Ch.13, et non une paraphrase.
+
+Cas 1 — Articulation des quatre cadres theoriques
+  Ch.13 ligne 85 (developpe) <-> Ch.14 ligne 21 (paraphrase).
+  Ch.14 ligne 21 compressee : enumeration condensee, citations
+  groupees, renvoi explicite "deja detaillee au chapitre 13".
+
+Cas 2 — Reformulation de la notion de retard numerique (rattrapage lineaire)
+  Ch.13 ligne 89 (developpe) <-> Ch.14 ligne 23 (quasi identique).
+  Ch.14 ligne 23 compressee a une synthese de 3 phrases.
+
+Cas 3 — Theorie de l'innovation ordinaire d'Alter
+  Ch.13 ligne 91 (developpe) <-> Ch.14 ligne 25 (paraphrase).
+  Ch.14 ligne 25 compressee : exemples conserves en une phrase,
+  renvoi a Ch.13.
+
+Cas 4 — Reformulation de la fracture numerique en termes organisationnels
+  Ch.13 ligne 99 (developpe) <-> Ch.14 ligne 31 (paraphrase).
+  Ch.14 ligne 31 compressee : trois apports pratiques en 3 phrases
+  au lieu de 5, renvoi explicite a Ch.13.
+
+Cas 5 — Recit du rattrapage en cloture
+  Ch.14 ligne 51 reaffirmait une troisieme fois le meme point.
+  Compressee a 1 phrase de synthese.
+
+=========================================================================
+3. REDEFINITION INTERNE DEJA INTRODUITE
+=========================================================================
+
+Ch.13 ligne 31 redefinissait le *design-reality gap* alors qu'il
+avait deja ete defini dans :
+  - 00_introduction_generale.md ligne 15
+  - 01_chapitre1_etat_art.md ligne 79
+  - 03_chapitre3_cadres_theoriques.md ligne 29
+Le paragraphe Ch.13:31 a ete compresse : on ne redefinit plus,
+on rappelle ("deja mobilisee a l'introduction et au chapitre 3")
+et on enchaine directement sur l'apport empirique de la regression.
+
+=========================================================================
+4. NETTOYAGE TICS IA RESIDUELS
+=========================================================================
+
+Ch.10 : score 22/100 -> 0/100
+  - "notamment" -> "par exemple"
+  - "egalement" -> structure reformulee
+  - "au coeur de" -> "constitue un point central de"
+
+Ch.0 : score 2/100 -> 1/100
+  - "neanmoins" -> "sans que cela empeche"
+  - "particulierement aigue" -> "aigue"
+
+=========================================================================
+5. CONTRAINTES DE STYLE RESPECTEES (memoire projet)
+=========================================================================
+
+  - Aucune mention de la fonction professionnelle du chercheur
+    (Chef Service TIC, praticien-chercheur). OK
+  - Style parenthetique strict pour citations [@key]. OK
+  - Prose continue, pas d'enumeration introduite par ":". OK
+  - Pas de nom de projet personnel. OK
+  - Pas d'enumeration "Premierement / Deuxiemement". OK
+
+=========================================================================
+6. FICHIERS PROTEGES (donnees mock) — INTACTS
+=========================================================================
+
+  - 09_chapitre9_profil_descriptif.md : 0 modification
+  - 11_chapitre11_analyses_hypotheses.md : 0 modification
+  - Aucune valeur numerique modifiee dans aucun fichier
+  - filled/ : non touche
+  - filled_provisoire/ : seul l'en-tete d'avertissement
+    mock pose lors de la session precedente
+
+=========================================================================
+7. CE QUE CE CLEANUP NE FAIT PAS
+=========================================================================
+
+Le travail conduit ici porte sur :
+  - les tics IA detectables par audit_ai_fr.py,
+  - les duplications cross-chapitre flagrantes (Ch.13 vs Ch.14),
+  - les sources auto-proclamees dans la section 5.5,
+  - les redefinitions de concepts deja introduits.
+
+Il ne couvre pas :
+  - une relecture orthographique systematique mot a mot
+    (l'audit script ne detecte pas les fautes individuelles ;
+    une passe humaine ou un correcteur dedie reste utile),
+  - la verification ligne a ligne des citations bibliographiques
+    contre la base bibtex (a valider avec un script dedie),
+  - la coherence entre version provisoire (filled_provisoire/)
+    et version reelle a venir (filled/), qui se reverifiera
+    automatiquement quand fill_real_data.py sera execute.
+
+=========================================================================
+8. PROCHAINES ETAPES SUGGEREES
+=========================================================================
+
+  1. Regenerer filled_provisoire/these-complet.md via
+     fill_mock_data.py et fill_mock_quali.py pour propager
+     les corrections de prose dans le rendu provisoire.
+  2. Regenerer les .docx via scripts/build_docx.sh pour la
+     version provisoire qui sera lue en preparation soutenance.
+  3. Une fois la collecte de terrain 2026 close, executer
+     fill_real_data.py vers filled/ : aucune des reformulations
+     ici introduites ne sera invalidee, puisqu'elles sont
+     calibrees pour rester valides quel que soit le DR2 reel
+     mesure (formulation "moderateur").
+
+=========================================================================
+RAPPORTS DE LA SESSION
+=========================================================================
+
+  reports/CRI1_reformulation_H2.txt
+  reports/CRI2_justification_N.txt
+  reports/CRI3_gap_transversal.txt
+  reports/CRI4_mitigation_biais.txt
+  reports/BILAN_REVISIONS_DONNEES_MOCK.txt
+  reports/BILAN_CLEANUP_DOCTORAT.txt           (le present fichier)

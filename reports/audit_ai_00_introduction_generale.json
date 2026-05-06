@@ -1,34 +1,16 @@
 {
-  "score": 2,
-  "word_count": 3716,
-  "findings_count": 3,
+  "score": 1,
+  "word_count": 3838,
+  "findings_count": 1,
   "findings": [
     {
       "rule_id": "STAT_monotone_sequence",
       "category": "structure_stat",
       "severity": "medium",
-      "match": "Phrases 176-180: longueurs [31, 32, 37, 30, 34]",
+      "match": "Phrases 177-181: longueurs [31, 32, 37, 30, 34]",
       "line": 0,
       "context": "Séquence de 5 phrases de longueur quasi identique",
       "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
-    },
-    {
-      "rule_id": "C01_neanmoins",
-      "category": "connecteurs",
-      "severity": "low",
-      "match": "néanmoins",
-      "line": 15,
-      "context": "...) sont bien documentés, et l'on observe néanmoins que certains pays parviennent à franchi...",
-      "suggestion": "Acceptable mais vérifier qu'il n'est pas systématique. Alterner avec 'mais', 'pourtant', 'cependant'"
-    },
-    {
-      "rule_id": "C03_particulierement",
-      "category": "adverbes",
-      "severity": "low",
-      "match": "particulièrement",
-      "line": 25,
-      "context": "...à Madagascar, mais il y prend une forme particulièrement aiguë.  C'est dans cette configuration ...",
-      "suggestion": "Vérifier la fréquence. Acceptable si ponctuel, tic si systématique"
     }
   ]
 }

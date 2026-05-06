@@ -1,0 +1,73 @@
+============================================================
+CRI-3 — REFRAMING DESIGN-GAP / NATURE TRANSVERSALE
+Date: 2026-05-03
+============================================================
+
+PERIMETRE DE LA REVISION
+------------------------
+Fichiers source canoniques (00, 13).
+Aucune mention de "donnees mock" / "donnees provisoires"
+n'est introduite dans ces fichiers (ces mentions
+appartiennent au seul rendu filled_provisoire/these-complet.md).
+
+PROBLEME IDENTIFIE
+------------------
+Le texte tendait a presenter le travail comme une
+"explication de la persistance" du design-reality gap,
+alors que le dispositif est strictement transversal.
+Risque jury : surinterpretation causale d'un dispositif
+qui ne livre qu'une cartographie a T0.
+
+ACTION DE REFRAMING
+-------------------
+- Presenter le dispositif comme une "cartographie du
+  *design-reality gap* a un instant T0" (constatation
+  de l'amplitude et de la structure du decalage), et
+  non comme une "demonstration de la persistance" dans
+  la duree.
+- Expliciter la nature transversale du dispositif et
+  la limite causale qu'elle impose.
+- Annoncer que la repetition de la mesure sur les memes
+  services dans des travaux ulterieurs ouvre la
+  possibilite d'un suivi longitudinal capable de tester
+  la persistance ou la resorption du gap.
+
+FICHIERS MODIFIES (canoniques)
+------------------------------
+1) 00_introduction_generale.md
+   Apres l'enonce des objectifs specifiques (OS1-OS3),
+   ajout d'un paragraphe :
+   - dispositif = cartographie du design-reality gap a T0,
+   - non demonstration de la persistance dans la duree,
+   - portee causale limitee par la nature transversale,
+   - perspective longitudinale ouverte par la repetition
+     de la mesure dans des travaux ulterieurs.
+
+2) 13_partie4_discussion.md
+   Section "limites" (troisieme limite, nature transversale).
+   Reformulation pour expliciter :
+   - cartographie a T0 vs persistance,
+   - perspective longitudinale via repetition de la mesure
+     sur les memes services a intervalles reguliers,
+   - lien avec le suivi de cohorte sur 2-3 annees evoque
+     plus loin dans la meme section.
+
+PERIMETRE DU PROVISOIRE
+-----------------------
+Le rendu filled_provisoire/these-complet.md heberge le
+rappel explicite que les valeurs numeriques sont mock
+et que les conclusions presentees ne sauraient avoir
+valeur de demonstration empirique.
+
+NON MODIFIES (volontairement)
+-----------------------------
+- 09_chapitre9_profil_descriptif.md : intact.
+- 11_chapitre11_analyses_hypotheses.md : intact.
+- Aucune valeur numerique modifiee dans aucun fichier.
+
+PRET POUR SOUTENANCE
+--------------------
+OUI sur le plan epistemique (pas de surpromesse causale).
+La rhetorique tient une posture descriptive solide
+(cartographie a T0) tout en annoncant la voie longitudinale
+que la repetition de la mesure rendra possible.

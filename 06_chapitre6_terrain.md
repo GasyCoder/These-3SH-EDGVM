@@ -8,15 +8,15 @@ csl: apa.csl
 
 Le chapitre précédent a posé les choix épistémologiques et le design de recherche. Avant de décrire les matériels et les méthodes mobilisés, ce chapitre présente le terrain sur lequel la recherche se déploie. Dans un contexte comme celui de l'enseignement supérieur malgache, où les réalités institutionnelles varient fortement d'une université a l'autre et d'un service a l'autre, la connaissance fine du terrain conditionne la pertinence de chaque décision méthodologique.
 
-## 6.1 Description du terrain principal : Université de Mahajanga
+## 6.1. Description du terrain principal : Université de Mahajanga
 
 L'Université de Mahajanga constitue le terrain principal de la recherche. Située dans la région Boeny, au nord-ouest de Madagascar, sur la côte du Canal de Mozambique, elle est l'une des six universités publiques historiques du pays. Son histoire commence en 1977 avec la création de l'École supérieure de chirurgie dentaire (ESCD). En 1982, des formations en médecine et en sciences naturelles viennent s'ajouter, et l'institution acquiert le statut d'université a part entière en 1983. Depuis lors, l'UMG n'a cessé de se diversifier. Elle regroupe aujourd'hui quatorze établissements répartis en plusieurs catégories, couvrant des domaines aussi variés que la médecine, les sciences fondamentales, la gestion, le droit, le tourisme, la pharmacie ou l'agronomie.
 
-### 6.1.1 Structure institutionnelle
+### 6.1.1. Structure institutionnelle
 
-La figure 2 présente la structure institutionnelle de l'UMG sous forme d'organigramme, et le tableau 3 en détaille la composition.
+La figure 4 présente la structure institutionnelle de l'UMG sous forme d'organigramme, et le tableau 3 en détaille la composition.
 
-![Figure 2 : Structure institutionnelle de l'Université de Mahajanga](figures/fig_organigramme_umg.png){width=100%}
+![Figure 4 : Structure institutionnelle de l'Université de Mahajanga](figures/fig_organigramme_umg.png){width=100%}
 
 : Tableau 3 : Composition institutionnelle de l'Université de Mahajanga
 
@@ -44,11 +44,13 @@ La figure 2 présente la structure institutionnelle de l'UMG sous forme d'organi
 
 *Source : Site officiel de l'Université de Mahajanga (www.mahajanga-univ.mg), 2026.*
 
-### 6.1.2 Effectifs et gouvernance
+### 6.1.2. Effectifs et gouvernance
 
 En termes d'effectifs, l'UMG accueille environ 40 000 étudiants, encadrés par quelque 500 enseignants et enseignants-chercheurs. Le personnel administratif et technique (PAT) compte 547 agents. Ces trois catégories forment les acteurs principaux de la recherche, auxquels s'ajoute un encadrement institutionnel d'environ cinquante responsables (présidence, directeurs d'établissement, chefs de service, vice-présidents). L'institution est actuellement dirigée par le Professeur RANDRIANAMBININA Blanchard, onzième président de l'UMG, dont le mandat couvre la période 2022-2028. Sa configuration spatiale impose de distinguer deux pôles complémentaires. Le pôle administratif est localisé à Mahajanga Be, dans le bâtiment Kakal, où se concentrent les services centraux, notamment le rectorat, la scolarité centrale, la Direction TIC, le SGRH, le patrimoine, les finances, la communication, la radio universitaire et le service du baccalauréat. Le campus d'Ambondrona, situé en périphérie, s'étend sur 200,8 hectares et regroupe à la fois des services d'appui et de vie universitaire, tels que le COUM, le CIEL, la médecine préventive, le musée Akiba et la sécurité, ainsi que plusieurs établissements d'enseignement et de recherche, dont la FSTE, l'IUGM, l'IUTAM, l'École de Tourisme et l'ILCSS. Cette distance ne constitue pas seulement une donnée topographique, elle structure les circuits de gestion et oblige l'université à maintenir une approche hybride, dans laquelle le numérique facilite la circulation de l'information et la traçabilité des dossiers tandis que le support manuel conserve la validité légale des actes qui exigent encore une signature physique, comme la délivrance des diplômes.
 
-![Carte 1 : Zone d'étude de l'Université de Mahajanga : localisation nationale, Mahajanga Be/Kakal et campus Ambondrona](figures/fig_zone_etude_umg.png){width=100%}
+La figure 5 situe le terrain principal de l'enquête et les deux pôles fonctionnels de l'UMG.
+
+![Figure 5 : Zone d'étude de l'Université de Mahajanga : localisation nationale, Mahajanga Be/Kakal et campus Ambondrona](figures/fig_zone_etude_umg.png){width=100%}
 
 Le tableau 4 synthétise les effectifs par catégorie d'acteurs.
 
@@ -64,35 +66,39 @@ Le tableau 4 synthétise les effectifs par catégorie d'acteurs.
 
 *Source : Site officiel de l'UMG, 2026.*
 
-### 6.1.3 Organisation duale de la scolarité
+### 6.1.3. Organisation duale de la scolarité
 
 L'organisation administrative de l'UMG distingue deux niveaux de gestion de la scolarité dont la complémentarité conditionne le fonctionnement quotidien de l'établissement. Le premier niveau, la scolarité centrale rattachée aux services centraux de la présidence, prend en charge les processus transversaux qui concernent l'ensemble des étudiants, pré-inscription, inscription administrative, gestion des bourses, validation des dossiers de transfert et coordination institutionnelle avec le ministère de tutelle. Le second niveau, les services de scolarité de chaque établissement (faculté, institut, école), traite les processus pédagogiques internes, élaboration des emplois du temps, saisie et publication des notes, gestion des salles, suivi des enseignants et des cours, organisation des examens et délibérations, registre des diplômes et décharge à l'impétrant. Cette dualité n'est ni redondante ni anecdotique, elle structure la chaîne de traitement des dossiers étudiants depuis l'entrée à l'université jusqu'à la diplomation, et elle suppose une articulation continue entre les deux niveaux. Tout dossier étudiant transite par les deux niveaux à plusieurs reprises au cours d'une année universitaire, et la qualité de cette articulation conditionne directement la fiabilité globale du système.
 
 Le circuit de délivrance du diplôme illustre concrètement cette articulation multi-niveaux. Le dossier de l'étudiant est constitué initialement par la scolarité de l'établissement, transmis ensuite à un service rattaché à la Direction du Cabinet de la présidence pour l'impression du parchemin, retourné à l'établissement d'origine pour la signature du chef d'établissement (doyen, directeur d'institut ou d'école), réacheminé vers la présidence pour la signature du président de l'université, et finalement renvoyé à l'établissement où la scolarité enregistre le diplôme dans son registre et organise la décharge à l'impétrant. Ce circuit en cinq étapes mobilise trois acteurs distincts (scolarité d'établissement, Direction du Cabinet, présidence) et nécessite plusieurs mouvements physiques du document entre les bureaux. Il constitue un exemple représentatif des chaînes documentaires qui traversent l'UMG, dont la dématérialisation suppose moins le remplacement d'un outil que la refonte coordonnée d'un processus à acteurs multiples. La transformation numérique de l'UMG ne se réduit donc pas à la dématérialisation d'un service unique, elle suppose la conception d'une chaîne intégrée capable de relier scolarité centrale, scolarités d'établissement et services de la présidence sans rupture, ce qui constitue un défi organisationnel autant que technique.
 
-### 6.1.4 Hétérogénéité des pratiques numériques
+### 6.1.4. Hétérogénéité des pratiques numériques
 
 Ce qui rend l'UMG intéressante comme terrain, c'est précisément sa diversité interne. D'un établissement à l'autre, les pratiques de gestion numérique varient fortement. Certaines facultés ont commencé à informatiser la gestion des notes. D'autres fonctionnent encore avec des registres papier et des procès-verbaux manuscrits. Les services centraux de la présidence (finances, ressources humaines, patrimoine, baccalauréat, service TIC) présentent eux aussi des niveaux d'appropriation très différents, et l'articulation entre la scolarité centrale et les scolarités d'établissement reste largement informelle. Cette hétérogénéité est un atout pour la recherche, elle permet des comparaisons internes qui seraient impossibles dans une institution plus homogène. Elle reflète aussi, dans la lecture stratégique de Crozier et Friedberg [-@crozier_acteur_1977], des réponses différenciées des acteurs aux incertitudes numériques locales, chaque service ajustant son niveau d'appropriation selon ses marges de manœuvre et ses contraintes propres.
 
-### 6.1.5 Modalités d'accès au terrain
+Cette hétérogénéité constitue également le terrain empirique du Shadow IT. Les solutions parallèles ne se distribuent pas au hasard : elles apparaissent là où les besoins pédagogiques ou administratifs sont urgents, où l'outil officiel manque, où la distance entre sites ralentit les circuits, ou encore là où un acteur dispose des compétences nécessaires pour créer un fichier, un groupe ou un espace partagé. L'UMG permet donc d'observer le passage d'une solution individuelle à une routine de service, puis éventuellement à une pratique tolérée par l'institution sans être encore gouvernée.
 
-L'accès au terrain a été formalisé par une convention d'enquête avec la présidence de l'UMG et validé par le comité doctoral de l'EDGVM. Cette formalisation autorise la diffusion du questionnaire via les canaux institutionnels, l'administration des entretiens avec les responsables de services et l'observation non participante des réunions de coordination numérique. Trois dispositifs méthodologiques encadrent la collecte et limitent les biais potentiels, triangulation systématique des sources (enquête, entretiens, observations), tenue d'un journal de terrain horodaté, et procédures de distanciation analytique inspirées de Paillé et Mucchielli [-@paille_analyse_2016]. Ces garde-fous permettent de documenter les pratiques internes de l'UMG dans la durée.
+### 6.1.5. Modalités d'accès au terrain
 
-### 6.1.6 Antécédents numériques universitaires malgaches
+L'accès au terrain a été formalisé par une convention d'enquête avec la présidence de l'UMG et validé par le comité doctoral de l'EDGVM. Cette formalisation autorise la diffusion du questionnaire via les canaux institutionnels, l'administration des entretiens avec les responsables de services et l'observation non participante des réunions de coordination numérique. Elle précise aussi les modalités d'accès aux listes de personnel, d'enseignants et d'étudiants nécessaires à la constitution du plan de diffusion : périmètre des listes, responsable institutionnel de transmission, usage strictement scientifique, absence de conservation nominative dans la base d'analyse et calendrier de relance. Cette convention ne sert donc pas seulement d'autorisation générale ; elle sécurise le cadre d'échantillonnage et limite les pertes de couverture liées à des listes incomplètes ou à des relais informels trop variables selon les établissements. Trois dispositifs méthodologiques encadrent la collecte et limitent les biais potentiels, triangulation systématique des sources (enquête, entretiens, observations), tenue d'un journal de terrain horodaté, et procédures de distanciation analytique inspirées de Paillé et Mucchielli [-@paille_analyse_2016]. Ces garde-fous permettent de documenter les pratiques internes de l'UMG dans la durée.
+
+L'atténuation du biais lié à la position endogène du chercheur, dont le cadre général est exposé en section 5.4, fait l'objet d'un dispositif spécifique pour la collecte du volet quantitatif. Le questionnaire est administré par un tiers neutre extérieur à l'établissement, désigné conjointement avec l'encadrement doctoral et formé au protocole. Cette délégation vise à réduire l'effet de désirabilité organisationnelle qui peut résulter de la diffusion du questionnaire par les canaux internes habituels, tout en préservant la profondeur d'accès qui rend les entretiens et l'observation directe possibles. Les entretiens semi-directifs et les séquences d'observation restent conduits par le chercheur, en mobilisant la triangulation, le journal de réflexivité et la double lecture comme garde-fous décrits en section 5.4.
+
+### 6.1.6. Antécédents numériques universitaires malgaches
 
 Les chantiers numériques universitaires malgaches s'inscrivent dans une chronologie longue. Les campus numériques francophones se déploient dès les années deux mille [@andriamparany_les_campus_numeriques_franco_2008]. Le schéma directeur de développement des réseaux universitaires malgaches est élaboré au début des années deux mille dix [@mesupres-dtic_mission_d_expertise-conseil_2011]. Le projet de progiciel intégré Cocktail mobilise les universités publiques en 2014 avec un comité de pilotage national [@auf_projet_de_deploiement_du_pgi_2014]. Le projet MADES, présenté la même décennie, propose de coupler dématérialisation et système LMD [@alain_carayon_x_girod_projet_mades_2010]. Plus récemment, l'évaluation de préparation numérique de Madagascar et le plan stratégique du numérique 2023-2028 marquent une recomposition de la gouvernance numérique nationale [@pnud_madagascar_madagascar_2024 ; @wearetech_madagascar_numerisation_enseignement_superieur_2026]. Le présent travail prolonge cette chronologie en documentant les pratiques effectives à l'échelle d'un établissement public, l'Université de Mahajanga.
 
-### 6.1.7 Cadre statistique et politique national
+### 6.1.7. Cadre statistique et politique national
 
 Les indicateurs nationaux fournissent un cadrage utile pour situer l'Université de Mahajanga. L'annuaire statistique 2010-2011 documente la phase d'expansion postérieure à la mise en place du LMD [@mesupres_annuaire_statistique_2010-20_2011]. Les indicateurs 2018 et le bilan en chiffres 2022 montrent une trajectoire de massification continue, accompagnée d'une diversification des établissements et des programmes [@mesupres_indicateurs_de_l_enseignemen_2018 ; @mesupres_l_enseignement_superieur_et_2022]. Les conclusions du rapport intermédiaire sur le fonds compétitif d'innovation insistent sur le besoin d'un soutien spécifique aux projets pédagogiques et administratifs [@mamy_rapport_intermediaire_detail_2014]. Le programme national de formation aux compétences numériques inscrit la formation continue comme priorité d'État [@tdr-ami-35_pdf_presidence_de_la_republique_2023]. Les difficultés d'implémentation du LMD à Madagascar [@ramangason_gestion_de_l_implementation_2024] et la lecture critique des défis contemporains de l'enseignement supérieur malgache [@rakotovao_enjeux_et_defis_de_l_enseign_2024] complètent ce panorama.
 
-## 6.2 Description des cinq universités nationales comparatives
+## 6.2. Cadrage externe : cinq universités nationales de référence
 
-Les cinq autres universités publiques historiques de Madagascar servent de terrain comparatif. Il ne s'agit pas de les étudier avec la meme profondeur que l'UMG. L'objectif est plus modeste : recueillir suffisamment de données pour savoir si les constats faits a Mahajanga sont spécifiques ou partagés.
+Les cinq autres universités publiques historiques de Madagascar ne sont pas étudiées comme des cas équivalents à l'UMG. Elles servent de cadrage externe. Il ne s'agit donc pas de conduire une étude de cas multiple, mais de disposer de repères contextuels permettant de situer Mahajanga dans l'ensemble universitaire public malgache. Cette distinction protège le dispositif méthodologique : les données collectées hors UMG éclairent l'interprétation, sans prétendre fonder une comparaison statistique robuste entre établissements.
 
-La figure 3 localise les six universités publiques historiques sur le territoire national, et le tableau 5 en résume les caractéristiques.
+La figure 6 localise les six universités publiques historiques sur le territoire national, et le tableau 5 en résume les caractéristiques.
 
-![Figure 3 : Localisation des six universités publiques historiques de Madagascar](figures/fig_carte_madagascar.png){width=70%}
+![Figure 6 : Localisation des six universités publiques historiques de Madagascar](figures/fig_carte_madagascar.png){width=70%}
 
 : Tableau 5 : Les six universités publiques historiques de Madagascar
 
@@ -107,10 +113,12 @@ La figure 3 localise les six universités publiques historiques sur le territoir
 
 *Sources : Ministère de l'Enseignement Supérieur et de la Recherche Scientifique (MESupReS) ; Wikipédia « Enseignement supérieur a Madagascar ».*
 
-L'Université d'Antananarivo est la plus grande et la plus ancienne. Elle dispose de davantage de ressources et de partenariats, notamment le Dispositif de Formation Ouverte et A Distance (DFOAD). Les universités de Fianarantsoa, Toamasina, Antsiranana et Toliara partagent avec l'UMG une situation périphérique, avec des contraintes similaires en matière de connectivité et de moyens. La comparaison entre ces établissements permettra de distinguer ce qui relève du contexte national commun et ce qui tient aux spécificités locales de chaque université.
+L'Université d'Antananarivo est la plus grande et la plus ancienne. Elle dispose de davantage de ressources et de partenariats, notamment le Dispositif de Formation Ouverte et A Distance (DFOAD). Les universités de Fianarantsoa, Toamasina, Antsiranana et Toliara partagent avec l'UMG une situation périphérique, avec des contraintes similaires en matière de connectivité et de moyens. Le cadrage externe permettra de repérer si certains constats observés à Mahajanga trouvent des équivalents ailleurs, mais ces rapprochements resteront descriptifs et interprétatifs.
 
-La carte universitaire publique malgache s'est élargie depuis 2013, avec la création de nouvelles universités (Vakinankaratra en 2013, Itasy en 2015, et quatre autres en 2025). Toutefois, seules les six universités historiques sont retenues dans le périmètre comparatif de cette recherche, en raison de leur ancienneté, de leur taille et de la maturité relative de leurs structures organisationnelles.
+La carte universitaire publique malgache s'est élargie depuis 2013, avec la création de nouvelles universités (Vakinankaratra en 2013, Itasy en 2015, et quatre autres en 2025). Toutefois, seules les six universités historiques sont retenues dans le périmètre de cadrage de cette recherche, en raison de leur ancienneté, de leur taille et de la maturité relative de leurs structures organisationnelles.
 
-Un questionnaire allégé sera administré dans ces cinq universités, ciblant 50 a 100 répondants au total. Les résultats serviront de base de comparaison pour les analyses inter-établissements. Quelques entretiens exploratoires pourront compléter ces données si les conditions le permettent.
+Un questionnaire allégé sera administré dans ces cinq universités, ciblant 50 a 100 répondants au total. Cet effectif ne permet pas de produire des analyses inférentielles solides par établissement. Les résultats serviront donc de repères de contextualisation, par exemple pour identifier des tendances proches de celles observées à l'UMG ou, au contraire, des écarts qui mériteraient une enquête ultérieure. Quelques entretiens exploratoires pourront compléter ces données si les conditions le permettent.
+
+La cible totale visée se situe entre 350 et 485 questionnaires exploitables, soit environ 300 à 400 répondants à l'UMG complétés par 50 à 85 dans les cinq universités de cadrage externe. Cette amplitude permet de couvrir les exigences de puissance statistique des tests centraux conduits sur le cas UMG, tout en conservant des repères nationaux utiles à l'interprétation. Les comparaisons fines entre établissements seront traitées comme exploratoires.
 
 Les matériels mobilisés pour la collecte, le traitement et l'analyse des données font l'objet du chapitre suivant.

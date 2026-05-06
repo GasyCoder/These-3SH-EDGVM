@@ -1,0 +1,95 @@
+============================================================
+CRI-1 — REFORMULATION RHETORIQUE H2
+Date: 2026-05-03
+============================================================
+
+PERIMETRE DE LA REVISION
+------------------------
+Fichiers source canoniques (00, 03, 04, 05, 06, 08, 13).
+Ces fichiers contiennent les variables Mustache ({{N_VALIDE}},
+{{R2_4C}}, {{DR2_4D}}, etc.) en attente de remplacement
+par les valeurs reelles.
+La revision porte EXCLUSIVEMENT sur la formulation et la
+coherence rhetorique. Aucune mention de "donnees mock"
+ou "donnees provisoires" n'est introduite dans ces fichiers
+canoniques (ces mentions appartiennent au seul rendu
+filled_provisoire/these-complet.md).
+
+PROBLEME IDENTIFIE
+------------------
+Le texte affirmait un poids "determinant" / "superieur" /
+"dominant" des facteurs organisationnels sur les facteurs
+materiels (H2). Cette formulation tranchee anticipait un
+ecart entre blocs dont l'amplitude effective ne se laisse
+etablir qu'au terme de l'analyse empirique. Risque jury :
+decalage entre rhetorique forte a priori et amplitude reelle
+des effets une fois la regression hierarchique conduite.
+
+REGLE OPERATIONNELLE
+--------------------
+- Reformuler les affirmations absolues en formulation de
+  "moderateur" dont l'apport explicatif s'AJOUTE a celui
+  des facteurs materiels (sans necessairement les supplanter).
+- H2 -> "validee ou partiellement validee" selon l'ampleur
+  de l'ecart effectivement mesure dans la troisieme partie.
+- Aucune mention numerique introduite. Les variables
+  Mustache restent intactes dans les fichiers canoniques.
+
+FICHIERS MODIFIES (canoniques)
+------------------------------
+1) 03_chapitre3_cadres_theoriques.md
+   Section 3.5.1, paragraphe sur les facteurs organisationnels.
+   Ajout : positionnement explicite comme "moderateur dont la
+   contribution explicative s'ajoute a celle des facteurs
+   materiels et humains, sans necessairement les supplanter".
+   "Amplitude relative ... precisee par l'analyse empirique
+   conduite dans la troisieme partie."
+
+2) 04_chapitre4_hypotheses.md
+   Paragraphe juste apres l'enonce de H2.
+   Avant : "pouvoir explicatif superieur aux facteurs purement
+   materiels".
+   Apres : "role de moderateur dont la contribution explicative
+   s'ajoute a celle des facteurs purement materiels".
+   Ajout : "H2 pourra n'etre que partiellement validee si
+   l'ecart entre les blocs s'avere plus modere qu'attendu".
+
+3) 13_partie4_discussion.md
+   - Ouverture de la discussion H2.
+     Reformulation du cadrage initial vers "moderateur".
+     "Selon l'ampleur de cet ecart, H2 sera consideree comme
+     validee ou comme partiellement validee".
+   - Comparaison Bayaga & du Plessis.
+     Avant : "le poids des facteurs organisationnels domine deja"
+     Apres : "tend deja a depasser ... contribution comme
+     moderateur ne saurait etre negligeable ... amplitude
+     exacte releve d'une verification empirique cas par cas".
+
+PERIMETRE DU PROVISOIRE
+-----------------------
+Le rendu filled_provisoire/these-complet.md porte un
+en-tete d'avertissement explicite signalant que l'ensemble
+des valeurs numeriques (n=200, R2, DR2, beta, IC, etc.)
+est mock et destine uniquement a valider la structure du
+dispositif, sans valeur de resultat empirique definitif.
+Voir BILAN_REVISIONS_DONNEES_MOCK.txt.
+
+NON MODIFIES (volontairement)
+-----------------------------
+- 09_chapitre9_profil_descriptif.md : intact.
+- 11_chapitre11_analyses_hypotheses.md : intact.
+- 14_conclusion_generale.md : intact.
+- Aucune valeur numerique modifiee dans aucun fichier.
+
+PORTEE DE LA REVISION
+---------------------
+Quand la collecte de terrain livrera les donnees reelles,
+les variables Mustache seront remplies sans avoir a retoucher
+la rhetorique :
+- DR2 reel grand : "moderateur" pourra etre durci en
+  "facteur explicatif majeur" si souhaite.
+- DR2 reste modere : la formulation actuelle est deja calibree.
+
+PRET POUR SOUTENANCE
+--------------------
+OUI sur le plan formulation/coherence rhetorique.

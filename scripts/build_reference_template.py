@@ -49,6 +49,43 @@ def set_style_font(style, size_pt, bold=False, italic=False, justify=False):
     pf.line_spacing = 1.15
 
 
+def set_table_style_borders(style):
+    """Force des bordures visibles sur un style de tableau Word."""
+    tbl_pr = style.element.find(qn("w:tblPr"))
+    if tbl_pr is None:
+        tbl_pr = OxmlElement("w:tblPr")
+        style.element.append(tbl_pr)
+
+    borders = tbl_pr.find(qn("w:tblBorders"))
+    if borders is None:
+        borders = OxmlElement("w:tblBorders")
+        tbl_pr.append(borders)
+
+    for edge in ("top", "left", "bottom", "right", "insideH", "insideV"):
+        tag = qn(f"w:{edge}")
+        node = borders.find(tag)
+        if node is None:
+            node = OxmlElement(f"w:{edge}")
+            borders.append(node)
+        node.set(qn("w:val"), "single")
+        node.set(qn("w:sz"), "6")
+        node.set(qn("w:space"), "0")
+        node.set(qn("w:color"), "000000")
+
+    cell_mar = tbl_pr.find(qn("w:tblCellMar"))
+    if cell_mar is None:
+        cell_mar = OxmlElement("w:tblCellMar")
+        tbl_pr.append(cell_mar)
+    for side, width in (("top", "80"), ("bottom", "80"), ("left", "100"), ("right", "100")):
+        tag = qn(f"w:{side}")
+        node = cell_mar.find(tag)
+        if node is None:
+            node = OxmlElement(f"w:{side}")
+            cell_mar.append(node)
+        node.set(qn("w:w"), width)
+        node.set(qn("w:type"), "dxa")
+
+
 def main():
     doc = Document()
 
@@ -75,6 +112,7 @@ def main():
     # Titre 1 : 14pt gras noir
     h1 = styles["Heading 1"]
     set_style_font(h1, 14, bold=True)
+    h1.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
     h1.paragraph_format.space_before = Pt(18)
     h1.paragraph_format.space_after = Pt(12)
     h1.paragraph_format.keep_with_next = True
@@ -101,13 +139,21 @@ def main():
     # Title (page de titre)
     if "Title" in [s.name for s in styles]:
         set_style_font(styles["Title"], 16, bold=True)
+        styles["Title"].paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
-    # Table Grid (tableaux) : Times 11pt
-    if "Table Grid" in [s.name for s in styles]:
-        try:
-            set_style_font(styles["Table Grid"], 11)
-        except Exception:
-            pass
+    for name in ("Author", "Date"):
+        if name in [s.name for s in styles]:
+            set_style_font(styles[name], 12)
+            styles[name].paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
+
+    # Tableaux : Pandoc applique souvent "Normal Table" (styleId="Table").
+    # On renforce donc Normal Table et Table Grid pour obtenir des cadres visibles.
+    for table_style in ("Normal Table", "Table Grid"):
+        if table_style in [s.name for s in styles]:
+            try:
+                set_table_style_borders(styles[table_style])
+            except Exception:
+                pass
 
     # Block quote (citations d'entretiens)
     if "Quote" in [s.name for s in styles]:

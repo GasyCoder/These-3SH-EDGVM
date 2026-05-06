@@ -1,25 +1,6 @@
 {
-  "score": 4,
-  "word_count": 1371,
-  "findings_count": 2,
-  "findings": [
-    {
-      "rule_id": "STAT_monotone_sequence",
-      "category": "structure_stat",
-      "severity": "medium",
-      "match": "Phrases 73-77: longueurs [11, 13, 13, 13, 13]",
-      "line": 0,
-      "context": "Séquence de 5 phrases de longueur quasi identique",
-      "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
-    },
-    {
-      "rule_id": "C06_chapitre_suivant",
-      "category": "conclusions",
-      "severity": "low",
-      "match": "Le chapitre suivant décrit",
-      "line": 84,
-      "context": "...revient en détail sur ces précautions.  Le chapitre suivant décrit le terrain, la population et les instru...",
-      "suggestion": "Transition mécanique. Acceptable en thèse mais vérifier la formulation"
-    }
-  ]
+  "score": 0,
+  "word_count": 1811,
+  "findings_count": 0,
+  "findings": []
 }

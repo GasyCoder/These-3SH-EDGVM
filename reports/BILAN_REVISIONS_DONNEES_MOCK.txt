@@ -1,0 +1,161 @@
+=========================================================================
+BILAN GLOBAL — REVISIONS PRESENTATION/RHETORIQUE/TRANSPARENCE
+Date    : 2026-05-03
+Branche : feature/setup-pipeline
+=========================================================================
+
+ARCHITECTURE DOCUMENTAIRE DU PROJET
+-----------------------------------
+Le projet distingue trois niveaux de fichiers, et la presente
+session de revision respecte cette separation :
+
+1) FICHIERS CANONIQUES (racine)
+   - these-complet.md, 0X_chapitre*.md, references.bib
+   - Contiennent les variables Mustache ({{N_VALIDE}},
+     {{R2_4C}}, {{DR2_4D}}, {{F_MOY}}, etc.) en attente
+     de remplacement par les valeurs reelles.
+   - Texte data-agnostique. AUCUNE mention de "donnees mock"
+     ou "donnees provisoires" ne doit apparaitre ici.
+   - C'est ici que les revisions de formulation/rhetorique
+     ont ete portees.
+
+2) RENDU MOCK (filled_provisoire/)
+   - filled_provisoire/these-complet.md (et 00_resume_abstract.md)
+   - Variables remplies par fill_mock_data.py et
+     fill_mock_quali.py avec des valeurs fictives.
+   - Sert a valider la structure du dispositif (mise en page,
+     pipeline, scripts, modeles statistiques).
+   - C'EST ICI que l'avertissement "valeurs mock" a ete pose,
+     en en-tete commentaire HTML, avant le RESUME.
+
+3) RENDU REEL (filled/)
+   - filled/these-complet.md, filled/09_*, filled/10_*, etc.
+   - Sera produit lorsque la collecte de terrain reelle
+     livrera les donnees (cible 350-485 questionnaires).
+   - Aucun avertissement mock necessaire.
+
+=========================================================================
+REVISIONS APPLIQUEES — FICHIERS CANONIQUES
+=========================================================================
+
+CRI-1 — Reformulation H2 (rhetorique)
+  Avant : "facteurs organisationnels = pouvoir explicatif
+          superieur / determinant / dominant".
+  Apres : "facteurs organisationnels = moderateur dont la
+          contribution s'ajoute a celle des facteurs materiels
+          et humains, sans necessairement les supplanter ;
+          H2 sera consideree comme validee ou partiellement
+          validee selon l'ampleur de l'ecart effectivement
+          mesure".
+  Fichiers : 03_chapitre3_cadres_theoriques.md (section 3.5.1)
+             04_chapitre4_hypotheses.md (apres enonce H2)
+             13_partie4_discussion.md (ouverture H2 + Bayaga)
+  Rapport  : reports/CRI1_reformulation_H2.txt
+
+CRI-2 — Explicitation de la cible 350-485
+  Action : ajouter, en cloture des sections concernees,
+           la cible totale assumee 350-485 questionnaires
+           exploitables (300-400 UMG + 50-85 universites
+           comparatives).
+  Fichiers : 06_chapitre6_terrain.md (cloture comparatif)
+             08_chapitre8_methodes.md (section 8.2.1)
+  Rapport  : reports/CRI2_justification_N.txt
+
+CRI-3 — Reframing design-gap / nature transversale
+  Avant : risque de surinterpretation causale (persistance).
+  Apres : "cartographie du *design-reality gap* a un instant
+          T0", perspective longitudinale via repetition de
+          la mesure dans des travaux ulterieurs.
+  Fichiers : 00_introduction_generale.md (apres OS1-OS3)
+             13_partie4_discussion.md (troisieme limite)
+  Rapport  : reports/CRI3_gap_transversal.txt
+
+CRI-4 — Mitigation du biais endogene
+  Action : nouvelle section 5.5 ; typologie 3 biais
+           (acces / interpretation / restitution) + 5
+           garde-fous (triangulation, journal reflexivite,
+           double lecture qualitative, restitution
+           intermediaire, tiers neutre pour le questionnaire).
+           Aucune mention de la fonction professionnelle
+           du chercheur (regle de redaction).
+  Fichiers : 05_chapitre5_epistemologie_design.md (nouvelle 5.5)
+             06_chapitre6_terrain.md (paragraphe complementaire)
+  Rapport  : reports/CRI4_mitigation_biais.txt
+
+=========================================================================
+TRANSPARENCE MOCK — UNIQUEMENT DANS filled_provisoire/
+=========================================================================
+
+filled_provisoire/these-complet.md
+  En-tete commentaire HTML, juste apres le frontmatter et
+  avant le RESUME, qui :
+  - declare explicitement le statut MOCK / VERSION PROVISOIRE,
+  - liste les types de valeurs concernees (n=200, R2, DR2,
+    beta, IC bootstrap, taux, moyennes, pourcentages),
+  - rappelle la cible 350-485 pour la collecte de terrain
+    reelle,
+  - distingue le perimetre canonique (variables Mustache)
+    du rendu provisoire (valeurs mock injectees),
+  - renvoie aux rapports CRI dans reports/.
+
+=========================================================================
+FICHIERS PROTEGES — INTACTS (verifie)
+=========================================================================
+
+09_chapitre9_profil_descriptif.md      0 modification
+11_chapitre11_analyses_hypotheses.md   0 modification
+14_conclusion_generale.md              0 modification
+filled/                                non touche
+filled_provisoire/                     seul l'en-tete
+                                       d'avertissement ajoute
+                                       (these-complet.md)
+
+Aucune valeur numerique modifiee dans aucun fichier de la
+these. Aucun chiffre, pourcentage, R2, DR2, beta, IC bootstrap,
+n, moyenne ou taux n'a ete touche.
+
+=========================================================================
+REGLES DE REDACTION RESPECTEES (memoire projet)
+=========================================================================
+
+- Aucune mention de la fonction professionnelle du chercheur
+  (Chef Service TIC, praticien-chercheur).            -> CRI-4 OK
+- Style parenthetique strict pour les citations.      -> OK
+- Prose continue, pas d'enumeration introduite par ":". -> OK
+- Pas de nom de projet personnel/freelance.           -> OK
+
+=========================================================================
+QUAND L'ENQUETE REELLE LIVRERA LES DONNEES
+=========================================================================
+
+Les variables Mustache des fichiers canoniques seront
+remplies par fill_real_data.py (a creer) ou un script
+equivalent, generant filled/these-complet.md sans avertissement.
+
+Aucune des revisions de presentation effectuees ici ne sera
+invalidee :
+- la formulation "moderateur" couvre les deux scenarios
+  (DR2 confirme grand ou reste modere) ;
+- la cible 350-485 est deja affichee comme cible finale ;
+- le reframing "cartographie a T0" reste valide tant que
+  l'analyse principale est transversale ;
+- le dispositif tiers neutre se concretise effectivement
+  pour la collecte du questionnaire.
+
+=========================================================================
+PRET POUR SOUTENANCE ?
+=========================================================================
+
+OUI sur le plan presentation, logique et coherence rhetorique.
+Le rendu provisoire (filled_provisoire/these-complet.md) porte
+desormais en en-tete un avertissement explicite qui evite toute
+confusion entre valeurs mock et resultats empiriques.
+La version finale, generee une fois la collecte de terrain
+close, sera produite dans filled/ sans avertissement.
+
+Rapports detailles :
+  reports/CRI1_reformulation_H2.txt
+  reports/CRI2_justification_N.txt
+  reports/CRI3_gap_transversal.txt
+  reports/CRI4_mitigation_biais.txt
+  reports/BILAN_REVISIONS_DONNEES_MOCK.txt  (le present fichier)

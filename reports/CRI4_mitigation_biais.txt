@@ -1,0 +1,95 @@
+============================================================
+CRI-4 — MITIGATION DU BIAIS ENDOGENE
+Date: 2026-05-03
+============================================================
+
+PERIMETRE DE LA REVISION
+------------------------
+Fichiers source canoniques (05, 06).
+Aucune mention de "donnees mock" / "donnees provisoires"
+n'est introduite dans ces fichiers (ces mentions
+appartiennent au seul rendu filled_provisoire/these-complet.md).
+
+CONTRAINTE DE STYLE RESPECTEE
+-----------------------------
+Aucune mention de la fonction professionnelle du chercheur
+(Chef Service TIC, praticien-chercheur). Le biais est traite
+de maniere generique en termes de "position endogene" et de
+"proximite avec le terrain", conformement aux regles de
+redaction du projet (memoire feedback_no_author_role).
+
+PROBLEME IDENTIFIE
+------------------
+Le risque de biais endogene (proximite du chercheur avec
+le terrain etudie) etait mentionne mais peu structure.
+Le jury attend un dispositif explicite de mitigation,
+nomme et opposable.
+
+ACTION DE FORMALISATION
+-----------------------
+Trois formes de biais nommees :
+- biais d'acces (desirabilite organisationnelle),
+- biais d'interpretation (grille de lecture pre-existante),
+- biais de restitution (alignement avec contraintes
+  politiques internes).
+
+Cinq garde-fous combines :
+- triangulation systematique (questionnaire / entretiens /
+  observation directe / documentaire),
+- journal de reflexivite horodate (Dumez),
+- double lecture qualitative par deux collegues exterieurs
+  a l'etablissement,
+- restitution intermediaire a un panel interne et externe,
+- COLLECTE PAR TIERS NEUTRE pour le volet quantitatif
+  (formation au protocole, designation conjointe avec
+  l'encadrement doctoral).
+
+FICHIERS MODIFIES (canoniques)
+------------------------------
+1) 05_chapitre5_epistemologie_design.md
+   Ajout d'une section 5.5 "Mitigation du biais endogene"
+   apres le paragraphe sur la posture endogene :
+   - typologie en trois formes de biais,
+   - cinq garde-fous explicites,
+   - tiers neutre pour le volet quantitatif,
+   - articulation avec les entretiens et l'observation
+     restant conduits par le chercheur.
+
+2) 06_chapitre6_terrain.md
+   Ajout d'un paragraphe complementaire apres la
+   presentation des dispositifs encadrant la collecte :
+   - rappel de la mitigation generale (renvoi vers
+     section 5.5),
+   - dispositif specifique = collecte par tiers neutre
+     pour le questionnaire,
+   - articulation entretiens/observation conserves par
+     le chercheur avec triangulation, journal de
+     reflexivite et double lecture comme garde-fous.
+
+PERIMETRE DU PROVISOIRE
+-----------------------
+Le rendu filled_provisoire/these-complet.md affiche
+l'avertissement explicite signalant que les analyses
+provisoires presentees n'ont pas encore ete produites
+sous le protocole tiers neutre (puisqu'il n'y a pas
+encore eu de collecte reelle), et que le protocole
+decrit en section 5.5 sera applique a la collecte
+de terrain reelle.
+
+NON MODIFIES (volontairement)
+-----------------------------
+- 09_chapitre9_profil_descriptif.md : intact.
+- 11_chapitre11_analyses_hypotheses.md : intact.
+- Aucune valeur numerique modifiee dans aucun fichier.
+- Aucune mention de la fonction professionnelle du
+  chercheur, conformement aux regles de redaction.
+
+PRET POUR SOUTENANCE
+--------------------
+OUI sur le plan epistemologique et methodologique.
+Le jury dispose d'un dispositif de mitigation nomme,
+structure et opposable :
+- typologie expliquant ce qu'on cherche a contenir,
+- cinq garde-fous montrant comment on le contient,
+- tiers neutre demontrant que le protocole final reduit
+  le biais d'acces a sa source.

@@ -22,6 +22,19 @@ Ce document recense toutes les variables du questionnaire, leur codage SPSS et l
 
 ---
 
+## PARADONNÉES DE COLLECTE ET REDRESSEMENT
+
+Ces variables ne correspondent pas à des items substantiels du questionnaire. Elles documentent la collecte, les biais possibles de canal et la pondération de redressement liée à la stratification non proportionnelle.
+
+| Code SPSS | Variable | Type | Modalités / Calcul |
+|:----------|:---------|:-----|:-------------------|
+| CANAL_COLLECTE | Canal de réponse | Nominale | 1 = Courriel institutionnel, 2 = Messagerie professionnelle, 3 = Papier saisi ensuite, 4 = Relais institutionnel externe, 9 = Autre |
+| STRATE_ACTEUR | Strate de redressement | Nominale | Catégorie d'acteur utilisée pour la pondération |
+| POIDS_BRUT | Poids brut de strate | Continue | (N_h / N) / (n_h / n) |
+| POIDS_NORM | Poids normalisé | Continue | POIDS_BRUT divisé par la moyenne des poids bruts |
+
+---
+
 ## SECTION B : INFRASTRUCTURE ET ÉQUIPEMENTS (Likert 1-5)
 
 *1 = Pas du tout d'accord, 2 = Pas d'accord, 3 = Neutre, 4 = D'accord, 5 = Tout a fait d'accord*
@@ -186,6 +199,7 @@ Ce document recense toutes les variables du questionnaire, leur codage SPSS et l
 | **Facteurs matériels** | B1-B6 | B_SCORE | H2 (VI) |
 | **Facteurs humains / compétences** | E1-E5 | E_SCORE | H2, H3 (VI) |
 | **Facteurs organisationnels** | F1-F5 | F_SCORE | H2, H3 (VI) |
+| **Dimension réglementaire** | F3, I5, documents | Pas de score autonome | Triangulation H2 |
 | **Appropriation (TAM/UTAUT)** | G1-G13 | G_SCORE | H3 (VM) |
 | -- Espérance de performance | G1-G3 | G_PE_SCORE | |
 | -- Espérance d'effort | G4-G5 | G_EE_SCORE | |
@@ -203,9 +217,9 @@ Ce document recense toutes les variables du questionnaire, leur codage SPSS et l
 
 | Hypothèse | VI | VM | VD | Test | Logiciel |
 |:----------|:---|:---|:---|:-----|:---------|
-| **H1** | Type de pratique (C vs D) | -- | C_SCORE vs D_SCORE | Test t apparié / Wilcoxon | SPSS v.26 |
-| **H2** | B_SCORE, E_SCORE, F_SCORE | -- | C_SCORE + D_SCORE | Régression hiérarchique | SPSS v.26 |
-| **H3** | F_SCORE + E_SCORE | G_USE_SCORE (appropriation) | C_SCORE + D_SCORE | Médiation PROCESS mod. 4 | SPSS + PROCESS |
+| **H1** | Type de pratique (C vs D) | -- | C_SCORE vs D_SCORE | Test t apparié / Wilcoxon | Python / Jamovi |
+| **H2** | B_SCORE, E_SCORE, F_SCORE | -- | C_SCORE + D_SCORE | Régression hiérarchique | Python / Jamovi |
+| **H3** | F_SCORE + E_SCORE | G_USE_SCORE (appropriation) | C_SCORE + D_SCORE | Médiation modèle 4 | Python / Jamovi |
 
 ---
 
@@ -214,10 +228,17 @@ Ce document recense toutes les variables du questionnaire, leur codage SPSS et l
 | Critère | Seuil | Référence |
 |:--------|:------|:----------|
 | Alpha de Cronbach | α >= 0.70 | Tashakkori & Teddlie (2010) |
+| Alpha satisfaisant | α >= 0.80 | -- |
+| Alpha-if-item-deleted | Décision documentée | -- |
+| Corrélations inter-échelles | Validité convergente et discriminante | -- |
 | Significativité | p < 0.05 | -- |
-| Bootstrap (PROCESS) | IC 95%, 5000 rééchantillonnages | Hayes (2022) |
+| Bootstrap médiation | IC 95%, 5000 rééchantillonnages | Hayes (2022) |
 | Taille d'effet (Cohen) | d = 0.2 (petit), 0.5 (moyen), 0.8 (grand) | Cohen (1988) |
+| Pondération | Analyses principales en versions pondérée et non pondérée | Plan d'analyse |
+| Saturation qualitative | Minimum 25 entretiens exploitables + matrice de saturation | Plan qualitatif |
+| Accord inter-codeurs | Kappa de Cohen ou coefficient équivalent sur 20 % du corpus | Plan qualitatif |
 | KMO (si AFE) | >= 0.60 | -- |
+| AFE | Si n >= 200, rotation Varimax ou Promax | -- |
 | Données manquantes max | < 5% par variable | -- |
 | Questionnaires exclus | > 20% items manquants | -- |
 

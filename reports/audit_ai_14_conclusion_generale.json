@@ -1,16 +1,25 @@
 {
-  "score": 1,
-  "word_count": 5313,
-  "findings_count": 1,
+  "score": 2,
+  "word_count": 4438,
+  "findings_count": 2,
   "findings": [
     {
       "rule_id": "STAT_monotone_sequence",
       "category": "structure_stat",
       "severity": "medium",
-      "match": "Phrases 167-171: longueurs [25, 23, 23, 20, 27]",
+      "match": "Phrases 136-140: longueurs [25, 23, 23, 20, 27]",
       "line": 0,
       "context": "Séquence de 5 phrases de longueur quasi identique",
       "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
+    },
+    {
+      "rule_id": "C04_d_abord_ensuite_enfin",
+      "category": "structure",
+      "severity": "medium",
+      "match": "d'abord à une cartographie hiérarchisée des besoins, construite à partir des classements fournis par les répondants à la question H du questionnaire et destinée à éclairer les arbitrages institutionnels. Ils tiennent ensuite à la distinction, rendue visible par les chiffres, entre les services déjà engagés dans une dynamique d'appropriation et ceux qui n'ont pas encore commencé, distinction qui aide à comprendre la coexistence de routines numériques stabilisées et d'arrangements papier persistants. Ils tiennent enfin",
+      "line": 31,
+      "context": "...rendre.  Les apports pratiques tiennent d'abord à une cartographie hiérarchisée des besoins, construite à partir des classements fournis par les répondants à la question H du questionnaire et destinée à éclairer les arbitrages institutionnels. Ils tiennent ensuite à la distinction, rendue visible par les chiffres, entre les services déjà engagés dans une dynamique d'appropriation et ceux qui n'ont pas encore commencé, distinction qui aide à comprendre la coexistence de routines numériques stabilisées et d'arrangements papier persistants. Ils tiennent enfin à la reformulation de la fracture numér...",
+      "suggestion": "Triade systématique. Vérifier que ce n'est pas une structure IA mécanique"
     }
   ]
 }

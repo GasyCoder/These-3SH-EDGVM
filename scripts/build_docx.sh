@@ -35,6 +35,8 @@ PANDOC_OPTS=(
     --csl="$CSL"
     --toc
     --toc-depth=3
+    --metadata=toc-title:"TABLE DES MATIÈRES"
+    --lua-filter=scripts/pagebreak.lua
     --highlight-style=tango
 )
 
@@ -42,9 +44,16 @@ compile_file() {
     local src="$1"
     local base
     base=$(basename "$src" .md)
-    local out="$OUT_DIR/${base}.docx"
+    compile_file_as "$src" "${base}.docx"
+}
+
+compile_file_as() {
+    local src="$1"
+    local out_name="$2"
+    local out="$OUT_DIR/$out_name"
     echo "  → $src → $out"
     pandoc "${PANDOC_OPTS[@]}" "$src" -o "$out"
+    python3 scripts/postprocess_docx.py "$out"
 }
 
 TARGET="${1:-all}"
@@ -59,6 +68,19 @@ case "$TARGET" in
         for f in 0*.md 1*.md; do
             [ -f "$f" ] && compile_file "$f"
         done
+        ;;
+    provisoire)
+        echo "Compilation de la version provisoire..."
+        tmp_dir=$(mktemp -d)
+        trap 'rm -rf "$tmp_dir"' RETURN
+        python3 scripts/fill_placeholders.py data_collection/results_full_mock.yaml \
+            --target filled_provisoire/these-complet.md \
+            --output-dir "$tmp_dir"
+        while IFS= read -r fig; do
+            name=$(basename "$fig")
+            perl -0pi -e "s#figures/\\Q$name\\E#figures_provisoire/$name#g" "$tmp_dir/these-complet.md"
+        done < <(find figures_provisoire -maxdepth 1 -type f -name '*.png' | sort)
+        compile_file_as "$tmp_dir/these-complet.md" "these-complet-provisoire.docx"
         ;;
     all)
         echo "Compilation complète..."

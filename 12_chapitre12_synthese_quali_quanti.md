@@ -8,9 +8,11 @@ csl: apa.csl
 
 Les trois chapitres précédents ont présenté les résultats de la phase quantitative. Ce chapitre croise ces résultats avec les données qualitatives issues des {{N_ENTRETIENS}} entretiens semi-directifs et des {{N_OBSERVATIONS}} séances d'observation directe. L'analyse suit la procédure de codage thématique de @braun_using_2006.
 
-## 12.1 Concordances et divergences entre données quantitatives et qualitatives
+## 12.1. Concordances et divergences entre données quantitatives et qualitatives
 
-: Tableau 43 : Matrice de triangulation
+Le tableau 45 présente les éléments suivants : Matrice de triangulation.
+
+: Tableau 45 : Matrice de triangulation
 
 | Dimension | Résultat quantitatif | Résultat qualitatif | Convergence / Divergence |
 |:----------|:--------------------|:--------------------|:------------------------|
@@ -22,11 +24,13 @@ Les trois chapitres précédents ont présenté les résultats de la phase quant
 
 {{COMMENTAIRE_TRIANGULATION}}
 
-## 12.2 Extraits d'entretiens illustratifs
+## 12.2. Extraits d'entretiens illustratifs
 
-### 12.2.1 Thème 1 : Pratiques de travail et usages numériques (Q1-Q3 du guide)
+### 12.2.1. Thème 1 : Pratiques de travail et usages numériques (Q1-Q3 du guide)
 
 {{INTRO_THEME1}}
+
+La lecture de ce premier thème mobilise explicitement le code Shadow IT. Les verbatims qui mentionnent des groupes WhatsApp, des adresses personnelles, des dossiers Google Drive, des tableurs locaux ou d'autres outils grand public utilisés pour le travail sont analysés comme des systèmes parallèles d'usage lorsqu'ils soutiennent une activité pédagogique ou administrative sans validation institutionnelle.
 
 > « {{VERBATIM_1_1}} » ({{SOURCE_1_1}})
 
@@ -40,7 +44,7 @@ Les trois chapitres précédents ont présenté les résultats de la phase quant
 
 {{ANALYSE_1_3}}
 
-### 12.2.2 Thème 2 : Difficultés et freins (Q4-Q6 du guide)
+### 12.2.2. Thème 2 : Difficultés et freins (Q4-Q6 du guide)
 
 {{INTRO_THEME2}}
 
@@ -56,7 +60,7 @@ Les trois chapitres précédents ont présenté les résultats de la phase quant
 
 {{ANALYSE_2_3}}
 
-### 12.2.3 Thème 3 : Besoins et attentes (Q7-Q9 du guide)
+### 12.2.3. Thème 3 : Besoins et attentes (Q7-Q9 du guide)
 
 {{INTRO_THEME3}}
 
@@ -68,9 +72,11 @@ Les trois chapitres précédents ont présenté les résultats de la phase quant
 
 {{ANALYSE_3_2}}
 
-### 12.2.4 Thème 4 : Gouvernance et pilotage numérique (Q10-Q12 du guide)
+### 12.2.4. Thème 4 : Gouvernance et pilotage numérique (Q10-Q12 du guide)
 
 {{INTRO_THEME4}}
+
+Dans ce thème, le Shadow IT est analysé du point de vue de la gouvernance. Les extraits ne servent pas seulement à constater l'existence de circuits parallèles ; ils permettent d'identifier si ces circuits restent cachés, s'ils sont tolérés, ou s'ils commencent à évoluer vers des formes de TI gérée par les métiers, c'est-à-dire des pratiques locales visibles mais encore incomplètement alignées avec le Service TIC.
 
 > « {{VERBATIM_4_1}} » ({{SOURCE_4_1}})
 
@@ -80,7 +86,7 @@ Les trois chapitres précédents ont présenté les résultats de la phase quant
 
 {{ANALYSE_4_2}}
 
-### 12.2.5 Thème 5 : Perspectives et vision (Q13-Q14 du guide)
+### 12.2.5. Thème 5 : Perspectives et vision (Q13-Q14 du guide)
 
 {{INTRO_THEME5}}
 
@@ -88,9 +94,11 @@ Les trois chapitres précédents ont présenté les résultats de la phase quant
 
 {{ANALYSE_5_1}}
 
-## 12.3 Résultats des observations directes
+## 12.3. Résultats des observations directes
 
-: Tableau 44 : Synthèse des observations directes ({{N_OBSERVATIONS}} séances)
+Le tableau 46 présente les éléments suivants : Synthèse des observations directes ({{N_OBSERVATIONS}} séances).
+
+: Tableau 46 : Synthèse des observations directes ({{N_OBSERVATIONS}} séances)
 
 | Service observé | Type | Durée | Niveau numérisation | Constats principaux |
 |:---------------|:-----|:-----:|:-------------------:|:-------------------|
@@ -101,17 +109,19 @@ Les trois chapitres précédents ont présenté les résultats de la phase quant
 
 {{COMMENTAIRE_OBS}}
 
-## 12.4 Cartographie des besoins prioritaires et profils types
+Les observations directes permettent de vérifier la matérialité du Shadow IT au-delà des déclarations. La présence simultanée d'un registre papier, d'un tableur local, d'un échange par messagerie et d'un dossier partagé signale moins une simple préférence individuelle qu'une architecture parallèle de travail, construite pour maintenir la continuité pédagogique et administrative malgré l'absence d'un système intégré.
 
-### 12.4.1 Profils types d'acteurs face au numérique
+## 12.4. Cartographie des besoins prioritaires et profils types
+
+### 12.4.1. Profils types d'acteurs face au numérique
 
 {{PROFILS_TYPES}}
 
-### 12.4.2 Cartographie synthétique des besoins
+### 12.4.2. Cartographie synthétique des besoins
 
 {{CARTOGRAPHIE_BESOINS}}
 
-## 12.5 Synthèse du chapitre
+## 12.5. Synthèse du chapitre
 
 Quatre apports majeurs se dégagent de la triangulation.
 
@@ -120,6 +130,8 @@ Quatre apports majeurs se dégagent de la triangulation.
 3. {{SYNTHESE_3}}
 4. {{SYNTHESE_4}}
 
-Pris ensemble, ces quatre apports dessinent un récit cohérent. Sur l'axe managérial, ils montrent que l'ambition portée par le pôle stratégique (présidence, directions, chefs de service) et les pratiques construites par le pôle de terrain (enseignants-chercheurs, agents administratifs, étudiants) existent toutes deux, mais qu'elles ne se rencontrent pas faute d'instances intermédiaires dédiées. Sur l'axe diachronique, ils font apparaître une superposition entre anciennes pratiques (papier, circulation manuelle, règles implicites) et pratiques numériques récentes, sans substitution complète, avec une charge de travail accrue pour les agents qui portent les deux systèmes en parallèle. Sur l'axe comparatif, ils confirment que les cinq autres universités publiques de Madagascar, Antananarivo, Fianarantsoa, Toamasina, Antsiranana et Toliara, connaissent des configurations proches, ce qui ancre les résultats de l'UMG dans une tendance nationale plutôt que dans une spécificité locale isolée.
+Pris ensemble, ces quatre apports dessinent un récit cohérent. Sur le plan de la coordination pédagogique et administrative, ils montrent que les orientations portées par le pôle institutionnel (présidence, directions, chefs de service) et les pratiques construites par le pôle de terrain (enseignants-chercheurs, agents administratifs, étudiants) existent toutes deux, mais qu'elles ne se rencontrent pas faute d'instances intermédiaires dédiées. Sur l'axe diachronique, ils font apparaître une superposition entre anciennes pratiques (papier, circulation manuelle, règles implicites) et pratiques numériques récentes, sans substitution complète, avec une charge de travail accrue pour les agents qui portent les deux systèmes en parallèle. Sur l'axe comparatif, ils confirment que les cinq autres universités publiques de Madagascar, Antananarivo, Fianarantsoa, Toamasina, Antsiranana et Toliara, connaissent des configurations proches, ce qui ancre les résultats de l'UMG dans une tendance nationale plutôt que dans une spécificité locale isolée.
 
-La quatrième partie discutera ces résultats à la lumière du cadre théorique et proposera des recommandations.
+Le concept de Shadow IT donne un nom théorique à cette superposition. Il permet de comprendre pourquoi les pratiques parallèles ne sont ni de simples anomalies ni des solutions pleinement institutionnalisées : elles sont des réponses situées au *design-reality gap*, utiles pour faire tenir le travail pédagogique et administratif, mais encore insuffisamment gouvernées pour garantir sécurité, traçabilité et souveraineté des données.
+
+La quatrième partie discutera ces résultats à la lumière du cadre théorique et formulera des implications pratiques.

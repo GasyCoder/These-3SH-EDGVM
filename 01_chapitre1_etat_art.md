@@ -8,7 +8,7 @@ csl: apa.csl
 
 # CHAPITRE 1 : ÉTAT DE L'ART SUR LA TRANSFORMATION NUMÉRIQUE EN ENSEIGNEMENT SUPÉRIEUR
 
-## 1.1 Évolution historique de la digitalisation universitaire
+## 1.1. Évolution historique de la digitalisation universitaire
 
 L'informatisation des universités ne date pas d'hier. Dès les années 1990, les premiers systèmes de gestion intégrés sont apparus dans les établissements nord-américains et européens, d'abord pour automatiser la paie, les inscriptions et la comptabilité. Le tournant s'opère dans les années 2000 avec l'arrivée des plateformes d'enseignement en ligne (Moodle, Blackboard), qui déplacent la question du numérique vers la pédagogie [@bates_teaching_2015]. Mais cette chronologie, largement écrite depuis les pays du Nord, masque des trajectoires très différentes ailleurs. En Afrique subsaharienne, l'introduction du numérique à l'université est plus tardive, plus fragmentée, et souvent portée par des bailleurs internationaux plutôt que par une dynamique interne [@traore_integration_2007].
 
@@ -22,11 +22,11 @@ Une nouvelle couche s'ajoute aujourd'hui à cette trajectoire. L'intelligence ar
 
 Ce détour historique permet de situer le terrain malgache dans une trajectoire spécifique : la digitalisation universitaire y est à la fois récente, discontinue et fortement dépendante de facteurs extérieurs (bailleurs, pandémie, décisions ministérielles, arrivée de l'IA générative).
 
-## 1.2 Impacts pédagogiques du numérique
+## 1.2. Impacts pédagogiques du numérique
 
 Le numérique modifie la manière dont les universités organisent l'enseignement, l'évaluation et le suivi des étudiants. Ces transformations ne se limitent pas à la mise en ligne de cours. Elles touchent les formats pédagogiques, les modes d'interaction entre enseignants et étudiants, et les procédures d'évaluation. Deux domaines concentrent l'essentiel des changements documentés dans la littérature : les dispositifs d'enseignement à distance et hybrides, ainsi que les systèmes d'évaluation et de suivi des parcours.
 
-### 1.2.1 Enseignement à distance et blended learning
+### 1.2.1. Enseignement à distance et blended learning
 
 L'enseignement à distance n'est pas nouveau, mais le numérique en a transformé les modalités. On distingue aujourd'hui plusieurs configurations, le tout-distanciel synchrone (visioconférence), le tout-distanciel asynchrone (plateformes, cours enregistrés), et l'hybride ou blended learning qui combine présence physique et activités en ligne [@bates_teaching_2015]. L'introduction d'outils numériques ne produit pourtant pas mécaniquement une transformation pédagogique, la qualité du scénario, la cohérence des objectifs et l'articulation entre moments présentiels et distanciels comptent davantage que la technologie elle-même [@lebrun_theories_2013]. L'analyse de Khelef sur la numérisation de l'université rejoint ce constat : l'impact sur l'acte d'enseigner et d'apprendre dépend surtout de la formation des enseignants et de l'adéquation des équipements, non de la seule présence du numérique [@khelef_numerisation_2021]. Les mythes de l'apprentissage numérique méritent d'être passés au crible, les gains attendus ne se matérialisent qu'à condition d'une conception pédagogique soignée [@amadieu_apprendre_2020]. La période actuelle s'analyse dès lors comme une nouvelle ère pour la pédagogie de l'enseignement supérieur, marquée par un déplacement des questions vers l'accompagnement et la scénarisation plutôt que vers les seuls outils [@lison_nouvelle_2020].
 
@@ -40,7 +40,7 @@ Allouche ajoute une lecture systémique à ce cadre [@allouche_transformation_20
 
 Le blended learning apparaît comme la formule la plus réaliste pour les universités à ressources limitées. Le déploiement d'enseignements hybrides, tel qu'illustré par le projet BASAR, nécessite un accompagnement ajusté à la spécificité de chaque université [@knauf_accompagnement_nodate]. L'innovation universitaire est dite relative, prise entre perception de nouveauté et injonctions institutionnelles parfois contradictoires, ce qui conforte l'idée que la réussite d'un dispositif hybride tient autant à son acceptation qu'à sa conception technique [@mocquet_innovation_2019]. Une relecture récente de la notion d'innovation pédagogique invite aussi à distinguer les pratiques qui transforment durablement les apprentissages de celles qui n'en ont que l'apparence [@tricot_innovation_2024]. Ce constat rejoint l'interrogation déjà posée par d'autres travaux sur les raisons pour lesquelles la technologie n'a pas transformé les pratiques enseignantes, la réponse tient moins aux outils qu'aux conditions organisationnelles et au sens que les acteurs donnent à leur usage [@blin_why_2008].
 
-### 1.2.2 Évaluation et suivi des étudiants
+### 1.2.2. Évaluation et suivi des étudiants
 
 La gestion des notes, des examens et du suivi des parcours étudiants constitue un domaine où le numérique peut apporter des gains concrets en termes de fiabilité et de traçabilité. L'Unité de Gouvernance Digitale [-@unite_de_gouvernance_digitale_digitalisation_2021] a lancé à Madagascar un dispositif de digitalisation du suivi des parcours étudiants dans l'enseignement supérieur, qui vise à centraliser les données et à réduire les erreurs de saisie.
 
@@ -48,11 +48,11 @@ Pourtant, les résistances sont fortes. Les systèmes d'évaluation sont au coeu
 
 Rafanomezantsoa et al. [-@rafanomezantsoa_towards_2025] travaillent sur l'intégration des normes ISO et des ODD dans la construction d'une université numérique à Madagascar, ce qui inclut la traçabilité des parcours étudiants. Mais entre la norme et la pratique, l'écart reste à mesurer.
 
-## 1.3 Impacts administratifs du numérique
+## 1.3. Impacts administratifs du numérique
 
 La dimension administrative de la digitalisation universitaire reste moins étudiée que le volet pédagogique. Elle n'en est pas moins déterminante. Les processus d'inscription, de gestion des examens, de traitement des dossiers étudiants, de suivi budgétaire et de coordination entre services occupent une part considérable du fonctionnement quotidien d'une université. Leur numérisation soulève des questions d'efficacité, mais aussi de gouvernance et de transparence.
 
-### 1.3.1 Gestion des inscriptions et des examens
+### 1.3.1. Gestion des inscriptions et des examens
 
 La gestion administrative constitue l'autre face de la digitalisation universitaire, souvent moins étudiée que le volet pédagogique. Les inscriptions, la planification des examens, l'édition des relevés de notes, la gestion des salles : ces processus mobilisent un temps considérable et génèrent des files d'attente, des erreurs, des pertes de documents. Leur numérisation promet des gains d'efficacité, mais elle suppose une refonte des procédures, pas seulement l'ajout d'un logiciel.
 
@@ -62,7 +62,7 @@ Le numérique dans l'administration pédagogique marocaine révèle un décalage
 
 Au niveau international, Ndou [-@ndou_e-government_2004] identifie les défis spécifiques de l'e-gouvernement dans les pays en développement : absence de cadre réglementaire adapté, faible interopérabilité des systèmes, résistances culturelles au changement. Ces observations s'appliquent directement aux administrations universitaires malgaches, où chaque service a développé ses propres outils de manière isolée.
 
-### 1.3.2 Traçabilité et transparence des procédures
+### 1.3.2. Traçabilité et transparence des procédures
 
 La traçabilité des actes administratifs est un enjeu de gouvernance autant que d'efficacité. Quand un dossier d'inscription est traité manuellement, il est difficile de savoir où il en est, qui l'a validé, combien de temps chaque étape a pris. La numérisation rend ces informations accessibles, ce qui transforme les rapports de pouvoir au sein de l'institution.
 
@@ -72,7 +72,7 @@ La CEEA/UNECA [-@uneca_levaluation_2024] évalue l'administration électronique 
 
 Rakoto Harimino et al. [-@rakoto_harimino_revoir_2021] appellent à revoir la gouvernance et la GRH dans les institutions publiques d'enseignement supérieur à Madagascar, en intégrant la dimension numérique comme instrument de transparence. La question qui se pose est de savoir si l'UMG dispose des conditions institutionnelles pour mettre en oeuvre cette traçabilité.
 
-## 1.4 Contraintes et freins dans les pays en développement
+## 1.4. Contraintes et freins dans les pays en développement
 
 Les travaux sur la digitalisation universitaire dans les pays en développement identifient des freins récurrents, qui dépassent la seule question de l'équipement.
 
@@ -90,7 +90,7 @@ Les contributions disponibles sur le contexte malgache combinent un héritage hi
 
 À Madagascar, la fracture numérique ajoute une couche de difficulté. La Banque mondiale [-@banque_mondiale_reduire_2016] a documenté cette fracture en milieu rural. L'Internet Society [-@internet_society_notes_2021] relève les contraintes structurelles d'accès. Razafindrabe [-@razafindrabe_determinants_2023] identifie les déterminants de la réduction de cette fracture. Mais la connectivité n'est qu'un prérequis. Même dans les zones connectées, l'absence de gouvernance numérique, le manque de formation et les résistances organisationnelles freinent l'appropriation.
 
-## 1.5 Synthèse critique et lacunes de la littérature
+## 1.5. Synthèse critique et lacunes de la littérature
 
 Plusieurs constats ressortent de cette revue de la littérature.
 
@@ -104,6 +104,6 @@ Les modèles d'adoption technologique (TAM, UTAUT) sont largement mobilisés mai
 
 La gouvernance IT dans l'enseignement supérieur fait l'objet d'une littérature croissante mais encore émergente. Khouja et al. [-@khouja_it_2018] et Bianchi et al. [-@bianchi_information_2021] proposent des cadres de référence, mais leur applicabilité dans les universités africaines reste à démontrer. Ndagire et Basuta [-@ndagire_evaluating_2022] tentent l'exercice pour l'Ouganda, Moloto et Ramphabana [-@moloto_adoption_2024] pour l'Afrique du Sud, Khouja et Lehmann [-@khouja_implementation_2023] pour le Maroc. Aucune étude ne porte sur Madagascar.
 
-La mobilisation systématique des grands cadres théoriques d'alignement reste partielle dans cette littérature. Le modèle de Henderson et Venkatraman [-@henderson_strategic_1993] offre une grille utile pour lire les décalages entre stratégie institutionnelle affichée et infrastructure numérique effective, mais son application aux universités africaines demeure exceptionnelle. L'étude du Lab'UA à l'Université d'Angers [@noauthor_transformation_nodate] rappelle que même dans un contexte français pourvu d'équipements et de dispositifs d'ingénierie pédagogique structurés, l'écart entre ambition institutionnelle et pratiques enseignantes subsiste. Cette leçon, combinée à l'analyse stratégique de Crozier et Friedberg [-@crozier_acteur_1977], oriente la présente recherche vers une lecture qui refuse de réduire la transformation numérique à une question d'équipement ou de formation.
+La mobilisation systématique des grands cadres théoriques d'alignement reste partielle dans cette littérature. Le modèle de Henderson et Venkatraman [-@henderson_strategic_1993] offre une grille utile pour lire les décalages entre stratégie institutionnelle affichée et infrastructure numérique effective, mais son application aux universités africaines demeure exceptionnelle. Les travaux de Matt, Hess, Benlian et Wiesböck [-@matt_options_2016] rappellent que la transformation numérique exige une stratégie explicite articulant usage des technologies, création de valeur, changements structurels et dimensions financières. Kane et al. [-@kane_strategy_2015] montrent, dans la même logique, que la maturité numérique relève d'abord de la stratégie et de la capacité organisationnelle, plus que de la technologie disponible. Verhoef et al. [-@verhoef_digital_2021] confirment enfin la nature multidisciplinaire de la transformation numérique et la nécessité de relier stratégie, organisation, technologie et création de valeur. L'étude du Lab'UA à l'Université d'Angers [@noauthor_transformation_nodate] rappelle que même dans un contexte français pourvu d'équipements et de dispositifs d'ingénierie pédagogique structurés, l'écart entre ambition institutionnelle et pratiques enseignantes subsiste. Cette leçon, combinée à l'analyse stratégique de Crozier et Friedberg [-@crozier_acteur_1977], oriente la présente recherche vers une lecture qui refuse de réduire la transformation numérique à une question d'équipement ou de formation.
 
 La présente recherche se situe dans ces lacunes. Elle propose d'étudier conjointement les pratiques numériques pédagogiques et administratives dans une université malgache, en mobilisant un cadre théorique qui articule appropriation, gouvernance et facteurs institutionnels. Le chapitre suivant précise les concepts et les modèles théoriques qui fondent cette approche.

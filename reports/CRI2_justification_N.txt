@@ -1,0 +1,79 @@
+============================================================
+CRI-2 — EXPLICITATION DE LA CIBLE 350-485
+Date: 2026-05-03
+============================================================
+
+PERIMETRE DE LA REVISION
+------------------------
+Fichiers source canoniques (06, 08), qui contiennent la
+variable Mustache {{N_VALIDE}} en attente de la valeur
+reelle issue de la collecte de terrain.
+Aucune mention de "donnees mock" / "donnees provisoires"
+n'est introduite dans ces fichiers canoniques (la
+transparence sur le caractere mock du rendu provisoire
+est concentree dans filled_provisoire/these-complet.md).
+
+PROBLEME IDENTIFIE
+------------------
+La cible totale du dispositif methodologique (350-485
+questionnaires exploitables) etait dispersee entre les
+chapitres 6 et 8 et ne ressortait pas clairement comme
+un total agrege. Risque jury : impression d'echantillon
+flottant ou non assume.
+
+ACTION DE CLARIFICATION
+-----------------------
+- Ch.6 : ajout d'une phrase explicite donnant la cible
+  totale 350-485 (300-400 UMG + 50-85 universites
+  comparatives) en cloture de la section sur les
+  universites comparatives, avec rappel de l'argument
+  de puissance statistique renvoye au chapitre 8.
+- Ch.8 : reformulation du paragraphe 8.2.1 pour rendre
+  explicite la cible totale 350-485 comme somme assumee
+  des deux composantes (UMG + comparatif).
+
+FICHIERS MODIFIES (canoniques)
+------------------------------
+1) 06_chapitre6_terrain.md
+   Cloture de la section sur les universites comparatives :
+   "La cible totale visee se situe entre 350 et 485
+   questionnaires exploitables, soit environ 300 a 400
+   repondants a l'UMG completes par 50 a 85 dans les cinq
+   universites comparatives. Cette amplitude permet de
+   couvrir a la fois les exigences de puissance statistique
+   posees au chapitre 8 et les contraintes de terrain..."
+
+2) 08_chapitre8_methodes.md
+   Section 8.2.1 (Methode d'echantillonnage et calcul
+   de la taille). Reformulation finale :
+   "...cible totale comprise entre 350 et 485 questionnaires
+   exploitables. ... La marge visee jusqu'a 400 permet
+   d'absorber les questionnaires incomplets ou inexploitables,
+   et la cible totale de 350 a 485 questionnaires
+   exploitables couvre l'ensemble du dispositif d'analyse
+   presente dans la troisieme partie."
+
+PERIMETRE DU PROVISOIRE
+-----------------------
+Le rendu filled_provisoire/these-complet.md affiche la
+valeur n=200 issue du remplissage mock. L'en-tete
+d'avertissement explicite (en debut de fichier) signale
+que cette valeur, comme tous les autres chiffres du
+document, est destinee uniquement a valider la structure
+du dispositif et sera remplacee par la valeur reelle
+(comprise dans la cible 350-485) une fois la collecte
+de terrain close.
+
+NON MODIFIES (volontairement)
+-----------------------------
+- 09_chapitre9_profil_descriptif.md : intact.
+- 11_chapitre11_analyses_hypotheses.md : intact.
+- Aucune valeur numerique modifiee dans aucun fichier.
+- La variable {{N_VALIDE}} reste en place dans les
+  fichiers canoniques.
+
+PRET POUR SOUTENANCE
+--------------------
+OUI sur le plan justification methodologique.
+La cible 350-485 est desormais explicite et coherente
+entre les chapitres 6 et 8.
