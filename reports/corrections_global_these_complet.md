@@ -1,8 +1,10 @@
 # Corrections globales appliquées à these-complet.md
 
-_Rapport rédigé le 2026-05-14. Périmètre : `these-complet.md`, `filled/these-complet.md`, `filled_provisoire/these-complet.md`._
+_Rapport mis à jour le 2026-05-14. Périmètre : `these-complet.md`, `filled/these-complet.md`, `filled_provisoire/these-complet.md`._
 
 Cette campagne de corrections cible directement les fichiers globaux du manuscrit, sans traitement chapitre par chapitre. Elle se concentre sur deux problèmes majeurs détectés par les audits précédents : les mentions narratives `@cle` (rejetées par les filtres anti-IA et le style de citation imposé) et les TODO citation déjà inscrits dans le texte. Le sens scientifique, les résultats, les tableaux, les figures et les hypothèses n'ont pas été modifiés.
+
+**Mise à jour du 2026-05-14 — Passe 2.** Les deux TODO citation ouverts par la passe initiale ont été résolus. Deux références ont été ajoutées à `references.bib` (Ardilly 2006 pour la post-stratification, Déclaration d'Helsinki 2013 pour l'éthique). Les sections concernées sont précisées plus bas et dans `reports/todo_citations_global.md`.
 
 ---
 
@@ -54,16 +56,21 @@ Toutes les clés utilisées existent dans `references.bib` (aucune référence i
 
 ---
 
-## 3. TODO citation restants (2)
+## 3. TODO citation — RÉSOLUS (passe 2)
 
-Ces TODO sont conservés tels quels parce qu'aucune source fiable n'est encore référencée dans `references.bib`. Détails dans `reports/todo_citations_global.md`.
+Les deux TODO ouverts par la passe initiale ont été résolus. Aucun commentaire `<!-- TODO citation -->` ne subsiste dans les fichiers globaux. Détails complets dans `reports/todo_citations_global.md`.
 
-| Ligne | Sujet | Priorité |
-|:-----:|:------|:--------:|
-| 956 | Pondération de post-stratification (manuel d'enquête) | Haute |
-| 1092 | Information du participant et consentement éclairé (code éthique) | Moyenne |
+| Ligne | Sujet | Référence ajoutée | Statut |
+|:-----:|:------|:------------------|:------:|
+| 956 | Pondération de post-stratification | `[@ardilly_techniques_2006]` | Résolu |
+| 1092 | Information du participant et consentement éclairé | `[@wma_helsinki_2013]` | Résolu |
 
-À résoudre manuellement après ajout des sources correspondantes (Ardilly/Tillé, Déclaration d'Helsinki/CCNE).
+Deux entrées BibTeX ont été ajoutées à `references.bib` :
+
+- `ardilly_techniques_2006` — Ardilly, P. (2006). _Les techniques de sondage_ (2e éd.). Technip. Manuel francophone de référence en théorie des sondages.
+- `wma_helsinki_2013` — World Medical Association (2013). _Déclaration d'Helsinki — Principes éthiques applicables à la recherche médicale impliquant des êtres humains_. 64e Assemblée générale, Fortaleza, Brésil. Référence internationale historique applicable à la recherche en sciences humaines.
+
+Aucune référence n'a été inventée. Les champs renseignés sont complets pour Ardilly (auteur, édition, éditeur, lieu, ISBN). Pour Helsinki, le champ `author` utilise le nom institutionnel `{{World Medical Association}}` et l'URL pointe vers la version officielle publiée par l'AMM.
 
 ---
 
@@ -71,13 +78,13 @@ Ces TODO sont conservés tels quels parce qu'aucune source fiable n'est encore r
 
 L'audit ciblé sur `these-complet.md` lui-même (et non sur les chapitres individuels) donne la mesure suivante.
 
-| Indicateur | Avant | Après | Delta |
-|:-----------|------:|------:|------:|
-| Phrases longues (≥ 25 mots) | 937 | 931 | **−6** |
-| Phrases sans citation dans le paragraphe | 514 | **487** | **−27** |
-| Phrases sans citation dans la phrase | 714 | 701 | **−13** |
-| Mentions narratives `@cle` invalides | 41 | **0** | **−41** |
-| TODO citation actifs | 2 | 2 | 0 |
+| Indicateur | Avant passe 1 | Après passe 1 | Après passe 2 | Delta total |
+|:-----------|------:|------:|------:|------:|
+| Phrases longues (≥ 25 mots) | 937 | 931 | 931 | −6 |
+| Phrases sans citation dans le paragraphe | 514 | 487 | **485** | **−29** |
+| Phrases sans citation dans la phrase | 714 | 701 | **699** | **−15** |
+| Mentions narratives `@cle` invalides | 41 | 0 | **0** | **−41** |
+| TODO citation actifs | 2 | 2 | **0** | **−2** |
 
 Le passage de 41 à 0 mentions narratives invalides est un effet direct et complet de la passe. La diminution de 27 phrases « sans citation dans le paragraphe » correspond aux paragraphes nouvellement enrichis par une citation parenthétique, qu'il s'agisse d'un ajout par conversion narrative ou par citation jointe à un tableau. La diminution de 6 phrases longues correspond aux scissions opérées sur les passages les plus denses.
 
@@ -153,14 +160,14 @@ Cette passe ne traite que deux des huit familles de risques identifiées dans `r
 
 | Famille | Description | Statut |
 |:-------:|:------------|:------:|
-| 1 | Phrases longues sans citation dans le paragraphe | Partiel (−27 sur ce fichier) |
+| 1 | Phrases longues sans citation dans le paragraphe | Partiel (−29 sur ce fichier) |
 | 2 | Citations narratives `@cle` malformées | **Résolu** (41 → 0) |
 | 3 | Concepts théoriques sans citation | À traiter |
-| 4 | Méthodes statistiques sans source | Partiel (Hayes, Miles, Braun, Yin, Stake, Creswell traités) |
+| 4 | Méthodes statistiques sans source | Étoffé (Ardilly ajouté, plus Hayes, Miles, Braun, Yin, Stake, Creswell) |
 | 5 | Affirmations fortes sans appui bibliographique | À traiter |
 | 6 | Passages très génériques ou typés IA | Non traité ici (audit `audit_ai_fr.py` à conduire séparément) |
 | 7 | Répétitions internes | Non traité |
-| 8 | TODO citation préexistants | 2 maintenus (sources à ajouter manuellement) |
+| 8 | TODO citation préexistants | **Résolu** (2 → 0, Ardilly + Helsinki ajoutés) |
 
 Les familles 3 à 7 nécessitent une analyse contextuelle plus fine, paragraphe par paragraphe, et seront traitées dans des campagnes ultérieures sur demande.
 

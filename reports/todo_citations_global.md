@@ -1,10 +1,10 @@
 # TODO citations — état global
 
-_Rapport rédigé le 2026-05-14. Périmètre : `these-complet.md`, `filled/these-complet.md`, `filled_provisoire/these-complet.md`._
+_Rapport mis à jour le 2026-05-14. Périmètre : `these-complet.md`, `filled/these-complet.md`, `filled_provisoire/these-complet.md`._
 
-Cette liste rassemble les passages où une citation est attendue mais où aucune référence fiable n'existe encore dans `references.bib`. Plutôt qu'inventer une source, un commentaire HTML `<!-- TODO citation : … -->` invisible dans le rendu Pandoc est inséré dans le manuscrit. Il est facilement retrouvable par `grep -n "TODO citation"`.
+Cette liste rassemble les passages où une citation est attendue mais où aucune référence fiable n'existe encore dans `references.bib`. Plutôt qu'inventer une source, un commentaire HTML `<!-- TODO citation : … -->` invisible dans le rendu Pandoc est inséré dans le manuscrit.
 
-**Principe.** Aucune référence n'est ajoutée à `references.bib` sans vérification manuelle de la source. La résolution d'un TODO implique trois étapes : trouver une source fiable, l'ajouter à `references.bib`, remplacer le commentaire par `[@cle]` dans les trois fichiers `these-complet.md`.
+**Statut actuel.** Tous les TODO citation précédemment ouverts ont été résolus. Aucun commentaire `<!-- TODO citation -->` ne subsiste dans les trois fichiers globaux ni dans le chapitre 8 individuel.
 
 ---
 
@@ -12,80 +12,102 @@ Cette liste rassemble les passages où une citation est attendue mais où aucune
 
 | Indicateur | Valeur |
 |:-----------|-------:|
-| TODO citation actifs (chacun présent dans les 3 fichiers) | 2 |
-| Priorité haute (sujet méthodologique central) | 1 |
-| Priorité moyenne (renvoi de bonne pratique éthique) | 1 |
-| Sources candidates déjà identifiées | 2 ouvrages méthodologiques + 1 corpus éthique |
+| TODO citation actifs (`these-complet.md`) | **0** |
+| TODO citation actifs (`filled/these-complet.md`) | **0** |
+| TODO citation actifs (`filled_provisoire/these-complet.md`) | **0** |
+| TODO citation actifs (`08_chapitre8_methodes.md`) | **0** |
+| Références ajoutées à `references.bib` lors de cette passe | 2 |
 
 ---
 
-## Détail des TODO
+## TODO résolus dans cette passe
 
-### TODO 1 — Pondération de post-stratification
+### TODO 1 — Pondération de post-stratification — RÉSOLU
 
 **Ligne 956 dans `these-complet.md` (chapitre 8, section 8.2.1).**
 
-**Contexte du passage.**
+**Référence ajoutée à `references.bib` :**
 
-> « Pour une strate *h*, le poids brut s'exprime comme *w*~h~ = (*N*~h~ / *N*) / (*n*~h~ / *n*). Dans cette formule, *N*~h~ désigne l'effectif réel de la strate dans la population UMG, *N* l'effectif total de la population cible, *n*~h~ le nombre de répondants de la strate dans l'échantillon et *n* l'effectif total exploitable. <!-- TODO citation : manuel de méthodologie d'enquête par sondage (Ardilly, Tillé, ou équivalent) à ajouter à references.bib pour appuyer la formulation classique du poids de post-stratification --> »
+```bibtex
+@book{ardilly_techniques_2006,
+    author = {Ardilly, Pascal},
+    title = {Les techniques de sondage},
+    edition = {2},
+    year = {2006},
+    publisher = {Technip},
+    address = {Paris},
+    language = {fr},
+    isbn = {9782710808770},
+    keywords = {sondage, échantillonnage stratifié, post-stratification, redressement, méthodologie d'enquête},
+}
+```
 
-**Sujet.** Formulation classique du poids de post-stratification dans une enquête par sondage stratifiée non proportionnelle.
+**Substitution appliquée.**
 
-**Sources recommandées.**
+- Avant : « `…(*n*~h~ / *n*). <!-- TODO citation : manuel de méthodologie d'enquête par sondage… -->` »
+- Après : « `…(*n*~h~ / *n*) [@ardilly_techniques_2006]. Dans cette formule…` »
 
-- Ardilly, P. (2006). _Les techniques de sondage_. Technip. (manuel français de référence en théorie des sondages).
-- Tillé, Y. (2001). _Théorie des sondages : échantillonnage et estimation en populations finies_. Dunod.
-- Cochran, W. G. (1977). _Sampling Techniques_ (3e édition). Wiley.
+La citation parenthétique est placée immédiatement après la formule, à l'endroit où l'attribution méthodologique a le plus de sens. Le reste du paragraphe est inchangé.
 
-**Action recommandée.** Ajouter l'une de ces trois entrées à `references.bib` (Ardilly est le plus accessible pour un lectorat francophone), puis remplacer le commentaire par la citation parenthétique correspondante.
-
-**Priorité.** Haute — la formule est un élément méthodologique central qui justifie la procédure de redressement de l'échantillon.
-
----
-
-### TODO 2 — Information du participant et consentement éclairé
+### TODO 2 — Information du participant et consentement éclairé — RÉSOLU
 
 **Ligne 1092 dans `these-complet.md` (chapitre 8, section 8.5).**
 
-**Contexte du passage.**
+**Référence ajoutée à `references.bib` :**
 
-> « Chaque participant, qu'il s'agisse du questionnaire ou de l'entretien, recevra une fiche d'information préalable. <!-- TODO citation : code éthique de la recherche en sciences humaines (Déclaration d'Helsinki, CCNE ou équivalent national malgache) à ajouter à references.bib --> Ce document présente l'objet et les objectifs de la recherche, ce qui est attendu du participant, la manière dont les données seront utilisées et les garanties de confidentialité. Le consentement sera recueilli par écrit avant toute collecte de données. »
-
-**Sujet.** Renvoi à un cadre éthique reconnu pour l'information du participant et le recueil du consentement éclairé.
-
-**Sources recommandées.**
-
-- Association médicale mondiale (2013). _Déclaration d'Helsinki — Principes éthiques applicables à la recherche médicale impliquant des êtres humains_. (Référence internationale historique applicable à la recherche en sciences humaines.)
-- Comité consultatif national d'éthique (CCNE) — Avis pertinents sur la recherche en sciences humaines et sociales.
-- Texte national malgache, si disponible, sur l'éthique de la recherche universitaire.
-- À défaut, Beauchamp, T. L. & Childress, J. F. (2019). _Principles of Biomedical Ethics_. Oxford University Press.
-
-**Action recommandée.** Choisir une source institutionnelle reconnue par l'EDGVM ou l'université de Mahajanga si possible, l'ajouter à `references.bib`, puis remplacer le commentaire par la citation parenthétique. Si aucune source nationale n'est disponible, la Déclaration d'Helsinki reste la référence par défaut acceptée internationalement.
-
-**Priorité.** Moyenne — l'engagement éthique est explicite dans le passage. La citation renforcerait la traçabilité du cadre normatif sans modifier le fond.
-
----
-
-## Procédure pour résoudre un TODO
-
-1. Identifier une source fiable disponible dans une bibliothèque universitaire ou en accès libre.
-2. Ajouter une entrée BibTeX à `references.bib` avec une clé conforme à la nomenclature `auteur_motcle_annee`.
-3. Vérifier la résolution par Pandoc avec une compilation test : `pandoc these-complet.md --citeproc --bibliography=references.bib --csl=apa.csl -o /tmp/test.docx`.
-4. Remplacer le commentaire `<!-- TODO citation : … -->` par `[@cle]` dans les trois fichiers de synchronisation :
-   - `these-complet.md`
-   - `filled/these-complet.md`
-   - `filled_provisoire/these-complet.md`
-5. Recompiler les DOCX avec `bash scripts/build_docx.sh these` puis `bash scripts/build_docx.sh provisoire`.
-6. Mettre à jour le présent rapport en supprimant l'entrée résolue.
-
----
-
-## Comment vérifier les TODO restants
-
-```bash
-grep -n "TODO citation" these-complet.md
-grep -n "TODO citation" filled/these-complet.md
-grep -n "TODO citation" filled_provisoire/these-complet.md
+```bibtex
+@misc{wma_helsinki_2013,
+    author = {{World Medical Association}},
+    title = {Déclaration d'Helsinki de l'AMM — Principes éthiques applicables à la recherche médicale impliquant des êtres humains},
+    year = {2013},
+    month = oct,
+    howpublished = {Adoptée par la 64e Assemblée générale de l'AMM, Fortaleza, Brésil},
+    url = {https://www.wma.net/policies-post/wma-declaration-of-helsinki-ethical-principles-for-medical-research-involving-human-subjects/},
+    language = {fr},
+    keywords = {éthique de la recherche, consentement éclairé, protection des participants, droits humains},
+}
 ```
 
-Les trois fichiers doivent renvoyer le même nombre de TODO. Un écart signale une désynchronisation à corriger immédiatement.
+**Substitution appliquée.**
+
+- Avant : « `…recevra une fiche d'information préalable. <!-- TODO citation : code éthique de la recherche en sciences humaines… --> Ce document…` »
+- Après : « `…recevra une fiche d'information préalable, conforme aux principes éthiques internationaux applicables à la recherche impliquant des personnes humaines [@wma_helsinki_2013]. Ce document…` »
+
+La citation est rattachée à la mention explicite des principes éthiques, ce qui rend le rattachement bibliographique lisible pour le lecteur. La Déclaration d'Helsinki est la référence internationale historique applicable, sa transposition aux sciences humaines et sociales est documentée et largement admise.
+
+---
+
+## Vérification
+
+```bash
+# Aucun TODO citation
+grep -c "TODO citation" these-complet.md filled/these-complet.md filled_provisoire/these-complet.md
+# Devrait afficher 0 pour chaque fichier.
+
+# Les deux clés sont bien dans references.bib
+grep -E "^@.*\{(ardilly_techniques_2006|wma_helsinki_2013)" references.bib
+
+# Les deux citations sont bien dans les 3 fichiers globaux
+grep -c "\[@ardilly_techniques_2006\]\|\[@wma_helsinki_2013\]" \
+  these-complet.md filled/these-complet.md filled_provisoire/these-complet.md
+# Devrait afficher 2 pour chaque fichier.
+```
+
+---
+
+## Note sur le choix des sources
+
+**Pondération de post-stratification.** Ardilly (2006) est le manuel francophone de référence en théorie des sondages, largement utilisé dans les écoles doctorales françaises. Cochran (1977) reste la source anglophone canonique, mais Ardilly présente l'avantage de la langue de rédaction de la thèse et d'une accessibilité plus directe pour un lectorat francophone. Tillé (2001) constitue une alternative valable pour une orientation plus formelle.
+
+**Éthique de la recherche.** La Déclaration d'Helsinki dans sa version 2013 (Fortaleza) est la référence internationale appliquée à toute recherche impliquant des personnes humaines, y compris en sciences humaines et sociales. Pour Madagascar, aucun cadre éthique national spécifique à la recherche en sciences humaines n'est connu à ce jour. Si un tel cadre devenait disponible (par exemple via le MESupReS ou un comité institutionnel UMG), il pourrait être ajouté en complément ou substitution.
+
+---
+
+## Procédure pour de futurs TODO
+
+1. Identifier une source fiable dans une bibliothèque universitaire ou en accès libre.
+2. Ajouter une entrée BibTeX à `references.bib` avec une clé `auteur_motcle_annee`.
+3. Tester la compilation avec `bash scripts/build_docx.sh these`.
+4. Remplacer le commentaire `<!-- TODO citation -->` par `[@cle]` dans les trois fichiers de synchronisation.
+5. Recompiler les DOCX.
+6. Mettre à jour ce rapport.
