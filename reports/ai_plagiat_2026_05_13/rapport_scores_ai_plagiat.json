@@ -1,0 +1,372 @@
+{
+  "full_file": "filled_provisoire/these-complet.md",
+  "ai_score": 1,
+  "ai_findings": 8,
+  "ai_severity": {
+    "medium": 4,
+    "high": 1,
+    "low": 3
+  },
+  "ai_categories": {
+    "structure_stat": 1,
+    "introductions": 1,
+    "metaphores": 1,
+    "connecteurs": 2,
+    "adverbes": 2,
+    "structure": 1
+  },
+  "plagiarism_local_score": 8,
+  "local_overlap_pct": 0.23004370830457788,
+  "internal_exact_dup_pct": 0.0,
+  "internal_exact_groups": 0,
+  "near_duplicate_pairs_reported": 1,
+  "uncited_long_paragraphs": 63,
+  "uncited_long_total": 158,
+  "chapter_ai": [
+    {
+      "label": "Résumé / Abstract",
+      "path": "filled_provisoire/00_resume_abstract.md",
+      "score": 0,
+      "findings": 0,
+      "words": 673,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "top_category": "-"
+    },
+    {
+      "label": "Introduction générale",
+      "path": "00_introduction_generale.md",
+      "score": 1,
+      "findings": 1,
+      "words": 4008,
+      "high": 0,
+      "medium": 1,
+      "low": 0,
+      "top_category": "structure_stat"
+    },
+    {
+      "label": "Chapitre 1",
+      "path": "01_chapitre1_etat_art.md",
+      "score": 1,
+      "findings": 1,
+      "words": 3542,
+      "high": 0,
+      "medium": 1,
+      "low": 0,
+      "top_category": "structure_stat"
+    },
+    {
+      "label": "Chapitre 2",
+      "path": "02_chapitre2_concepts_modeles.md",
+      "score": 1,
+      "findings": 1,
+      "words": 4584,
+      "high": 1,
+      "medium": 0,
+      "low": 0,
+      "top_category": "introductions"
+    },
+    {
+      "label": "Chapitre 3",
+      "path": "03_chapitre3_cadres_theoriques.md",
+      "score": 2,
+      "findings": 2,
+      "words": 3453,
+      "high": 0,
+      "medium": 2,
+      "low": 0,
+      "top_category": "structure_stat"
+    },
+    {
+      "label": "Chapitre 4",
+      "path": "04_chapitre4_hypotheses.md",
+      "score": 0,
+      "findings": 0,
+      "words": 2101,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "top_category": "-"
+    },
+    {
+      "label": "Chapitre 5",
+      "path": "05_chapitre5_epistemologie_design.md",
+      "score": 0,
+      "findings": 0,
+      "words": 2280,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "top_category": "-"
+    },
+    {
+      "label": "Chapitre 6",
+      "path": "06_chapitre6_terrain.md",
+      "score": 0,
+      "findings": 0,
+      "words": 2140,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "top_category": "-"
+    },
+    {
+      "label": "Chapitre 7",
+      "path": "07_chapitre7_materiels.md",
+      "score": 0,
+      "findings": 0,
+      "words": 1461,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "top_category": "-"
+    },
+    {
+      "label": "Chapitre 8",
+      "path": "08_chapitre8_methodes.md",
+      "score": 1,
+      "findings": 1,
+      "words": 6511,
+      "high": 0,
+      "medium": 1,
+      "low": 0,
+      "top_category": "structure_stat"
+    },
+    {
+      "label": "Chapitre 9",
+      "path": "filled_provisoire/09_chapitre9_profil_descriptif.md",
+      "score": 6,
+      "findings": 2,
+      "words": 1011,
+      "high": 0,
+      "medium": 1,
+      "low": 1,
+      "top_category": "connecteurs"
+    },
+    {
+      "label": "Chapitre 10",
+      "path": "filled_provisoire/10_chapitre10_pratiques_numeriques.md",
+      "score": 5,
+      "findings": 2,
+      "words": 1208,
+      "high": 0,
+      "medium": 1,
+      "low": 1,
+      "top_category": "structure_stat"
+    },
+    {
+      "label": "Chapitre 11",
+      "path": "filled_provisoire/11_chapitre11_analyses_hypotheses.md",
+      "score": 3,
+      "findings": 1,
+      "words": 1371,
+      "high": 0,
+      "medium": 1,
+      "low": 0,
+      "top_category": "structure_stat"
+    },
+    {
+      "label": "Chapitre 12",
+      "path": "filled_provisoire/12_chapitre12_synthese_quali_quanti.md",
+      "score": 0,
+      "findings": 0,
+      "words": 1677,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "top_category": "-"
+    },
+    {
+      "label": "Partie 4 Discussion",
+      "path": "13_partie4_discussion.md",
+      "score": 0,
+      "findings": 2,
+      "words": 12156,
+      "high": 0,
+      "medium": 1,
+      "low": 1,
+      "top_category": "structure_stat"
+    },
+    {
+      "label": "Conclusion générale",
+      "path": "14_conclusion_generale.md",
+      "score": 2,
+      "findings": 2,
+      "words": 4601,
+      "high": 0,
+      "medium": 2,
+      "low": 0,
+      "top_category": "structure_stat"
+    },
+    {
+      "label": "Annexe glossaire",
+      "path": "15_annexe_glossaire.md",
+      "score": 0,
+      "findings": 0,
+      "words": 1015,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "top_category": "-"
+    }
+  ],
+  "chapter_plagiarism": [
+    {
+      "label": "Résumé / Abstract",
+      "path": "filled_provisoire/00_resume_abstract.md",
+      "words": 673,
+      "shingles": 661,
+      "overlap": 0,
+      "overlap_pct": 0.0
+    },
+    {
+      "label": "Introduction générale",
+      "path": "00_introduction_generale.md",
+      "words": 3861,
+      "shingles": 3849,
+      "overlap": 0,
+      "overlap_pct": 0.0
+    },
+    {
+      "label": "Chapitre 1",
+      "path": "01_chapitre1_etat_art.md",
+      "words": 3421,
+      "shingles": 3409,
+      "overlap": 4,
+      "overlap_pct": 0.11733646230566148
+    },
+    {
+      "label": "Chapitre 2",
+      "path": "02_chapitre2_concepts_modeles.md",
+      "words": 4438,
+      "shingles": 4426,
+      "overlap": 0,
+      "overlap_pct": 0.0
+    },
+    {
+      "label": "Chapitre 3",
+      "path": "03_chapitre3_cadres_theoriques.md",
+      "words": 3363,
+      "shingles": 3351,
+      "overlap": 0,
+      "overlap_pct": 0.0
+    },
+    {
+      "label": "Chapitre 4",
+      "path": "04_chapitre4_hypotheses.md",
+      "words": 2067,
+      "shingles": 2053,
+      "overlap": 0,
+      "overlap_pct": 0.0
+    },
+    {
+      "label": "Chapitre 5",
+      "path": "05_chapitre5_epistemologie_design.md",
+      "words": 2247,
+      "shingles": 2235,
+      "overlap": 0,
+      "overlap_pct": 0.0
+    },
+    {
+      "label": "Chapitre 6",
+      "path": "06_chapitre6_terrain.md",
+      "words": 2059,
+      "shingles": 2047,
+      "overlap": 96,
+      "overlap_pct": 4.689789936492428
+    },
+    {
+      "label": "Chapitre 7",
+      "path": "07_chapitre7_materiels.md",
+      "words": 1357,
+      "shingles": 1345,
+      "overlap": 0,
+      "overlap_pct": 0.0
+    },
+    {
+      "label": "Chapitre 8",
+      "path": "08_chapitre8_methodes.md",
+      "words": 6367,
+      "shingles": 6354,
+      "overlap": 0,
+      "overlap_pct": 0.0
+    },
+    {
+      "label": "Chapitre 9",
+      "path": "filled_provisoire/09_chapitre9_profil_descriptif.md",
+      "words": 912,
+      "shingles": 900,
+      "overlap": 0,
+      "overlap_pct": 0.0
+    },
+    {
+      "label": "Chapitre 10",
+      "path": "filled_provisoire/10_chapitre10_pratiques_numeriques.md",
+      "words": 1144,
+      "shingles": 1132,
+      "overlap": 0,
+      "overlap_pct": 0.0
+    },
+    {
+      "label": "Chapitre 11",
+      "path": "filled_provisoire/11_chapitre11_analyses_hypotheses.md",
+      "words": 1246,
+      "shingles": 1234,
+      "overlap": 0,
+      "overlap_pct": 0.0
+    },
+    {
+      "label": "Chapitre 12",
+      "path": "filled_provisoire/12_chapitre12_synthese_quali_quanti.md",
+      "words": 1625,
+      "shingles": 1613,
+      "overlap": 0,
+      "overlap_pct": 0.0
+    },
+    {
+      "label": "Partie 4 Discussion",
+      "path": "13_partie4_discussion.md",
+      "words": 11734,
+      "shingles": 11722,
+      "overlap": 0,
+      "overlap_pct": 0.0
+    },
+    {
+      "label": "Conclusion générale",
+      "path": "14_conclusion_generale.md",
+      "words": 4556,
+      "shingles": 4543,
+      "overlap": 20,
+      "overlap_pct": 0.44023772837332154
+    },
+    {
+      "label": "Annexe glossaire",
+      "path": "15_annexe_glossaire.md",
+      "words": 989,
+      "shingles": 977,
+      "overlap": 0,
+      "overlap_pct": 0.0
+    }
+  ],
+  "top_sources": [
+    [
+      "data_collection/codex_hier_analyse_by_claudecode.txt",
+      96,
+      0.18403496664366228,
+      "données/protocoles internes"
+    ],
+    [
+      "synthese/synthese_complet.md",
+      20,
+      0.03834061805076298,
+      "synthèses internes"
+    ],
+    [
+      "references/new-sources-pdf/analyse-sources.md",
+      4,
+      0.007668123610152595,
+      "notes/références locales"
+    ]
+  ]
+}

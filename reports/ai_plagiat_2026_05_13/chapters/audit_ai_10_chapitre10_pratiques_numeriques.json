@@ -1,0 +1,16 @@
+{
+  "score": 2,
+  "word_count": 914,
+  "findings_count": 1,
+  "findings": [
+    {
+      "rule_id": "C01_neanmoins",
+      "category": "connecteurs",
+      "severity": "low",
+      "match": "néanmoins",
+      "line": 133,
+      "context": "...ce ou par l'établissement. Elles posent néanmoins une question de souveraineté et de conf...",
+      "suggestion": "Acceptable mais vérifier qu'il n'est pas systématique. Alterner avec 'mais', 'pourtant', 'cependant'"
+    }
+  ]
+}

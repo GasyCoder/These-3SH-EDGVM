@@ -1,0 +1,79 @@
+{
+  "score": 1,
+  "word_count": 54463,
+  "findings_count": 8,
+  "findings": [
+    {
+      "rule_id": "STAT_monotone_sequence",
+      "category": "structure_stat",
+      "severity": "medium",
+      "match": "Phrases 86-90: longueurs [19, 17, 15, 15, 18]",
+      "line": 0,
+      "context": "Séquence de 5 phrases de longueur quasi identique",
+      "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
+    },
+    {
+      "rule_id": "C09_dans_un_monde",
+      "category": "introductions",
+      "severity": "high",
+      "match": "dans un environnement où",
+      "line": 306,
+      "context": "...ons. Le Shadow AI prolonge le Shadow IT dans un environnement où les outils ne nécessitent plus d'instal...",
+      "suggestion": "Introduction IA générique par excellence. Commencer par un fait précis"
+    },
+    {
+      "rule_id": "C05_au_coeur",
+      "category": "metaphores",
+      "severity": "medium",
+      "match": "au cœur de",
+      "line": 378,
+      "context": "...en [-@de_haes_exploratory_2009] placent au cœur de la gouvernance des systèmes d'informati...",
+      "suggestion": "Métaphore surutilisée par les IA. Reformuler : 'central dans', 'essentiel pour'"
+    },
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 1263,
+      "context": "... Les questionnaires trop incomplets ont par ailleurs été exclus afin de préserver la qualité...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    },
+    {
+      "rule_id": "C03_particulierement",
+      "category": "adverbes",
+      "severity": "low",
+      "match": "particulièrement",
+      "line": 1265,
+      "context": "...ativité nationale. Cette précision vaut particulièrement pour les 30 réponses issues des univers...",
+      "suggestion": "Vérifier la fréquence. Acceptable si ponctuel, tic si systématique"
+    },
+    {
+      "rule_id": "C01_neanmoins",
+      "category": "connecteurs",
+      "severity": "low",
+      "match": "néanmoins",
+      "line": 1561,
+      "context": "...ce ou par l'établissement. Elles posent néanmoins une question de souveraineté et de conf...",
+      "suggestion": "Acceptable mais vérifier qu'il n'est pas systématique. Alterner avec 'mais', 'pourtant', 'cependant'"
+    },
+    {
+      "rule_id": "C03_particulierement",
+      "category": "adverbes",
+      "severity": "low",
+      "match": "particulièrement",
+      "line": 1893,
+      "context": "...propriation ; il en constitue une forme particulièrement visible lorsque les acteurs s'approprie...",
+      "suggestion": "Vérifier la fréquence. Acceptable si ponctuel, tic si systématique"
+    },
+    {
+      "rule_id": "C04_d_abord_ensuite_enfin",
+      "category": "structure",
+      "severity": "medium",
+      "match": "d'abord à une cartographie hiérarchisée des besoins, construite à partir des classements fournis par les répondants à la question H du questionnaire et destinée à éclairer les arbitrages institutionnels. Ils tiennent ensuite à la distinction, rendue visible par les chiffres, entre les services déjà engagés dans une dynamique d'appropriation et ceux qui n'ont pas encore commencé, distinction qui aide à comprendre la coexistence de routines numériques stabilisées et d'arrangements papier persistants. Ils tiennent enfin",
+      "line": 2071,
+      "context": "...rendre.  Les apports pratiques tiennent d'abord à une cartographie hiérarchisée des besoins, construite à partir des classements fournis par les répondants à la question H du questionnaire et destinée à éclairer les arbitrages institutionnels. Ils tiennent ensuite à la distinction, rendue visible par les chiffres, entre les services déjà engagés dans une dynamique d'appropriation et ceux qui n'ont pas encore commencé, distinction qui aide à comprendre la coexistence de routines numériques stabilisées et d'arrangements papier persistants. Ils tiennent enfin à la reformulation de la fracture numér...",
+      "suggestion": "Triade systématique. Vérifier que ce n'est pas une structure IA mécanique"
+    }
+  ]
+}

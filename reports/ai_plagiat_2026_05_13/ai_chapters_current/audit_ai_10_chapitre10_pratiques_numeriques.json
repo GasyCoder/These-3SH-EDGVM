@@ -1,0 +1,25 @@
+{
+  "score": 5,
+  "word_count": 1208,
+  "findings_count": 2,
+  "findings": [
+    {
+      "rule_id": "STAT_monotone_sequence",
+      "category": "structure_stat",
+      "severity": "medium",
+      "match": "Phrases 28-32: longueurs [20, 14, 17, 16, 15]",
+      "line": 0,
+      "context": "Séquence de 5 phrases de longueur quasi identique",
+      "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
+    },
+    {
+      "rule_id": "C01_neanmoins",
+      "category": "connecteurs",
+      "severity": "low",
+      "match": "néanmoins",
+      "line": 131,
+      "context": "...ce ou par l'établissement. Elles posent néanmoins une question de souveraineté et de conf...",
+      "suggestion": "Acceptable mais vérifier qu'il n'est pas systématique. Alterner avec 'mais', 'pourtant', 'cependant'"
+    }
+  ]
+}

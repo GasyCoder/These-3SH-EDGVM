@@ -1,0 +1,16 @@
+{
+  "score": 1,
+  "word_count": 4584,
+  "findings_count": 1,
+  "findings": [
+    {
+      "rule_id": "C09_dans_un_monde",
+      "category": "introductions",
+      "severity": "high",
+      "match": "dans un environnement où",
+      "line": 81,
+      "context": "...ons. Le Shadow AI prolonge le Shadow IT dans un environnement où les outils ne nécessitent plus d'instal...",
+      "suggestion": "Introduction IA générique par excellence. Commencer par un fait précis"
+    }
+  ]
+}

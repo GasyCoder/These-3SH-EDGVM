@@ -1,0 +1,25 @@
+{
+  "score": 6,
+  "word_count": 1011,
+  "findings_count": 2,
+  "findings": [
+    {
+      "rule_id": "C01_par_ailleurs",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "par ailleurs",
+      "line": 11,
+      "context": "... Les questionnaires trop incomplets ont par ailleurs été exclus afin de préserver la qualité...",
+      "suggestion": "Varier : 'D'un autre côté', 'Sur un autre plan', ou supprimer"
+    },
+    {
+      "rule_id": "C03_particulierement",
+      "category": "adverbes",
+      "severity": "low",
+      "match": "particulièrement",
+      "line": 13,
+      "context": "...ativité nationale. Cette précision vaut particulièrement pour les 30 réponses issues des univers...",
+      "suggestion": "Vérifier la fréquence. Acceptable si ponctuel, tic si systématique"
+    }
+  ]
+}
