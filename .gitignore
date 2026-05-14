@@ -1,19 +1,101 @@
-# Fichiers temporaires LibreOffice
-.~lock.*
+# =============================================================================
+# .gitignore - Depot public de these doctorale (BEZARA, EDGVM/UMG)
+# -----------------------------------------------------------------------------
+# Principe :
+#   - On versionne uniquement les sources Markdown des chapitres, les scripts,
+#     les templates publics et les metadonnees bibliographiques.
+#   - Les donnees nominatives, PDF sources sous droit, exports DOCX/PDF
+#     generes et caches restent locaux (data_private/ ou hors du depot).
+# =============================================================================
 
-# Données privées (PDFs sources, docx individuels, données sensibles)
+# -- Donnees privees et sensibles -------------------------------------------
 data_private/
+data/raw/
+data/confidential/
+questionnaires_remplis/
+entretiens_bruts/
+verbatims_non_anonymises/
 
-# Exports docx/pdf individuels par chapitre
-*_chapitre*.docx
-*_introduction*.docx
+# Saisie reelle des questionnaires (donnees individuelles potentielles)
+data_collection/saisie_questionnaires.xlsx
+data_collection/results.yaml
+data_collection/results_full_mock.yaml
 
-# Template pandoc
-reference-template.docx
+# -- Exports generes (compilations Pandoc, exports PDF) ---------------------
+*.docx
+*.pdf
+*.odt
+*.rtf
 
-# CSL-JSON (on garde le .bib)
-references.json
+# Dossiers de sortie de pandoc / scripts de remplissage
+filled/
+filled_provisoire/
+synthese/
 
-# Python cache
+# -- Tableurs et exports statistiques (potentiellement sensibles) -----------
+*.xlsx
+*.xls
+*.sav
+*.zsav
+*.omv
+*.nvp
+*.qda
+
+# -- PDF de references (souvent sous droit d'auteur) ------------------------
+references/recentes_ref/
+references/new-sources-pdf/
+references/references_with_files_bib/files/
+
+# -- Caches, locks, fichiers temporaires ------------------------------------
+.~lock.*
+*.tmp
+*.log
+*.crdownload
+*.swp
+*.swo
+*.bak
+*~
+
+# -- Systeme ----------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -- Python -----------------------------------------------------------------
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# -- Editeurs / IDE ---------------------------------------------------------
+.idea/
+*.code-workspace
+
+# =============================================================================
+# Exceptions explicites : fichiers publics indispensables au pipeline
+# =============================================================================
+
+# Style Pandoc / CSL
+!apa.csl
+
+# Bibliographie principale (BibTeX et CSL-JSON, sans PDF)
+!references.bib
+!references/references.json
+!references/recentes_ref_index.json
+!references/recentes_ref_liens_valides.json
+
+# Templates publics de collecte de donnees (vides ou anonymises)
+!data_collection/data_template.csv
+!data_collection/results_template.yaml
+!data_collection/variables_dictionary.csv
+!data_collection/madagascar_boundary.geojson
+!data_collection/analyse_spss.sps
+!data_collection/GUIDE_REMPLISSAGE.md
+
+# Sources Markdown des chapitres (ne pas exclure via *.md)

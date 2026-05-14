@@ -1,64 +1,169 @@
-# Thèse de Doctorat - 3SH / EDGVM
+# Thèse de Doctorat — EDGVM / 3SH (Université de Mahajanga)
 
-## Gestion pédagogique et administrative face à la transformation numérique : Cas de l'Université de Mahajanga
+## Gestion pédagogique et administrative face à la transformation numérique : cas de l'Université de Mahajanga
 
-**Auteur** : BEZARA Roussel Florent  
-**École Doctorale** : Génie du Vivant et Modélisation (EDGVM)  
-**Université** : Université de Mahajanga (UMG), Madagascar  
-**Année** : 2026  
+- **Auteur** : BEZARA Roussel Florent
+- **École doctorale** : EDGVM (Génie du Vivant et Modélisation)
+- **Équipe d'accueil** : EAD 7 — Sciences des Sociétés et Sciences de l'Homme (3SH)
+- **Université** : Université de Mahajanga (UMG), Madagascar
+- **Année** : 2026
 
 ---
 
-## Structure du projet
+## Présentation du dépôt
+
+Ce dépôt rassemble les sources de la thèse au format Markdown, les scripts du pipeline de compilation et d'analyse, les métadonnées bibliographiques (Zotero/Pandoc) ainsi que les règles d'audit linguistique anti-IA. Il a vocation à rester reproductible et public. Les données brutes d'enquête, les exports DOCX/PDF générés et les PDF d'articles sous droit sont **exclus** du suivi Git et stockés localement dans `data_private/` ou hors du dépôt.
+
+Voir `DONNEES.md` pour la politique de confidentialité, `PIPELINE.md` pour le workflow complet et `COMMANDES.md` pour les commandes classées par usage.
+
+---
+
+## Structure réelle du projet
 
 ```
 theses/
-├── 00_introduction_generale.md       # Introduction générale
-├── 01_chapitre1_etat_art.md          # Partie 1 : Cadre théorique
+├── 00_introduction_generale.md           # Introduction générale
+├── 00_resume_abstract.md                 # Résumé / abstract
+├── 01_chapitre1_etat_art.md              # Partie 1 — Cadre théorique
 ├── 02_chapitre2_concepts_modeles.md
 ├── 03_chapitre3_cadres_theoriques.md
 ├── 04_chapitre4_hypotheses.md
-├── 05_chapitre5_epistemologie_design.md  # Partie 2 : Matériels et Méthodes
+├── 05_chapitre5_epistemologie_design.md  # Partie 2 — Matériels et Méthodes
 ├── 06_chapitre6_terrain.md
 ├── 07_chapitre7_materiels.md
 ├── 08_chapitre8_methodes.md
-├── these-complet.md                  # Document fusionné
-├── references.bib                    # Bibliographie BibTeX (275 refs, Zotero)
-├── apa.csl                           # Style de citation APA 7
-├── figures/                          # Figures et graphiques (PNG)
-├── fiches/                           # Fiches de lecture
-├── references/                       # Index JSON des références
-├── scripts/                          # Outils : audit IA, parsing Zotero, fiches
-├── rules_fr/                         # Règles d'audit (YAML)
-├── reports/                          # Rapports d'audit générés
-└── data_private/                     # PDFs, docx sources (non versionné)
+├── 09_chapitre9_profil_descriptif.md     # Partie 3 — Résultats
+├── 10_chapitre10_pratiques_numeriques.md
+├── 11_chapitre11_analyses_hypotheses.md
+├── 12_chapitre12_synthese_quali_quanti.md
+├── 13_partie4_discussion.md              # Partie 4 — Discussion
+├── 14_conclusion_generale.md             # Conclusion générale
+├── 15_annexe_glossaire.md                # Annexes / glossaire
+├── these-complet.md                      # Document fusionné (généré)
+│
+├── apa.csl                               # Style de citation APA 7
+├── references.bib                        # Bibliographie BibTeX (Zotero)
+├── codebook_variables.md                 # Codebook des variables enquête
+│
+├── scripts/                              # Pipeline Python + bash
+├── data_collection/                      # Templates publics de saisie
+├── references/                           # Métadonnées bibliographiques
+├── rules_fr/                             # Règles d'audit anti-IA (YAML)
+├── reports/                              # Rapports d'audit générés
+├── figures/                              # Figures publiques (PNG)
+├── figures_provisoire/                   # Figures de travail
+├── fiches/                               # Fiches de lecture
+├── diagrams/                             # Diagrammes Mermaid
+├── prompts/                              # Prompts de travail
+│
+├── data_private/                         # NON versionné (DOCX, PDF privés)
+├── filled/                               # NON versionné (chapitres remplis)
+└── filled_provisoire/                    # NON versionné
 ```
 
-## Plan IMReD
+---
+
+## Plan IMReD et état des chapitres
 
 | Partie | Chapitres | Statut |
 |:-------|:----------|:-------|
-| **Introduction générale** | Contexte, problématique, objectifs | Rédigé |
-| **Partie 1 : Cadre théorique** | Ch.1 État de l'art, Ch.2 Concepts, Ch.3 Cadres théoriques, Ch.4 Hypothèses | Rédigé |
-| **Partie 2 : Matériels et Méthodes** | Ch.5 Épistémologie, Ch.6 Terrain, Ch.7 Matériels, Ch.8 Méthodes | Rédigé |
-| **Partie 3 : Résultats** | Ch.9-12 | En attente (collecte) |
-| **Partie 4 : Discussion** | Ch.13-15 | En attente |
-| **Conclusion générale** | | En attente |
+| **Introduction générale** | Contexte, problématique, objectifs, hypothèses | Rédigée |
+| **Partie 1 — Cadre théorique** | Ch.1 État de l'art ; Ch.2 Concepts et modèles ; Ch.3 Cadres théoriques ; Ch.4 Hypothèses | Rédigée |
+| **Partie 2 — Matériels et Méthodes** | Ch.5 Épistémologie et design ; Ch.6 Terrain ; Ch.7 Matériels ; Ch.8 Méthodes | Rédigée |
+| **Partie 3 — Résultats** | Ch.9 Profil descriptif ; Ch.10 Pratiques numériques ; Ch.11 Analyses des hypothèses ; Ch.12 Synthèse quali-quanti | Créés, remplis via pipeline |
+| **Partie 4 — Discussion** | Ch.13 Discussion intégrative | Créée |
+| **Conclusion générale** | Ch.14 Conclusion | Créée |
+| **Annexes / glossaire** | Ch.15 | Créés |
 
-## Compilation
+---
+
+## Pipeline de travail
+
+1. Rédaction des chapitres en Markdown avec citations `[@cle]` (style Pandoc).
+2. Saisie des questionnaires dans `data_collection/saisie_questionnaires.xlsx` (fichier privé).
+3. Analyse automatique via `scripts/analyse_from_xlsx.py`.
+4. Génération de `data_collection/results.yaml` (fichier privé).
+5. Injection des résultats dans les chapitres 9 à 12 par `scripts/fill_placeholders.py`.
+6. Compilation DOCX/PDF via `scripts/build_docx.sh`.
+7. Audit du style académique anti-IA avec `scripts/audit_ai_fr.py`.
+8. Relecture scientifique manuelle.
+
+Détail complet du workflow dans `PIPELINE.md`.
+
+---
+
+## Commandes principales
 
 ```bash
-pandoc these-complet.md \
-  --from markdown --to docx --citeproc \
-  --bibliography=references.bib --csl=apa.csl \
-  --toc --toc-depth=3 --output=these-complet.docx
+# Générer le fichier Excel de saisie
+python3 scripts/build_saisie_xlsx.py
+
+# Analyser la saisie et afficher les résultats
+python3 scripts/analyse_from_xlsx.py --show
+
+# Analyser et remplir les chapitres résultats
+python3 scripts/analyse_from_xlsx.py --fill
+
+# Vérifier les placeholders avant injection
+python3 scripts/fill_placeholders.py data_collection/results.yaml --check
+
+# Compiler tous les chapitres en DOCX
+bash scripts/build_docx.sh all
+
+# Auditer le style académique (anti-IA)
+python3 scripts/audit_ai_fr.py --all --mode detect
 ```
+
+Voir `COMMANDES.md` pour la liste complète et classée.
+
+---
 
 ## Outils
 
-- **Rédaction** : Markdown + Pandoc v3.x + citeproc
-- **Bibliographie** : Zotero (export BibTeX), APA 7
-- **Audit anti-IA** : `scripts/audit_ai_fr.py` + `rules_fr/ai_isms_fr.yaml`
-- **Analyse quantitative** : SPSS v.26, macro PROCESS (Hayes)
-- **Analyse qualitative** : NVivo / MAXQDA
-- **Figures** : Python (matplotlib)
+- **Rédaction** : Markdown + Pandoc 3.x + citeproc
+- **Bibliographie** : Zotero → `references.bib` (BibTeX) + `references/references.json` (CSL-JSON), style APA 7 (`apa.csl`)
+- **Analyse quantitative** : Python (pandas, statsmodels, openpyxl), SPSS, macro PROCESS (Hayes)
+- **Analyse qualitative** : NVivo / MAXQDA (corpus dans `data_private/`)
+- **Figures** : Python (matplotlib), Mermaid (diagrammes)
+- **Audit anti-IA** : `scripts/audit_ai_fr.py` + règles dans `rules_fr/ai_isms_fr.yaml`
+
+---
+
+## Données privées et fichiers non versionnés
+
+Pour des raisons éthiques, juridiques et de droit d'auteur, les éléments suivants ne sont **pas** suivis par Git et restent locaux :
+
+- `data_private/` — DOCX sources, PDF de cadrage, questionnaires remplis, exports SPSS, verbatims
+- `data_collection/saisie_questionnaires.xlsx` et `results*.yaml` — données individuelles d'enquête
+- `references/recentes_ref/`, `references/new-sources-pdf/`, `references/references_with_files_bib/files/` — PDF d'articles et corpus Zotero (droits d'auteur tiers)
+- `filled/`, `filled_provisoire/`, `synthese/` — sorties intermédiaires du pipeline
+- `*.docx`, `*.pdf`, `*.xlsx` — exports générés par défaut
+
+Détail des règles d'exclusion dans `.gitignore`. Politique éthique complète dans `DONNEES.md`.
+
+---
+
+## Distinction fichiers publics / fichiers locaux
+
+| Type | Suivi Git | Local seulement |
+|:-----|:----------|:----------------|
+| Chapitres `.md` | Oui | — |
+| Scripts du pipeline | Oui | — |
+| `references.bib`, `references.json`, `apa.csl` | Oui | — |
+| Templates publics (`data_template.csv`, `results_template.yaml`, etc.) | Oui | — |
+| Saisie de questionnaires `.xlsx` | Non | Oui |
+| Résultats `.yaml` non templates | Non | Oui |
+| DOCX/PDF compilés | Non | Oui |
+| PDF d'articles tiers | Non | Oui |
+| Verbatims, entretiens, données nominatives | Non | Oui (chiffré idéalement) |
+
+---
+
+## Documentation complémentaire
+
+- `PIPELINE.md` — workflow complet de la chaîne de compilation et d'analyse
+- `DONNEES.md` — politique éthique et de confidentialité des données
+- `COMMANDES.md` — commandes Git, Python, Pandoc et fusion classées par usage
+- `references/README.md` — gestion de la bibliographie (Zotero, BibTeX, droits d'auteur)
+- `data_collection/GUIDE_REMPLISSAGE.md` — guide de saisie du questionnaire
+- `codebook_variables.md` — codebook des variables d'enquête
