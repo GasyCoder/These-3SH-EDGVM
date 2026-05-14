@@ -9,8 +9,8 @@ Google Scholar est utilisé ici comme **outil de repérage manuel**. Il ne rempl
 - Seuil minimum de mots par phrase : **25**
 - Maximum de phrases listées par chapitre : **8**
 - Chapitres analysés : **16**
-- Phrases totales extraites : **926**
-- Dont sans citation dans le paragraphe : **511**
+- Phrases totales extraites : **922**
+- Dont sans citation dans le paragraphe : **499**
 
 ## Synthèse par chapitre
 
@@ -24,7 +24,7 @@ Google Scholar est utilisé ici comme **outil de repérage manuel**. Il ne rempl
 | `05_chapitre5_epistemologie_design.md` | 34 | 24 |
 | `06_chapitre6_terrain.md` | 36 | 28 |
 | `07_chapitre7_materiels.md` | 24 | 23 |
-| `08_chapitre8_methodes.md` | 106 | 100 |
+| `08_chapitre8_methodes.md` | 102 | 88 |
 | `09_chapitre9_profil_descriptif.md` | 6 | 6 |
 | `10_chapitre10_pratiques_numeriques.md` | 12 | 9 |
 | `11_chapitre11_analyses_hypotheses.md` | 14 | 14 |
@@ -1081,10 +1081,10 @@ Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche
 
 Phrase à vérifier :
 
-> "Pour une strate h, le poids brut sera défini ainsi : w~h~ = (N~h~ / N) / (n~h~ / n), où N~h~ désigne l'effectif réel de la strate dans la population UMG, N l'effectif total de la population cible, n~h~ le nombre de répondants de la strate dans l'échantillon et n l'effectif total exploitable."
+> "Dans cette formule, N~h~ désigne l'effectif réel de la strate dans la population UMG, N l'effectif total de la population cible, n~h~ le nombre de répondants de la strate dans l'échantillon et n l'effectif total exploitable. <!-- TODO citation : manuel de méthodologie d'enquête par sondage (Ardilly, Tillé, ou équivalent) à ajouter à references.bib pour appuyer la formulation classique du poids de post-stratification --> Les poids seront ensuite normalisés pour que leur moyenne soit égale à 1, afin de ne pas gonfler artificiellement la taille de l'échantillon."
 
 Pourquoi vérifier :
-Phrase longue (58 mots), paragraphe sans citation pandoc.
+Phrase longue (94 mots), paragraphe sans citation pandoc.
 
 Statut citation : **Citation absente**.
 
@@ -1097,10 +1097,10 @@ Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche
 
 Phrase à vérifier :
 
-> "Des analyses complémentaires pourront etre conduites avec les modèles 7 ou 14 de @hayesmediation2013 (médiation modérée), directement disponibles dans le module jAMM de Jamovi v.2.6, si des effets de modération sont suspectés (par exemple, le role modérateur de l'établissement ou de la catégorie d'acteur)."
+> "Chaque participant, qu'il s'agisse du questionnaire ou de l'entretien, recevra une fiche d'information préalable. <!-- TODO citation : code éthique de la recherche en sciences humaines (Déclaration d'Helsinki, CCNE ou équivalent national malgache) à ajouter à references.bib --> Ce document présente l'objet et les objectifs de la recherche, ce qui est attendu du participant, la manière dont les données seront utilisées et les garanties de confidentialité."
 
 Pourquoi vérifier :
-Phrase longue (48 mots), paragraphe sans citation pandoc.
+Phrase longue (70 mots), paragraphe sans citation pandoc.
 
 Statut citation : **Citation absente**.
 
@@ -1113,10 +1113,10 @@ Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche
 
 Phrase à vérifier :
 
-> "Seront codés sous cette entrée les usages professionnels d'outils non validés ou non gouvernés par le Service TIC, les contournements de procédures, les solutions de service construites hors SI officiel, ainsi que les usages de Shadow AI lorsque l'intelligence artificielle générative est mobilisée sans cadre institutionnel."
+> "Si les enseignants déclarent dans le questionnaire qu'ils utilisent régulièrement une plateforme pédagogique, les entretiens permettront de vérifier ce que "régulièrement" signifie concrètement, et l'observation de constater si la plateforme est effectivement ouverte sur les postes de travail."
 
 Pourquoi vérifier :
-Phrase longue (48 mots), formulation académique typée, paragraphe sans citation pandoc.
+Phrase longue (40 mots), paragraphe sans citation pandoc.
 
 Statut citation : **Citation absente**.
 
@@ -1129,10 +1129,10 @@ Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche
 
 Phrase à vérifier :
 
-> "L'idée est de couvrir des situations contrastées : des services qui ont avancé dans le numérique et des services qui n'ont pas bougé, des acteurs enthousiastes et des acteurs réticents, des responsables qui ont impulsé des initiatives et d'autres qui les ont freinées."
+> "Ils sont les destinataires directs des services pédagogiques (inscriptions, emplois du temps, plateformes, notes, délibérations) et des acteurs actifs de la transformation numérique par leurs usages quotidiens des outils grand public et, depuis fin 2022, des IA génératives."
 
 Pourquoi vérifier :
-Phrase longue (45 mots), paragraphe sans citation pandoc.
+Phrase longue (38 mots), formulation académique typée, paragraphe sans citation pandoc.
 
 Statut citation : **Citation absente**.
 
@@ -1145,10 +1145,10 @@ Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche
 
 Phrase à vérifier :
 
-> "On ne cherche pas la représentativité statistique mais la diversité des situations et la saturation théorique. @milesqualitative2014 rappellent que l'échantillonnage qualitatif est intentionnel : on choisit les personnes a interroger en fonction de ce qu'elles peuvent apporter a la compréhension du phénomène."
+> "Pour le volet quantitatif, la recherche vise 300 a 400 questionnaires a l'UMG et 50 a 100 dans les cinq autres universités retenues comme cadrage externe, soit une cible totale comprise entre 350 et 485 questionnaires exploitables."
 
 Pourquoi vérifier :
-Phrase longue (43 mots), paragraphe sans citation pandoc.
+Phrase longue (38 mots), paragraphe sans citation pandoc.
 
 Statut citation : **Citation absente**.
 
@@ -1161,10 +1161,10 @@ Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche
 
 Phrase à vérifier :
 
-> "Mais c'est un compromis réaliste dans un contexte ou l'objectif est d'atteindre le maximum de répondants, y compris ceux qui sont les moins connectés, c'est-a-dire précisément ceux dont l'avis compte le plus pour cette recherche."
+> "La première portera sur les items : les analyses principales seront comparées aux résultats obtenus après retrait d'un item problématique lorsque l'alpha-if-item-deleted, la compréhension issue du pré-test ou la distribution observée le justifie."
 
 Pourquoi vérifier :
-Phrase longue (42 mots), paragraphe sans citation pandoc.
+Phrase longue (38 mots), paragraphe sans citation pandoc.
 
 Statut citation : **Citation absente**.
 
@@ -1177,10 +1177,10 @@ Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche
 
 Phrase à vérifier :
 
-> "Chaque participant, qu'il s'agisse du questionnaire ou de l'entretien, recevra une fiche d'information qui présente la recherche : son objet, ses objectifs, ce qui est attendu du participant, la manière dont les données seront utilisées, les garanties de confidentialité."
+> "Trois statuts seront distingués dans la matrice de triangulation : convergence lorsque les sources soutiennent le même constat, complémentarité lorsque l'une éclaire le sens de l'autre, divergence lorsque les matériaux qualitatifs déplacent ou contredisent l'interprétation statistique."
 
 Pourquoi vérifier :
-Phrase longue (42 mots), paragraphe sans citation pandoc.
+Phrase longue (38 mots), paragraphe sans citation pandoc.
 
 Statut citation : **Citation absente**.
 
@@ -1193,10 +1193,10 @@ Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche
 
 Phrase à vérifier :
 
-> "La saturation sera considérée comme atteinte lorsqu'une série d'entretiens successifs n'apporte plus de thème substantiellement nouveau sur les dimensions centrales du modèle, notamment coordination informelle, processus formels, appropriation, compétences, règles d'usage, Shadow IT et Shadow AI."
+> "La rotation Varimax sera privilégiée si les facteurs apparaissent faiblement corrélés ; la rotation Promax sera retenue si les corrélations inter-facteurs suggèrent une structure oblique, ce qui est plausible pour les construits d'appropriation et de conditions organisationnelles."
 
 Pourquoi vérifier :
-Phrase longue (40 mots), formulation académique typée, paragraphe sans citation pandoc.
+Phrase longue (38 mots), formulation académique typée, paragraphe sans citation pandoc.
 
 Statut citation : **Citation absente**.
 
