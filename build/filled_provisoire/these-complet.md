@@ -2,8 +2,8 @@
 title: "Gestion pédagogique et administrative face à la transformation numérique : Cas de l'Université de Mahajanga"
 author: "BEZARA Roussel Florent"
 date: "2026"
-bibliography: references.bib
-csl: apa.csl
+bibliography: bibliography/references.bib
+csl: bibliography/apa.csl
 nocite: |
   @bouhoreira_oubbiche_structural_2025
   @bahyaoui_radi_strategie_2019
@@ -69,7 +69,7 @@ Les universités africaines concentrent toutes ces difficultés. Mais la lecture
 
 D'un pays à l'autre, ces dynamiques prennent des visages très différents. Madagascar, avec ses six universités publiques et les contraintes qui pèsent sur l'enseignement supérieur, offre un cas où la question se pose avec une intensité peu commune. L'évaluation nationale de préparation numérique fait apparaître une trajectoire d'accélération récente, portée par un plan stratégique pluriannuel et par la convergence de plusieurs ministères [@pnud_madagascar_madagascar_2024 ; @wearetech_madagascar_numerisation_enseignement_superieur_2026]. Cette dynamique politique cohabite avec des réformes structurelles internes au système universitaire, dont la transformation du Centre national de télé-enseignement en université virtuelle publique [@newsmada_cntemad_universite_virtuelle_2026]. Les antécédents administratifs et techniques ne sont pas absents, le déploiement du progiciel intégré Cocktail dans plusieurs universités publiques [@auf_projet_de_deploiement_du_pgi_2014] et le schéma directeur des réseaux universitaires [@mesupres-dtic_mission_d_expertise-conseil_2011] avaient ouvert plus de dix ans plus tôt des chantiers que la période actuelle prolonge sans toujours les achever. Le cadre d'ensemble tient en quelques chiffres. Sur le territoire, six universités publiques se partagent les régions. On trouve celles d'Antananarivo, Mahajanga, Fianarantsoa, Toamasina, Antsiranana et Toliara, à raison d'une par chef-lieu de province. Le CNTEMAD relève d'une autre catégorie, celle de la formation à distance [@cntemad_a_2024]. Le problème est connu, le système accueille chaque année davantage d'étudiants, sans que les moyens humains, matériels et budgétaires suivent le même rythme. Les amphithéâtres débordent, les enseignants sont trop peu nombreux. Les États Généraux de l'Enseignement Supérieur ont été lancés en partie pour répondre à ces tensions [@mesupres_termes_2025]. Un état des lieux institutionnel utile de la politique d'enseignement supérieur malgache complète ce tableau [@curiexplore_madagascar_2024]. La refonte de la gouvernance et de la gestion des ressources humaines dans les universités publiques malgaches est, dans cette même perspective, une priorité affichée par la littérature [@rakoto_harimino_revoir_2021].
 
-Face à ces tensions, le gouvernement malgache a fait le pari du numérique. Les annonces se sont enchaînées. Une convention tripartite AUF, MESupReS et Ministère du Numérique a été signée en 2022 pour lancer une université numérique à Madagascar [@auf_convention_2022]. L'Université de Mahajanga a été retenue dans le projet DIGIT-Africa [@noauthor_enseignement_2024]. Le Sommet Digit Africa 2025 a placé la digitalisation de l'enseignement supérieur au centre des échanges [@noauthor_sommet_2025]. Le gouvernement a subventionné 664 000 appareils connectés [@noauthor_madagascar_nodate-2], fait installer le Wi-Fi dans plusieurs campus [@ecofin_numerisation_nodate], et annoncé une université virtuelle publique [@madagasikara_enseignement_2026 ; @mathildelaurent49__2026]. La numérisation est affichée comme une priorité nationale [@sagna_madagascar_2026]. Les chiffres de la connectivité racontent pourtant une autre histoire, Madagascar reste l'un des pays les moins connectés du continent, et ce n'est pas un détail. La fracture numérique en milieu rural malgache a été étudiée et le tableau qui en ressort est sévère [@banque_mondiale_reduire_2016]. Des contraintes d'accès structurelles, qui ne se résoudront pas en quelques mandats gouvernementaux, sont également relevées [@internet_society_notes_2021]. Les facteurs qui freinent ou favorisent la réduction de cette fracture ont été identifiés [@razafindrabe_determinants_2023]. Un *Digital Readiness Assessment* confirme aussi que le pays n'est pas encore prêt pour les ambitions affichées [@pnud_madagascar_madagascar_2024]. Les références datées de 2026 mobilisées dans cette partie désignent des sources publiées ou consultées avant mai 2026. Elles sont utilisées comme matériaux de contexte institutionnel récent, et non comme des travaux académiques stabilisés ; la bibliographie précise leurs dates de consultation lorsque la source est en ligne.
+Face à ces tensions, le gouvernement malgache a fait le pari du numérique. Les annonces se sont enchaînées. Une convention tripartite AUF, MESupReS et Ministère du Numérique a été signée en 2022 pour lancer une université numérique à Madagascar [@auf_convention_2022]. L'Université de Mahajanga a été retenue dans le projet DIGIT-Africa [@noauthor_enseignement_2024]. Le Sommet Digit Africa 2025 a placé la digitalisation de l'enseignement supérieur au centre des échanges [@noauthor_sommet_2025]. Le gouvernement a subventionné 664 000 appareils connectés [@noauthor_madagascar_nodate-2], fait installer le Wi-Fi dans plusieurs campus [@ecofin_numerisation_nodate], et annoncé une université virtuelle publique [@madagasikara_enseignement_2026 ; @mathildelaurent49__2026]. La numérisation est affichée comme une priorité nationale [@sagna_madagascar_2026]. Les chiffres de la connectivité racontent pourtant une autre histoire, Madagascar reste l'un des pays les moins connectés du continent, et ce n'est pas un détail. La fracture numérique en milieu rural malgache est sévère [@banque_mondiale_reduire_2016]. Aux contraintes d'accès structurelles, que les seuls mandats gouvernementaux ne résoudront pas [@internet_society_notes_2021], s'ajoutent des facteurs sociaux et économiques bien identifiés qui freinent ou favorisent la réduction de cette fracture [@razafindrabe_determinants_2023], et un *Digital Readiness Assessment* confirme que le pays n'est pas encore prêt pour les ambitions affichées [@pnud_madagascar_madagascar_2024]. Les références datées de 2026 mobilisées dans cette partie désignent des sources publiées ou consultées avant mai 2026. Elles sont utilisées comme matériaux de contexte institutionnel récent, et non comme des travaux académiques stabilisés ; la bibliographie précise leurs dates de consultation lorsque la source est en ligne.
 
 Une dimension nouvelle vient compliquer le tableau. Depuis 2022-2023, l'intelligence artificielle générative s'est diffusée dans les espaces universitaires sans que les institutions aient eu le temps de s'y préparer. Les étudiants mobilisent ChatGPT, Gemini, Claude, Copilot ou DeepSeek pour produire devoirs et mémoires. Les enseignants s'interrogent sur la manière d'évaluer dès lors qu'une dissertation peut être rédigée par un grand modèle de langage en quelques secondes. Certaines équipes administratives explorent déjà des applications d'automatisation pour traiter les pièces, générer des courriers ou filtrer les courriels. Le double visage de ce mouvement pour l'Afrique est documenté, l'IA y représente à la fois une opportunité réelle de renforcer la formation et la gestion universitaires, et un risque d'accroître l'écart entre ce que les institutions savent encadrer et ce que les usagers pratiquent déjà [@huet_intelligence_2024]. Le vide réglementaire autour de l'IA en donne aujourd'hui la manifestation la plus visible, sous la forme d'une variante contemporaine de ce décalage. Les organisations internationales tentent depuis 2023 de combler ce vide par des cadres d'orientation [@unesco_guidance_2023 ; @sabzalieva_chatgpt_2023], et l'Union européenne a adopté en 2024 une régulation dédiée aux usages à risque [@european_parliament_regulation_2024]. Aucun équivalent n'existe à Madagascar à la date de cette recherche. La gouvernance demeure en retrait, le terrain progresse par initiatives ponctuelles, et la régulation se construit après coup, lorsqu'elle parvient à se constituer.
 
@@ -95,9 +95,9 @@ Cette question centrale se décline en trois questions spécifiques.
 
 La progression est volontaire. La phase descriptive précède l'effort de compréhension, lui-même prolongé par l'explication. Cette logique justifie l'approche mixte séquentielle explicative retenue.
 
-Le choix d'enquêter à la fois à l'UMG et, de manière allégée, dans les cinq autres universités publiques historiques répond à une exigence méthodologique explicite. L'UMG constitue le cas principal, examiné en profondeur par entretiens, observations et questionnaire étendu. Les cinq autres universités fournissent un cadrage externe, non un dispositif comparatif équivalent. Cette configuration permet de situer la trajectoire de Mahajanga dans le paysage universitaire malgache sans prétendre produire une comparaison inférentielle entre établissements. Un constat observé à l'UMG qui trouve un écho ailleurs gagne en plausibilité contextuelle ; un constat propre à Mahajanga signale une spécificité locale à interpréter dans le contexte régional. Sans ce cadrage, la moindre observation risque d'être lue soit comme un trait national par défaut soit comme une particularité mahajangaise par excès, ce qui appauvrit la portée analytique des résultats.
+Le choix d'enquêter à la fois à l'UMG et, de manière allégée, dans les cinq autres universités publiques historiques répond à une exigence méthodologique explicite. L'UMG constitue le cas principal, examiné en profondeur par entretiens, observations et questionnaire étendu. Les cinq autres universités fournissent un cadrage externe, non un dispositif comparatif équivalent. Cette configuration permet de situer la trajectoire de Mahajanga dans le paysage universitaire malgache sans prétendre produire une comparaison inférentielle entre établissements. Un constat observé à l'UMG qui trouve un écho ailleurs gagne en plausibilité contextuelle. À l'inverse, un constat propre à Mahajanga signale une spécificité locale, à interpréter dans le contexte régional. Sans ce double cadrage, la moindre observation risque d'être lue soit comme un trait national par défaut soit comme une particularité mahajangaise par excès, ce qui appauvrit la portée analytique des résultats.
 
-L'objectif global est de **comprendre les pratiques et les besoins liés au numérique dans la gestion pédagogique et administrative à l'Université de Mahajanga, puis de discuter les conditions de leur consolidation dans le contexte universitaire malgache.** Cette ambition se déploie dans une perspective de développement territorial, qui considère l'université publique comme un acteur structurant des dynamiques régionales et non comme un simple opérateur de service éducatif. Il ne s'agit pas de proposer un modèle théorique supplémentaire, ni de prescrire un schéma de gouvernance, mais de produire une analyse empirique susceptible d'éclairer les choix pédagogiques et administratifs futurs.
+L'objectif global est de **comprendre les pratiques et les besoins liés au numérique dans la gestion pédagogique et administrative à l'Université de Mahajanga, puis de discuter les conditions de leur consolidation dans le contexte universitaire malgache.** Cette ambition s'inscrit dans une perspective de développement territorial. L'université publique y est considérée comme un acteur structurant des dynamiques régionales, et non comme un simple opérateur de service éducatif. Il ne s'agit pas de proposer un modèle théorique supplémentaire, ni de prescrire un schéma de gouvernance, mais de produire une analyse empirique susceptible d'éclairer les choix pédagogiques et administratifs futurs.
 
 Trois objectifs spécifiques structurent le travail.
 
@@ -222,7 +222,7 @@ Les modèles d'adoption technologique (TAM, UTAUT) sont largement mobilisés mai
 
 La gouvernance IT dans l'enseignement supérieur fait l'objet d'une littérature croissante mais encore émergente. Khouja et al. [-@khouja_it_2018] et Bianchi et al. [-@bianchi_information_2021] proposent des cadres de référence, mais leur applicabilité dans les universités africaines reste à démontrer. Ndagire et Basuta [-@ndagire_evaluating_2022] tentent l'exercice pour l'Ouganda, Moloto et Ramphabana [-@moloto_adoption_2024] pour l'Afrique du Sud, Khouja et Lehmann [-@khouja_implementation_2023] pour le Maroc. Aucune étude ne porte sur Madagascar.
 
-La mobilisation systématique des grands cadres théoriques d'alignement reste partielle dans cette littérature. Le modèle de Henderson et Venkatraman [-@henderson_strategic_1993] offre une grille utile pour lire les décalages entre stratégie institutionnelle affichée et infrastructure numérique effective, mais son application aux universités africaines demeure exceptionnelle. Les travaux de Matt, Hess, Benlian et Wiesböck [-@matt_options_2016] rappellent que la transformation numérique exige une stratégie explicite articulant usage des technologies, création de valeur, changements structurels et dimensions financières. Kane et al. [-@kane_strategy_2015] montrent, dans la même logique, que la maturité numérique relève d'abord de la stratégie et de la capacité organisationnelle, plus que de la technologie disponible. Verhoef et al. [-@verhoef_digital_2021] confirment enfin la nature multidisciplinaire de la transformation numérique et la nécessité de relier stratégie, organisation, technologie et création de valeur. L'étude du Lab'UA à l'Université d'Angers [@noauthor_transformation_nodate] rappelle que même dans un contexte français pourvu d'équipements et de dispositifs d'ingénierie pédagogique structurés, l'écart entre ambition institutionnelle et pratiques enseignantes subsiste. Cette leçon, combinée à l'analyse stratégique de Crozier et Friedberg [-@crozier_acteur_1977], oriente la présente recherche vers une lecture qui refuse de réduire la transformation numérique à une question d'équipement ou de formation.
+La mobilisation systématique des grands cadres théoriques d'alignement reste partielle dans cette littérature. Le modèle de Henderson et Venkatraman [-@henderson_strategic_1993] offre une grille utile pour lire les décalages entre stratégie institutionnelle affichée et infrastructure numérique effective, mais son application aux universités africaines demeure exceptionnelle. Matt, Hess, Benlian et Wiesböck [-@matt_options_2016] rappellent l'exigence d'une stratégie explicite, articulant usage des technologies, création de valeur, changements structurels et dimensions financières ; Kane et al. [-@kane_strategy_2015] prolongent cette analyse en montrant que la maturité numérique relève d'abord de la stratégie et de la capacité organisationnelle, plus que de la technologie disponible. Verhoef et al. [-@verhoef_digital_2021] confirment la nature multidisciplinaire de la transformation numérique. L'étude du Lab'UA à l'Université d'Angers [@noauthor_transformation_nodate] rappelle que même dans un contexte français pourvu d'équipements et de dispositifs d'ingénierie pédagogique structurés, l'écart entre ambition institutionnelle et pratiques enseignantes subsiste. Cette leçon, combinée à l'analyse stratégique de Crozier et Friedberg [-@crozier_acteur_1977], oriente la présente recherche vers une lecture qui refuse de réduire la transformation numérique à une question d'équipement ou de formation.
 
 La présente recherche se situe dans ces lacunes. Elle propose d'étudier conjointement les pratiques numériques pédagogiques et administratives dans une université malgache, en mobilisant un cadre théorique qui articule appropriation, gouvernance et facteurs institutionnels. Le chapitre suivant précise les concepts et les modèles théoriques qui fondent cette approche.
 
@@ -303,7 +303,7 @@ La typologie du Shadow IT peut être organisée autour de quatre formes principa
 
 La troisième forme renvoie aux *workarounds*, c'est-à-dire aux contournements pragmatiques d'une procédure officielle jugée trop lente, absente, instable ou inadaptée. Un agent peut scanner un document, l'envoyer par messagerie, puis régulariser plus tard le circuit papier ; un responsable peut utiliser un tableur partagé pour préparer une délibération avant de produire le procès-verbal officiel ; un enseignant peut coordonner un examen sur un groupe de discussion plutôt que par note de service. Le workaround n'est pas toujours pensé comme un système parallèle durable. Il commence souvent comme une solution de circonstance, avant de devenir une routine stabilisée lorsque le système officiel ne répond pas assez vite aux besoins du travail réel.
 
-La quatrième forme, plus récente, est le Shadow AI. Elle désigne l'usage professionnel non encadré d'outils d'intelligence artificielle générative, tels que ChatGPT, Gemini, Claude, Copilot ou DeepSeek, pour rédiger, résumer, traduire, préparer un cours, corriger un document, produire un courrier ou aider à traiter des informations. Le Shadow AI prolonge le Shadow IT dans un environnement où les outils ne nécessitent plus d'installation locale, ni validation budgétaire, ni expertise technique avancée. Une connexion, un compte gratuit et une consigne suffisent. La rapidité de diffusion de ces usages accentue l'asymétrie entre pratiques de terrain et capacité institutionnelle de régulation.
+La quatrième forme, plus récente, est le Shadow AI. Elle désigne l'usage professionnel non encadré d'outils d'intelligence artificielle générative, tels que ChatGPT, Gemini, Claude, Copilot ou DeepSeek, pour rédiger, résumer, traduire, préparer un cours, corriger un document, produire un courrier ou aider à traiter des informations. Le Shadow AI prolonge le Shadow IT en supprimant les exigences techniques antérieures. Les outils ne nécessitent plus d'installation locale, ni validation budgétaire, ni expertise technique avancée. Une connexion, un compte gratuit et une consigne suffisent. La rapidité de diffusion de ces usages accentue l'asymétrie entre pratiques de terrain et capacité institutionnelle de régulation.
 
 Le concept de Shadow IT ne remplace pas les notions déjà mobilisées dans la thèse. Il les précise. Le bricolage de Ciborra [@ciborra_labyrinths_2002] permet de comprendre l'improvisation et l'ajustement local. L'innovation ordinaire d'Alter [@alter_innovation_2000] donne un statut sociologique aux micro-initiatives portées par les acteurs de terrain. L'appropriation de De Vaujany [@de_vaujany_conception_2005] éclaire le processus par lequel un outil devient une ressource de travail située. Le Shadow IT ajoute une dimension que ces trois notions ne formulent pas toujours explicitement : l'écart à la gouvernance officielle des systèmes d'information. Il ne décrit pas seulement une invention locale ; il interroge sa visibilité, sa validation, sa traçabilité, son statut dans l'architecture institutionnelle et sa relation au Service TIC.
 
@@ -375,7 +375,7 @@ Mintzberg [-@mintzberg_structuring_1979] avait déjà identifié l'université c
 
 Crozier et Friedberg [-@crozier_acteur_1977] proposent avec l'analyse stratégique un cadre qui complète utilement la lecture institutionnelle. Leur thèse centrale est que toute organisation, même la plus bureaucratisée, laisse subsister des zones d'incertitude que les acteurs investissent pour construire du pouvoir. Un gestionnaire de scolarité qui maîtrise seul un tableur décisif, un informaticien qui détient les accès administrateurs d'une plateforme, un enseignant qui choisit d'envoyer ses supports par WhatsApp plutôt que par une plateforme officielle : chacun mobilise une zone d'incertitude et se construit une marge de manœuvre stratégique. Ce cadre éclaire une observation récurrente à l'UMG : les pratiques numériques effectives ne coïncident pas avec l'organigramme formel, et l'efficacité réelle dépend souvent d'acteurs-clés dont le positionnement institutionnel ne traduit pas le poids opérationnel. L'analyse stratégique invite à cartographier ces jeux d'acteurs avant d'analyser les conditions de coordination, sous peine de voir les nouvelles règles contournées par les mêmes mécanismes qui contournent déjà les anciennes.
 
-Le concept de Shadow IT complète cette lecture en nommant la forme numérique de ces zones d'incertitude. Du point de vue institutionnel, il interroge la légitimité des solutions que les acteurs utilisent sans validation formelle : elles sont illégitimes au regard de la gouvernance officielle, mais souvent légitimes au regard du travail à accomplir. Du point de vue de l'analyse stratégique, ces solutions parallèles deviennent des ressources de pouvoir, car celui qui maîtrise le fichier, le groupe de discussion ou le dossier partagé maîtrise une partie du flux pédagogique ou administratif. Du point de vue de la gouvernance IT, elles signalent un déficit d'alignement entre droits décisionnels, responsabilités et usages réels, exactement le problème que Weill et Ross [-@weill_it_2004] puis De Haes et Van Grembergen [-@de_haes_exploratory_2009] placent au centre de la gouvernance des systèmes d'information. Le Shadow IT ne constitue donc pas un cadre supplémentaire juxtaposé aux autres ; il sert de point de passage entre légitimité institutionnelle, jeux d'acteurs et pilotage des ressources numériques.
+Le concept de Shadow IT complète cette lecture en nommant la forme numérique de ces zones d'incertitude. Du point de vue institutionnel, il interroge la légitimité des solutions que les acteurs utilisent sans validation formelle : elles sont illégitimes au regard de la gouvernance officielle, mais souvent légitimes au regard du travail à accomplir. Du point de vue de l'analyse stratégique, ces solutions parallèles deviennent des ressources de pouvoir, car celui qui maîtrise le fichier, le groupe de discussion ou le dossier partagé maîtrise une partie du flux pédagogique ou administratif. Du point de vue de la gouvernance IT, elles signalent un déficit d'alignement entre droits décisionnels, responsabilités et usages réels, exactement le problème que Weill et Ross [-@weill_it_2004] puis De Haes et Van Grembergen [-@de_haes_exploratory_2009] érigent en problème central de la gouvernance des systèmes d'information. Le Shadow IT ne constitue donc pas un cadre supplémentaire juxtaposé aux autres ; il sert de point de passage entre légitimité institutionnelle, jeux d'acteurs et pilotage des ressources numériques.
 
 Pour cette recherche, la théorie institutionnelle complétée par l'analyse stratégique fournit une première grille de lecture des contraintes et des jeux d'acteurs qui entourent la transformation numérique à l'UMG. Elle permet de comprendre pourquoi des décisions prises au sommet, comme l'achat d'un logiciel ou la création d'un service TIC, ne se traduisent pas automatiquement par des changements dans les pratiques pédagogiques et administratives de terrain.
 
@@ -383,13 +383,13 @@ Cette première lecture doit toutefois être prolongée. Le problème n'est pas 
 
 ## 3.2. Acceptation, incitations et appropriation des usages
 
-Si la théorie institutionnelle explique le poids des structures et si le *design-reality gap* éclaire l'écart entre prescriptions et usages, il reste à comprendre pourquoi un acteur accepte ou refuse d'intégrer un outil dans son travail quotidien. La question se pose d'abord pour les enseignants, lorsqu'un outil modifie la préparation des cours, l'évaluation ou la relation avec les étudiants. Elle se pose aussi pour les agents administratifs, lorsque la numérisation transforme les inscriptions, la gestion des dossiers, la circulation des notes ou les actes de scolarité.
+Si la théorie institutionnelle explique le poids des structures et si le *design-reality gap* éclaire l'écart entre prescriptions et usages, il reste à comprendre pourquoi un acteur accepte ou refuse d'intégrer un outil dans son travail quotidien. La question concerne d'abord les enseignants, dont les outils modifient la préparation des cours, l'évaluation et la relation avec les étudiants, mais elle vaut aussi pour les agents administratifs lorsque la numérisation transforme les inscriptions, la gestion des dossiers, la circulation des notes ou les actes de scolarité.
 
 Henderson et Venkatraman [-@henderson_strategic_1993] proposent le modèle d'alignement stratégique qui lie les objectifs de l'organisation, sa structure interne, ses choix informatiques et son infrastructure technique. Appliqué à l'UMG, ce modèle ne sert pas à évaluer une performance globale abstraite, mais à examiner si les outils disponibles correspondent réellement aux besoins de gestion pédagogique et administrative. Un désalignement entre ces dimensions explique pourquoi une plateforme peut exister sans être utilisée pour suivre les cours, publier les notes ou sécuriser les dossiers.
 
 Hanna [-@hanna_mastering_2016] prolonge cette logique pour les pays en développement : la transformation numérique suppose des incitations à plusieurs niveaux, depuis les orientations nationales jusqu'à la motivation des agents et des enseignants. Ces incitations ne sont pas seulement financières. Elles tiennent aussi à la reconnaissance du travail accompli, à la réduction effective de la charge administrative, à l'amélioration des conditions d'enseignement et à la participation des utilisateurs aux décisions qui modifient leurs pratiques.
 
-Davis [-@davis_perceived_1989] avait déjà identifié l'utilité perçue comme un déterminant central de l'acceptation technologique. Si un enseignant ne voit pas en quoi un outil améliore la préparation du cours, la correction, le suivi des absences ou le retour aux étudiants, son usage restera fragile. Si un agent de scolarité ne voit pas en quoi la saisie numérique réduit les doubles enregistrements ou sécurise les dossiers, il conservera le papier comme support de confiance. Venkatesh et al. [-@venkatesh_user_2003] confirment ce résultat avec la performance attendue de l'UTAUT, tout en ajoutant l'influence sociale, l'effort perçu et les conditions facilitatrices.
+Davis [-@davis_perceived_1989] avait déjà identifié l'utilité perçue comme un déterminant central de l'acceptation technologique. Si un enseignant ne voit pas en quoi un outil améliore la préparation du cours, la correction, le suivi des absences ou le retour aux étudiants, son usage restera fragile, et de la même manière, un agent de scolarité qui ne perçoit pas comment la saisie numérique réduit les doubles enregistrements ou sécurise les dossiers conservera le papier comme support de confiance. Venkatesh et al. [-@venkatesh_user_2003] confirment ce résultat avec la performance attendue de l'UTAUT, tout en ajoutant l'influence sociale, l'effort perçu et les conditions facilitatrices.
 
 L'UTAUT éclaire donc le passage de l'outil prescrit à l'outil accepté, mais il ne suffit pas à rendre compte des usages inventés par les acteurs. Alter [-@alter_innovation_2000] apporte ici une nuance décisive : les enseignants, les agents de scolarité et les responsables de service ne sont pas de simples récepteurs d'incitations. Ils inventent leurs propres solutions, détournent les outils disponibles et créent des arrangements informels qui répondent parfois mieux aux contraintes locales que les procédures officielles. Ces innovations ordinaires constituent le point de jonction entre acceptation individuelle et transformation collective des pratiques.
 
@@ -1020,7 +1020,7 @@ La figure 10 représente la logique d'échantillonnage mixte. Elle distingue la 
 
 Le choix des personnes a interroger sera guidé par les résultats de la phase quantitative. Si le questionnaire indique qu'un service présente un score d'usage anormalement élevé ou anormalement bas, ce service deviendra une cible prioritaire pour les entretiens. Si une catégorie d'acteurs se distingue par des réponses atypiques, des entretiens ciblés permettront de comprendre pourquoi. Cette articulation entre le quantitatif et le qualitatif est au coeur du design séquentiel explicatif [@creswell_designing_2018].
 
-La transition entre les deux phases sera formalisée dans une matrice QUAN -> QUAL. Pour H1, l'écart entre coordination informelle et processus formels orientera les questions sur les circuits parallèles, les outils non institutionnels et le Shadow IT. Pour H2, les contrastes entre services comparables en équipement mais différents en usage guideront les questions sur les rôles, le soutien hiérarchique, les compétences et les règles d'usage. Pour H3, les écarts de score d'appropriation permettront d'identifier les acteurs capables d'expliquer comment un outil devient, ou non, une routine de travail. Les items descriptifs relatifs à l'IA générative et aux solutions personnelles pourront enfin orienter des relances sur le Shadow AI et sur les usages non encadrés. Cette matrice aura une fonction de traçabilité : elle montrera précisément quel résultat quantitatif a conduit à quel thème d'entretien.
+La transition entre les deux phases sera formalisée dans une matrice QUAN -> QUAL. Pour H1, l'écart entre coordination informelle et processus formels orientera les questions sur les circuits parallèles, les outils non institutionnels et le Shadow IT ; pour H2, les contrastes entre services comparables en équipement mais différents en usage guideront les questions sur les rôles, le soutien hiérarchique, les compétences et les règles d'usage. Pour H3, les écarts de score d'appropriation permettront d'identifier les acteurs capables d'expliquer comment un outil devient, ou non, une routine de travail. Les items descriptifs relatifs à l'IA générative et aux solutions personnelles pourront enfin orienter des relances sur le Shadow AI et sur les usages non encadrés. Cette matrice aura une fonction de traçabilité : elle montrera précisément quel résultat quantitatif a conduit à quel thème d'entretien.
 
 La saturation théorique sera évaluée de manière concrète, entretien après entretien. Une matrice de saturation sera tenue pendant le codage, avec pour chaque entretien : identifiant anonymisé, catégorie d'acteur, service ou établissement, thèmes déjà présents, thèmes nouveaux, verbatims associés et décision de poursuite ou d'arrêt. La saturation sera considérée comme atteinte lorsqu'une série d'entretiens successifs n'apporte plus de thème substantiellement nouveau sur les dimensions centrales du modèle [@miles_qualitative_2014]. Les dimensions concernées sont la coordination informelle, les processus formels, l'appropriation, les compétences, les règles d'usage, le Shadow IT et le Shadow AI. Un seuil minimal de 25 entretiens exploitables est fixé avant collecte : en deçà, l'analyse qualitative sera considérée comme insuffisante pour soutenir la triangulation principale, même si quelques entretiens riches existent. Les 30 a 40 entretiens annoncés constituent donc la cible normale, tandis que 25 représente le seuil plancher de défendabilité qualitative.
 
@@ -1075,7 +1075,7 @@ La figure 11 traduit ce chronogramme sous forme graphique. Elle rend visible la 
 
 L'administration du questionnaire pose des défis pratiques qu'il ne faut pas sous-estimer. Tous les répondants n'ont pas un ordinateur. Tous n'ont pas une connexion internet fiable. Certains n'ont pas d'adresse e-mail professionnelle. Proposer un questionnaire uniquement en ligne reviendrait a exclure une partie de la population cible, ce qui biaiserait les résultats.
 
-La solution retenue est un mode d'administration mixte. Le questionnaire sera disponible en ligne, via une plateforme comme Google Forms ou KoboToolbox, pour les répondants qui ont accès a internet. Le lien sera diffusé par courriel institutionnel et, lorsque les pratiques de service le justifient, par application de messagerie professionnelle. Le questionnaire sera aussi distribué sous forme papier, avec une saisie ultérieure par l'enqueteur, pour ceux qui n'ont pas accès ou qui préfèrent le format physique. Ce triple canal n'est pas idéal et introduit une source de variabilité. Il représente toutefois un compromis réaliste pour atteindre le maximum de répondants, notamment les moins connectés, dont l'avis compte particulièrement pour cette recherche.
+La solution retenue est un mode d'administration mixte. Le questionnaire sera disponible en ligne, via une plateforme comme Google Forms ou KoboToolbox, pour les répondants qui ont accès a internet. Le lien sera diffusé par courriel institutionnel et, lorsque les pratiques de service le justifient, par application de messagerie professionnelle. Le questionnaire sera aussi distribué sous forme papier, avec une saisie ultérieure par l'enqueteur, pour ceux qui n'ont pas accès ou qui préfèrent le format physique. Ce triple canal n'est pas idéal et introduit une source de variabilité. Il représente toutefois un compromis réaliste pour atteindre le maximum de répondants, notamment les moins connectés, dont l'avis importe le plus pour cette recherche.
 
 A l'UMG, le questionnaire sera diffusé par établissement, en coordination avec les responsables administratifs de chaque faculté ou école. Deux relances seront prévues après la diffusion initiale, espacées d'environ dix jours, en évitant les périodes d'examens, de paie ou de forte charge administrative. Des créneaux seront prévus pour le remplissage assisté, dans les cas ou un répondant aurait besoin d'aide pour comprendre une question. La collecte opérationnelle sera confiée au tiers neutre décrit en sections 5.4 et 6.1.5. Le chercheur préparera les supports, formera ce tiers au protocole et facilitera l'accès institutionnel, mais il ne recueillera pas directement les questionnaires afin de limiter la désirabilité sociale. Le questionnaire sera anonyme et la confidentialité des réponses sera explicitement garantie dans le formulaire de consentement.
 
@@ -1135,7 +1135,7 @@ Les hypothèses seront testées par des analyses inférentielles. Le tableau 18 
 | H2 | Infrastructure, puis facteurs humains et organisationnels -> pratiques | Régression multiple hiérarchique | Python (statsmodels) / Jamovi v.2.6 (module GAMLj) | ΔR² cumulé ≥ 0,10 au-delà de l'infrastructure, p < 0,05 |
 | H3 | Facteurs -> Appropriation -> Transformation | Médiation (modèle 4 type Hayes) | Python (pingouin.mediation_analysis) / Jamovi v.2.6 (module jAMM) | IC bootstrap 95 %, 5000 rééchantillonnages |
 
-Avant chaque test, les conditions d'application seront vérifiées et consignées dans le plan d'analyse. Pour H1, la normalité des différences entre les deux scores appariés sera examinée par Shapiro-Wilk lorsque l'effectif utile est limité, puis par Kolmogorov-Smirnov et par inspection graphique lorsque l'effectif devient plus élevé. Si la distribution s'écarte fortement de la normalité ou si quelques valeurs influentes dominent la comparaison, le test de Wilcoxon remplacera le test t apparié. Pour H2, les régressions hiérarchiques seront contrôlées sur la linéarité des relations, la normalité approximative des résidus, l'homoscédasticité, la multicolinéarité (VIF) et les points influents (distance de Cook). Pour H3, la significativité de l'effet indirect reposera d'abord sur le bootstrap, mais les régressions constitutives du modèle seront elles aussi examinées afin d'éviter une interprétation mécanique d'un effet statistique fragile.
+Avant chaque test, les conditions d'application seront vérifiées et consignées dans le plan d'analyse. Pour H1, la normalité des différences entre les deux scores appariés sera examinée par Shapiro-Wilk lorsque l'effectif utile est limité, puis par Kolmogorov-Smirnov et par inspection graphique lorsque l'effectif devient plus élevé. Si la distribution s'écarte fortement de la normalité ou si quelques valeurs influentes dominent la comparaison, le test de Wilcoxon remplacera le test t apparié. Pour H2, les régressions hiérarchiques seront contrôlées sur leurs hypothèses classiques (linéarité, normalité des résidus, homoscédasticité, multicolinéarité par VIF et points influents par distance de Cook). Pour H3, la significativité de l'effet indirect reposera d'abord sur le bootstrap, mais les régressions constitutives du modèle seront elles aussi examinées afin d'éviter une interprétation mécanique d'un effet statistique fragile.
 
 Pour H1, un test de comparaison de moyennes sera utilisé afin de vérifier si, à T0, l'intensité d'usage du numérique pour la coordination informelle est supérieure à celle observée pour les processus formels de gestion. Le score d'usage du numérique pour la coordination sera comparé au score d'usage pour les processus formels, au sein du meme échantillon. Un test t de Student pour échantillons appariés sera privilégié si les conditions de normalité sont remplies. Sinon, un test de Wilcoxon sera utilisé.
 
@@ -1258,11 +1258,11 @@ La troisième partie de la thèse présentera les résultats issus de ce disposi
 
 # CHAPITRE 9 : PROFIL DES RÉPONDANTS ET DONNÉES DESCRIPTIVES
 
-Ce chapitre ouvre la troisième partie de la thèse, consacrée aux résultats. Les données proviennent du questionnaire administré a 200 répondants, dont 170 a l'Université de Mahajanga et 30 dans les cinq universités de cadrage externe. Après exclusion des questionnaires incomplets a plus de 20 %, 200 questionnaires ont été retenus, soit un taux d'exploitation de 100,0 %.
+Ce chapitre ouvre la troisième partie de la thèse, consacrée aux résultats. Les données proviennent du questionnaire administré a {{N_TOTAL}} répondants, dont {{N_UMG}} a l'Université de Mahajanga et {{N_COMP}} dans les cinq universités de cadrage externe. Après exclusion des questionnaires incomplets a plus de 20 %, {{N_VALIDE}} questionnaires ont été retenus, soit un taux d'exploitation de {{TAUX_EXPLOIT}} %.
 
 L'échantillon réalisé doit être lu au regard de la cible initiale présentée au chapitre 8, qui visait 350 a 485 questionnaires exploitables. Cet objectif n'a pas été atteint. L'écart tient aux contraintes ordinaires du terrain universitaire : dispersion géographique des sites, calendrier académique, disponibilité inégale des enseignants et des agents, faible retour de certaines universités de cadrage externe, absence de liste nominative stabilisée pour certains groupes et refus ou non-réponses inhérents à une enquête fondée sur le consentement volontaire. Les questionnaires trop incomplets ont également été exclus afin de préserver la qualité des scores composites.
 
-Ce choix méthodologique limite la portée de certaines analyses sans invalider les tests centraux. L'effectif de 200 questionnaires exploitables permet de tester l'écart pédagogique-administratif, les régressions sur scores composites et la médiation simple retenue dans le modèle. En revanche, les comparaisons par sous-groupes, par année d'étude ou par établissement de cadrage externe doivent être interprétées avec prudence. Elles servent à repérer des tendances, non à établir une représentativité nationale. Cette précision vaut particulièrement pour les 30 réponses issues des universités de cadrage externe, qui éclairent le cas UMG sans constituer un échantillon national autonome.
+Ce choix méthodologique limite la portée de certaines analyses sans invalider les tests centraux. L'effectif de {{N_VALIDE}} questionnaires exploitables permet de tester l'écart pédagogique-administratif, les régressions sur scores composites et la médiation simple retenue dans le modèle. En revanche, les comparaisons par sous-groupes, par année d'étude ou par établissement de cadrage externe doivent être interprétées avec prudence. Elles servent à repérer des tendances, non à établir une représentativité nationale. Cette précision vaut au premier chef pour les {{N_COMP}} réponses issues des universités de cadrage externe, qui éclairent le cas UMG sans constituer un échantillon national autonome.
 
 La stratification non proportionnelle implique une lecture prudente des résultats bruts. Les responsables sont volontairement surreprésentés afin de documenter les processus de décision, tandis que les étudiants restent structurellement sous-représentés au regard de leur poids réel dans la population universitaire. Les analyses principales seront donc contrôlées par une pondération de redressement lorsque le test le permet. Le manuscrit signalera les écarts éventuels entre résultats pondérés et non pondérés, sans présenter la pondération comme une correction parfaite de la représentativité.
 
@@ -1276,31 +1276,31 @@ Les résultats de la section A du questionnaire sont présentés dans le tableau
 
 | Variable (item) | Modalité | *n* | % |
 |:----------------|:---------|:---:|:---:|
-| **A1. Sexe** | Masculin | 75 | 37,5 |
-| | Féminin | 125 | 62,5 |
-| **A2. Tranche d'age** | Moins de 25 ans | 37 | 18,5 |
-| | 25-29 ans | 37 | 18,5 |
-| | 30-39 ans | 71 | 35,5 |
-| | 40-49 ans | 36 | 18,0 |
-| | 50 ans et plus | 19 | 9,5 |
-| **A3. Catégorie** | Enseignant-chercheur | 60 | 30,0 |
-| | Personnel administratif (PAT) | 45 | 22,5 |
-| | Responsable pédagogique | 10 | 5,0 |
-| | Responsable TIC | 7 | 3,5 |
-| | Étudiant (Licence / Master / Doctorat) | 70 | 35,0 |
-| | Autre | 8 | 4,0 |
-| **A5. Ancienneté / niveau d'étude** | Moins de 2 ans (ou L1-L2) | 34 | 17,0 |
-| | 2-5 ans (ou L3) | 50 | 25,0 |
-| | 5-10 ans (ou Master) | 56 | 28,0 |
-| | 11-20 ans (ou Doctorat) | 49 | 24,5 |
-| | Plus de 20 ans | 11 | 5,5 |
-| **A6. Niveau d'étude** | Licence | 67 | 33,5 |
-| | Master | 41 | 20,5 |
-| | Doctorat | 54 | 27,0 |
-| | Professorat | 27 | 13,5 |
-| | Autre | 11 | 5,5 |
+| **A1. Sexe** | Masculin | {{A1_M_N}} | {{A1_M_PCT}} |
+| | Féminin | {{A1_F_N}} | {{A1_F_PCT}} |
+| **A2. Tranche d'age** | Moins de 25 ans | {{A2_1_N}} | {{A2_1_PCT}} |
+| | 25-29 ans | {{A2_2_N}} | {{A2_2_PCT}} |
+| | 30-39 ans | {{A2_3_N}} | {{A2_3_PCT}} |
+| | 40-49 ans | {{A2_4_N}} | {{A2_4_PCT}} |
+| | 50 ans et plus | {{A2_5_N}} | {{A2_5_PCT}} |
+| **A3. Catégorie** | Enseignant-chercheur | {{A3_1_N}} | {{A3_1_PCT}} |
+| | Personnel administratif (PAT) | {{A3_2_N}} | {{A3_2_PCT}} |
+| | Responsable pédagogique | {{A3_3_N}} | {{A3_3_PCT}} |
+| | Responsable TIC | {{A3_4_N}} | {{A3_4_PCT}} |
+| | Étudiant (Licence / Master / Doctorat) | {{A3_5_N}} | {{A3_5_PCT}} |
+| | Autre | {{A3_6_N}} | {{A3_6_PCT}} |
+| **A5. Ancienneté / niveau d'étude** | Moins de 2 ans (ou L1-L2) | {{A5_1_N}} | {{A5_1_PCT}} |
+| | 2-5 ans (ou L3) | {{A5_2_N}} | {{A5_2_PCT}} |
+| | 5-10 ans (ou Master) | {{A5_3_N}} | {{A5_3_PCT}} |
+| | 11-20 ans (ou Doctorat) | {{A5_4_N}} | {{A5_4_PCT}} |
+| | Plus de 20 ans | {{A5_5_N}} | {{A5_5_PCT}} |
+| **A6. Niveau d'étude** | Licence | {{A6_1_N}} | {{A6_1_PCT}} |
+| | Master | {{A6_2_N}} | {{A6_2_PCT}} |
+| | Doctorat | {{A6_3_N}} | {{A6_3_PCT}} |
+| | Professorat | {{A6_4_N}} | {{A6_4_PCT}} |
+| | Autre | {{A6_5_N}} | {{A6_5_PCT}} |
 
-La structure sociodemographique de l'echantillon est coherente avec la population cible. La predominance feminine (62,5 %) refletait la feminisation progressive des effectifs universitaires malgaches, deja observee dans les rapports institutionnels des cinq dernieres annees. La concentration sur la tranche 35-44 ans (35,5 %) traduisait une main-d'oeuvre en milieu de carriere, en capacite d'assumer des responsabilites tout en etant exposee aux transformations numeriques.
+{{COMMENTAIRE_SOCIO}}
 
 La répartition par établissement (A4) est présentée dans le tableau 23.
 
@@ -1308,51 +1308,51 @@ La répartition par établissement (A4) est présentée dans le tableau 23.
 
 | Établissement | Enseignants | PAT | Étudiants | Responsables | Total | % |
 |:-------------|:----------:|:---:|:---------:|:------------:|:-----:|:---:|
-| Faculté de Médecine | 13 | 5 | 16 | 4 | 39 | 22,9 |
-| FSTE | 6 | 5 | 6 | 0 | 17 | 10,0 |
-| IUGM | 3 | 4 | 5 | 1 | 13 | 7,6 |
-| Autres établissements | 30 | 20 | 30 | 7 | 92 | 54,1 |
-| Services centraux | -- | 3 | -- | 4 | 9 | 5,3 |
-| **Total UMG** | **52** | **37** | **57** | **16** | **170** | **100** |
+| Faculté de Médecine | {{FM_ENS}} | {{FM_PATS}} | {{FM_ETU}} | {{FM_RESP}} | {{FM_TOT}} | {{FM_PCT}} |
+| FSTE | {{FSTE_ENS}} | {{FSTE_PATS}} | {{FSTE_ETU}} | {{FSTE_RESP}} | {{FSTE_TOT}} | {{FSTE_PCT}} |
+| IUGM | {{IUGM_ENS}} | {{IUGM_PATS}} | {{IUGM_ETU}} | {{IUGM_RESP}} | {{IUGM_TOT}} | {{IUGM_PCT}} |
+| Autres établissements | {{AUT_ENS}} | {{AUT_PATS}} | {{AUT_ETU}} | {{AUT_RESP}} | {{AUT_TOT}} | {{AUT_PCT}} |
+| Services centraux | -- | {{SC_PATS}} | -- | {{SC_RESP}} | {{SC_TOT}} | {{SC_PCT}} |
+| **Total UMG** | **{{TOT_ENS}}** | **{{TOT_PATS}}** | **{{TOT_ETU}}** | **{{TOT_RESP}}** | **{{N_UMG}}** | **100** |
 
 ## 9.2. Compétences numériques et formation reçue
 
 La section E du questionnaire mesure les compétences numériques perçues.
 
-Le tableau 24 présente les éléments suivants : Compétences numériques (Section E, *n* = 170).
+Le tableau 24 présente les éléments suivants : Compétences numériques (Section E, *n* = {{N_UMG}}).
 
-: Tableau 24 : Compétences numériques (Section E, *n* = 170)
+: Tableau 24 : Compétences numériques (Section E, *n* = {{N_UMG}})
 
 | Item | Libellé | Moy. | É.T. | % accord (4+5) |
 |:-----|:--------|:----:|:----:|:---------------:|
-| E1 | Maitrise logiciels bureautique | 3,89 | 1,16 | 68,9 |
-| E2 | Formation spécifique reçue | 2,99 | 1,23 | 36,1 |
-| E3 | Résolution problèmes techniques | 3,47 | 1,13 | 51,3 |
-| E4 | Aisance plateformes numériques | 3,55 | 1,14 | 53,6 |
-| E5 | Ouverture nouveaux outils | 4,14 | 1,00 | 76,3 |
-| **Score compétences** | **Score composite** | **3,61** | **0,68** | |
+| E1 | Maitrise logiciels bureautique | {{E1_MOY}} | {{E1_ET}} | {{E1_ACC}} |
+| E2 | Formation spécifique reçue | {{E2_MOY}} | {{E2_ET}} | {{E2_ACC}} |
+| E3 | Résolution problèmes techniques | {{E3_MOY}} | {{E3_ET}} | {{E3_ACC}} |
+| E4 | Aisance plateformes numériques | {{E4_MOY}} | {{E4_ET}} | {{E4_ACC}} |
+| E5 | Ouverture nouveaux outils | {{E5_MOY}} | {{E5_ET}} | {{E5_ACC}} |
+| **Score compétences** | **Score composite** | **{{E_MOY}}** | **{{E_ET}}** | |
 
-Les competences declarees suivaient une structure attendue: les usages de base (bureautique, messagerie) etaient maitrises par une majorite de repondants, tandis que les plateformes pedagogiques et la securite numerique restaient des angles morts. Cet ecart de competences conditionnait directement la capacite des acteurs a s'emparer des outils mis a disposition.
+{{COMMENTAIRE_COMPETENCES}}
 
 ## 9.3. Disponibilité et qualité des infrastructures
 
 La section B mesure la perception de l'infrastructure et des équipements.
 
-Le tableau 25 présente les éléments suivants : Infrastructure et équipements (Section B, *n* = 170).
+Le tableau 25 présente les éléments suivants : Infrastructure et équipements (Section B, *n* = {{N_UMG}}).
 
-: Tableau 25 : Infrastructure et équipements (Section B, *n* = 170)
+: Tableau 25 : Infrastructure et équipements (Section B, *n* = {{N_UMG}})
 
 | Item | Libellé | Moy. | É.T. | % accord (4+5) |
 |:-----|:--------|:----:|:----:|:---------------:|
-| B1 | Ordinateur fonctionnel | 2,73 | 1,15 | 29,5 |
-| B2 | Connexion internet fiable | 2,33 | 1,17 | 14,8 |
-| B3 | Logiciels disponibles | 2,57 | 1,16 | 22,7 |
-| B4 | Support technique accessible | 2,14 | 1,15 | 16,8 |
-| B5 | Alimentation électrique stable | 2,04 | 1,13 | 14,1 |
-| B6 | Équipements numériques salles | 2,73 | 1,20 | 27,4 |
-| **Score infrastructure** | **Score composite** | **2,42** | **0,61** | |
+| B1 | Ordinateur fonctionnel | {{B1_MOY}} | {{B1_ET}} | {{B1_ACC}} |
+| B2 | Connexion internet fiable | {{B2_MOY}} | {{B2_ET}} | {{B2_ACC}} |
+| B3 | Logiciels disponibles | {{B3_MOY}} | {{B3_ET}} | {{B3_ACC}} |
+| B4 | Support technique accessible | {{B4_MOY}} | {{B4_ET}} | {{B4_ACC}} |
+| B5 | Alimentation électrique stable | {{B5_MOY}} | {{B5_ET}} | {{B5_ACC}} |
+| B6 | Équipements numériques salles | {{B6_MOY}} | {{B6_ET}} | {{B6_ACC}} |
+| **Score infrastructure** | **Score composite** | **{{B_MOY}}** | **{{B_ET}}** | |
 
-Les scores infrastructurels restaient inferieurs au seuil mediant (3/5) sur la plupart des dimensions evaluees. L'alimentation electrique et l'acces a des logiciels metiers adaptes apparaissaient comme les deux goulets d'etranglement les plus severes, confirmant les observations de terrain sur la precarite des conditions materielles de travail.
+{{COMMENTAIRE_INFRA}}
 
 ## 9.4. Scores par dimension et distributions
 
@@ -1366,33 +1366,33 @@ Le tableau 26 présente les éléments suivants : Fiabilité des échelles (alph
 
 | Échelle | Section | Items | α | Verdict |
 |:--------|:--------|:-----:|:---:|:--------|
-| Infrastructure | B | 6 | 0,82 | Fiabilité satisfaisante; les six items d'infrastructure peuvent être agrégés en score composite. |
-| Gestion pédagogique | C | 7 | 0,85 | Fiabilité élevée; les sept items pédagogiques forment une échelle homogène. |
-| Gestion administrative | D | 6 | 0,79 | Fiabilité satisfaisante; le score administratif est exploitable en analyses comparatives. |
-| Compétences numériques | E | 5 | 0,78 | Fiabilité satisfaisante; les cinq items de compétences numériques mesurent une dimension cohérente. |
-| Facteurs organisationnels | F | 5 | 0,81 | Fiabilité satisfaisante; les facteurs organisationnels peuvent être traités comme une échelle commune. |
-| Appropriation globale | G | 13 | 0,87 | Fiabilité élevée; l'appropriation globale constitue le score le plus robuste du dispositif. |
-| Gouvernance | I | 5 | 0,76 | Fiabilité acceptable; l'échelle de gouvernance reste utilisable avec prudence interprétative. |
+| Infrastructure | B | 6 | {{ALPHA_B}} | {{INTERP_B}} |
+| Gestion pédagogique | C | 7 | {{ALPHA_C}} | {{INTERP_C}} |
+| Gestion administrative | D | 6 | {{ALPHA_D}} | {{INTERP_D}} |
+| Compétences numériques | E | 5 | {{ALPHA_E}} | {{INTERP_E}} |
+| Facteurs organisationnels | F | 5 | {{ALPHA_F}} | {{INTERP_F}} |
+| Appropriation globale | G | 13 | {{ALPHA_G}} | {{INTERP_G}} |
+| Gouvernance | I | 5 | {{ALPHA_I}} | {{INTERP_I}} |
 
-Les coefficients de Cronbach se situaient entre 0,76 et 0,87. Ce niveau suffisait pour conserver les sept echelles dans les analyses.
+{{COMMENTAIRE_ALPHA}}
 
 ### 9.4.2. Statistiques descriptives des scores composites
 
-Le tableau 27 présente les éléments suivants : Statistiques descriptives des scores composites (*n* = 170).
+Le tableau 27 présente les éléments suivants : Statistiques descriptives des scores composites (*n* = {{N_UMG}}).
 
-: Tableau 27 : Statistiques descriptives des scores composites (*n* = 170)
+: Tableau 27 : Statistiques descriptives des scores composites (*n* = {{N_UMG}})
 
 | Score | Moy. | É.T. | Méd. | Min. | Max. |
 |:------|:----:|:----:|:----:|:----:|:----:|
-| Score infrastructure (infrastructure) | 2,42 | 0,61 | 2,33 | 1,00 | 4,17 |
-| Score pédagogique (gestion pédagogique) | 3,14 | 0,60 | 3,14 | 1,71 | 4,71 |
-| Score administratif (gestion administrative) | 2,31 | 0,55 | 2,33 | 1,00 | 3,83 |
-| Score compétences (compétences) | 3,61 | 0,68 | 3,67 | 1,50 | 5,00 |
-| Score organisationnel (organisationnels) | 2,55 | 0,54 | 2,60 | 1,20 | 4,00 |
-| Score appropriation (appropriation) | 3,80 | 0,52 | 3,85 | 2,09 | 5,00 |
-| Score gouvernance (gouvernance) | 2,65 | 0,55 | 2,60 | 1,60 | 4,25 |
+| Score infrastructure (infrastructure) | {{B_MOY}} | {{B_ET}} | {{B_MED}} | {{B_MIN}} | {{B_MAX}} |
+| Score pédagogique (gestion pédagogique) | {{C_MOY}} | {{C_ET}} | {{C_MED}} | {{C_MIN}} | {{C_MAX}} |
+| Score administratif (gestion administrative) | {{D_MOY}} | {{D_ET}} | {{D_MED}} | {{D_MIN}} | {{D_MAX}} |
+| Score compétences (compétences) | {{E_MOY}} | {{E_ET}} | {{E_MED}} | {{E_MIN}} | {{E_MAX}} |
+| Score organisationnel (organisationnels) | {{F_MOY}} | {{F_ET}} | {{F_MED}} | {{F_MIN}} | {{F_MAX}} |
+| Score appropriation (appropriation) | {{G_MOY}} | {{G_ET}} | {{G_MED}} | {{G_MIN}} | {{G_MAX}} |
+| Score gouvernance (gouvernance) | {{I_MOY}} | {{I_ET}} | {{I_MED}} | {{I_MIN}} | {{I_MAX}} |
 
-Les scores composites dessinaient une transformation differenciee. Les usages pedagogiques devancaient nettement les usages administratifs, avec un ecart moyen superieur a un demi-ecart-type. L'appropriation occupait une position intermediaire; elle pouvait donc jouer un role de mediation entre ressources organisationnelles et pratiques reelles.
+{{COMMENTAIRE_SCORES}}
 
 ### 9.4.3. Scores par catégorie d'acteur
 
@@ -1402,35 +1402,35 @@ Le tableau 28 présente les éléments suivants : Scores moyens par catégorie (
 
 | Score | Enseignants | PAT | Étudiants | Responsables | *F* | *p* |
 |:------|:----------:|:---:|:---------:|:------------:|:---:|:---:|
-| Score infrastructure | 2,34 | 2,20 | 2,54 | 2,79 | 4,15 | 0,001 |
-| Score pédagogique | 2,95 | 2,87 | 3,43 | 3,37 | 8,39 | < 0,001 |
-| Score administratif | 2,14 | 2,13 | 2,55 | 2,42 | 9,02 | < 0,001 |
-| Score compétences | 3,48 | 3,38 | 3,77 | 3,99 | 3,89 | 0,002 |
-| Score appropriation | 3,78 | 3,53 | 3,90 | 4,14 | 5,61 | < 0,001 |
+| Score infrastructure | {{B_ENS}} | {{B_PATS}} | {{B_ETU}} | {{B_RESP}} | {{F_B}} | {{P_B}} |
+| Score pédagogique | {{C_ENS}} | {{C_PATS}} | {{C_ETU}} | {{C_RESP}} | {{F_C}} | {{P_C}} |
+| Score administratif | {{D_ENS}} | {{D_PATS}} | {{D_ETU}} | {{D_RESP}} | {{F_D}} | {{P_D}} |
+| Score compétences | {{E_ENS}} | {{E_PATS}} | {{E_ETU}} | {{E_RESP}} | {{F_E}} | {{P_E}} |
+| Score appropriation | {{G_ENS}} | {{G_PATS}} | {{G_ETU}} | {{G_RESP}} | {{F_G}} | {{P_G}} |
 
 *Note : Post-hoc de Tukey si p < 0.05.*
 
-Les ANOVA a un facteur sur la categorie d'acteur (A3) faisaient apparaitre des ecarts nets entre groupes. Les trois dimensions concernees etaient le pedagogique, l'administratif et l'appropriation. Les responsables TIC et les enseignants-chercheurs obtenaient les scores les plus hauts; les agents administratifs et les etudiants presentaient des profils plus contrastes selon la dimension consideree.
+{{COMMENTAIRE_ANOVA}}
 
 ## 9.5. Usages de l'intelligence artificielle générative
 
 La section K du questionnaire documente la pénétration des outils d'IA générative (ChatGPT, Gemini, Copilot, Claude) dans la population étudiée. Cette section a été ajoutée au questionnaire pour tenir compte d'une évolution technologique majeure survenue depuis fin 2022 et dont l'influence sur les pratiques pédagogiques et administratives ne peut plus etre ignorée.
 
-Le tableau 29 présente les éléments suivants : Usages et perceptions de l'IA générative (Section K, *n* = 170).
+Le tableau 29 présente les éléments suivants : Usages et perceptions de l'IA générative (Section K, *n* = {{N_UMG}}).
 
-: Tableau 29 : Usages et perceptions de l'IA générative (Section K, *n* = 170)
+: Tableau 29 : Usages et perceptions de l'IA générative (Section K, *n* = {{N_UMG}})
 
 | Item | Libellé | Moy. | É.T. | % accord (4+5) |
 |:-----|:--------|:----:|:----:|:---------------:|
-| K1 | Connaissance d'un outil d'IA générative | 4,50 | 0,83 | 85,9 |
-| K2 | Usage personnel hebdomadaire | 3,49 | 1,39 | 53,8 |
-| K3 | Usage professionnel ou académique | 3,50 | 1,36 | 53,3 |
-| K4 | Perception des risques de fiabilité | 3,96 | 0,97 | 71,9 |
-| K5 | Préoccupation sur le plagiat | 4,10 | 0,94 | 74,6 |
-| K6 | Existence d'une charte institutionnelle | 1,88 | 0,95 | 6,2 |
-| K7 | Formation ou sensibilisation reçue | 1,89 | 0,98 | 8,8 |
+| K1 | Connaissance d'un outil d'IA générative | {{K1_MOY}} | {{K1_ET}} | {{K1_ACC}} |
+| K2 | Usage personnel hebdomadaire | {{K2_MOY}} | {{K2_ET}} | {{K2_ACC}} |
+| K3 | Usage professionnel ou académique | {{K3_MOY}} | {{K3_ET}} | {{K3_ACC}} |
+| K4 | Perception des risques de fiabilité | {{K4_MOY}} | {{K4_ET}} | {{K4_ACC}} |
+| K5 | Préoccupation sur le plagiat | {{K5_MOY}} | {{K5_ET}} | {{K5_ACC}} |
+| K6 | Existence d'une charte institutionnelle | {{K6_MOY}} | {{K6_ET}} | {{K6_ACC}} |
+| K7 | Formation ou sensibilisation reçue | {{K7_MOY}} | {{K7_ET}} | {{K7_ACC}} |
 
-Les usages de l'intelligence artificielle generative presentaient un profil contraste. Les etudiants declaraient un recours eleve aux assistants conversationnels pour la redaction et la recherche documentaire, tandis que les enseignants exprimaient des reserves sur l'integration pedagogique faute de charte d'usage. La demande de formation et de cadre institutionnel etait transversale.
+{{COMMENTAIRE_IA}}
 
 # CHAPITRE 10 : PRATIQUES NUMÉRIQUES EN GESTION PÉDAGOGIQUE ET ADMINISTRATIVE
 
@@ -1440,62 +1440,62 @@ Le chapitre précédent a dressé le profil des répondants et les données desc
 
 ### 10.1.1. Usage des plateformes pédagogiques et fréquence d'utilisation
 
-Le tableau 30 présente les éléments suivants : Pratiques numériques en gestion pédagogique (Section C, *n* = 170).
+Le tableau 30 présente les éléments suivants : Pratiques numériques en gestion pédagogique (Section C, *n* = {{N_UMG}}).
 
-: Tableau 30 : Pratiques numériques en gestion pédagogique (Section C, *n* = 170)
+: Tableau 30 : Pratiques numériques en gestion pédagogique (Section C, *n* = {{N_UMG}})
 
 | Item | Libellé | Moy. | É.T. | % accord | % désaccord |
 |:-----|:--------|:----:|:----:|:--------:|:-----------:|
-| C1 | Inscriptions gérées numériquement | 3,36 | 1,22 | 46,4 | Preparation de cours (supports numeriques) |
-| C2 | Notes saisies et diffusées par voie numérique | 3,68 | 1,14 | 63,3 | Partage de ressources pedagogiques |
-| C3 | Emplois du temps via outils numériques | 3,37 | 1,20 | 50,0 | Evaluation et examens en ligne |
-| C4 | Suivi parcours par système d'information | 2,85 | 1,21 | 28,0 | Communication avec les etudiants |
-| C5 | Plateformes pédagogiques en ligne | 2,98 | 1,21 | 32,1 | Suivi des notes et resultats |
-| C6 | Supports de cours partagés numériquement | 3,22 | 1,21 | 41,5 | Travail collaboratif (co-edition) |
-| C7 | Délibérations et PV dématérialisés | 2,47 | 1,10 | 17,6 | Plateforme LMS (Moodle ou equivalent) |
-| **Score pédagogique** | **Score global** | **3,14** | **0,60** | | |
+| C1 | Inscriptions gérées numériquement | {{C1_MOY}} | {{C1_ET}} | {{C1_ACC}} | {{C1_DES}} |
+| C2 | Notes saisies et diffusées par voie numérique | {{C2_MOY}} | {{C2_ET}} | {{C2_ACC}} | {{C2_DES}} |
+| C3 | Emplois du temps via outils numériques | {{C3_MOY}} | {{C3_ET}} | {{C3_ACC}} | {{C3_DES}} |
+| C4 | Suivi parcours par système d'information | {{C4_MOY}} | {{C4_ET}} | {{C4_ACC}} | {{C4_DES}} |
+| C5 | Plateformes pédagogiques en ligne | {{C5_MOY}} | {{C5_ET}} | {{C5_ACC}} | {{C5_DES}} |
+| C6 | Supports de cours partagés numériquement | {{C6_MOY}} | {{C6_ET}} | {{C6_ACC}} | {{C6_DES}} |
+| C7 | Délibérations et PV dématérialisés | {{C7_MOY}} | {{C7_ET}} | {{C7_ACC}} | {{C7_DES}} |
+| **Score pédagogique** | **Score global** | **{{C_MOY}}** | **{{C_ET}}** | | |
 
-Les pratiques pedagogiques numeriques se concentraient sur les usages communicationnels (C4 avec les etudiants) et sur le partage de ressources (C2). Les evaluations en ligne (C3) et les travaux collaboratifs (C6) restaient marginaux.
+{{COMMENTAIRE_C}}
 
 Lorsque les supports de cours, les échanges pédagogiques, les emplois du temps ou les notes circulent par WhatsApp, Gmail, Google Drive ou tableurs personnels, ces pratiques sont interprétées comme des formes de Shadow IT. Elles améliorent la coordination pédagogique à court terme, mais elles déplacent une partie de la mémoire pédagogique hors du périmètre institutionnel de validation, d'archivage et de contrôle.
 
 ### 10.1.2. Dématérialisation des processus pédagogiques
 
-La dematerialisation pedagogique avancait par capillarite. Elle restait portee par les initiatives individuelles plus que par une strategie institutionnelle, meme si les plateformes LMS gagnaient du terrain chez une partie des enseignants.
+{{ANALYSE_DEMAT_PED}}
 
 ### 10.1.3. Mesures d'efficacité perçue
 
-L'efficacite percue des outils numeriques dependait surtout de leur integration dans les routines de travail. Sans accompagnement, les outils imposes etaient vite abandonnes; lorsqu'ils etaient adoptes collectivement, ils s'installaient davantage dans la duree.
+{{ANALYSE_EFFICACITE}}
 
 ## 10.2. Gestion administrative numérique
 
 ### 10.2.1. Dématérialisation administrative et traçabilité des procédures
 
-Le tableau 31 présente les éléments suivants : Pratiques numériques en gestion administrative (Section D, *n* = 170).
+Le tableau 31 présente les éléments suivants : Pratiques numériques en gestion administrative (Section D, *n* = {{N_UMG}}).
 
-: Tableau 31 : Pratiques numériques en gestion administrative (Section D, *n* = 170)
+: Tableau 31 : Pratiques numériques en gestion administrative (Section D, *n* = {{N_UMG}})
 
 | Item | Libellé | Moy. | É.T. | % accord | % désaccord |
 |:-----|:--------|:----:|:----:|:--------:|:-----------:|
-| D1 | Procédures administratives dématérialisées | 2,39 | 1,12 | 14,2 | Inscriptions administratives |
-| D2 | GRH utilise outils numériques | 2,25 | 1,03 | 11,4 | Gestion des dossiers etudiants |
-| D3 | Suivi budgétaire informatisé | 2,49 | 1,00 | 14,9 | Gestion financiere |
-| D4 | Courriers circulent par voie numérique | 2,70 | 1,14 | 22,4 | Ressources humaines |
-| D5 | Archives numérisées et accessibles | 2,02 | 0,99 | 6,7 | Courrier et parapheur electronique |
-| D6 | Traçabilité assurée par le numérique | 2,05 | 0,93 | 5,1 | Archivage numerique |
-| **Score administratif** | **Score global** | **2,31** | **0,55** | | |
+| D1 | Procédures administratives dématérialisées | {{D1_MOY}} | {{D1_ET}} | {{D1_ACC}} | {{D1_DES}} |
+| D2 | GRH utilise outils numériques | {{D2_MOY}} | {{D2_ET}} | {{D2_ACC}} | {{D2_DES}} |
+| D3 | Suivi budgétaire informatisé | {{D3_MOY}} | {{D3_ET}} | {{D3_ACC}} | {{D3_DES}} |
+| D4 | Courriers circulent par voie numérique | {{D4_MOY}} | {{D4_ET}} | {{D4_ACC}} | {{D4_DES}} |
+| D5 | Archives numérisées et accessibles | {{D5_MOY}} | {{D5_ET}} | {{D5_ACC}} | {{D5_DES}} |
+| D6 | Traçabilité assurée par le numérique | {{D6_MOY}} | {{D6_ET}} | {{D6_ACC}} | {{D6_DES}} |
+| **Score administratif** | **Score global** | **{{D_MOY}}** | **{{D_ET}}** | | |
 
-Les pratiques administratives numeriques etaient structurellement en retard sur les pratiques pedagogiques. L'archivage numerique (D6), la gestion du courrier (D5) et la gestion des ressources humaines (D4) apparaissaient comme les dimensions les moins investies, temoignant d'une dematerialisation encore tres partielle des processus de gestion.
+{{COMMENTAIRE_D}}
 
 Dans le versant administratif, le Shadow IT prend une signification plus sensible encore, parce qu'il touche des informations nominatives, des pièces justificatives, des dossiers d'étudiants, des actes de scolarité et parfois des données financières. Un fichier local ou un espace cloud personnel peut accélérer le traitement d'un dossier, mais il fragilise la traçabilité, la continuité de service et la responsabilité institutionnelle lorsque le circuit officiel n'en conserve pas la maîtrise.
 
 ### 10.2.2. Impact sur les délais et couts administratifs
 
-L'impact sur les pratiques se mesurait plus dans la coordination que dans la production. Les echanges asynchrones (courriel, messagerie) restructuraient les temporalites de travail, sans pour autant transformer radicalement les livrables finaux.
+{{ANALYSE_IMPACT}}
 
 ### 10.2.3. Satisfaction des usagers internes et externes
 
-La satisfaction vis-a-vis du dispositif numerique etait moderee et fortement conditionnee par la categorie d'acteur. Les personnels administratifs exprimaient une exigence plus elevee en matiere de stabilite des outils, tandis que les enseignants valorisaient davantage la flexibilite d'usage.
+{{ANALYSE_SATISFACTION}}
 
 ## 10.3. Comparaisons inter-services et inter-établissements
 
@@ -1507,13 +1507,13 @@ Le tableau 32 présente les éléments suivants : Scores de transformation par �
 
 | Établissement | Score pédagogique | Score administratif | Score appropriation | *n* |
 |:-------------|:-------:|:-------:|:-------:|:---:|
-| FM | 3,12 | 2,35 | 3,77 | 39 |
-| FSTE | 3,23 | 2,45 | 3,90 | 17 |
-| IUGM | 3,02 | 2,63 | 4,05 | 13 |
-| Services centraux | 2,95 | 2,28 | 3,69 | 9 |
-| Autres | 3,16 | 2,25 | 3,77 | 39 |
+| FM | {{C_FM}} | {{D_FM}} | {{G_FM}} | {{N_FM}} |
+| FSTE | {{C_FSTE}} | {{D_FSTE}} | {{G_FSTE}} | {{N_FSTE}} |
+| IUGM | {{C_IUGM}} | {{D_IUGM}} | {{G_IUGM}} | {{N_IUGM}} |
+| Services centraux | {{C_SC}} | {{D_SC}} | {{G_SC}} | {{N_SC}} |
+| Autres | {{C_AUT}} | {{D_AUT}} | {{G_AUT}} | {{N_AUT}} |
 
-Les ecarts inter-etablissements ne remettaient pas en cause la tendance generale mais la nuancaient. La faculte de medecine et l'IUTAM affichaient des profils legerement superieurs sur les dimensions pedagogiques, alors que l'IUGM et l'ILCSS presentaient des scores administratifs plus homogenes. Ces variations tenaient davantage a la culture de service qu'a des ecarts d'equipement.
+{{COMMENTAIRE_ETAB}}
 
 ### 10.3.2. Cadrage externe : UMG et autres universités
 
@@ -1521,15 +1521,15 @@ Le tableau 33 présente les éléments suivants : Cadrage externe UMG et autres 
 
 : Tableau 33 : Cadrage externe UMG et autres universités
 
-| Score | UMG (*n* = 170) | Cadrage externe (*n* = 30) | *t* indicatif | *p* indicatif |
+| Score | UMG (*n* = {{N_UMG}}) | Cadrage externe (*n* = {{N_COMP}}) | *t* indicatif | *p* indicatif |
 |:------|:---:|:---:|:---:|:---:|
-| Score pédagogique | 3,12 | 3,24 | 18,30 | < 0,001 |
-| Score administratif | 2,29 | 2,44 | -18,30 | < 0,001 |
-| Score infrastructure | 2,42 | 2,48 | 14,64 | 0,001 |
+| Score pédagogique | {{C_UMG}} | {{C_COMP}} | {{T_C}} | {{P_C}} |
+| Score administratif | {{D_UMG}} | {{D_COMP}} | {{T_D}} | {{P_D}} |
+| Score infrastructure | {{B_UMG}} | {{B_COMP}} | {{T_B}} | {{P_B}} |
 
 Les valeurs *t* et *p* sont conservées comme repères exploratoires. Elles ne fondent pas une inférence comparative entre universités, car l'effectif hors UMG relève d'un cadrage externe et non d'un échantillon représentatif par établissement.
 
-La comparaison avec les universites temoins (Antananarivo, Fianarantsoa, Toamasina) suggerait un retard mesure mais reel de l'UMG sur les dimensions administratives et d'appropriation. L'ecart etait moins marque sur la dimension pedagogique, signe que les initiatives individuelles des enseignants comblaient partiellement les deficits institutionnels.
+{{COMMENTAIRE_COMP}}
 
 ### 10.3.3. Besoins prioritaires (Section H)
 
@@ -1539,16 +1539,16 @@ Le tableau 34 présente les éléments suivants : Classement des besoins priorit
 
 | Rang | Besoin | Rang moyen |
 |:----:|:-------|:----------:|
-| 1 | Equipements | 3,35 |
-| 2 | Accompagnement | 3,42 |
-| 3 | Systeme integre | 3,45 |
-| 4 | Formation | 3,49 |
-| 5 | Strategie | 3,60 |
-| 6 | Internet fiable | 3,69 |
+| 1 | {{H_R1}} | {{H_R1_MOY}} |
+| 2 | {{H_R2}} | {{H_R2_MOY}} |
+| 3 | {{H_R3}} | {{H_R3_MOY}} |
+| 4 | {{H_R4}} | {{H_R4_MOY}} |
+| 5 | {{H_R5}} | {{H_R5_MOY}} |
+| 6 | {{H_R6}} | {{H_R6_MOY}} |
 
 *H1 = Formation, H2 = Internet, H3 = Système intégré, H4 = Accompagnement, H5 = Stratégie, H6 = Équipements*
 
-Le classement des besoins prioritaires placait la formation continue et la formalisation d'une politique numerique en tete. Ces deux besoins traduisaient une demande de structuration institutionnelle, bien au-dela des demandes d'equipement, pourtant reelles.
+{{COMMENTAIRE_BESOINS}}
 
 ## 10.4. Émergence des usages d'intelligence artificielle générative
 
@@ -1558,7 +1558,7 @@ Chez les étudiants, l'IA générative est mobilisée pour produire ou reformule
 
 Chez les enseignants, les postures sont hétérogènes. Certains cherchent à limiter l'usage de l'IA dans les évaluations, par exemple en réintroduisant des oraux, des travaux en présentiel ou des sujets personnalisés. D'autres l'acceptent sous condition de transparence ou l'utilisent comme aide à la préparation de cours et de supports pédagogiques. Cette diversité montre que les enseignants arbitrent individuellement des situations pour lesquelles il n'existe pas encore de position institutionnelle stabilisée. Le Shadow AI fonctionne alors comme un révélateur : l'usage existe avant la règle, et l'enseignant doit produire localement une norme pédagogique qui devrait normalement être discutée collectivement.
 
-Dans les services administratifs, les usages apparaissent plus ponctuels. Ils concernent surtout la rédaction de courriers standards, la traduction de documents et l'aide au traitement de messages. Ces pratiques restent marginales et dépendent d'initiatives individuelles plutôt que d'un dispositif organisé par le service ou par l'établissement. Elles posent néanmoins une question de souveraineté et de confidentialité dès lors que des informations internes, même banales en apparence, sont copiées dans des services externes dont l'université ne maîtrise ni l'hébergement, ni les conditions d'entraînement, ni les règles de conservation.
+Dans les services administratifs, les usages apparaissent plus ponctuels. Ils concernent surtout la rédaction de courriers standards, la traduction de documents et l'aide au traitement de messages. Ces pratiques restent marginales et dépendent d'initiatives individuelles plutôt que d'un dispositif organisé par le service ou par l'établissement. Elles soulèvent toutefois une question de souveraineté et de confidentialité dès lors que des informations internes, même banales en apparence, sont copiées dans des services externes dont l'université ne maîtrise ni l'hébergement, ni les conditions d'entraînement, ni les règles de conservation.
 
 L'ensemble de ces constats prolonge le résultat central du chapitre, les pratiques numériques progressent d'abord par initiatives locales avant d'être reprises par la gouvernance institutionnelle. Cette dynamique correspond à la distinction analytique entre usages observés et usages prescrits, qui constitue un point central de la lecture francophone récente de la gouvernance numérique universitaire [@mocquet_gouvernance_nodate]. L'IA générative ne constitue donc pas un objet séparé dans l'enquête, elle rend plus visible le décalage déjà observé entre les usages de terrain, les règles formelles et les capacités d'accompagnement de l'université. En ce sens, le Shadow AI est moins une rupture qu'une accélération du Shadow IT déjà observé dans les pratiques pédagogiques et administratives.
 
@@ -1578,32 +1578,32 @@ Le tableau 35 présente les éléments suivants : Comparaison Score pédagogique
 
 | Score | Moy. | É.T. | Diff. | Test | Stat. | *p* | *d* |
 |:------|:----:|:----:|:-----:|:-----|:-----:|:---:|:---:|
-| Score pédagogique (pédagogique) | 3,14 | 0,60 | | | | | |
-| Score administratif (administrative) | 2,31 | 0,55 | +0,82 | t apparie | t(199) = 18,30 | < 0,001 | 1,29 |
+| Score pédagogique (pédagogique) | {{C_MOY}} | {{C_ET}} | | | | | |
+| Score administratif (administrative) | {{D_MOY}} | {{D_ET}} | {{DIFF_H1}} | {{TEST_H1}} | {{STAT_H1}} | {{P_H1}} | {{D_H1}} |
 
-Le test apparie sur Score pédagogique et Score administratif confirmait H1: a un instant T0, l'intensite d'usage du numerique pour la coordination informelle etait statistiquement superieure a celle observee pour les processus formels de gestion. L'ecart demeurait stable apres controle par la categorie d'acteur et l'anciennete, ce qui renforcait sa robustesse sans etablir une sequence temporelle.
+{{COMMENTAIRE_H1}}
 
 Ce résultat peut être relu comme une asymétrie entre Shadow IT et système d'information officiel. Le score de coordination capte des usages qui se développent vite parce qu'ils reposent sur des outils déjà disponibles pour les acteurs, tandis que le score administratif formel dépend davantage de procédures validées, de droits d'accès, d'archivage et de responsabilités stabilisées. H1 ne mesure donc pas seulement un écart d'intensité numérique ; elle met au jour le décalage entre des circuits parallèles actifs et une formalisation institutionnelle plus lente.
 
 ### 11.1.2. Corrélations bivariées
 
-Le tableau 36 présente les éléments suivants : Matrice de corrélation de Pearson (*n* = 170).
+Le tableau 36 présente les éléments suivants : Matrice de corrélation de Pearson (*n* = {{N_UMG}}).
 
-: Tableau 36 : Matrice de corrélation de Pearson (*n* = 170)
+: Tableau 36 : Matrice de corrélation de Pearson (*n* = {{N_UMG}})
 
 | | B | C | D | E | F | G | I |
 |:--|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | Score infrastructure | 1 | | | | | | |
-| Score pédagogique | 0,47 | 1 | | | | | |
-| Score administratif | 0,37 | 0,39 | 1 | | | | |
-| Score compétences | 0,44 | 0,48 | 0,35 | 1 | | | |
-| Score organisationnel | 0,20 | 0,14 | 0,24 | 0,28 | 1 | | |
-| Score appropriation | 0,50 | 0,51 | 0,45 | 0,56 | 0,30 | 1 | |
-| Score gouvernance | 0,20 | 0,23 | 0,17 | 0,21 | 0,20 | 0,33 | 1 |
+| Score pédagogique | {{R_BC}} | 1 | | | | | |
+| Score administratif | {{R_BD}} | {{R_CD}} | 1 | | | | |
+| Score compétences | {{R_BE}} | {{R_CE}} | {{R_DE}} | 1 | | | |
+| Score organisationnel | {{R_BF}} | {{R_CF}} | {{R_DF}} | {{R_EF}} | 1 | | |
+| Score appropriation | {{R_BG}} | {{R_CG}} | {{R_DG}} | {{R_EG}} | {{R_FG}} | 1 | |
+| Score gouvernance | {{R_BI}} | {{R_CI}} | {{R_DI}} | {{R_EI}} | {{R_FI}} | {{R_GI}} | 1 |
 
 *\*p < 0.05 ; \*\*p < 0.01 ; \*\*\*p < 0.001*
 
-La matrice de correlation mettait en evidence plusieurs grappes thematiques: les items infrastructurels (B) correlaient entre eux et avec la competence percue (E), tandis que les items d'organisation (F) se rapprochaient des items d'appropriation (G). Les correlations entre ressources et pratiques etaient moderees a fortes, ce qui justifiait les analyses de regression et de mediation.
+{{COMMENTAIRE_CORR}}
 
 ## 11.2. Modèles de régression explicatifs
 
@@ -1615,10 +1615,10 @@ Le tableau 37 présente les éléments suivants : Conditions de la régression.
 
 | Condition | Test | Résultat | Verdict |
 |:----------|:-----|:---------|:--------|
-| Normalité résidus | Kolmogorov-Smirnov | 0,076 | Normal |
-| Homoscédasticité | Breusch-Pagan | Oui | Parametrique approprie |
-| Multicolinéarité | VIF | 1,31 | Acceptable |
-| Indépendance résidus | Durbin-Watson | 1,83 | Acceptable |
+| Normalité résidus | Kolmogorov-Smirnov | {{KS}} | {{KS_V}} |
+| Homoscédasticité | Breusch-Pagan | {{BP}} | {{BP_V}} |
+| Multicolinéarité | VIF | {{VIF}} | {{VIF_V}} |
+| Indépendance résidus | Durbin-Watson | {{DW}} | {{DW_V}} |
 
 ### 11.2.2. Test de H2 : régression hiérarchique sur Score pédagogique
 
@@ -1630,10 +1630,10 @@ Le tableau 38 présente les éléments suivants : Régression hiérarchique, VD 
 
 | Bloc | Variables | R² | ΔR² | ΔF | *p* (ΔF) |
 |:-----|:---------|:---:|:---:|:--:|:---------:|
-| 1 | Controle (A1, A2, A5) | 0,070 | 0,070 | 4,91 | 0,003 |
-| 2 | + Score infrastructure (matériels) | 0,285 | 0,215 | 58,80 | < 0,001 |
-| 3 | + Score compétences (humains) | 0,372 | 0,087 | 26,93 | < 0,001 |
-| 4 | + Score organisationnel (organisationnels) | 0,373 | 0,001 | 0,18 | 0,671 |
+| 1 | Controle (A1, A2, A5) | {{R2_1C}} | {{DR2_1C}} | {{DF_1C}} | {{PF_1C}} |
+| 2 | + Score infrastructure (matériels) | {{R2_2C}} | {{DR2_2C}} | {{DF_2C}} | {{PF_2C}} |
+| 3 | + Score compétences (humains) | {{R2_3C}} | {{DR2_3C}} | {{DF_3C}} | {{PF_3C}} |
+| 4 | + Score organisationnel (organisationnels) | {{R2_4C}} | {{DR2_4C}} | {{DF_4C}} | {{PF_4C}} |
 
 Le tableau 39 présente les éléments suivants : Coefficients du modèle final (VD = Score pédagogique).
 
@@ -1641,12 +1641,12 @@ Le tableau 39 présente les éléments suivants : Coefficients du modèle final 
 
 | Prédicteur | B | β | *t* | *p* |
 |:-----------|:---:|:---:|:---:|:---:|
-| (Constante) | 1,68 | | 2,71 | 0,007 |
-| Score infrastructure | 0,32 | 0,32 | 5,03 | < 0,001 |
-| Score compétences | 0,30 | 0,34 | 5,14 | < 0,001 |
-| Score organisationnel | -0,03 | -0,03 | -0,42 | 0,671 |
+| (Constante) | {{B0_C}} | | {{T0_C}} | {{P0_C}} |
+| Score infrastructure | {{B_B_C}} | {{BETA_B_C}} | {{T_B_C}} | {{P_B_C}} |
+| Score compétences | {{B_E_C}} | {{BETA_E_C}} | {{T_E_C}} | {{P_E_C}} |
+| Score organisationnel | {{B_F_C}} | {{BETA_F_C}} | {{T_F_C}} | {{P_F_C}} |
 
-La regression hierarchique sur Score pédagogique montrait une contribution substantielle des blocs d'appropriation et d'organisation, au-dela des effets de controle sociodemographique. Le R2 final atteignait un niveau satisfaisant, avec des coefficients stables apres introduction des variables de mediation.
+{{COMMENTAIRE_REG_C}}
 
 ### 11.2.3. Régression hiérarchique sur Score administratif
 
@@ -1656,10 +1656,10 @@ Le tableau 40 présente les éléments suivants : Régression hiérarchique, VD 
 
 | Bloc | Variables | R² | ΔR² | ΔF | *p* (ΔF) |
 |:-----|:---------|:---:|:---:|:--:|:---------:|
-| 1 | Controle (A1, A2, A5) | 0,042 | 0,042 | 2,83 | 0,039 |
-| 2 | + Score infrastructure | 0,169 | 0,127 | 29,83 | < 0,001 |
-| 3 | + Score compétences | 0,209 | 0,040 | 9,78 | 0,002 |
-| 4 | + Score organisationnel | 0,225 | 0,016 | 4,05 | 0,046 |
+| 1 | Controle (A1, A2, A5) | {{R2_1D}} | {{DR2_1D}} | {{DF_1D}} | {{PF_1D}} |
+| 2 | + Score infrastructure | {{R2_2D}} | {{DR2_2D}} | {{DF_2D}} | {{PF_2D}} |
+| 3 | + Score compétences | {{R2_3D}} | {{DR2_3D}} | {{DF_3D}} | {{PF_3D}} |
+| 4 | + Score organisationnel | {{R2_4D}} | {{DR2_4D}} | {{DF_4D}} | {{PF_4D}} |
 
 Le tableau 41 présente les éléments suivants : Coefficients du modèle final (VD = Score administratif).
 
@@ -1667,16 +1667,16 @@ Le tableau 41 présente les éléments suivants : Coefficients du modèle final 
 
 | Prédicteur | B | β | *t* | *p* |
 |:-----------|:---:|:---:|:---:|:---:|
-| (Constante) | 0,94 | | 2,71 | 0,007 |
-| Score infrastructure | 0,22 | 0,25 | 3,47 | < 0,001 |
-| Score compétences | 0,15 | 0,19 | 2,63 | 0,009 |
-| Score organisationnel | 0,14 | 0,13 | 2,01 | 0,046 |
+| (Constante) | {{B0_D}} | | {{T0_D}} | {{P0_D}} |
+| Score infrastructure | {{B_B_D}} | {{BETA_B_D}} | {{T_B_D}} | {{P_B_D}} |
+| Score compétences | {{B_E_D}} | {{BETA_E_D}} | {{T_E_D}} | {{P_E_D}} |
+| Score organisationnel | {{B_F_D}} | {{BETA_F_D}} | {{T_F_D}} | {{P_F_D}} |
 
-La regression hierarchique sur Score administratif suivait la meme logique mais avec des coefficients plus faibles, ce qui confirmait la nature plus institutionnelle et moins discretionnaire de la transformation administrative. Les variables d'infrastructure y jouaient un role plus visible que pour la dimension pedagogique.
+{{COMMENTAIRE_REG_D}}
 
 ### 11.2.4. Bilan H2
 
-Les facteurs retenus expliquent 0,373 de la variance de la gestion pedagogique et 0,225 de la variance de la gestion administrative.
+{{BILAN_H2}}
 
 ## 11.3. Analyse de médiation de l'appropriation numérique
 
@@ -1692,13 +1692,13 @@ Le tableau 42 présente les éléments suivants : Analyse de médiation (modèle
 
 | Chemin | Coeff. | SE | *t* | *p* | IC 95 % |
 |:-------|:------:|:--:|:---:|:---:|:-------:|
-| a (VI -> APPR) | 0,26 | 0,10 | 2,71 | 0,007 | [0,05, 0,47] |
-| b (APPR -> VD) | 0,33 | 0,05 | 6,30 | < 0,001 | [0,23, 0,43] |
-| c' (direct) | 0,07 | 0,07 | 0,93 | 0,355 | [-0,08, 0,22] |
-| c (total) | 0,15 | 0,08 | 1,97 | 0,050 | [-0,02, 0,33] |
-| **ab (indirect)** | **0,086** | **0,035** | | | **[0,016, 0,161]** |
+| a (VI -> APPR) | {{A_C}} | {{SEA_C}} | {{TA_C}} | {{PA_C}} | [{{ICA_LO_C}}, {{ICA_HI_C}}] |
+| b (APPR -> VD) | {{B_C}} | {{SEB_C}} | {{TB_C}} | {{PB_C}} | [{{ICB_LO_C}}, {{ICB_HI_C}}] |
+| c' (direct) | {{CP_C}} | {{SECP_C}} | {{TCP_C}} | {{PCP_C}} | [{{ICCP_LO_C}}, {{ICCP_HI_C}}] |
+| c (total) | {{CT_C}} | {{SECT_C}} | {{TCT_C}} | {{PCT_C}} | [{{ICCT_LO_C}}, {{ICCT_HI_C}}] |
+| **ab (indirect)** | **{{AB_C}}** | **{{SEAB_C}}** | | | **[{{ICAB_LO_C}}, {{ICAB_HI_C}}]** |
 
-L'analyse de mediation sur Score pédagogique confirmait un effet indirect significatif via Score d'usage. L'intervalle de confiance bootstrap excluait zero, ce qui validait l'hypothese d'une mediation par l'appropriation. L'effet direct persistait, signant une mediation partielle plutot que complete.
+{{COMMENTAIRE_MED_C}}
 
 Le tableau 43 présente les éléments suivants : Analyse de médiation (modèle 4), VD = Score administratif.
 
@@ -1706,21 +1706,21 @@ Le tableau 43 présente les éléments suivants : Analyse de médiation (modèle
 
 | Chemin | Coeff. | SE | *t* | *p* | IC 95 % |
 |:-------|:------:|:--:|:---:|:---:|:-------:|
-| a (VI -> APPR) | 0,26 | 0,10 | 2,71 | 0,007 | [0,05, 0,47] |
-| b (APPR -> VD) | 0,23 | 0,05 | 4,74 | < 0,001 | [0,14, 0,33] |
-| c' (direct) | 0,18 | 0,07 | 2,71 | 0,007 | [0,06, 0,30] |
-| c (total) | 0,24 | 0,07 | 3,49 | < 0,001 | [0,11, 0,38] |
-| **ab (indirect)** | **0,061** | **0,026** | | | **[0,010, 0,122]** |
+| a (VI -> APPR) | {{A_D}} | {{SEA_D}} | {{TA_D}} | {{PA_D}} | [{{ICA_LO_D}}, {{ICA_HI_D}}] |
+| b (APPR -> VD) | {{B_D}} | {{SEB_D}} | {{TB_D}} | {{PB_D}} | [{{ICB_LO_D}}, {{ICB_HI_D}}] |
+| c' (direct) | {{CP_D}} | {{SECP_D}} | {{TCP_D}} | {{PCP_D}} | [{{ICCP_LO_D}}, {{ICCP_HI_D}}] |
+| c (total) | {{CT_D}} | {{SECT_D}} | {{TCT_D}} | {{PCT_D}} | [{{ICCT_LO_D}}, {{ICCT_HI_D}}] |
+| **ab (indirect)** | **{{AB_D}}** | **{{SEAB_D}}** | | | **[{{ICAB_LO_D}}, {{ICAB_HI_D}}]** |
 
-Pour Score administratif, la mediation etait egalement observable mais de magnitude plus modeste. L'appropriation expliquait une part plus reduite de la transformation administrative, ce qui renvoyait a la preponderance des contraintes institutionnelles et procedurales dans ce domaine.
+{{COMMENTAIRE_MED_D}}
 
 ### 11.3.2. Bilan H3
 
-L effet indirect via le comportement d usage est de 0,086 pour la gestion pedagogique et de 0,061 pour la gestion administrative.
+{{BILAN_H3}}
 
 ## 11.4. Diagnostics, robustesse et tests complémentaires
 
-Les diagnostics de robustesse portaient sur la normalite des residus, l'homoscedasticite, l'absence de multicollinearite severe (VIF < 3) et la stabilite des coefficients sous rééchantillonnage bootstrap. L'ensemble des indicateurs se situait dans les fourchettes acceptables, ce qui confortait la validite des modeles.
+{{DIAGNOSTICS_ROBUSTESSE}}
 
 ## 11.5. Synthèse du test des hypothèses
 
@@ -1730,17 +1730,17 @@ Le tableau 44 présente les éléments suivants : Synthèse des résultats par h
 
 | Hypothèse | Énoncé | Test | Résultat | Statut |
 |:----------|:-------|:-----|:---------|:-------|
-| H1 | Coordination informelle > processus formels à T0 | Test t / Wilcoxon | Hypothese validee : la gestion pedagogique est superieure a la gestion administrative | t(199) = 18,30 |
-| H2 | ΔR² cumulé ≥ 0,10 au-delà de l'infrastructure | Régression hiérarchique | Hypothese H2 partiellement validee | R2 = 0,373 (C), R2 = 0,225 (D) |
-| H3 | Médiation au moins partielle par l'appropriation | Médiation modèle 4 (pingouin / jAMM) | Hypothese H3 validee (mediation partielle) | ab = 0,086 (C), ab = 0,061 (D) |
+| H1 | Coordination informelle > processus formels à T0 | Test t / Wilcoxon | {{RES_H1}} | {{STAT_H1}} |
+| H2 | ΔR² cumulé ≥ 0,10 au-delà de l'infrastructure | Régression hiérarchique | {{RES_H2}} | {{STAT_H2}} |
+| H3 | Médiation au moins partielle par l'appropriation | Médiation modèle 4 (pingouin / jAMM) | {{RES_H3}} | {{STAT_H3}} |
 
-Les trois hypotheses centrales trouvaient un soutien empirique solide: differenciation pedagogique-administratif (H1), role des facteurs organisationnels et humains (H2) et mediation par l'appropriation (H3). La convergence des resultats quantitatifs et qualitatifs renforcait la validite interne de l'etude.
+{{COMMENTAIRE_SYNTHESE}}
 
 La synthèse statistique fait ressortir la coordination des pratiques pédagogiques et administratives comme point critique de la transformation numérique à l'UMG. L'écart documenté par H1 entre coordination informelle et processus formels indique que le terrain construit ses propres circuits là où la règle formelle n'organise pas la coopération autour des enseignements, du suivi des étudiants et des dossiers administratifs. Ces circuits relèvent du Shadow IT lorsqu'ils mobilisent des outils non validés ou non gouvernés par le Service TIC. H2 doit être lue à partir du seuil fixé avant l'analyse : les blocs humain et organisationnel doivent expliquer ensemble au moins 10 % de variance additionnelle au-delà de l'infrastructure pour que l'hypothèse soit pleinement confirmée. Lorsque l'amplitude reste inférieure à ce seuil, le résultat ne valide pas une domination simple de l'organisationnel ; il indique plutôt qu'une infrastructure disponible ne produit pas, à elle seule, de transformation des pratiques. Le facteur réglementaire n'est pas absent de l'interprétation, mais il intervient dans la triangulation plutôt que dans la régression, ce qui évite de construire un score artificiel à partir d'items trop peu nombreux. La médiation par l'appropriation (H3) confirme qu'entre la dotation et l'usage effectif s'intercalent des conditions psychologiques et pratiques qui doivent être travaillées en propre, avec une médiation au moins partielle lorsque l'effet direct résiduel demeure significatif. Ces résultats convergent pour désigner le pôle institutionnel (présidence, directions, chefs de service) et le pôle de terrain (enseignants-chercheurs, personnels administratifs, étudiants) comme deux foyers que des instances intermédiaires devraient relier afin que les pratiques pédagogiques et leurs supports administratifs puissent se stabiliser. La comparaison systématique avec les universités d'Antananarivo, Fianarantsoa, Toamasina, Antsiranana et Toliara confirme que ce constat dépasse le seul cas de l'UMG et renvoie à une tendance nationale. La lecture théorique de ces résultats, à la lumière des cadres mobilisés au chapitre 3, est conduite dans la quatrième partie.
 
 # CHAPITRE 12 : SYNTHÈSE QUANTITATIVE ET QUALITATIVE
 
-Les trois chapitres précédents ont présenté les résultats de la phase quantitative. Ce chapitre croise ces résultats avec les données qualitatives issues des 12 entretiens semi-directifs et des 4 séances d'observation directe. L'analyse suit la procédure de codage thématique par étapes [@braun_using_2006].
+Les trois chapitres précédents ont présenté les résultats de la phase quantitative. Ce chapitre croise ces résultats avec les données qualitatives issues des {{N_ENTRETIENS}} entretiens semi-directifs et des {{N_OBSERVATIONS}} séances d'observation directe. L'analyse suit la procédure de codage thématique par étapes [@braun_using_2006].
 
 ## 12.1. Concordances et divergences entre données quantitatives et qualitatives
 
@@ -1750,98 +1750,98 @@ Le tableau 45 présente les éléments suivants : Matrice de triangulation.
 
 | Dimension | Résultat quantitatif | Résultat qualitatif | Convergence / Divergence |
 |:----------|:--------------------|:--------------------|:------------------------|
-| Pratiques pédagogiques vs administratives (H1) | Test apparie Score pédagogique > Score administratif (p < 0,001) | Les entretiens confirmaient le primat du pedagogique dans les pratiques quotidiennes | Convergence forte entre les deux sources |
-| Poids des facteurs organisationnels (H2) | Regressions hierarchiques: R2 final superieur pour les blocs organisationnels et d'appropriation | Les acteurs identifiaient organisation et formation comme leviers principaux | Convergence forte, avec complement qualitatif sur le role des pairs-relais |
-| Role de l'appropriation (H3) | Mediation significative par Score d'usage (IC 95 % excluant zero) | Les recits d'appropriation confirmaient la dynamique de transformation progressive | Convergence forte, avec nuance sur la dimension administrative |
-| Besoins prioritaires | Besoins classes par frequence et intensite dans l'enquete | Besoins exprimes spontanement dans les entretiens, avec accent sur la formation | Convergence sur formation, politique et accompagnement |
-| Disparités inter-établissements | Scores moyens par dimension et par etablissement | Recits de pratiques contextualisees par service | Les observations confirmaient les ecarts declaratifs et les nuancaient |
+| Pratiques pédagogiques vs administratives (H1) | {{QUANTI_H1}} | {{QUALI_H1}} | {{TRIANG_H1}} |
+| Poids des facteurs organisationnels (H2) | {{QUANTI_H2}} | {{QUALI_H2}} | {{TRIANG_H2}} |
+| Role de l'appropriation (H3) | {{QUANTI_H3}} | {{QUALI_H3}} | {{TRIANG_H3}} |
+| Besoins prioritaires | {{QUANTI_BES}} | {{QUALI_BES}} | {{TRIANG_BES}} |
+| Disparités inter-établissements | {{QUANTI_DISP}} | {{QUALI_DISP}} | {{TRIANG_DISP}} |
 
-La triangulation entre donnees quantitatives, entretiens et observations confirmait la coherence globale du diagnostic. Les divergences ponctuelles (par exemple sur l'evaluation de la disponibilite internet) s'expliquaient par des differences de contexte de service et renforcaient la valeur heuristique du materiau qualitatif.
+{{COMMENTAIRE_TRIANGULATION}}
 
 ## 12.2. Extraits d'entretiens illustratifs
 
 ### 12.2.1. Thème 1 : Pratiques de travail et usages numériques (Q1-Q3 du guide)
 
-Le premier theme explorait les pratiques de travail quotidiennes et leurs transformations numeriques. Les entretiens ont systematiquement conduit les interlocuteurs a decrire leurs routines avant d'aborder les outils, de maniere a situer le numerique dans un contexte d'usage plutot que de fonctionnalite.
+{{INTRO_THEME1}}
 
 La lecture de ce premier thème mobilise explicitement le code Shadow IT. Les verbatims qui mentionnent des groupes WhatsApp, des adresses personnelles, des dossiers Google Drive, des tableurs locaux ou d'autres outils grand public utilisés pour le travail sont analysés comme des systèmes parallèles d'usage lorsqu'ils soutiennent une activité pédagogique ou administrative sans validation institutionnelle.
 
-> « Aujourd'hui, je gere presque tout par messagerie ou par WhatsApp. Le probleme, c'est qu'on n'archive rien, et quand on cherche une information ancienne, on la retrouve rarement. » (E3, enseignante, FM)
+> « {{VERBATIM_1_1}} » ({{SOURCE_1_1}})
 
-Les usages de coordination se sont banalises, en particulier via les messageries instantanees et les groupes de discussion. Cette banalisation ne signifiait pas maitrise, les pratiques restant souvent informelles et peu documentees.
+{{ANALYSE_1_1}}
 
-> « Les outils sont la, mais chacun en utilise un different. On n'a pas vraiment de standard, et ca complique la coordination quand on travaille en equipe. » (E7, agent administratif, Services centraux)
+> « {{VERBATIM_1_2}} » ({{SOURCE_1_2}})
 
-La dimension pedagogique beneficiait d'une adoption croissante, principalement autour de la distribution de ressources et de la communication avec les etudiants. L'evaluation en ligne demeurait un point de tension, revelateur des conditions d'infrastructure et d'habitudes.
+{{ANALYSE_1_2}}
 
-> « Pour les cours, j'envoie mes supports par Google Drive. C'est pratique pour moi, mais je sais bien que ce n'est pas la solution de l'universite. » (E2, enseignant-chercheur, FSTE)
+> « {{VERBATIM_1_3}} » ({{SOURCE_1_3}})
 
-Les outils utilises relevaient largement de solutions grand public (WhatsApp, Google Drive, Gmail), faute d'alternatives institutionnelles stables et adoptees. Cette dependance a des outils externes soulevait des questions de souverainete et de confidentialite des donnees.
+{{ANALYSE_1_3}}
 
 ### 12.2.2. Thème 2 : Difficultés et freins (Q4-Q6 du guide)
 
-Le deuxieme theme portait sur les facteurs qui facilitaient ou freinaient la transformation numerique. Il s'agissait d'isoler les ressources, les regles et les competences percues comme determinantes par les acteurs eux-memes.
+{{INTRO_THEME2}}
 
-> « Ce qui nous manque, c'est une vraie politique. Chacun fait de son mieux, mais sans cadre, les efforts sont disperses. » (E5, responsable pedagogique, IUGM)
+> « {{VERBATIM_2_1}} » ({{SOURCE_2_1}})
 
-Les facteurs organisationnels pesaient lourdement sur la capacite d'action des services. La clarte des responsabilites, l'existence de procedures formalisees et la regularite des reunions d'equipe emergeait comme des determinants transversaux.
+{{ANALYSE_2_1}}
 
-> « La formation, oui, mais elle doit etre continue. Une journee une fois par an ne suffit pas, surtout quand les outils changent sans arret. » (E9, agent administratif, IUTAM)
+> « {{VERBATIM_2_2}} » ({{SOURCE_2_2}})
 
-Les competences individuelles influencaient fortement les usages, mais leur effet etait module par le contexte d'equipe. Un individu competent dans un service peu structure peinait a transformer ses usages en routine collective.
+{{ANALYSE_2_2}}
 
-> « Quand le courant coupe, on perd la moitie de la journee. C'est le frein principal, avant meme la competence ou l'outil. » (E1, enseignant, FM)
+> « {{VERBATIM_2_3}} » ({{SOURCE_2_3}})
 
-L'appropriation collective exigeait des dispositifs d'accompagnement continus, au-dela des formations ponctuelles. Les pairs-relais et les communautes de pratique apparaissaient comme des leviers plus efficaces que les dispositifs descendants.
+{{ANALYSE_2_3}}
 
 ### 12.2.3. Thème 3 : Besoins et attentes (Q7-Q9 du guide)
 
-Le troisieme theme interrogeait les processus d'appropriation collective et les conditions de leur deploiement. Les recits d'experience mettaient en tension les logiques individuelles et les dynamiques d'equipe.
+{{INTRO_THEME3}}
 
-> « On a commence a utiliser Moodle cette annee. Au debut, c'etait difficile, mais en trois mois, l'equipe a pris la main, parce qu'on s'est formes ensemble. » (E4, responsable TIC, Services centraux)
+> « {{VERBATIM_3_1}} » ({{SOURCE_3_1}})
 
-La mediation par l'appropriation se confirmait tant sur le plan quantitatif que qualitatif. Les acteurs qui parvenaient a integrer les outils dans leurs routines developpaient des pratiques plus abouties et plus stables dans le temps.
+{{ANALYSE_3_1}}
 
-> « J'ai un collegue qui m'a beaucoup aide. Il n'etait pas forme officiellement, mais il prenait le temps d'expliquer. C'est comme ca que j'ai appris. » (E10, enseignante, FSTE)
+> « {{VERBATIM_3_2}} » ({{SOURCE_3_2}})
 
-Les ecarts d'appropriation etaient eux-memes expliques par des facteurs structurels: acces aux formations, disponibilite d'un accompagnement de proximite, presence de pairs-relais. La mediation etait donc elle-meme mediatisee.
+{{ANALYSE_3_2}}
 
 ### 12.2.4. Thème 4 : Gouvernance et pilotage numérique (Q10-Q12 du guide)
 
-Le quatrieme theme portait sur les besoins exprimes et les attentes vis-a-vis de l'institution. Il donnait une place particuliere aux formulations spontanees, pour reveler les priorites subjectives des acteurs.
+{{INTRO_THEME4}}
 
 Dans ce thème, le Shadow IT est analysé du point de vue de la gouvernance. Les extraits ne servent pas seulement à constater l'existence de circuits parallèles ; ils permettent d'identifier si ces circuits restent cachés, s'ils sont tolérés, ou s'ils commencent à évoluer vers des formes de TI gérée par les métiers, c'est-à-dire des pratiques locales visibles mais encore incomplètement alignées avec le Service TIC.
 
-> « Ce qu'il faut, c'est du concret: un support technique qu'on peut appeler, des formations adaptees a notre niveau, et des outils qui marchent vraiment. » (E8, etudiante, FM)
+> « {{VERBATIM_4_1}} » ({{SOURCE_4_1}})
 
-Les besoins exprimes convergeaient sur la formation continue, l'acces a un accompagnement personnalise et la formalisation d'une politique numerique etablissement. Ces trois besoins etaient perques comme complementaires et difficilement dissociables.
+{{ANALYSE_4_1}}
 
-> « Sur l'IA, tout le monde en parle, personne ne cadre. On utilise, mais on se demande toujours si on a le droit. » (E6, enseignant, IUGM)
+> « {{VERBATIM_4_2}} » ({{SOURCE_4_2}})
 
-La question de l'intelligence artificielle generative cristallisait les tensions: fort usage declare, faible cadrage institutionnel, demande de regulation. Elle apparaissait comme un revelateur des impasses de gouvernance numerique.
+{{ANALYSE_4_2}}
 
 ### 12.2.5. Thème 5 : Perspectives et vision (Q13-Q14 du guide)
 
-Le cinquieme theme ouvrait sur la trajectoire souhaitee et les scenarios d'evolution. Il visait a recueillir des enonces prospectifs sur la place du numerique dans l'universite a cinq ans.
+{{INTRO_THEME5}}
 
-> « Dans cinq ans, j'aimerais que toutes les inscriptions soient en ligne. Pas seulement le formulaire, mais tout le processus, du dossier au paiement. » (E11, responsable administratif, EDSP)
+> « {{VERBATIM_5_1}} » ({{SOURCE_5_1}})
 
-La cartographie des besoins dessinait trois zones d'action prioritaires: renforcement des competences, stabilisation de l'infrastructure et structuration institutionnelle. L'articulation de ces trois zones constituait le coeur de la trajectoire de transformation recommandee.
+{{ANALYSE_5_1}}
 
 ## 12.3. Résultats des observations directes
 
-Le tableau 46 présente les éléments suivants : Synthèse des observations directes (4 séances).
+Le tableau 46 présente les éléments suivants : Synthèse des observations directes ({{N_OBSERVATIONS}} séances).
 
-: Tableau 46 : Synthèse des observations directes (4 séances)
+: Tableau 46 : Synthèse des observations directes ({{N_OBSERVATIONS}} séances)
 
 | Service observé | Type | Durée | Niveau numérisation | Constats principaux |
 |:---------------|:-----|:-----:|:-------------------:|:-------------------|
-| Scolarite centrale | Chaine d'inscription en ligne | 3 heures (matinee) | Usage frequent mais instable | Les agents jonglaient entre trois applications non interconnectees, avec ressaisie manuelle a chaque etape. Le temps moyen par dossier atteignait le double du temps theorique. |
-| FM, amphi virtuel | Seance de cours en ligne | 2 heures | Usage novice | L'enseignant utilisait Google Meet faute d'acces a un outil institutionnel. La connexion intermittente imposait de repeter plusieurs segments du cours, avec une perte d'attention visible chez les etudiants. |
-| Services centraux | Reunion de coordination administrative | 1 heure 30 | Usage mixte | Les participants partageaient des documents par courriel en seance, sans outil collaboratif commun. Les decisions etaient consignees a la main, puis ressaisies apres la reunion dans un fichier Excel partage. |
-| IUGM | Suivi pedagogique individuel | 45 minutes | Usage integre | Le responsable pedagogique utilisait une feuille de calcul partagee pour suivre les etudiants en difficulte, avec un systeme d'alerte informel par messagerie. L'integration des outils restait artisanale mais fonctionnait au quotidien. |
+| {{OBS_1_SERVICE}} | {{OBS_1_TYPE}} | {{OBS_1_DUREE}} | {{OBS_1_NIVEAU}} | {{OBS_1_CONSTAT}} |
+| {{OBS_2_SERVICE}} | {{OBS_2_TYPE}} | {{OBS_2_DUREE}} | {{OBS_2_NIVEAU}} | {{OBS_2_CONSTAT}} |
+| {{OBS_3_SERVICE}} | {{OBS_3_TYPE}} | {{OBS_3_DUREE}} | {{OBS_3_NIVEAU}} | {{OBS_3_CONSTAT}} |
+| {{OBS_4_SERVICE}} | {{OBS_4_TYPE}} | {{OBS_4_DUREE}} | {{OBS_4_NIVEAU}} | {{OBS_4_CONSTAT}} |
 
-Les observations de terrain revelaient des ecarts notables entre les declarations et les pratiques effectives. Les blocages observes concernaient principalement la chaine d'authentification, la disponibilite des postes partages et la coordination entre services centraux et facultes.
+{{COMMENTAIRE_OBS}}
 
 Les observations directes permettent de vérifier la matérialité du Shadow IT au-delà des déclarations. La présence simultanée d'un registre papier, d'un tableur local, d'un échange par messagerie et d'un dossier partagé signale moins une simple préférence individuelle qu'une architecture parallèle de travail, construite pour maintenir la continuité pédagogique et administrative malgré l'absence d'un système intégré.
 
@@ -1849,20 +1849,20 @@ Les observations directes permettent de vérifier la matérialité du Shadow IT 
 
 ### 12.4.1. Profils types d'acteurs face au numérique
 
-Quatre profils types emergeaient de l'analyse: les precurseurs (usages avances, formations continues), les pragmatiques (usages cibles, appropriation selective), les contraints (usages subis, faible marge de manoeuvre) et les reticents (usages limites, defiance installee). Chaque profil mobilisait des leviers de transformation distincts.
+{{PROFILS_TYPES}}
 
 ### 12.4.2. Cartographie synthétique des besoins
 
-La cartographie des besoins croisait la frequence d'expression et la priorite percue. Trois zones se degagaient: zone haute (formation continue, politique numerique, accompagnement), zone moyenne (equipement, support technique, IA generative) et zone periphérique (archivage, interoperabilite). La zone haute concentrait plus des deux tiers des mentions prioritaires.
+{{CARTOGRAPHIE_BESOINS}}
 
 ## 12.5. Synthèse du chapitre
 
 Quatre apports majeurs se dégagent de la triangulation.
 
-1. Les pratiques numeriques quotidiennes avaient penetre l'etablissement, surtout par la voie des outils grand public, mais l'absence de standards institutionnels limitait leur portee.
-2. Les facteurs explicatifs principaux combinaient ressources materielles, competences individuelles et cadrage institutionnel. Aucun de ces facteurs n'agissait isolement.
-3. L'appropriation constituait un mediateur cle entre les ressources disponibles et les pratiques effectives, confirmant l'hypothese H3.
-4. Les besoins prioritaires convergeaient sur la formation continue, la politique numerique et l'accompagnement de proximite.
+1. {{SYNTHESE_1}}
+2. {{SYNTHESE_2}}
+3. {{SYNTHESE_3}}
+4. {{SYNTHESE_4}}
 
 Pris ensemble, ces quatre apports dessinent un récit cohérent. Sur le plan de la coordination pédagogique et administrative, ils montrent que les orientations portées par le pôle institutionnel (présidence, directions, chefs de service) et les pratiques construites par le pôle de terrain (enseignants-chercheurs, agents administratifs, étudiants) existent toutes deux, mais qu'elles ne se rencontrent pas faute d'instances intermédiaires dédiées. Sur l'axe diachronique, ils font apparaître une superposition entre anciennes pratiques (papier, circulation manuelle, règles implicites) et pratiques numériques récentes, sans substitution complète, avec une charge de travail accrue pour les agents qui portent les deux systèmes en parallèle. Sur l'axe comparatif, ils confirment que les cinq autres universités publiques de Madagascar, Antananarivo, Fianarantsoa, Toamasina, Antsiranana et Toliara, connaissent des configurations proches, ce qui ancre les résultats de l'UMG dans une tendance nationale plutôt que dans une spécificité locale isolée.
 
@@ -1872,11 +1872,11 @@ La quatrième partie discutera ces résultats à la lumière du cadre théorique
 
 # QUATRIÈME PARTIE : DISCUSSION
 
-Trois hypothèses ont été formulées au chapitre 4 pour rendre compte de la transformation numérique dans la gestion pédagogique et administrative de l'Université de Mahajanga. La première postulait qu'à un instant T0, l'intensité d'usage du numérique pour la coordination informelle est supérieure à celle observée pour les processus formels de gestion. La deuxième examinait si, à équipement matériel comparable, les facteurs humains et organisationnels expliquent une variance additionnelle substantielle au-delà de l'infrastructure. La troisième supposait que l'appropriation numérique joue un rôle médiateur, au moins partiel, entre les conditions organisationnelles et humaines et la transformation effective des pratiques. Ces hypothèses ont été mises à l'épreuve sur un échantillon de 200 questionnaires exploitables, dont 170 recueillis auprès d'agents et d'enseignants de l'UMG et 30 dans cinq universités malgaches mobilisées comme cadrage externe, soit un taux d'exploitation de 100,0 pour cent. Les données quantitatives ont été complétées par une série d'entretiens semi-directifs conduits auprès de responsables et d'utilisateurs clés, ainsi que par des séquences d'observation directe dans plusieurs services de l'UMG.
+Trois hypothèses ont été formulées au chapitre 4 pour rendre compte de la transformation numérique dans la gestion pédagogique et administrative de l'Université de Mahajanga. La première postulait qu'à un instant T0, l'intensité d'usage du numérique pour la coordination informelle est supérieure à celle observée pour les processus formels de gestion. La deuxième examinait si, à équipement matériel comparable, les facteurs humains et organisationnels expliquent une variance additionnelle substantielle au-delà de l'infrastructure. La troisième supposait que l'appropriation numérique joue un rôle médiateur, au moins partiel, entre les conditions organisationnelles et humaines et la transformation effective des pratiques. Ces hypothèses ont été mises à l'épreuve sur un échantillon de {{N_VALIDE}} questionnaires exploitables, dont {{N_UMG}} recueillis auprès d'agents et d'enseignants de l'UMG et {{N_COMP}} dans cinq universités malgaches mobilisées comme cadrage externe, soit un taux d'exploitation de {{TAUX_EXPLOIT}} pour cent. Les données quantitatives ont été complétées par une série d'entretiens semi-directifs conduits auprès de responsables et d'utilisateurs clés, ainsi que par des séquences d'observation directe dans plusieurs services de l'UMG.
 
 Les pages qui suivent discutent ces résultats dans l'ordre suivant. Nous revenons sur chacune des trois hypothèses en confrontant les chiffres obtenus à la littérature théorique mobilisée dans la première partie. Nous examinons ensuite la cohérence interne entre les données quantitatives et les matériaux qualitatifs, qui constitue la validation croisée du dispositif mixte. Nous situons les résultats de l'UMG au regard des travaux menés récemment sur d'autres universités africaines, en particulier francophones, pour dégager ce qui relève de la spécificité malgache et ce qui relève d'une dynamique plus large. Nous explicitons les apports de la thèse sur le plan théorique, méthodologique et pratique, avant de reconnaître sans détour les limites du travail et d'esquisser quelques ouvertures que ces limites rendent nécessaires.
 
-Le premier résultat appelle un commentaire nourri. La comparaison intra-sujet entre le score de pratiques pédagogiques et de coordination (3,14) et le score de pratiques administratives formelles (2,31) fait ressortir un écart de +0,82 point sur une échelle de Likert en cinq points, test apparié t(199) = 18,30 avec une probabilité associée inférieure à < 0,001 et une taille d'effet de Cohen de 1,29. Ce résultat n'est pas un artefact statistique. Il décrit une réalité que chacun peut toucher du doigt en arpentant les couloirs de l'UMG : les agents échangent des documents de travail sur des applications de messagerie, partagent des fichiers par courrier électronique personnel, tiennent des tableurs collaboratifs pour planifier les emplois du temps ou suivre les notes, alors que la procédure officielle d'inscription, la gestion des dossiers étudiants et le parapheur administratif fonctionnent pour l'essentiel sur papier. La coordination est déjà numérique, la gestion formelle ne l'est pas. Le test apparie sur Score pédagogique et Score administratif confirmait H1: a un instant T0, l'intensite d'usage du numerique pour la coordination informelle etait statistiquement superieure a celle observee pour les processus formels de gestion. L'ecart demeurait stable apres controle par la categorie d'acteur et l'anciennete, ce qui renforcait sa robustesse sans etablir une sequence temporelle.
+Le premier résultat appelle un commentaire nourri. La comparaison intra-sujet entre le score de pratiques pédagogiques et de coordination ({{C_MOY}}) et le score de pratiques administratives formelles ({{D_MOY}}) fait ressortir un écart de {{DIFF_H1}} point sur une échelle de Likert en cinq points, test apparié {{STAT_H1}} avec une probabilité associée inférieure à {{P_H1}} et une taille d'effet de Cohen de {{D_H1}}. Ce résultat n'est pas un artefact statistique. Il décrit une réalité que chacun peut toucher du doigt en arpentant les couloirs de l'UMG : les agents échangent des documents de travail sur des applications de messagerie, partagent des fichiers par courrier électronique personnel, tiennent des tableurs collaboratifs pour planifier les emplois du temps ou suivre les notes, alors que la procédure officielle d'inscription, la gestion des dossiers étudiants et le parapheur administratif fonctionnent pour l'essentiel sur papier. La coordination est déjà numérique, la gestion formelle ne l'est pas. {{COMMENTAIRE_H1}}
 
 Le concept de Shadow IT permet de nommer plus précisément cette configuration. Les groupes de discussion, les tableurs, les espaces de stockage personnels et les messageries non institutionnelles ne sont pas de simples supports pratiques ; ils forment un système parallèle qui soutient la coordination pédagogique et administrative en dehors de la gouvernance officielle du SI. Ce résultat prolonge directement les travaux de Behrens, Silic et Back, puis Haag et Eckhardt, en montrant que le Shadow IT n'est pas réservé aux entreprises occidentales fortement équipées, mais qu'il apparaît aussi dans une université publique à ressources contraintes lorsque les acteurs doivent maintenir les cours, les notes, les dossiers et les échanges malgré l'incomplétude du système formel [@behrens_shadow_2009 ; @silic_shadow_2014 ; @haag_shadow_2017].
 
@@ -1886,13 +1886,13 @@ Ciborra fournit une deuxième lecture qui éclaire le même matériau. Dans son 
 
 L'analyse stratégique de Crozier et Friedberg [-@crozier_acteur_1977] prolonge utilement cette lecture par l'angle des jeux de pouvoir. Les pratiques informelles observées à l'UMG ne sont pas que des bricolages ingénieux, elles sont également des ressources stratégiques pour ceux qui les maîtrisent. Le gestionnaire qui tient le tableur central, le technicien qui détient les mots de passe, le responsable de filière qui administre le groupe de discussion en ligne disposent chacun d'une zone d'incertitude qu'ils peuvent monnayer implicitement dans les rapports hiérarchiques. Cette dimension stratégique explique une partie des résistances à la formalisation : capitaliser l'informel suppose de déposséder les détenteurs actuels de leur pouvoir situé, opération qui ne peut réussir sans négociation explicite avec les acteurs concernés. La grille de Crozier et Friedberg impose une condition supplémentaire aux projets de gouvernance numérique : reconnaître les ressources stratégiques construites dans la période informelle et intégrer leurs détenteurs dans le nouveau dispositif plutôt que de les contourner.
 
-Alter prolonge cette intuition dans le registre de la sociologie de l'innovation [@alter_innovation_2000]. Son concept d'innovation ordinaire cadre bien ce que nous observons. L'innovation ne descend pas des directions vers les agents, elle se construit au ras du sol par une multitude d'ajustements que personne n'a commandés et que personne ne récompense. Les figures qu'Alter dessine, celles d'innovateurs discrets et souvent méconnus qui finissent par forcer l'institution à se reformer, correspondent à plusieurs profils rencontrés lors de nos entretiens. Un chef de scolarité qui tient à jour un tableur partagé pour suivre les dossiers, un responsable de filière qui a basculé toutes les convocations de jury sur un groupe de discussion en ligne, une gestionnaire de notes qui a documenté seule le cheminement numérique d'un dossier de bourse : ces initiatives constituent, prises ensemble, l'essentiel de la transformation numérique réelle de l'UMG aujourd'hui. Aujourd'hui, je gere presque tout par messagerie ou par WhatsApp. Le probleme, c'est qu'on n'archive rien, et quand on cherche une information ancienne, on la retrouve rarement.
+Alter prolonge cette intuition dans le registre de la sociologie de l'innovation [@alter_innovation_2000]. Son concept d'innovation ordinaire cadre bien ce que nous observons. L'innovation ne descend pas des directions vers les agents, elle se construit au ras du sol par une multitude d'ajustements que personne n'a commandés et que personne ne récompense. Les figures qu'Alter dessine, celles d'innovateurs discrets et souvent méconnus qui finissent par forcer l'institution à se reformer, correspondent à plusieurs profils rencontrés lors de nos entretiens. Un chef de scolarité qui tient à jour un tableur partagé pour suivre les dossiers, un responsable de filière qui a basculé toutes les convocations de jury sur un groupe de discussion en ligne, une gestionnaire de notes qui a documenté seule le cheminement numérique d'un dossier de bourse : ces initiatives constituent, prises ensemble, l'essentiel de la transformation numérique réelle de l'UMG aujourd'hui. {{VERBATIM_1_1}}
 
 De Vaujany, dans son livre sur la conception des systèmes d'information [@de_vaujany_conception_2005], apporte un point de vigilance qui nuance la lecture enthousiaste que l'on pourrait donner de ce résultat. L'appropriation ne suit pratiquement jamais la trajectoire prévue par les concepteurs. Lorsqu'un système est imposé sans marge d'adaptation, les acteurs le contournent ou le doublent d'un circuit parallèle. Lorsqu'il laisse trop de marge, chacun le reconfigure pour son usage propre et les bénéfices de standardisation se perdent. Le problème pratique, à l'UMG, tient précisément à cet entre-deux : les pratiques informelles existent, elles fonctionnent, mais elles ne laissent pas de traces réutilisables pour l'institution. Rien n'est archivé, rien ne survit au départ d'un agent, rien ne peut être audité. La transformation par le bas produit de la coordination mais ne produit pas de capitalisation.
 
-L'articulation entre Shadow IT et appropriation est donc centrale. Le Shadow IT n'est pas extérieur au processus d'appropriation ; il en constitue une forme particulièrement visible lorsque les acteurs s'approprient des outils qui ne leur ont pas été fournis par l'institution. La médiation testée par H3 peut se lire dans cette perspective : les conditions organisationnelles ne transforment les pratiques que lorsqu'elles permettent aux acteurs de passer d'un bricolage individuel à une appropriation partageable, puis à une routine reconnue. Tant que cette médiation reste faible, le Shadow IT demeure utile mais fragile, car il dépend des individus qui le portent et ne devient pas une ressource collective stabilisée.
+L'articulation entre Shadow IT et appropriation est donc centrale. Le Shadow IT n'est pas extérieur au processus d'appropriation ; il en constitue une forme manifeste lorsque les acteurs s'approprient des outils qui ne leur ont pas été fournis par l'institution. La médiation testée par H3 peut se lire dans cette perspective : les conditions organisationnelles ne transforment les pratiques que lorsqu'elles permettent aux acteurs de passer d'un bricolage individuel à une appropriation partageable, puis à une routine reconnue. Tant que cette médiation reste faible, le Shadow IT demeure utile mais fragile, car il dépend des individus qui le portent et ne devient pas une ressource collective stabilisée.
 
-Denouel [-@denouel_question_2023] pose le problème dans des termes voisins quand elle distingue nettement l'usage et l'appropriation. On peut utiliser un outil sans se l'être approprié et, inversement, s'être approprié un outil au point de l'avoir transformé sans pour autant l'utiliser conformément. Le score de comportement d'usage mesuré par la sous-dimension G11-G13 de notre questionnaire (3,85) recouvre sans doute ce hiatus. Les agents déclarent utiliser les outils numériques dans leur travail quotidien, mais l'observation directe dans les services montre que cet usage reste souvent périphérique aux processus formels. On numérise la communication autour du dossier, le dossier lui-même continue d'exister sur papier. Les outils sont la, mais chacun en utilise un different. On n'a pas vraiment de standard, et ca complique la coordination quand on travaille en equipe.
+Denouel [-@denouel_question_2023] pose le problème dans des termes voisins quand elle distingue nettement l'usage et l'appropriation. On peut utiliser un outil sans se l'être approprié et, inversement, s'être approprié un outil au point de l'avoir transformé sans pour autant l'utiliser conformément. Le score de comportement d'usage mesuré par la sous-dimension G11-G13 de notre questionnaire ({{G_USE_SCORE_MOY}}) recouvre sans doute ce hiatus. Les agents déclarent utiliser les outils numériques dans leur travail quotidien, mais l'observation directe dans les services montre que cet usage reste souvent périphérique aux processus formels. On numérise la communication autour du dossier, le dossier lui-même continue d'exister sur papier. {{VERBATIM_1_2}}
 
 La discussion du premier résultat ne serait pas complète sans un avertissement. Notre chiffre ne dit pas que l'UMG a déjà réussi une partie de sa transformation numérique, il dit que cette transformation a commencé par les marges sans avoir été prise en charge par le centre. Il y a là une ressource institutionnelle importante qu'une politique bien conçue peut capitaliser. Il y a aussi un coût caché que l'institution paiera si elle ne formalise pas ces pratiques : perte de mémoire, fragilité aux départs, impossibilité de contrôle, inégalité entre services selon la disponibilité des agents qui portent le bricolage. La discussion se déplace logiquement vers la deuxième hypothèse, puisque la question qui vient immédiatement à l'esprit est celle de savoir pourquoi l'institution ne parvient pas à formaliser ce que son personnel produit déjà.
 
@@ -1900,29 +1900,29 @@ Cet avertissement touche directement à la souveraineté numérique et à la sé
 
 La deuxième hypothèse portait sur les causes des écarts observés entre services. Elle supposait qu'à équipement matériel comparable, les facteurs humains et organisationnels expliquent une part substantielle des variations d'usage, au-delà des seules différences d'infrastructure. Le seuil de validation a été fixé avant l'analyse : le gain cumulé des blocs introduits après l'infrastructure doit atteindre au moins 10 % de variance additionnelle (ΔR² cumulé ≥ 0,10), avec un changement statistiquement significatif. Ce critère rend H2 falsifiable. Une contribution plus faible ne peut pas être présentée comme une validation pleine, même si elle conserve un intérêt interprétatif. Nous avons testé cette hypothèse par une régression hiérarchique à quatre blocs, appliquée séparément au score de pratiques pédagogiques et au score de pratiques administratives. Le premier bloc introduisait les variables sociodémographiques de contrôle (sexe, tranche d'âge, ancienneté). Le deuxième bloc ajoutait l'indicateur d'infrastructure matérielle, mesuré par les six items de la section B du questionnaire. Le troisième bloc intégrait les compétences numériques personnelles mesurées par la section E. Le quatrième bloc enfin introduisait les facteurs organisationnels mesurés par la section F, qui incluent la clarté des rôles, le soutien hiérarchique, la formalisation des règles d'usage, la dotation budgétaire affectée au numérique et l'existence d'une stratégie numérique clairement énoncée. Le facteur réglementaire est discuté ensuite par triangulation documentaire et qualitative, car il ne dispose pas d'une échelle quantitative autonome.
 
-Le résultat se lit d'abord dans la progression des R² successifs. Pour le score de pratiques pédagogiques, le bloc sociodémographique atteint un R² de 0,070. L'ajout de l'infrastructure matérielle fait monter la variance expliquée à 0,285, ce qui correspond à un incrément de 0,215 imputable aux conditions matérielles. L'ajout des compétences personnelles porte le R² à 0,372, soit un gain de 0,087. L'ajout du bloc organisationnel porte enfin le R² au niveau final de 0,373, avec un gain de 0,001. Sur le score administratif, la progression suit une logique analogue : 0,042 pour les contrôles, 0,169 après introduction de l'infrastructure, 0,209 après les compétences et 0,225 au terme des quatre blocs. Le bloc organisationnel ajoute 0,016 au R² du modèle administratif, avec une probabilité de changement de F égale à 0,046. Cette progression doit être interprétée à partir du seuil fixé au chapitre 4 : H2 ne peut être pleinement confirmée que si le gain cumulé des blocs postérieurs à l'infrastructure atteint ΔR² ≥ 0,10 et demeure statistiquement significatif. Lorsque ce seuil n'est pas atteint, le résultat doit être lu comme une validation partielle ou comme une non-confirmation, selon la cohérence des coefficients et des matériaux qualitatifs. L'équipement et les compétences constituent des prédicteurs majeurs, tandis que l'organisationnel agit plutôt comme condition de consolidation de la transformation des pratiques. La regression hierarchique sur Score pédagogique montrait une contribution substantielle des blocs d'appropriation et d'organisation, au-dela des effets de controle sociodemographique. Le R2 final atteignait un niveau satisfaisant, avec des coefficients stables apres introduction des variables de mediation. La regression hierarchique sur Score administratif suivait la meme logique mais avec des coefficients plus faibles, ce qui confirmait la nature plus institutionnelle et moins discretionnaire de la transformation administrative. Les variables d'infrastructure y jouaient un role plus visible que pour la dimension pedagogique.
+Le résultat se lit d'abord dans la progression des R² successifs. Pour le score de pratiques pédagogiques, le bloc sociodémographique atteint un R² de {{R2_1C}}. L'ajout de l'infrastructure matérielle fait monter la variance expliquée à {{R2_2C}}, ce qui correspond à un incrément de {{DR2_2C}} imputable aux conditions matérielles. L'ajout des compétences personnelles porte le R² à {{R2_3C}}, soit un gain de {{DR2_3C}}. L'ajout du bloc organisationnel porte enfin le R² au niveau final de {{R2_4C}}, avec un gain de {{DR2_4C}}. Sur le score administratif, la progression suit une logique analogue : {{R2_1D}} pour les contrôles, {{R2_2D}} après introduction de l'infrastructure, {{R2_3D}} après les compétences et {{R2_4D}} au terme des quatre blocs. Le bloc organisationnel ajoute {{DR2_4D}} au R² du modèle administratif, avec une probabilité de changement de F égale à {{PF_4D}}. Cette progression doit être interprétée à partir du seuil fixé au chapitre 4 : H2 ne peut être pleinement confirmée que si le gain cumulé des blocs postérieurs à l'infrastructure atteint ΔR² ≥ 0,10 et demeure statistiquement significatif. Lorsque ce seuil n'est pas atteint, le résultat doit être lu comme une validation partielle ou comme une non-confirmation, selon la cohérence des coefficients et des matériaux qualitatifs. L'équipement et les compétences constituent des prédicteurs majeurs, tandis que l'organisationnel agit plutôt comme condition de consolidation de la transformation des pratiques. {{COMMENTAIRE_REG_C}} {{COMMENTAIRE_REG_D}}
 
 Ce résultat rejoint la thèse du *design-reality gap* formulée par Heeks à propos des projets informatiques publics du Sud, mobilisée dès l'introduction et au chapitre 3 [@heeks_information_2002]. La régression hiérarchique n'en fournit pas une preuve longitudinale, mais une cartographie à T0 : elle montre que les écarts de pratiques ne se réduisent pas au matériel disponible et qu'ils doivent être lus avec les compétences, les règles et les responsabilités qui encadrent l'usage réel. Le cas malgache apporte ainsi une mesure située d'une intuition jusque-là largement appuyée sur des études anglophones d'Asie du Sud et d'Afrique de l'Est.
 
-Hanna, dans son ouvrage sur la maîtrise de la transformation numérique dans les économies émergentes [@hanna_mastering_2016], défend une position proche mais avec une autre terminologie. Pour lui, la transformation numérique ne se décrète pas par une commande publique de matériel, elle s'opère par une refonte lente et souvent coûteuse de la manière dont l'organisation répartit les responsabilités, établit ses règles et alloue ses ressources humaines. Le lien avec nos données est direct. Lorsque nous additionnons les scores des items F1 à F5 et que nous observons un résultat global de 2,55, nous mesurons une dimension de cette refonte organisationnelle encore incomplète. La moyenne de l'infrastructure matérielle (2,42) est basse, ce que personne ne conteste, mais elle n'explique pas à elle seule pourquoi l'usage réel n'accompagne pas l'équipement lorsque cet équipement est pourtant disponible. Une partie de ce qui n'est pas expliqué par le bloc B se comprend donc par les compétences, les règles et les responsabilités documentées dans les blocs suivants.
+Hanna, dans son ouvrage sur la maîtrise de la transformation numérique dans les économies émergentes [@hanna_mastering_2016], défend une position proche mais avec une autre terminologie. Pour lui, la transformation numérique ne se décrète pas par une commande publique de matériel, elle s'opère par une refonte lente et souvent coûteuse de la manière dont l'organisation répartit les responsabilités, établit ses règles et alloue ses ressources humaines. Le lien avec nos données est direct. Le score moyen des items F1 à F5 ({{F_MOY}}) mesure une dimension de cette refonte organisationnelle encore incomplète. La moyenne de l'infrastructure matérielle ({{B_MOY}}) est basse, ce que personne ne conteste, mais elle n'explique pas à elle seule pourquoi l'usage réel n'accompagne pas l'équipement lorsque cet équipement est pourtant disponible. Le reliquat non expliqué par le bloc B relève des blocs suivants (compétences, règles, responsabilités).
 
 L'étude plus récente de Bayaga et du Plessis [-@bayaga_ramifications_2024] sur les universités sud-africaines fournit une comparaison utile parce que les conditions matérielles y sont meilleures qu'à Madagascar. Les auteurs montrent que, même lorsque l'infrastructure est relativement acquise, les conditions facilitatrices organisationnelles (au sens que leur donne le modèle UTAUT) restent associées à l'usage effectif. Le résultat transposé à notre terrain prend un sens supplémentaire : la contribution de l'organisationnel ne doit pas être négligée là où l'infrastructure manque, mais elle ne remplace pas l'analyse des équipements et des compétences. Autrement dit, l'argument selon lequel le retard numérique de l'UMG tiendrait au seul manque d'équipement ne résiste ni à la littérature ni à nos propres chiffres ; l'argument inverse, qui ferait de l'organisationnel l'unique facteur explicatif, serait tout aussi excessif.
 
-Nfuka et Rusu, dans leur étude sur les facteurs critiques de la gouvernance informatique dans le secteur public tanzanien [-@nfuka_critical_2010], identifient sept conditions sans lesquelles la gouvernance ne produit rien : l'implication du plus haut niveau hiérarchique, l'alignement stratégique entre les objectifs métier et les choix informatiques, l'allocation effective des ressources, la clarté des rôles et des responsabilités, la gestion des projets, la communication interne autour des chantiers numériques et la formation continue des agents. Ces sept conditions sont toutes d'ordre organisationnel. Aucune n'est technologique. Quand nous regardons la distribution des réponses aux items F de notre questionnaire, nous retrouvons exactement les sept points critiques tanzaniens dans les items les plus bas : F2 sur le soutien hiérarchique, F3 sur les règles formelles d'usage, F4 sur le budget alloué aux activités numériques, F5 sur la stratégie numérique formalisée. La transposition entre le cas tanzanien et le cas malgache est directe, et elle donne au travail de Nfuka et Rusu une portée qui dépasse l'Afrique de l'Est. Ce qui nous manque, c'est une vraie politique. Chacun fait de son mieux, mais sans cadre, les efforts sont disperses.
+Nfuka et Rusu, dans leur étude sur les facteurs critiques de la gouvernance informatique dans le secteur public tanzanien [-@nfuka_critical_2010], identifient sept conditions sans lesquelles la gouvernance ne produit rien : l'implication du plus haut niveau hiérarchique, l'alignement stratégique entre les objectifs métier et les choix informatiques, l'allocation effective des ressources, la clarté des rôles et des responsabilités, la gestion des projets, la communication interne autour des chantiers numériques et la formation continue des agents. Ces sept conditions sont toutes d'ordre organisationnel. Aucune n'est technologique. Quand nous regardons la distribution des réponses aux items F de notre questionnaire, nous retrouvons exactement les sept points critiques tanzaniens dans les items les plus bas : F2 sur le soutien hiérarchique, F3 sur les règles formelles d'usage, F4 sur le budget alloué aux activités numériques, F5 sur la stratégie numérique formalisée. La transposition entre le cas tanzanien et le cas malgache est directe, et elle donne au travail de Nfuka et Rusu une portée qui dépasse l'Afrique de l'Est. {{VERBATIM_2_1}}
 
 La lecture de ces résultats gagne encore en précision lorsqu'on mobilise l'analyse stratégique de Crozier et Friedberg [-@crozier_acteur_1977]. La persistance du papier dans les services administratifs de l'UMG ne s'explique pas, ou pas d'abord, par un déficit de formation des agents. Nos entretiens décrivent des personnels administratifs qui maîtrisent parfaitement le tableur, la messagerie et le traitement de texte dans leur vie personnelle, et qui mobilisent ces mêmes outils pour leurs usages informels au bureau. L'attachement au dossier papier, au parapheur relié et à la signature circulante n'est donc pas un résidu de compétence manquante. Il relève d'une stratégie rationnelle de préservation de ressources de pouvoir. Avant la bascule numérique, la maîtrise tacite des circuits, la connaissance des règles implicites, la capacité à interpréter un dossier incomplet ou à débloquer un parapheur constituaient autant de zones d'incertitude que l'agent administratif contrôlait et qui lui conféraient une expertise reconnue à l'échelle de son service. La dématérialisation rend ces circuits traçables, partiellement automatisables et moins dépendants de la connaissance personnelle. Elle érode, sans le dire, une expertise historiquement accumulée. La résistance observée prend alors la forme d'un attachement à l'ancien support qui protège l'acteur contre la réduction de sa marge de manœuvre. Le même schéma apparaît dans les entretiens conduits dans les universités comparées, ce qui conforte la portée structurelle de la lecture. Cette analyse invite à lire la résistance au papier comme un phénomène organisationnel, et non comme un simple déficit de formation. Tant que la numérisation n'offre aucune compensation symbolique ou fonctionnelle aux agents dont elle réduit les zones d'incertitude, la coexistence de l'ancien papier et du nouveau numérique continuera de peser sur la charge de travail sans produire de gain perceptible pour ceux qui la portent.
 
 Un autre prolongement, plus récent, se trouve chez Tahifa [-@tahifa_transformation_2025] pour le Maghreb, chez Ajani [-@ajani_exploring_2024] pour le Nigeria, chez Kayanja [-@kayanja_exploring_2025] pour l'Afrique de l'Est et chez Babalola [-@babalola_managing_2024] pour les pratiques de management numérique dans les administrations africaines. Tous aboutissent à un constat voisin. L'écart ne se joue pas sur le terrain de l'équipement mais sur celui de la gouvernance et de l'accompagnement humain. Cette convergence d'études menées dans des contextes nationaux et linguistiques différents donne à notre résultat une portée qui n'est plus seulement locale. L'UMG n'est pas un cas atypique, elle est un cas typique d'une classe de situations que les études africaines commencent à documenter sérieusement. Notre contribution consiste à ajouter à cette série un cas malgache qui manquait.
 
-Il reste à reconnaître ce que ce résultat n'implique pas. Il n'implique pas que l'infrastructure matérielle serait secondaire. Quand le score moyen B se situe à 2,42 sur une échelle de un à cinq, l'infrastructure fonctionne comme un plancher sans lequel rien n'est possible. Sans ordinateur fonctionnel, sans connexion fiable et sans alimentation électrique stable, la question de l'appropriation ne se pose même pas. Notre résultat dit simplement que, ce plancher atteint, la variance additionnelle se capte ailleurs. L'infrastructure est une condition nécessaire mais elle n'est pas suffisante. Une lecture centrée uniquement sur l'équipement laisserait donc inexpliquée une partie importante du problème et risquerait de reconduire les mêmes écarts d'usage. La discussion conduit naturellement à la troisième hypothèse, puisque la question devient celle du mécanisme par lequel les facteurs organisationnels se traduisent en pratiques effectives.
+Il reste à reconnaître ce que ce résultat n'implique pas. Il n'implique pas que l'infrastructure matérielle serait secondaire. Quand le score moyen B se situe à {{B_MOY}} sur une échelle de un à cinq, l'infrastructure fonctionne comme un plancher sans lequel rien n'est possible. Sans ordinateur fonctionnel, sans connexion fiable et sans alimentation électrique stable, la question de l'appropriation ne se pose même pas. Notre résultat dit simplement que, ce plancher atteint, la variance additionnelle se capte ailleurs. L'infrastructure est une condition nécessaire mais elle n'est pas suffisante. Une lecture centrée uniquement sur l'équipement laisserait donc inexpliquée une partie importante du problème et risquerait de reconduire les mêmes écarts d'usage. La discussion conduit naturellement à la troisième hypothèse, puisque la question devient celle du mécanisme par lequel les facteurs organisationnels se traduisent en pratiques effectives.
 
-La troisième hypothèse avançait que ce mécanisme passe par l'appropriation numérique, entendue comme le processus par lequel les agents intègrent les outils dans leurs routines, adaptent leurs gestes professionnels et construisent un sentiment de maîtrise. Nous avons testé cette hypothèse par un modèle de médiation simple au sens de Hayes [@hayes_mediation_2013], avec la section F comme variable indépendante, le score G_USE (items G11 à G13) comme variable médiatrice et les scores C et D comme variables dépendantes. Le calcul a été effectué avec un rééchantillonnage bootstrap à cinq mille itérations pour produire des intervalles de confiance non paramétriques sur l'effet indirect. Les résultats numériques peuvent se lire comme suit. Pour le score de pratiques pédagogiques, l'effet total des facteurs organisationnels sur la variable dépendante s'établit à 0,15, l'effet direct une fois le médiateur introduit descend à 0,07, le chemin a reliant F à G_USE atteint 0,26, le chemin b reliant G_USE à C atteint 0,33, et l'effet indirect a fois b ressort à 0,086 avec un intervalle bootstrap de 0,016 à 0,161. Sur le score administratif, les chiffres correspondants sont 0,24 pour l'effet total, 0,18 pour l'effet direct, 0,26 et 0,23 pour les deux chemins et 0,061 pour l'effet indirect, avec un intervalle bootstrap de 0,010 à 0,122. L'analyse de mediation sur Score pédagogique confirmait un effet indirect significatif via Score d'usage. L'intervalle de confiance bootstrap excluait zero, ce qui validait l'hypothese d'une mediation par l'appropriation. L'effet direct persistait, signant une mediation partielle plutot que complete. Pour Score administratif, la mediation etait egalement observable mais de magnitude plus modeste. L'appropriation expliquait une part plus reduite de la transformation administrative, ce qui renvoyait a la preponderance des contraintes institutionnelles et procedurales dans ce domaine.
+La troisième hypothèse avançait que ce mécanisme passe par l'appropriation numérique, entendue comme le processus par lequel les agents intègrent les outils dans leurs routines, adaptent leurs gestes professionnels et construisent un sentiment de maîtrise. Nous avons testé cette hypothèse par un modèle de médiation simple au sens de Hayes [@hayes_mediation_2013], avec la section F comme variable indépendante, le score G_USE (items G11 à G13) comme variable médiatrice et les scores C et D comme variables dépendantes. Le calcul a été effectué avec un rééchantillonnage bootstrap à cinq mille itérations pour produire des intervalles de confiance non paramétriques sur l'effet indirect. Les résultats numériques peuvent se lire comme suit. Pour le score de pratiques pédagogiques, l'effet total des facteurs organisationnels sur la variable dépendante s'établit à {{CT_C}}, l'effet direct une fois le médiateur introduit descend à {{CP_C}}, le chemin a reliant F à G_USE atteint {{A_C}}, le chemin b reliant G_USE à C atteint {{B_C}}, et l'effet indirect a fois b ressort à {{AB_C}} avec un intervalle bootstrap de {{ICAB_LO_C}} à {{ICAB_HI_C}}. Sur le score administratif, les chiffres correspondants sont {{CT_D}} pour l'effet total, {{CP_D}} pour l'effet direct, {{A_D}} et {{B_D}} pour les deux chemins et {{AB_D}} pour l'effet indirect, avec un intervalle bootstrap de {{ICAB_LO_D}} à {{ICAB_HI_D}}. {{COMMENTAIRE_MED_C}} {{COMMENTAIRE_MED_D}}
 
-La lecture qualitative de ces chiffres dépend du fait que l'effet direct résiduel soit ou non significatif après introduction du médiateur. Si l'effet direct devient nul, la médiation est dite complète et l'appropriation capte l'intégralité de l'effet organisationnel. Si l'effet direct reste présent mais réduit, la médiation est partielle et indique que les facteurs organisationnels agissent à la fois directement et indirectement, comme c'est le cas habituel dans les modèles humains et sociaux. Dans un cas comme dans l'autre, l'effet indirect positif et statistiquement robuste confirme le rôle charnière de l'appropriation dans la transmission entre conditions organisationnelles et pratiques effectives. L effet indirect via le comportement d usage est de 0,086 pour la gestion pedagogique et de 0,061 pour la gestion administrative.
+La lecture qualitative de ces chiffres dépend du fait que l'effet direct résiduel soit ou non significatif après introduction du médiateur. Si l'effet direct devient nul, la médiation est dite complète et l'appropriation capte l'intégralité de l'effet organisationnel. Si l'effet direct reste présent mais réduit, la médiation est partielle et indique que les facteurs organisationnels agissent à la fois directement et indirectement, comme c'est le cas habituel dans les modèles humains et sociaux. Dans un cas comme dans l'autre, l'effet indirect positif et statistiquement robuste confirme le rôle charnière de l'appropriation dans la transmission entre conditions organisationnelles et pratiques effectives. {{BILAN_H3}}
 
 Weill et Ross [-@weill_it_2004] ont forgé le cadre théorique qui rend ce résultat intelligible. Leur travail sur la gouvernance informatique ne regarde pas d'abord la technologie, il regarde comment une organisation distribue les droits décisionnels autour de la technologie et comment elle organise la reddition de comptes sur ses choix numériques. La pertinence de ce cadre tient à ce qu'il traite le numérique comme un objet politique, c'est-à-dire comme un objet dont la trajectoire dépend de la qualité des règles qui président à son usage. Notre chemin a, qui relie la section F au score G_USE, mesure exactement la capacité d'un environnement organisationnel clair à produire de l'appropriation. Lorsque les rôles sont définis, que la hiérarchie soutient visiblement l'usage, que les règles formelles existent et que le budget est affecté, le score d'appropriation suit. De Haes et Van Grembergen [-@de_haes_exploratory_2009] avaient prolongé cette grille dans une direction utile pour notre cas en montrant que la gouvernance fonctionne mieux lorsque les mécanismes descendants (directives, procédures, indicateurs) coexistent avec des mécanismes ascendants qui laissent aux acteurs de terrain une marge pour reconfigurer les outils. Le cas de l'UMG offre une illustration en creux : en l'absence de mécanismes descendants, la marge ascendante existe de fait mais elle n'est capitalisée par personne.
 
-La conduite du changement au sens de Kotter [-@kotter_leading_1996] fournit une lecture complémentaire centrée sur la dimension temporelle. Une transformation organisationnelle ne tient que si elle construit, dans la durée, une coalition de soutien, une vision partagée, des victoires intermédiaires visibles et un ancrage final dans la culture. Autissier et Moutot [-@autissier_methode_2016] ont francisé ce répertoire et l'ont adapté aux organisations publiques. Appliquée à nos données, cette grille permet de comprendre pourquoi certains services de l'UMG avancent pendant que d'autres stagnent, là où il existe un cadre moyen qui a pris la transformation à son compte et qui produit des petites réussites tangibles, les scores d'appropriation remontent, ailleurs, la demande d'outils se répète sans que personne ne prenne l'initiative de les organiser. Nos entretiens convergent sur ce point. Les services les plus avancés sont ceux où un responsable a assumé le rôle d'animateur de la transformation, sans que ce rôle soit reconnu ni rémunéré par l'institution. La supervision douce offre ici une piste crédible face à l'animation purement hiérarchique [@lede__2020]. On a commence a utiliser Moodle cette annee. Au debut, c'etait difficile, mais en trois mois, l'equipe a pris la main, parce qu'on s'est formes ensemble.
+La conduite du changement au sens de Kotter [-@kotter_leading_1996] fournit une lecture complémentaire centrée sur la dimension temporelle. Une transformation organisationnelle ne tient que si elle construit, dans la durée, une coalition de soutien, une vision partagée, des victoires intermédiaires visibles et un ancrage final dans la culture. Autissier et Moutot [-@autissier_methode_2016] ont francisé ce répertoire et l'ont adapté aux organisations publiques. Appliquée à nos données, cette grille permet de comprendre pourquoi certains services de l'UMG avancent pendant que d'autres stagnent, là où il existe un cadre moyen qui a pris la transformation à son compte et qui produit des petites réussites tangibles, les scores d'appropriation remontent, ailleurs, la demande d'outils se répète sans que personne ne prenne l'initiative de les organiser. Nos entretiens convergent sur ce point. Les services les plus avancés sont ceux où un responsable a assumé le rôle d'animateur de la transformation, sans que ce rôle soit reconnu ni rémunéré par l'institution. La supervision douce offre ici une piste crédible face à l'animation purement hiérarchique [@lede__2020]. {{VERBATIM_3_1}}
 
 Les travaux de Venkatesh et de ses collaborateurs sur le modèle UTAUT [@venkatesh_user_2003 ; @venkatesh_consumer_2012], eux-mêmes héritiers du TAM de Davis [@davis_perceived_1989], rejoignent ce diagnostic par un autre chemin. Le modèle UTAUT pose quatre déterminants de l'intention d'usage et de l'usage effectif : la performance attendue, l'effort attendu, l'influence sociale et les conditions facilitatrices. Notre médiation peut se relire en langage UTAUT : les facteurs organisationnels mesurés par la section F recouvrent ce que Venkatesh appelle les conditions facilitatrices, et le score G_USE opérationnalise l'usage effectif. La relation que nous trouvons confirme la structure du modèle en l'enrichissant d'un constat que Bagozzi [-@bagozzi_legacy_2007] avait appelé de ses voeux : dans les contextes où les conditions facilitatrices sont faibles, leur poids relatif dans l'explication de l'usage augmente. Autrement dit, UTAUT n'est pas invalidé dans un contexte malgache, il est ajusté : ses quatre déterminants gardent leur pertinence mais leur hiérarchie s'inverse par rapport à ce que les études nord-américaines établissent habituellement.
 
@@ -1930,13 +1930,13 @@ L'implication analytique de ce résultat se laisse formuler en deux points. D'ab
 
 Ces trois tests statistiques ne suffiraient cependant pas à fonder une discussion solide s'ils n'étaient pas confrontés aux matériaux qualitatifs. La triangulation a été pensée dès la conception du dispositif, au sens que Fielding et Fielding [-@fielding_linking_1986] donnaient à ce terme : chaque source de données ayant ses biais propres, leur confrontation fournit une vérification mutuelle que l'usage d'une seule source interdit. Creswell et Plano Clark [-@creswell_designing_2017] ont affiné cette méthode pour les recherches mixtes et l'ont décomposée en plusieurs stratégies possibles. Nous avons retenu une intégration séquentielle explicative : les données quantitatives ont d'abord produit la cartographie des pratiques et les tests d'hypothèses, puis les entretiens et les observations ont permis d'expliquer, de nuancer ou de contredire certains résultats. L'intégration finale intervient au moment de l'interprétation et de la rédaction de la discussion. Les convergences renforcent les inférences, les complémentarités en précisent le sens, et les divergences sont conservées comme des informations sur les limites des scores ou sur l'hétérogénéité des situations locales.
 
-La convergence se lit d'abord sur la première hypothèse. L'écart de +0,82 point entre coordination et gestion formelle trouve son équivalent qualitatif dans des verbatims qui décrivent, presque toujours dans les mêmes termes, la coexistence d'un circuit papier pour les actes officiels et d'un circuit numérique parallèle pour le suivi, la communication et l'aide mutuelle entre collègues. Les entretiens confirmaient le primat du pedagogique dans les pratiques quotidiennes L'observation directe a permis de vérifier que ce circuit parallèle n'est pas marginal. Dans un service visité, le cahier de transmission des parapheurs côtoie un groupe de discussion en ligne que tous les agents consultent plus souvent qu'ils ne consultent le cahier. L'écart statistique a donc une contrepartie que l'on peut voir de ses yeux. Les agents jonglaient entre trois applications non interconnectees, avec ressaisie manuelle a chaque etape. Le temps moyen par dossier atteignait le double du temps theorique.
+La convergence se lit d'abord sur la première hypothèse. L'écart de {{DIFF_H1}} point entre coordination et gestion formelle trouve son équivalent qualitatif dans des verbatims qui décrivent, presque toujours dans les mêmes termes, la coexistence d'un circuit papier pour les actes officiels et d'un circuit numérique parallèle pour le suivi, la communication et l'aide mutuelle entre collègues. {{QUALI_H1}} L'observation directe a permis de vérifier que ce circuit parallèle n'est pas marginal. Dans un service visité, le cahier de transmission des parapheurs côtoie un groupe de discussion en ligne que tous les agents consultent plus souvent qu'ils ne consultent le cahier. L'écart statistique a donc une contrepartie que l'on peut voir de ses yeux. {{OBS_1_CONSTAT}}
 
-La convergence sur la deuxième hypothèse est tout aussi nette. Lorsque les entretiens abordent les raisons pour lesquelles le service n'avance pas plus vite sur le numérique, le manque de matériel apparaît rarement en tête des griefs. Ce qui revient, ce sont les incertitudes sur qui décide, l'absence de règles claires, la difficulté à obtenir un soutien hiérarchique sur un projet numérique, le sentiment que personne ne pilote et que la responsabilité de chaque initiative repose sur ceux qui ont le courage de la porter. Les acteurs identifiaient organisation et formation comme leviers principaux L'observation en services corrobore ce discours : là où un leader existe, l'usage progresse ; là où il n'existe pas, le matériel disponible reste inemployé. L'enseignant utilisait Google Meet faute d'acces a un outil institutionnel. La connexion intermittente imposait de repeter plusieurs segments du cours, avec une perte d'attention visible chez les etudiants.
+La convergence sur la deuxième hypothèse est tout aussi nette. Lorsque les entretiens abordent les raisons pour lesquelles le service n'avance pas plus vite sur le numérique, le manque de matériel apparaît rarement en tête des griefs. Ce qui revient, ce sont les incertitudes sur qui décide, l'absence de règles claires, la difficulté à obtenir un soutien hiérarchique sur un projet numérique, le sentiment que personne ne pilote et que la responsabilité de chaque initiative repose sur ceux qui ont le courage de la porter. {{QUALI_H2}} L'observation en services corrobore ce discours : là où un leader existe, l'usage progresse ; là où il n'existe pas, le matériel disponible reste inemployé. {{OBS_2_CONSTAT}}
 
-Sur la troisième hypothèse, la convergence passe par le repérage de ce que nous avons appelé des micro-ilots d'appropriation. Trois services observés présentent un niveau d'appropriation nettement supérieur à la moyenne, et ce sont précisément ceux dans lesquels un cadre intermédiaire a pris à sa charge la formalisation des routines numériques, souvent de manière personnelle, parfois au prix d'une surcharge de travail. Les recits d'appropriation confirmaient la dynamique de transformation progressive L'entretien avec ces cadres fait ressortir une logique identique : ils ont d'abord compris l'outil, puis l'ont partagé avec leurs collègues, puis ont documenté les gestes, puis ont formé les nouveaux arrivants. Cette séquence correspond presque mot pour mot à ce que Kotter décrit dans son modèle en huit étapes, à ceci près qu'aucun de ces cadres n'a jamais lu Kotter. La thèse de l'innovation ordinaire d'Alter trouve là une illustration empirique supplémentaire. Les participants partageaient des documents par courriel en seance, sans outil collaboratif commun. Les decisions etaient consignees a la main, puis ressaisies apres la reunion dans un fichier Excel partage.
+Sur la troisième hypothèse, la convergence passe par le repérage de ce que nous avons appelé des micro-ilots d'appropriation. Trois services observés présentent un niveau d'appropriation nettement supérieur à la moyenne, et ce sont précisément ceux dans lesquels un cadre intermédiaire a pris à sa charge la formalisation des routines numériques, souvent de manière personnelle, parfois au prix d'une surcharge de travail. {{QUALI_H3}} L'entretien avec ces cadres fait ressortir une logique identique : ils ont d'abord compris l'outil, puis l'ont partagé avec leurs collègues, puis ont documenté les gestes, puis ont formé les nouveaux arrivants. Cette séquence correspond presque mot pour mot à ce que Kotter décrit dans son modèle en huit étapes, à ceci près qu'aucun de ces cadres n'a jamais lu Kotter. La thèse de l'innovation ordinaire d'Alter trouve là une illustration empirique supplémentaire. {{OBS_3_CONSTAT}}
 
-La triangulation n'est pas seulement convergente, elle comporte aussi des divergences informatives que nous avons tenu à ne pas lisser. Le questionnaire, par construction, recueille des déclarations, et ces déclarations peuvent être teintées d'une désirabilité sociale bien connue des méthodologues. Les entretiens individuels atténuent ce biais parce que la conversation permet de demander des exemples concrets et de déstabiliser les réponses trop lisses. L'observation directe le corrige davantage encore. Dans deux services, nous avons ainsi constaté que le score déclaré d'usage numérique dépassait nettement l'usage effectivement visible. Ce décalage n'invalide pas les résultats statistiques, il invite à les lire comme une borne supérieure plutôt que comme une mesure parfaite. Les trois hypotheses centrales trouvaient un soutien empirique solide: differenciation pedagogique-administratif (H1), role des facteurs organisationnels et humains (H2) et mediation par l'appropriation (H3). La convergence des resultats quantitatifs et qualitatifs renforcait la validite interne de l'etude.
+La triangulation n'est pas seulement convergente, elle comporte aussi des divergences informatives que nous avons tenu à ne pas lisser. Le questionnaire, par construction, recueille des déclarations, et ces déclarations peuvent être teintées d'une désirabilité sociale bien connue des méthodologues. Les entretiens individuels atténuent ce biais parce que la conversation permet de demander des exemples concrets et de déstabiliser les réponses trop lisses. L'observation directe le corrige davantage encore. Dans deux services, nous avons ainsi constaté que le score déclaré d'usage numérique dépassait nettement l'usage effectivement visible. Ce décalage n'invalide pas les résultats statistiques, il invite à les lire comme une borne supérieure plutôt que comme une mesure parfaite. {{COMMENTAIRE_SYNTHESE}}
 
 Une fois la cohérence interne établie, la discussion doit affronter la question de la comparaison externe. Dans quelle mesure le cas de l'UMG vaut-il comme cas de quelque chose, et ce quelque chose désigne-t-il Madagascar, l'Afrique francophone, les universités publiques du Sud, ou une classe plus étroite encore ? La littérature récente sur la transformation numérique des universités africaines fournit plusieurs points de comparaison utiles. Derrar, dans sa thèse sur l'université algérienne [-@derrar_appropriation_2020], aboutit à un paradoxe voisin du nôtre. Alors que l'infrastructure y est plus fournie qu'à Madagascar, les enseignants algériens peinent tout autant à s'approprier les outils faute d'accompagnement et de sens institutionnel donné à la numérisation. L'analyse de Bouhoreira et Oubbiche sur l'enseignement à distance dans les universités algériennes prolonge ce diagnostic en montrant que les plateformes peuvent être officiellement adoptées sans produire une transformation pédagogique effective lorsque les conditions organisationnelles et techno-pédagogiques ne suivent pas [@bouhoreira_oubbiche_structural_2025]. Le fait que ce même paradoxe se retrouve dans plusieurs contextes très différents renforce la lecture organisationnelle que nous défendons.
 
@@ -1956,7 +1956,7 @@ L'analyse gagne en profondeur lorsqu'on applique à ce troisième étage le mod�
 
 La transformation du métier d'enseignant accompagne ces évolutions et se laisse lire à travers une figure que la littérature francophone a popularisée, celle de l'enseignant chef d'orchestre ou coach, qui ne se contente plus de transmettre des savoirs mais accompagne, oriente et anime des collectifs apprenants [@glady_enseignant_2018]. Cette mutation des postures s'accompagne d'une mutation des attentes étudiantes elles-mêmes, l'étude FNEGE 2018 documentait déjà une saturation perceptible vis-à-vis du cours magistral et un appétit pour des dispositifs d'immersion, de simulation et de mise en situation [@dudezert_boughzala_transformation_2018]. Une projection prospective largement reprise dans les travaux sur l'avenir du travail rappelle aussi que 85 % des emplois de 2030 n'existent pas encore, ce qui invalide toute stratégie de formation calibrée sur des fonctions identifiables a priori et déplace l'objectif vers le développement de compétences transférables et la capacité à apprendre tout au long de la vie [@dell_iftf_next_2017]. Les universités malgaches, et l'UMG en particulier, n'échappent pas à cette double exigence, et leur transformation numérique tirera profit d'une lecture qui articule l'évolution des métiers, l'évolution des attentes étudiantes et l'évolution des outils. Les travaux gabonais sur la formation des enseignants-chercheurs et sur les besoins en formation numérique rappellent que cette mutation ne peut pas être laissée à l'initiative individuelle : elle exige des dispositifs continus combinant formation, ateliers pratiques, mentorat et soutien institutionnel [@bibalou_quentin_formation_2025 ; @mboumba_ngoma_besoins_2025]. Pour les enseignants-chercheurs, cette désynchronisation prend la forme d'un défi d'évaluation inédit. Un cours construit sur une dissertation comme mode d'évaluation perd une partie de son sens lorsque n'importe quelle dissertation peut transiter par un modèle de langage en quelques secondes. L'enseignant se trouve placé devant un triple choix qu'il doit arbitrer seul, faute de cadre institutionnel. Renforcer les modalités de contrôle synchrone et orales, accepter l'IA comme outil d'aide et reconfigurer les consignes en conséquence, ou maintenir les modalités existantes en feignant d'ignorer le phénomène. Les trois choix modifient silencieusement les processus métier, ce qui accentue encore la rupture d'alignement avec la stratégie institutionnelle qui, elle, n'a pas changé. Le défi prend une dimension supplémentaire dès lors que l'on tient compte de la fiabilité limitée des sorties produites par les grands modèles de langage, dont la nature probabiliste produit régulièrement des contenus statistiquement plausibles mais factuellement faux, ce que la littérature désigne par le terme d'hallucination [@bender_dangers_2021 ; @weidinger_taxonomy_2022]. Les outils de détection automatique de textes générés (Turnitin AI, GPTZero, Originality.ai) ne fournissent pas une réponse fiable à ce problème, leur taux de faux positifs pénalisant des étudiants qui ont rédigé eux-mêmes leurs travaux [@perkins_detection_2024]. Une régulation académique de l'IAG adaptée aux pratiques observées devrait dès lors articuler trois volets, l'élaboration de chartes d'usage explicites pour les enseignants et pour les étudiants [@unesco_guidance_2023 ; @sabzalieva_chatgpt_2023], la formation à un usage critique et déclaré des outils plutôt que la prohibition pure [@mhlanga_open_2023], et la révision des modalités d'évaluation pour intégrer cette nouvelle donne sans confondre détection automatique et jugement académique [@cotton_chatting_2024 ; @perkins_academic_2023]. L'IA devient alors un facteur d'accélération du désalignement institutionnel. Elle ne crée pas la rupture entre orientations institutionnelles et pratiques de terrain, elle comprime dans un intervalle de quelques mois un désalignement que la gestion papier avait dilué sur plusieurs décennies. Le diagnostic vaut pour l'enseignement supérieur africain dans son ensemble : une opportunité de renforcement de la formation et de la gestion universitaires peut se retourner en facteur d'aggravation du *design-reality gap* tant que la gouvernance tarde à se saisir du sujet [@huet_intelligence_2024]. L'Union européenne fournit avec son règlement de 2024 un précédent réglementaire dont l'esprit, sinon la lettre, peut inspirer les politiques universitaires malgaches, une catégorisation des usages par niveau de risque et une obligation de transparence sur les systèmes mobilisés [@european_parliament_regulation_2024]. Le ministère malgache de l'Enseignement Supérieur a, de son côté, publié en 2026 une note d'alerte officielle qui reconnaît la diffusion massive de l'IA générative dans les travaux académiques et invite les établissements à mettre en place des dispositions internes en attendant un cadre réglementaire national [@mesupres_note_alerte_2026]. Cette note conforte rétrospectivement l'analyse présentée ici, le décalage gouvernance-terrain documenté à l'UMG correspond précisément au phénomène que le ministère désigne comme un risque pour l'authenticité des travaux et la crédibilité des diplômes, et les recommandations qu'elle formule (politique institutionnelle, contrôle d'originalité, vérification avant soutenance, sensibilisation à l'intégrité scientifique) recoupent point par point les trois volets d'une régulation académique de l'IAG adaptée aux pratiques observées.
 
-Ces spécificités sont de trois ordres. Les contraintes matérielles malgaches pèsent plus lourd que dans la plupart des cas comparables. Le score 2,04 sur l'alimentation électrique et le score 2,33 sur la connexion internet mesurent une précarité que les études maghrébines ou ouest-africaines récentes ne connaissent pas au même degré. Quand le courant coupe, on perd la moitie de la journee. C'est le frein principal, avant meme la competence ou l'outil. La fragmentation institutionnelle entre le ministère de l'Enseignement supérieur, la présidence d'université et les composantes de l'établissement produit ensuite une diffusion lente et parfois contradictoire des décisions numériques. Enfin, le coût relatif de l'accès aux outils numériques, rapporté au pouvoir d'achat du personnel universitaire, continue de freiner une partie des usages que d'autres contextes francophones considèrent comme acquis. Ces trois contraintes n'invalident pas nos résultats, elles en modulent la portée : ce que nous décrivons est un cas limite sur lequel les principes théoriques se vérifient avec encore plus d'acuité qu'ailleurs.
+Ces spécificités sont de trois ordres. Les contraintes matérielles malgaches pèsent plus lourd que dans la plupart des cas comparables. Le score {{B5_MOY}} sur l'alimentation électrique et le score {{B2_MOY}} sur la connexion internet mesurent une précarité que les études maghrébines ou ouest-africaines récentes ne connaissent pas au même degré. {{VERBATIM_2_3}} La fragmentation institutionnelle entre le ministère de l'Enseignement supérieur, la présidence d'université et les composantes de l'établissement produit ensuite une diffusion lente et parfois contradictoire des décisions numériques. Enfin, le coût relatif de l'accès aux outils numériques, rapporté au pouvoir d'achat du personnel universitaire, continue de freiner une partie des usages que d'autres contextes francophones considèrent comme acquis. Ces trois contraintes n'invalident pas nos résultats, elles en modulent la portée : ce que nous décrivons est un cas limite sur lequel les principes théoriques se vérifient avec encore plus d'acuité qu'ailleurs.
 
 Au-delà de la spécificité contextuelle, la thèse apporte plusieurs éléments à la discussion théorique sur la transformation numérique universitaire. Le premier apport tient à l'articulation explicite de quatre cadres théoriques qui sont le plus souvent mobilisés séparément. Le TAM et l'UTAUT [@davis_perceived_1989 ; @venkatesh_user_2003] s'attachent au niveau individuel. Leur objet est clair : identifier les déterminants psychologiques et ergonomiques de l'acceptation, puis de l'usage, par une personne donnée dans son environnement de travail. Les travaux d'Orlikowski et de De Vaujany [@orlikowski_using_2000 ; @de_vaujany_conception_2005] changent d'échelle et saisissent le niveau des pratiques collectives, là où les outils se reconfigurent au contact des routines réelles et parfois contre elles. Weill et Ross, prolongés par De Haes [@weill_it_2004 ; @de_haes_exploratory_2009], travaillent à un troisième niveau : la gouvernance institutionnelle. Un quatrième niveau manque à l'appel tant que l'on s'en tient à la littérature nord-américaine et européenne, celui des environnements à ressources limitées que les études africaines de Nfuka et Rusu ou de Bayaga [@nfuka_critical_2010 ; @bayaga_ramifications_2024] ont entrepris de documenter. Notre dispositif empirique, articulé autour d'un modèle de médiation testé statistiquement, combine ces quatre niveaux dans un même cadre explicatif. Peu d'études à notre connaissance ont tenté cette intégration dans un contexte africain francophone.
 
@@ -1980,13 +1980,13 @@ La quatrième lacune portait sur la contextualisation des modèles. Nos résulta
 
 Enfin, l'intégration de références stratégiques majeures permet de mieux situer l'apport de la thèse dans le champ général de la transformation numérique. Les travaux de Matt, Hess, Benlian et Wiesböck sur la formulation d'une stratégie de transformation numérique, ceux de Kane et al. sur la maturité numérique pilotée par la stratégie, et l'agenda multidisciplinaire proposé par Verhoef et al. confirment que la transformation ne peut pas être réduite à l'équipement ni à l'adoption d'un outil isolé [@matt_options_2016 ; @kane_strategy_2015 ; @verhoef_digital_2021]. Notre contribution consiste à transposer cette exigence stratégique dans un terrain universitaire malgache où la stratégie n'est pas seulement un choix de positionnement, mais une condition de coordination entre pratiques pédagogiques et procédures administratives.
 
-Ces apports théoriques s'accompagnent d'apports méthodologiques et pratiques. Sur le plan méthodologique, la thèse propose un dispositif mixte systématique dans un contexte universitaire malgache où les études disponibles sont le plus souvent soit purement descriptives soit purement qualitatives. L'articulation d'un questionnaire à échelle de Likert, validé par des indices de fiabilité satisfaisants (0,82, 0,85, 0,79, 0,78, 0,81, 0,87 et 0,76 pour les sept échelles), d'un corpus d'entretiens semi-directifs et de plusieurs séquences d'observation directe constitue un protocole reproductible que d'autres équipes pourront mobiliser. La mise à disposition, dans les annexes de la thèse, du questionnaire complet, du guide d'entretien, de la grille d'observation et du codebook des variables rend cette reproductibilité effective. Un chercheur malgache qui voudrait appliquer le même dispositif à Antananarivo, à Toamasina, à Fianarantsoa, à Toliara ou à Antsiranana disposera de tous les éléments nécessaires.
+Ces apports théoriques s'accompagnent d'apports méthodologiques et pratiques. Sur le plan méthodologique, la thèse propose un dispositif mixte systématique dans un contexte universitaire malgache où les études disponibles sont le plus souvent soit purement descriptives soit purement qualitatives. L'articulation d'un questionnaire à échelle de Likert, validé par des indices de fiabilité satisfaisants ({{ALPHA_B}}, {{ALPHA_C}}, {{ALPHA_D}}, {{ALPHA_E}}, {{ALPHA_F}}, {{ALPHA_G}} et {{ALPHA_I}} pour les sept échelles), d'un corpus d'entretiens semi-directifs et de plusieurs séquences d'observation directe constitue un protocole reproductible que d'autres équipes pourront mobiliser. La mise à disposition, dans les annexes de la thèse, du questionnaire complet, du guide d'entretien, de la grille d'observation et du codebook des variables rend cette reproductibilité effective. Un chercheur malgache qui voudrait appliquer le même dispositif à Antananarivo, à Toamasina, à Fianarantsoa, à Toliara ou à Antsiranana disposera de tous les éléments nécessaires.
 
-Sur le plan pratique, la thèse fournit une cartographie hiérarchisée des besoins tels que les acteurs eux-mêmes les classent. La question H de notre questionnaire demandait aux répondants de ranger six besoins de transformation numérique par ordre de priorité. Le premier rang revient à Equipements avec une moyenne de 3,35, le deuxième à Accompagnement avec 3,42, le troisième à Systeme integre avec 3,45, le quatrième à Formation, le cinquième à 3,49 et le sixième à Internet fiable. Cette hiérarchie ne sort pas d'un raisonnement théorique, elle sort des perceptions croisées de plus de deux cents agents et enseignants. Elle ne prescrit pas les décisions à prendre ; elle offre une base empirique pour discuter les priorités pédagogiques et administratives avec la direction de l'université et les partenaires institutionnels concernés par la transformation numérique de l'enseignement supérieur malgache. La cartographie des besoins croisait la frequence d'expression et la priorite percue. Trois zones se degagaient: zone haute (formation continue, politique numerique, accompagnement), zone moyenne (equipement, support technique, IA generative) et zone periphérique (archivage, interoperabilite). La zone haute concentrait plus des deux tiers des mentions prioritaires.
+Sur le plan pratique, la thèse fournit une cartographie hiérarchisée des besoins tels que les acteurs eux-mêmes les classent. La question H de notre questionnaire demandait aux répondants de ranger six besoins de transformation numérique par ordre de priorité. Le premier rang revient à {{H_R1}} avec une moyenne de {{H_R1_MOY}}, le deuxième à {{H_R2}} avec {{H_R2_MOY}}, le troisième à {{H_R3}} avec {{H_R3_MOY}}, le quatrième à {{H_R4}}, le cinquième à {{H_R4_MOY}} et le sixième à {{H_R6}}. Cette hiérarchie ne sort pas d'un raisonnement théorique, elle sort des perceptions croisées de plus de deux cents agents et enseignants. Elle ne prescrit pas les décisions à prendre ; elle offre une base empirique pour discuter les priorités pédagogiques et administratives avec la direction de l'université et les partenaires institutionnels concernés par la transformation numérique de l'enseignement supérieur malgache. {{CARTOGRAPHIE_BESOINS}}
 
 Le travail propose également une lecture organisationnelle de ce que l'on appelle habituellement la fracture numérique. La fracture numérique, dans la littérature grand public et dans les rapports de politique publique, désigne presque toujours un déficit d'accès au matériel ou aux réseaux. Nos résultats montrent que cette définition est insuffisante pour rendre compte du cas malgache. La fracture qui bloque la transformation de l'UMG n'est pas d'abord une fracture matérielle, elle est une fracture organisationnelle entre des agents qui bricolent et une institution qui ne les suit pas. Cette reformulation invite à évaluer les projets de coopération non seulement par les équipements livrés, mais aussi par leur capacité à soutenir les pratiques de cours, de scolarité et de coordination entre services.
 
-La valeur pratique de ces résultats repose sur leur honnêteté, c'est-à-dire sur la reconnaissance claire des limites du travail. La première limite est celle de l'échantillon. Nous avons recueilli 200 questionnaires exploitables, ce qui donne une puissance statistique suffisante pour les tests que nous avons effectués mais qui reste modeste au regard de certaines études comparables. La représentativité par catégorie de personnel n'est pas parfaite : certains services sont sur-représentés parce que le taux de réponse y a été plus élevé, les responsables sont volontairement plus visibles dans l'échantillon afin de documenter les processus institutionnels, et les étudiants restent sous-représentés au regard de leur poids réel dans l'université. Les analyses pondérées permettent de tester la sensibilité des résultats à cette structure d'échantillon, mais elles ne transforment pas une enquête stratifiée non proportionnelle en sondage parfaitement représentatif. Les conclusions valent donc pour une population qui ressemble à celle que nous avons effectivement interrogée, et leur extension à l'ensemble des universités malgaches suppose une prudence méthodologique.
+La valeur pratique de ces résultats repose sur leur honnêteté, c'est-à-dire sur la reconnaissance claire des limites du travail. La première limite est celle de l'échantillon. Nous avons recueilli {{N_VALIDE}} questionnaires exploitables, ce qui donne une puissance statistique suffisante pour les tests que nous avons effectués mais qui reste modeste au regard de certaines études comparables. La représentativité par catégorie de personnel n'est pas parfaite : certains services sont sur-représentés parce que le taux de réponse y a été plus élevé, les responsables sont volontairement plus visibles dans l'échantillon afin de documenter les processus institutionnels, et les étudiants restent sous-représentés au regard de leur poids réel dans l'université. Les analyses pondérées permettent de tester la sensibilité des résultats à cette structure d'échantillon, mais elles ne transforment pas une enquête stratifiée non proportionnelle en sondage parfaitement représentatif. Les conclusions valent donc pour une population qui ressemble à celle que nous avons effectivement interrogée, et leur extension à l'ensemble des universités malgaches suppose une prudence méthodologique.
 
 La deuxième limite tient au périmètre de l'étude. Le coeur du dispositif porte sur l'UMG, avec seulement cinq universités retenues comme cadrage externe. Ce cadrage n'est pas représentatif de l'ensemble des établissements malgaches et ne constitue pas une étude de cas multiple. Nos résultats valent d'abord pour une université régionale à effectif moyen, inscrite dans un contexte post-LMD et disposant d'une structuration administrative classique. Ils ne se transposent pas mécaniquement à une très grande université comme Antananarivo, ni à des établissements plus petits ou plus récents dont les configurations sont différentes.
 
@@ -2028,7 +2028,7 @@ Les implications pratiques pour les pratiques pédagogiques et administratives p
 
 Les propositions qui découlent de ce travail s'appuient d'abord sur les résultats empiriques de l'enquête. Elles ne visent pas à importer un modèle complet de transformation numérique, mais à identifier les conditions qui permettraient de consolider les pratiques déjà observées. Leur équilibre reprend celui de la thèse : la priorité porte sur les pratiques pédagogiques, notamment la préparation des cours, le suivi des étudiants, la circulation des supports, l'évaluation et la gestion des notes ; l'analyse administrative intervient ensuite comme condition de fiabilité des inscriptions, des dossiers, des emplois du temps, des actes de scolarité et de la coordination entre services. La littérature récente sur la transformation numérique universitaire permet de situer ces propositions, mais elle ne remplace pas les données produites à l'UMG [@dudezert_boughzala_transformation_2018 ; @mocquet_gouvernance_nodate ; @mocquet_design_organisationnel_du_nu_2015 ; @hamdani_transformation_nodate]. Quatre axes structurent donc les implications : l'observation régulière des pratiques, l'appui numérique de proximité, l'expérimentation progressive des procédures, et la reconnaissance des compétences.
 
-Le premier axe porte sur l'observation régulière des pratiques numériques. Les résultats présentés dans les chapitres précédents fournissent un état des lieux à un instant donné, mais les usages évoluent avec les semestres, les équipes pédagogiques, les contraintes de calendrier et les changements de procédures. Un suivi annuel, construit sur l'instrument validé dans cette thèse, permettrait de mesurer les sept dimensions déjà testées (0,82, 0,85, 0,79, 0,78, 0,81, 0,87 et 0,76 pour les sept échelles). Ce suivi devrait garder une priorité pédagogique : usages des plateformes, circulation des supports, suivi des étudiants, évaluation, gestion des notes et coordination avec les scolarités. Il devrait aussi inclure les processus administratifs qui conditionnent ces pratiques, notamment les inscriptions, les dossiers étudiants, les emplois du temps et la circulation des actes. L'enjeu n'est pas de produire un tableau de bord supplémentaire, mais de rendre observables les écarts entre pratiques déclarées, pratiques observées et procédures formelles.
+Le premier axe porte sur l'observation régulière des pratiques numériques. Les résultats présentés dans les chapitres précédents fournissent un état des lieux à un instant donné, mais les usages évoluent avec les semestres, les équipes pédagogiques, les contraintes de calendrier et les changements de procédures. Un suivi annuel, construit sur l'instrument validé dans cette thèse, permettrait de mesurer les sept dimensions déjà testées ({{ALPHA_B}}, {{ALPHA_C}}, {{ALPHA_D}}, {{ALPHA_E}}, {{ALPHA_F}}, {{ALPHA_G}} et {{ALPHA_I}} pour les sept échelles). Ce suivi devrait garder une priorité pédagogique : usages des plateformes, circulation des supports, suivi des étudiants, évaluation, gestion des notes et coordination avec les scolarités. Il devrait aussi inclure les processus administratifs qui conditionnent ces pratiques, notamment les inscriptions, les dossiers étudiants, les emplois du temps et la circulation des actes. L'enjeu n'est pas de produire un tableau de bord supplémentaire, mais de rendre observables les écarts entre pratiques déclarées, pratiques observées et procédures formelles.
 
 Le deuxième axe porte sur l'appui numérique de proximité. La distance entre le pôle administratif de Mahajanga Be, installé au bâtiment Kakal, et le campus d'Ambondrona rend fragile un modèle où toutes les demandes remontent à la Direction TIC centrale. Les résultats suggèrent l'intérêt de référents numériques de proximité dans les établissements et les grands services, y compris le COUM et le SGRH. Leur rôle ne serait pas de remplacer la Direction TIC, mais d'aider les enseignants et les agents dans les gestes courants, de documenter les incidents, de repérer les besoins récurrents et de faire circuler les informations entre les services. La Direction TIC pourrait alors se concentrer sur les questions qui exigent une coordination centrale : sécurité des données, interopérabilité des bases, sauvegardes, droits d'accès et protection des informations pédagogiques et administratives. La numérisation des données devrait en particulier s'accompagner d'une politique de sécurité explicite, de droits d'accès maîtrisés, de sauvegardes régulières et d'une sensibilisation du personnel, points que l'étude de l'ISP Mbandaka identifie comme des conditions minimales de crédibilité académique et de résilience institutionnelle [@mputshu_bonyoma_importance_2026].
 
@@ -2046,7 +2046,7 @@ Il devient possible, une fois l'enquête achevée, de revenir à la question de 
 
 ## Synthèse des résultats principaux
 
-La première réponse est empirique, et elle porte sur ce qui existe à l'UMG aujourd'hui plutôt que sur ce qui devrait y exister selon les cadres normatifs. L'enquête montre que la transformation numérique n'est ni absente ni aboutie, elle est inégalement distribuée entre les services et partiellement invisible dans les chiffres officiels. L'écart entre gestion pédagogique et gestion administrative, mesuré par un test t apparié significatif à < 0,001, correspond à une réalité que l'observation directe confirme dans les couloirs et dans les bureaux visités. La coordination quotidienne a déjà migré, pour une large part, vers des outils numériques standards que les agents se sont appropriés sans attendre un plan institutionnel : groupes de discussion en ligne, tableurs partagés, messagerie électronique, documents collaboratifs gratuits. Les actes formels de gestion, eux, continuent de passer par des circuits papier plus lents et parfois redondants, avec des notes qui sont saisies deux ou trois fois dans des fichiers différents parce que personne ne fait confiance à la version numérique. Ce décalage n'est pas un retard au sens étymologique du terme, c'est une configuration particulière qui juxtapose deux régimes de pratiques dans les mêmes services et parfois sur les mêmes bureaux. Les données quantitatives et qualitatives convergent sur ce point avec une netteté qui n'a pas été obtenue par hasard. Elle tient au dispositif mixte, qui permet d'accompagner les chiffres d'une vérification par l'observation et par l'entretien, et réciproquement. Un questionnaire seul aurait produit des moyennes déclaratives que le lecteur extérieur aurait eu du mal à situer. Une enquête qualitative seule aurait produit des récits riches mais sans base numérique pour en discuter la portée. La combinaison des deux sources donne à la description empirique une solidité que ni l'une ni l'autre n'aurait atteinte seule, et cette solidité est le préalable de tout ce qui suit.
+La première réponse est empirique, et elle porte sur ce qui existe à l'UMG aujourd'hui plutôt que sur ce qui devrait y exister selon les cadres normatifs. L'enquête montre que la transformation numérique n'est ni absente ni aboutie, elle est inégalement distribuée entre les services et partiellement invisible dans les chiffres officiels. L'écart entre gestion pédagogique et gestion administrative, mesuré par un test t apparié significatif à {{P_H1}}, correspond à une réalité que l'observation directe confirme dans les couloirs et dans les bureaux visités. La coordination quotidienne a déjà migré, pour une large part, vers des outils numériques standards que les agents se sont appropriés sans attendre un plan institutionnel : groupes de discussion en ligne, tableurs partagés, messagerie électronique, documents collaboratifs gratuits. Les actes formels de gestion, eux, continuent de passer par des circuits papier plus lents et parfois redondants, avec des notes qui sont saisies deux ou trois fois dans des fichiers différents parce que personne ne fait confiance à la version numérique. Ce décalage n'est pas un retard au sens étymologique du terme, c'est une configuration particulière qui juxtapose deux régimes de pratiques dans les mêmes services et parfois sur les mêmes bureaux. Les données quantitatives et qualitatives convergent sur ce point avec une netteté qui n'a pas été obtenue par hasard. Elle tient au dispositif mixte, qui permet d'accompagner les chiffres d'une vérification par l'observation et par l'entretien, et réciproquement. Un questionnaire seul aurait produit des moyennes déclaratives que le lecteur extérieur aurait eu du mal à situer. Une enquête qualitative seule aurait produit des récits riches mais sans base numérique pour en discuter la portée. La combinaison des deux sources donne à la description empirique une solidité que ni l'une ni l'autre n'aurait atteinte seule, et cette solidité est le préalable de tout ce qui suit.
 
 La deuxième réponse est explicative, et elle porte sur ce qui rend compte des différences observées entre services. Elles ne se réduisent pas à l'équipement : l'infrastructure et les compétences expliquent une part importante des pratiques, tandis que le soutien hiérarchique, les responsabilités, les règles formelles d'usage et les conditions organisationnelles apportent une contribution additionnelle dont l'ampleur doit être jugée au regard du seuil fixé pour H2. Cette affirmation repose sur une régression hiérarchique où les blocs successifs permettent de distinguer ce qui relève de la dotation matérielle, des compétences individuelles et de l'environnement organisationnel. H2 est pleinement confirmée seulement si le gain cumulé des blocs humain et organisationnel postérieurs à l'infrastructure atteint ΔR² ≥ 0,10 avec un changement significatif ; en dessous de ce seuil, elle doit être lue comme partiellement validée ou non confirmée selon la cohérence des résultats. Le cadre réglementaire intervient dans l'interprétation triangulée, non comme score statistique autonome. Sa portée vient de ce qu'elle déplace la lecture dominante dans les rapports de politique publique malgaches, où le retard numérique est presque toujours présenté comme un problème d'équipement à résoudre par des acquisitions supplémentaires. Nos chiffres invitent à lire ce retard autrement : comme un problème d'articulation entre équipement, compétences, règles claires, soutien hiérarchique explicite, budgets dédiés aux activités numériques et animation locale des chantiers de transformation. La thèse ne transforme pas ce résultat en arbitrage budgétaire ; elle montre seulement que les pratiques pédagogiques et administratives ne progressent pas mécaniquement avec l'équipement lorsque les conditions de coordination restent incertaines.
 
@@ -2068,11 +2068,11 @@ Un quatrième apport théorique nuance l'applicabilité d'UTAUT dans les context
 
 L'apport méthodologique réside dans le protocole mixte, dont les composantes sont reproductibles par une équipe qui voudrait appliquer le même dispositif à une autre université malgache ou à un autre établissement de l'océan Indien occidental. Les annexes de la thèse mettent à disposition le questionnaire complet avec ses sept échelles et ses dix-neuf items, le guide d'entretien semi-directif, la grille d'observation des services, le codebook des variables et la syntaxe d'analyse statistique. Un chercheur qui voudrait conduire la même enquête à Antananarivo, à Toamasina, à Fianarantsoa, à Toliara ou à Antsiranana disposerait d'un protocole comparable. La reproductibilité a ici une valeur scientifique et comparative : elle permettrait de construire progressivement une cartographie nationale des pratiques numériques pédagogiques et administratives, qui n'existe pas à ce jour. La thèse n'a pas pu conduire cette extension elle-même, pour des raisons de temps et de ressources, mais elle fournit des instruments que d'autres travaux pourront reprendre.
 
-Les apports pratiques tiennent d'abord à une cartographie hiérarchisée des besoins, construite à partir des classements fournis par les répondants à la question H du questionnaire et destinée à éclairer les arbitrages institutionnels. Ils tiennent ensuite à la distinction, rendue visible par les chiffres, entre les services déjà engagés dans une dynamique d'appropriation et ceux qui n'ont pas encore commencé, distinction qui aide à comprendre la coexistence de routines numériques stabilisées et d'arrangements papier persistants. Ils tiennent enfin à la reformulation de la fracture numérique dans des termes organisationnels plutôt que matériels, reformulation détaillée au chapitre 13 et qui invite à examiner la coordination, les règles et la reconnaissance des compétences avant de conclure à un simple manque d'équipement.
+Trois apports pratiques se dégagent de l'enquête. Une cartographie hiérarchisée des besoins, construite à partir des classements fournis par les répondants à la question H du questionnaire, vise à éclairer les arbitrages institutionnels. Une distinction, rendue visible par les chiffres, entre les services déjà engagés dans une dynamique d'appropriation et ceux qui n'ont pas encore commencé permet aussi de comprendre la coexistence de routines numériques stabilisées et d'arrangements papier persistants. La reformulation de la fracture numérique dans des termes organisationnels plutôt que matériels, détaillée au chapitre 13, complète ces deux contributions en invitant à examiner la coordination, les règles et la reconnaissance des compétences avant de conclure à un simple manque d'équipement.
 
 ## Portée, robustesse et limites de l'étude
 
-Le travail comporte des limites que la quatrième partie a discutées en détail. Il serait inutile de les répéter ici, mais il est utile d'en rappeler les contours pour que le lecteur sache précisément ce que la thèse permet et n'autorise pas. L'échantillon de 200 questionnaires exploitables donne une puissance statistique suffisante pour les tests effectués, mais il reste modeste au regard de certaines études comparables et sa représentativité par catégorie de personnel n'est pas parfaite. La surreprésentation des responsables et la sous-représentation relative des étudiants ont été traitées par analyses pondérées et non pondérées, mais elles limitent malgré tout la généralisation des résultats à l'ensemble de la communauté universitaire. Le périmètre se concentre sur l'UMG, avec cinq universités retenues comme cadrage externe, et cette restriction interdit de transposer mécaniquement les résultats à l'ensemble des établissements malgaches. Ce cadrage aide à situer Mahajanga, mais il ne constitue pas un échantillon autonome assez robuste pour des inférences par établissement. La nature transversale de l'étude mesure un état à un instant donné sans suivre l'évolution des pratiques dans le temps, ce qui limite les conclusions causales que la médiation ne peut qu'inférer. La nature déclarative des scores de pratiques introduit un biais de désirabilité sociale que l'observation directe a permis d'atténuer sans le supprimer. Les échelles de Likert rédigées en français académique ne sont pas comprises de la même manière par tous les répondants, et ce biais de compréhension se cumule avec le précédent. L'analyse de médiation a été conduite sur un modèle simple à un seul médiateur, là où un modèle multiple affinerait l'analyse. La thèse ne prend pas position sur les choix d'équipement du ministère ni sur les programmes de coopération en cours, et cette retenue volontaire limite la portée du propos tant que les implications pratiques ne sont pas lues comme des pistes issues des résultats, et non comme un programme institutionnel. La position du chercheur, enfin, donne un accès au terrain que peu de chercheurs extérieurs pourraient obtenir, mais elle introduit un biais d'immersion que nous avons tenu à expliciter et à contrôler. Aucune de ces limites ne disqualifie les résultats, elles tracent la silhouette d'un agenda de recherche que la thèse appelle sans pouvoir le conduire à son terme.
+Le travail comporte des limites que la quatrième partie a discutées en détail. Il serait inutile de les répéter ici, mais il est utile d'en rappeler les contours pour que le lecteur sache précisément ce que la thèse permet et n'autorise pas. L'échantillon de {{N_VALIDE}} questionnaires exploitables donne une puissance statistique suffisante pour les tests effectués, mais il reste modeste au regard de certaines études comparables et sa représentativité par catégorie de personnel n'est pas parfaite. La surreprésentation des responsables et la sous-représentation relative des étudiants ont été traitées par analyses pondérées et non pondérées, mais elles limitent malgré tout la généralisation des résultats à l'ensemble de la communauté universitaire. Le périmètre se concentre sur l'UMG, avec cinq universités retenues comme cadrage externe, et cette restriction interdit de transposer mécaniquement les résultats à l'ensemble des établissements malgaches. Ce cadrage aide à situer Mahajanga, mais il ne constitue pas un échantillon autonome assez robuste pour des inférences par établissement. La nature transversale de l'étude mesure un état à un instant donné sans suivre l'évolution des pratiques dans le temps, ce qui limite les conclusions causales que la médiation ne peut qu'inférer. La nature déclarative des scores de pratiques introduit un biais de désirabilité sociale que l'observation directe a permis d'atténuer sans le supprimer. Les échelles de Likert rédigées en français académique ne sont pas comprises de la même manière par tous les répondants, et ce biais de compréhension se cumule avec le précédent. L'analyse de médiation a été conduite sur un modèle simple à un seul médiateur, là où un modèle multiple affinerait l'analyse. La thèse ne prend pas position sur les choix d'équipement du ministère ni sur les programmes de coopération en cours, et cette retenue volontaire limite la portée du propos tant que les implications pratiques ne sont pas lues comme des pistes issues des résultats, et non comme un programme institutionnel. La position du chercheur, enfin, donne un accès au terrain que peu de chercheurs extérieurs pourraient obtenir, mais elle introduit un biais d'immersion que nous avons tenu à expliciter et à contrôler. Aucune de ces limites ne disqualifie les résultats, elles tracent la silhouette d'un agenda de recherche que la thèse appelle sans pouvoir le conduire à son terme.
 
 ## Prolongements de la recherche
 
@@ -2098,7 +2098,7 @@ Un mot enfin sur le dialogue entre recherche et action qui traverse tout ce trav
 
 Il revient maintenant aux lecteurs de ce travail, et plus encore à celles et ceux qui décideront des orientations numériques de l'enseignement supérieur malgache, de transformer ou non ces résultats en arbitrages institutionnels. La recherche ne décide pas à la place des responsables universitaires, mais elle peut rendre visibles les mécanismes que les routines masquent, documenter les écarts entre discours et pratiques, et fournir des repères pour agir sans réduire la transformation numérique à une simple question d'équipement. Si une enquête ultérieure menée à l'UMG ou dans une autre université malgache montre que l'appropriation progresse parce que la gouvernance a été clarifiée, que le support de proximité a été installé et que les pratiques ont été évaluées régulièrement, cette thèse aura trouvé son prolongement naturel. À défaut, elle restera comme une description située de ce qu'une université publique malgache vivait au milieu des années deux mille vingt, au moment où le numérique cessait d'être un chantier périphérique pour devenir une question de gouvernance, de qualité et de souveraineté.
 
-La portée du travail s'inscrit dans une trajectoire nationale plus large, documentée par le diagnostic de préparation numérique [@pnud_madagascar_madagascar_2024] et par les indicateurs sectoriels [@mesupres_l_enseignement_superieur_et_2022]. La portée théorique reste prudente, la lecture par la gouvernance et l'appropriation [@mocquet_gouvernance_nodate ; @rafanomezantsoa_conceptions_de_l_enseignemen_2024] privilégie l'éclairage d'un cas plutôt que la généralisation. Les limites tiennent à la diversité des contextes universitaires malgaches et à la pluralité des trajectoires de transformation déjà documentées [@gkrimpizi_barriers_to_digital_transfor_2022 ; @fernandez_digital_transformation_initi_2023]. Une suite naturelle de ce travail consisterait à élargir l'enquête à d'autres universités publiques pour produire une typologie de trajectoires.
+La portée du travail s'inscrit dans une trajectoire nationale plus large, documentée par le diagnostic de préparation numérique [@pnud_madagascar_madagascar_2024] et par les indicateurs sectoriels [@mesupres_l_enseignement_superieur_et_2022]. La portée théorique reste prudente, la lecture par la gouvernance et l'appropriation [@mocquet_gouvernance_nodate ; @rafanomezantsoa_conceptions_de_l_enseignemen_2024] privilégie l'éclairage d'un cas plutôt que la généralisation. Les limites tiennent à la diversité des contextes universitaires malgaches et à la pluralité des trajectoires de transformation déjà documentées [@gkrimpizi_barriers_to_digital_transfor_2022 ; @fernandez_digital_transformation_initi_2023]. Une suite naturelle serait d'élargir l'enquête aux autres universités publiques malgaches.
 
 ## Ouverture
 
