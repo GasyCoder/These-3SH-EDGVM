@@ -1,8 +1,8 @@
-# Audit anti-IA : 01_chapitre1_etat_art.md
+# Audit anti-IA : manuscript/01_chapitre1_etat_art.md
 **Mode** : detect
 
 **Score IA** : 0/100 
 (Faible risque de détection IA)
 
-**Mots analysés** : 3458
+**Mots analysés** : 3523
 **Problèmes détectés** : 0

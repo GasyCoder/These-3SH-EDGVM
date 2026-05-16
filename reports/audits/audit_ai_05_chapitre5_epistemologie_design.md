@@ -1,8 +1,8 @@
-# Audit anti-IA : 05_chapitre5_epistemologie_design.md
+# Audit anti-IA : manuscript/05_chapitre5_epistemologie_design.md
 **Mode** : detect
 
 **Score IA** : 0/100 
 (Faible risque de détection IA)
 
-**Mots analysés** : 1811
+**Mots analysés** : 2280
 **Problèmes détectés** : 0

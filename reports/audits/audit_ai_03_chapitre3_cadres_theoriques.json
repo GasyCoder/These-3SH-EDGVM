@@ -1,16 +1,25 @@
 {
-  "score": 1,
-  "word_count": 2944,
-  "findings_count": 1,
+  "score": 2,
+  "word_count": 3453,
+  "findings_count": 2,
   "findings": [
     {
       "rule_id": "STAT_monotone_sequence",
       "category": "structure_stat",
       "severity": "medium",
-      "match": "Phrases 40-44: longueurs [22, 27, 25, 30, 25]",
+      "match": "Phrases 53-57: longueurs [22, 27, 25, 30, 25]",
       "line": 0,
       "context": "Séquence de 5 phrases de longueur quasi identique",
       "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
+    },
+    {
+      "rule_id": "C05_au_coeur",
+      "category": "metaphores",
+      "severity": "medium",
+      "match": "au cœur de",
+      "line": 31,
+      "context": "...en [-@de_haes_exploratory_2009] placent au cœur de la gouvernance des systèmes d'informati...",
+      "suggestion": "Métaphore surutilisée par les IA. Reformuler : 'central dans', 'essentiel pour'"
     }
   ]
 }
