@@ -1,13 +1,13 @@
 {
   "score": 0,
-  "word_count": 51882,
+  "word_count": 51870,
   "findings_count": 1,
   "findings": [
     {
       "rule_id": "STAT_monotone_sequence",
       "category": "structure_stat",
       "severity": "medium",
-      "match": "Phrases 645-649: longueurs [30, 29, 21, 25, 26]",
+      "match": "Phrases 710-714: longueurs [23, 25, 25, 24, 18]",
       "line": 0,
       "context": "Séquence de 5 phrases de longueur quasi identique",
       "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."

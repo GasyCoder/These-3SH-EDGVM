@@ -4,7 +4,7 @@
 **Score IA** : 1/100 
 (Faible risque de détection IA)
 
-**Mots analysés** : 3453
+**Mots analysés** : 3456
 **Problèmes détectés** : 1
 
 ## Résumé par catégorie
@@ -22,6 +22,6 @@
 ## Détails des détections
 
 ### 1. [MED] STAT_monotone_sequence
-- **Match** : `Phrases 61-65: longueurs [30, 29, 21, 25, 26]`
+- **Match** : `Phrases 126-130: longueurs [23, 25, 25, 24, 18]`
 - **Contexte** : Séquence de 5 phrases de longueur quasi identique
 - **Suggestion** : Varier la longueur dans ce passage. Couper ou fusionner certaines phrases.
