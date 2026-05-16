@@ -1,0 +1,51 @@
+# =============================================================================
+# Makefile — pipeline de la thèse BEZARA (EDGVM / UMG)
+# =============================================================================
+# Workflow standard :
+#   make install   # setup complet sur un nouveau poste
+#   make doctor    # diagnostic de santé
+#   make build     # compile la thèse complète en DOCX
+#   make audit     # audit anti-IA sur tous les chapitres
+#
+# Voir aussi : docs/PIPELINE.md, docs/COMMANDES.md
+# =============================================================================
+
+.PHONY: help install doctor build build-chapters build-these audit fill clean
+
+# Cible par défaut
+help:
+	@echo "Cibles disponibles :"
+	@echo "  make install         Installer toutes les dépendances et configurer le hook Git"
+	@echo "  make doctor          Diagnostic complet de l'environnement"
+	@echo "  make build           Compiler tous les chapitres + these-complet en DOCX"
+	@echo "  make build-these     Compiler uniquement these-complet en DOCX"
+	@echo "  make build-chapters  Compiler chaque chapitre individuellement"
+	@echo "  make audit           Audit anti-IA sur tous les chapitres"
+	@echo "  make fill            Injecter les résultats statistiques dans les chapitres 9-12"
+	@echo "  make clean           Nettoyer les sorties build/ (chapitres remplis)"
+
+install:
+	@bash scripts/setup.sh
+
+doctor:
+	@python3 scripts/doctor.py
+
+build:
+	@bash scripts/build_docx.sh all
+
+build-these:
+	@bash scripts/build_docx.sh these
+
+build-chapters:
+	@bash scripts/build_docx.sh chapters
+
+audit:
+	@python3 scripts/audit_ai_fr.py --all --mode detect
+
+fill:
+	@python3 scripts/fill_placeholders.py data_collection/results.yaml
+
+clean:
+	@echo "Nettoyage de build/ (chapitres remplis et synthèses)..."
+	@rm -rf build/filled/* build/filled_provisoire/* build/synthese/*
+	@echo "Done."

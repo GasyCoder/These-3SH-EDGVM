@@ -98,6 +98,39 @@ theses/
 
 ---
 
+## Installation sur un nouveau poste
+
+```bash
+git clone git@github.com:GasyCoder/These-3SH-EDGVM.git theses
+cd theses
+make install           # installe deps Python, configure le hook Git, ajoute l'alias 'doctor'
+source ~/.bashrc       # une fois, pour activer l'alias dans la session courante
+doctor                 # diagnostic : tout doit être vert
+```
+
+Prérequis système : `python3` (≥ 3.9), `pip`, `pandoc`, `perl`, `git`. Sur Ubuntu :
+
+```bash
+sudo apt install python3 python3-pip pandoc perl git make
+```
+
+---
+
+## Cibles Make disponibles
+
+```bash
+make help            # liste des cibles
+make install         # setup complet (deps + hook + alias)
+make doctor          # diagnostic de santé
+make build           # compile tous les chapitres + these-complet en DOCX
+make build-these     # compile uniquement these-complet
+make audit           # audit anti-IA sur tous les chapitres
+make fill            # injecte les résultats statistiques dans les chap. 9-12
+make clean           # nettoie les sorties build/
+```
+
+---
+
 ## Pipeline de travail
 
 1. Rédaction des chapitres en Markdown avec citations `[@cle]` (style Pandoc).
