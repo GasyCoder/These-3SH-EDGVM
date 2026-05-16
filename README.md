@@ -122,10 +122,21 @@ sudo apt install python3 python3-pip pandoc perl git make
 make help            # liste des cibles
 make install         # setup complet (deps + hook + alias)
 make doctor          # diagnostic de santé
-make build           # compile tous les chapitres + these-complet en DOCX
-make build-these     # compile uniquement these-complet
-make audit           # audit anti-IA sur tous les chapitres
-make fill            # injecte les résultats statistiques dans les chap. 9-12
+
+# Compilation
+make build           # tous les chapitres + these-complet en DOCX
+make build-these     # uniquement these-complet
+make build-provisoire # version provisoire (mock data + figures de travail)
+
+# Audit anti-IA
+make audit           # 17 chapitres (granulaire)
+make audit-these     # document fusionné (global)
+
+# Pipeline de données (fin d'enquête)
+make analyse         # saisie_questionnaires.xlsx -> results.yaml
+make fill            # remplir placeholders in-place (chap. 9-12 + these-complet.md)
+make pipeline        # tout-en-un : analyse + fill + audit + build
+
 make clean           # nettoie les sorties build/
 ```
 

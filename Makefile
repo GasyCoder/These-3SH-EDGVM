@@ -10,7 +10,7 @@
 # Voir aussi : docs/PIPELINE.md, docs/COMMANDES.md
 # =============================================================================
 
-.PHONY: help install doctor build build-chapters build-these build-provisoire audit audit-these fill clean
+.PHONY: help install doctor build build-chapters build-these build-provisoire audit audit-these analyse fill pipeline clean
 
 # Cible par défaut
 help:
@@ -23,7 +23,9 @@ help:
 	@echo "  make build-provisoire Compiler la version provisoire (mock data + figures de travail)"
 	@echo "  make audit           Audit anti-IA sur les 17 chapitres (granulaire)"
 	@echo "  make audit-these     Audit anti-IA sur le document fusionné these-complet.md (global)"
-	@echo "  make fill            Injecter les résultats statistiques dans les chapitres 9-12"
+	@echo "  make analyse         Analyser saisie_questionnaires.xlsx -> results.yaml"
+	@echo "  make fill            Remplir les placeholders in-place (chapitres 9-12 + these-complet.md)"
+	@echo "  make pipeline        Tout-en-un fin d'enquête : analyse + fill + audit + build"
 	@echo "  make clean           Nettoyer les sorties build/ (chapitres remplis)"
 
 install:
@@ -50,8 +52,18 @@ audit:
 audit-these:
 	@python3 scripts/audit_ai_fr.py --input manuscript/these-complet.md --mode detect
 
+analyse:
+	@python3 scripts/analyse_from_xlsx.py --show
+
 fill:
-	@python3 scripts/fill_placeholders.py data_collection/results.yaml
+	@python3 scripts/fill_placeholders.py data_collection/results.yaml --in-place
+
+pipeline: analyse fill audit build
+	@echo ""
+	@echo "═══════════════════════════════════════════════════════════"
+	@echo "  Pipeline complet terminé."
+	@echo "  DOCX prêts dans : data_private/word_docs/"
+	@echo "═══════════════════════════════════════════════════════════"
 
 clean:
 	@echo "Nettoyage de build/ (chapitres remplis et synthèses)..."

@@ -136,6 +136,10 @@ def main():
         manuscript_dir = Path("manuscript")
         targets = sorted(manuscript_dir.glob("09_*.md")) \
                 + sorted(manuscript_dir.glob("1[012]_*.md"))
+        # Inclure aussi these-complet.md s'il existe
+        these_complet = manuscript_dir / "these-complet.md"
+        if these_complet.exists():
+            targets.append(these_complet)
 
     if not targets:
         print("Aucun fichier cible trouve.")
