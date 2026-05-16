@@ -453,14 +453,13 @@ def main():
         manuscript_dir = Path("manuscript")
         files = sorted(manuscript_dir.glob("0*.md"))
         files += sorted(manuscript_dir.glob("1*.md"))
+        # En mode --all, ne garder que les chapitres numérotés (00 à 15)
+        files = [f for f in files if f.suffix == ".md" and f.name[0].isdigit()]
     elif args.input:
         files = [Path(args.input)]
     else:
         parser.error("Spécifier --input ou --all")
         return
-
-    # Filtrer : ne garder que les fichiers .md qui sont des chapitres
-    files = [f for f in files if f.suffix == ".md" and f.name[0].isdigit()]
 
     print("=" * 60)
     print(f"  AUDIT ANTI-IA - FRANÇAIS ACADÉMIQUE  [{args.mode.upper()}]")
