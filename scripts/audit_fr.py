@@ -29,8 +29,8 @@ def scan_text(text, rules):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--input", required=True)
-    parser.add_argument("--rules", default="rules_fr/rules.yaml")
-    parser.add_argument("--out", default="reports")
+    parser.add_argument("--rules", default=".claude/rules_fr/rules.yaml")
+    parser.add_argument("--out", default="reports/audits")
     args = parser.parse_args()
 
     text = Path(args.input).read_text(encoding="utf-8")

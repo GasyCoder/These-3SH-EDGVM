@@ -1,7 +1,7 @@
 ---
 title: "Chapitre 11 : Analyses statistiques avancées et test des hypothèses"
-bibliography: references.bib
-csl: apa.csl
+bibliography: bibliography/references.bib
+csl: bibliography/apa.csl
 ---
 
 # CHAPITRE 11 : ANALYSES STATISTIQUES AVANCÉES ET TEST DES HYPOTHÈSES

@@ -13210,5 +13210,53 @@
     "language": "en",
     "keyword": "liens_web,P1-Incontournable",
     "source": "liens_web_import_2026-04-30"
+  },
+  {
+    "id": "many_2024_ia_generative_enseignement_superieur",
+    "type": "article-journal",
+    "language": "fr",
+    "source": "etudesetpedagogies.fr",
+    "title": "Transformation numérique : comment enseigner (avec) l'IA générative dans l'enseignement supérieur ?",
+    "title-short": "Transformation numérique et IA générative",
+    "container-title": "Études & Pédagogies",
+    "container-title-short": "É&P",
+    "ISSN": "2970-5592",
+    "DOI": "10.20870/eep.2024.8100",
+    "URL": "https://etudesetpedagogies.fr/article/view/8100",
+    "abstract": "Cet article présente une étude préliminaire sur l'impact de l'intelligence artificielle générative dans l'enseignement supérieur, notamment sur les méthodes pédagogiques. Il discute des défis et opportunités présentés par l'intégration de ces technologies dans les cours universitaires. L'étude souligne que l'IA générative, en modifiant l'accès à l'information et les méthodes d'enseignement, offre un potentiel substantiel pour enrichir l'apprentissage. Cependant, il met également en lumière la nécessité d'une approche équilibrée qui assure une utilisation éthique et efficace de l'IA, tout en soutenant les objectifs pédagogiques fondamentaux et en favorisant une réflexion critique parmi les étudiants.",
+    "keyword": "Transformation numérique, Transformation pédagogique, Intelligence artificielle générative, Pédagogie universitaire",
+    "genre": "Retours d'expérience",
+    "author": [
+      {
+        "family": "Many",
+        "given": "Holly"
+      },
+      {
+        "family": "Shvetsova",
+        "given": "Maria"
+      },
+      {
+        "family": "Forestier",
+        "given": "Germain"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          9,
+          3
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          16
+        ]
+      ]
+    }
   }
 ]

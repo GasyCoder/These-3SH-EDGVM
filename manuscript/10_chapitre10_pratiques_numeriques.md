@@ -1,7 +1,7 @@
 ---
 title: "Chapitre 10 : Pratiques numériques en gestion pédagogique et administrative"
-bibliography: references.bib
-csl: apa.csl
+bibliography: bibliography/references.bib
+csl: bibliography/apa.csl
 ---
 
 # CHAPITRE 10 : PRATIQUES NUMÉRIQUES EN GESTION PÉDAGOGIQUE ET ADMINISTRATIVE

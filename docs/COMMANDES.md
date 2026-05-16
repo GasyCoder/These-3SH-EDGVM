@@ -59,8 +59,8 @@ python3 scripts/analyse_from_xlsx.py --fill
 # Vérifier la couverture des placeholders sans rien écrire
 python3 scripts/fill_placeholders.py data_collection/results.yaml --check
 
-# Remplir et écrire dans filled/
-python3 scripts/fill_placeholders.py data_collection/results.yaml --output-dir filled
+# Remplir et écrire dans build/filled/
+python3 scripts/fill_placeholders.py data_collection/results.yaml --output-dir build/filled
 ```
 
 ---
@@ -78,11 +78,11 @@ bash scripts/build_docx.sh these
 bash scripts/build_docx.sh chapters
 
 # Un chapitre précis avec Pandoc en direct
-pandoc 09_chapitre9_profil_descriptif.md \
+pandoc manuscript/09_chapitre9_profil_descriptif.md \
   -o data_private/word_docs/09_chapitre9_profil_descriptif.docx \
   --citeproc \
-  --bibliography=references.bib \
-  --csl=apa.csl \
+  --bibliography=bibliography/references.bib \
+  --csl=bibliography/apa.csl \
   --reference-doc=reference-template.docx \
   -V lang=fr
 ```
@@ -104,7 +104,7 @@ python3 scripts/audit_ai_fr.py --input 13_partie4_discussion.md --mode detect
 python3 scripts/audit_ai_fr.py --all --mode rewrite
 
 # Audit du document fusionné
-python3 scripts/audit_ai_fr.py --input these-complet.md --mode detect
+python3 scripts/audit_ai_fr.py --input manuscript/these-complet.md --mode detect
 ```
 
 Rapports déposés dans `reports/`.

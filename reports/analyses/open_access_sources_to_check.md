@@ -1,14 +1,14 @@
 # Sources open access ou ouvertes à vérifier manuellement
 
-Liste des références de `references.bib` déclarant un DOI, une URL, un identifiant HAL/arXiv, ou pointant vers un domaine d'accès ouvert connu (OpenEdition, DOAJ, theses.fr, Érudit, etc.). Le statut open access n'est pas garanti par la simple présence d'un lien et doit être confirmé manuellement avant tout téléchargement, par exemple via [Unpaywall](https://unpaywall.org), [OpenAlex](https://openalex.org), [CORE](https://core.ac.uk) ou [DOAJ](https://doaj.org).
+Liste des références de `bibliography/references.bib` déclarant un DOI, une URL, un identifiant HAL/arXiv, ou pointant vers un domaine d'accès ouvert connu (OpenEdition, DOAJ, theses.fr, Érudit, etc.). Le statut open access n'est pas garanti par la simple présence d'un lien et doit être confirmé manuellement avant tout téléchargement, par exemple via [Unpaywall](https://unpaywall.org), [OpenAlex](https://openalex.org), [CORE](https://core.ac.uk) ou [DOAJ](https://doaj.org).
 
 Aucun téléchargement automatique n'est effectué. **Ne pas utiliser Sci-Hub, LibGen ni aucun service contournant le droit d'auteur.**
 
 ## Synthèse
 
-- Références totales analysées : **415**
-- Avec DOI / URL / identifiant ouvert : **254**
-- Sans lien direct : **161**
+- Références totales analysées : **417**
+- Avec DOI / URL / identifiant ouvert : **255**
+- Sans lien direct : **162**
 
 ---
 
@@ -266,6 +266,7 @@ Aucun téléchargement automatique n'est effectué. **Ne pas utiliser Sci-Hub, L
 | `wearetech_madagascar_numerisation_enseignement_superieur_2026` | misc | 2026 | Madagascar : le gouvernement accélère la numérisation de l'enseignement supérieur | URL | [ouvrir](https://www.wearetech.africa/fr/fils/actualites/gestion-publique/madagascar-le-gouvernement-accelere-la-numerisation-de-l-enseignement-superieur) |
 | `weidinger_taxonomy_2022` | inproceedings | 2022 | Taxonomy of risks posed by language models | DOI; DOI (vérifier accès) | [ouvrir](https://doi.org/10.1145/3531146.3533088) |
 | `wende_online_lectures_x2013_strate_2020` | inproceedings | 2020 | Online Lectures &#x2013; Strategies for Applying Advanced Digital Media for Future Higher … | DOI; DOI (vérifier accès) | [ouvrir](https://doi.org/10.1109/tale48869.2020.9368353) |
+| `wma_helsinki_2013` | misc | 2013 | Déclaration d'Helsinki de l'AMM — Principes éthiques applicables à la recherche médicale i… | URL | [ouvrir](https://www.wma.net/policies-post/wma-declaration-of-helsinki-ethical-principles-for-medical-research-involving-human-subjects/) |
 | `xue_unified_2024` | article | 2024 | The Unified Theory of Acceptance and Use of Technology (UTAUT) in Higher Education: A Syst… | DOI; DOI (vérifier accès) | [ouvrir](https://doi.org/10.1177/21582440241229570) |
 | `yang_turn_crisis_into_opportunity_2021` | article | 2021 | Turn crisis into opportunity in response to COVID-19: experience from a Chinese University… | DOI; DOI (vérifier accès) | [ouvrir](https://doi.org/10.1080/03075079.2020.1859687) |
 | `youssoufi_rouissi_innovations_2025` | book | 2025 | Innovations pédagogiques et numériques à l'université : perspectives globales et pratiques… | URL | [ouvrir](https://www.google.mg/books/edition/Innovations_p%C3%A9dagogiques_et_num%C3%A9riques/4tKKEQAAQBAJ) |
@@ -285,7 +286,7 @@ Pour chaque référence listée :
 
 ---
 
-## Références sans lien direct (161)
+## Références sans lien direct (162)
 
 Ces entrées ne déclarent ni DOI ni URL exploitable. Procéder par recherche manuelle (titre exact entre guillemets) sur Google Scholar, OpenAlex, Unpaywall ou via la bibliothèque universitaire.
 
@@ -300,6 +301,7 @@ Ces entrées ne déclarent ni DOI ni URL exploitable. Procéder par recherche ma
 | `alter_innovation_2000` | book | 2000 | L'innovation ordinaire |
 | `amadieu_apprendre_2020` | book | 2020 | Apprendre avec le numérique |
 | `antoine_usages_nodate` | article |  | USAGES ET COMPÉTENCE TIC EN FORMATION |
+| `ardilly_techniques_2006` | book | 2006 | Les techniques de sondage |
 | `arrete-31122_2018-_ministere_de_lenseignement_s_2018` | misc | 2018 | Arrêté n° 31122/2018-MESupReS du 11 décembre 2018 autorisant l'ouverture des établissement… |
 | `attou_digitalisation_nodate` | article |  | La digitalisation de l’enseignement supérieur : limites enjeux et |
 | `auf_projet_de_deploiement_du_pgi_2014` | techreport | 2014 | Projet de déploiement du PGI Cocktail dans les établissements d'enseignement supérieur à M… |

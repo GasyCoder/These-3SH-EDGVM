@@ -81,7 +81,7 @@ Vérifier que :
 - aucun nom de répondant, aucune adresse électronique, aucun numéro de téléphone n'apparaît dans un fichier suivi par Git ;
 - aucun verbatim attribuable à une personne identifiable n'est inséré dans un chapitre ;
 - aucun fichier `.xlsx`, `.docx`, `.pdf` issu de la collecte n'est ajouté au suivi par erreur ;
-- les sorties générées (`filled/`, `data_private/word_docs/`) restent ignorées.
+- les sorties générées (`build/`, `data_private/word_docs/`) restent ignorées.
 
 Commande utile de vérification rapide :
 

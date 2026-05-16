@@ -2,7 +2,7 @@
 """
 build_reference_template.py
 ============================
-Génère reference-template.docx avec la mise en page exigée par la thèse :
+Génère bibliography/reference-template.docx avec la mise en page exigée par la thèse :
   - Times New Roman partout
   - Corps de texte : 12pt, noir, justifié
   - Titre niveau 1 : 14pt, noir, gras
@@ -172,7 +172,7 @@ def main():
     for p in list(doc.paragraphs):
         p._element.getparent().remove(p._element)
 
-    out = "reference-template.docx"
+    out = "bibliography/reference-template.docx"
     doc.save(out)
     print(f"Template généré : {out}")
 

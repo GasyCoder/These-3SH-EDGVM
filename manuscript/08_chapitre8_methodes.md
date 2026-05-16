@@ -1,7 +1,7 @@
 ---
 title: "Chapitre 8 : Méthodes"
-bibliography: references.bib
-csl: apa.csl
+bibliography: bibliography/references.bib
+csl: bibliography/apa.csl
 ---
 
 # CHAPITRE 8 : MÉTHODES

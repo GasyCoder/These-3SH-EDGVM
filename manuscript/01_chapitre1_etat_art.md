@@ -1,7 +1,7 @@
 ---
 title: "Chapitre 1 : État de l'art sur la transformation numérique en enseignement supérieur"
-bibliography: references.bib
-csl: apa.csl
+bibliography: bibliography/references.bib
+csl: bibliography/apa.csl
 ---
 
 # PREMIÈRE PARTIE : CADRE THÉORIQUE ET CONCEPTUEL

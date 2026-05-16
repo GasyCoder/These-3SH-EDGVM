@@ -1,7 +1,7 @@
 ---
 title: "Chapitre 4 : Hypothèses de recherche"
-bibliography: references.bib
-csl: apa.csl
+bibliography: bibliography/references.bib
+csl: bibliography/apa.csl
 ---
 
 # CHAPITRE 4 : HYPOTHÈSES DE RECHERCHE

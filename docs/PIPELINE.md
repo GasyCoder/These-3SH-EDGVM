@@ -16,10 +16,10 @@ Ce document décrit la chaîne complète de production de la thèse, de la réda
 [Chapitres 9-12 avec placeholders]  ---  [fill_placeholders.py]
                                                           |
                                                           v
-                                              [Chapitres remplis -> filled/]
+                                              [Chapitres remplis -> build/filled/]
                                                           |
                                                           v
-[references.bib + apa.csl + reference-template.docx]
+[bibliography/references.bib + apa.csl + reference-template.docx]
                                                           |
                                                           v
                                               [build_docx.sh -> Pandoc]
@@ -42,14 +42,14 @@ Ce document décrit la chaîne complète de production de la thèse, de la réda
 
 Les fichiers `00_*.md` à `15_*.md` à la racine constituent les chapitres de la thèse. Chaque chapitre est écrit en prose continue, sans bullet points dans le corps du texte, avec des citations parenthétiques `[@cle]` ou narratives `[-@cle]` au format Pandoc.
 
-Le fichier `these-complet.md` est la concaténation fusionnée des chapitres, régénérée à la demande.
+Le fichier `manuscript/these-complet.md` est la concaténation fusionnée des chapitres, régénérée à la demande.
 
 ### 2.2 Bibliographie
 
-- `references.bib` — Bibliographie principale au format BibTeX, exportée depuis Zotero. C'est le fichier que Pandoc utilise via `--bibliography=references.bib`.
+- `bibliography/references.bib` — Bibliographie principale au format BibTeX, exportée depuis Zotero. C'est le fichier que Pandoc utilise via `--bibliography=bibliography/references.bib`.
 - `references/references.json` — Même bibliographie au format CSL-JSON, utile pour les outils qui préfèrent ce format.
-- `apa.csl` — Feuille de style CSL pour le rendu APA 7.
-- `reference-template.docx` — Template Pandoc (non versionné, régénéré par `scripts/build_reference_template.py`).
+- `bibliography/apa.csl` — Feuille de style CSL pour le rendu APA 7.
+- `bibliography/reference-template.docx` — Template Pandoc (non versionné, régénéré par `scripts/build_reference_template.py`).
 
 Voir `references/README.md` pour la procédure d'ajout d'une référence.
 
@@ -82,7 +82,7 @@ Le fichier `data_collection/results.yaml` contient, sous forme structurée, les 
 | `analyse_from_xlsx.py` | Analyse statistique depuis `saisie_questionnaires.xlsx` |
 | `fill_placeholders.py` | Injecte `results.yaml` dans les chapitres 9-12 |
 | `fill_mock_data.py` / `fill_mock_quali.py` | Remplit avec un jeu mock pour tests |
-| `audit_ai_fr.py` | Audit anti-IA selon `rules_fr/ai_isms_fr.yaml` |
+| `audit_ai_fr.py` | Audit anti-IA selon `.claude/rules_fr/ai_isms_fr.yaml` |
 | `build_docx.sh` | Compilation Pandoc en DOCX |
 | `build_reference_template.py` | Régénère le template Pandoc |
 | `zotero_parse.py` | Parse l'export Zotero pour bâtir l'index |
@@ -90,15 +90,15 @@ Le fichier `data_collection/results.yaml` contient, sous forme structurée, les 
 | `postprocess_docx.py` | Retouches sur DOCX compilé |
 | `pagebreak.lua` | Filtre Lua Pandoc pour sauts de page |
 
-### 2.6 Règles d'audit (`rules_fr/`)
+### 2.6 Règles d'audit (`.claude/rules_fr/`)
 
-- `rules_fr/ai_isms_fr.yaml` — Liste des tics d'IA, connecteurs surutilisés, métaphores clichées et tournures à éviter.
-- `rules_fr/rules.yaml` — Règles complémentaires.
+- `.claude/rules_fr/ai_isms_fr.yaml` — Liste des tics d'IA, connecteurs surutilisés, métaphores clichées et tournures à éviter.
+- `.claude/rules_fr/rules.yaml` — Règles complémentaires.
 
 ### 2.7 Sorties
 
-- `filled/` (non versionné) — Chapitres 9-12 remplis avec les vraies valeurs.
-- `filled_provisoire/` (non versionné) — Sorties intermédiaires avec mock.
+- `build/filled/` (non versionné) — Chapitres 9-12 remplis avec les vraies valeurs.
+- `build/filled_provisoire/` (non versionné) — Sorties intermédiaires avec mock.
 - `data_private/word_docs/` (non versionné) — DOCX compilés par Pandoc.
 - `reports/` — Rapports d'audit anti-IA et notes intermédiaires.
 
@@ -106,23 +106,23 @@ Le fichier `data_collection/results.yaml` contient, sous forme structurée, les 
 
 ## 3. Rôle de Pandoc
 
-Pandoc est l'outil central de compilation. Il transforme les `.md` en `.docx` en intégrant les citations via citeproc, le style APA via `apa.csl`, la bibliographie via `references.bib` et la mise en page via `reference-template.docx`.
+Pandoc est l'outil central de compilation. Il transforme les `.md` en `.docx` en intégrant les citations via citeproc, le style APA via `bibliography/apa.csl`, la bibliographie via `bibliography/references.bib` et la mise en page via `bibliography/reference-template.docx`.
 
 Commande minimale équivalente à ce que fait `build_docx.sh` pour un chapitre :
 
 ```bash
-pandoc 09_chapitre9_profil_descriptif.md \
+pandoc manuscript/09_chapitre9_profil_descriptif.md \
   --from markdown+smart+pipe_tables \
   --to docx \
   --citeproc \
-  --bibliography=references.bib \
-  --csl=apa.csl \
+  --bibliography=bibliography/references.bib \
+  --csl=bibliography/apa.csl \
   --reference-doc=reference-template.docx \
   -V lang=fr \
   --output=data_private/word_docs/09_chapitre9_profil_descriptif.docx
 ```
 
-Le script `build_docx.sh` enchaîne cette commande pour tous les chapitres et compile aussi `these-complet.md`.
+Le script `build_docx.sh` enchaîne cette commande pour tous les chapitres et compile aussi `manuscript/these-complet.md`.
 
 ---
 
@@ -130,7 +130,7 @@ Le script `build_docx.sh` enchaîne cette commande pour tous les chapitres et co
 
 Les outils d'assistance type Claude ou Codex sont utilisés pour des tâches **bornées** :
 
-- Détection de tics d'IA non couverts par `rules_fr/ai_isms_fr.yaml`.
+- Détection de tics d'IA non couverts par `.claude/rules_fr/ai_isms_fr.yaml`.
 - Reformulation de paragraphes signalés par l'audit.
 - Vérification de cohérence inter-chapitres.
 - Aide à la rédaction des sections résultats à partir de `results.yaml`.
@@ -170,7 +170,7 @@ Liste les placeholders `{{X}}` présents dans les chapitres et vérifie que `res
 ### 5.4 Compilation DOCX
 
 ```bash
-# Tous les chapitres + these-complet.md
+# Tous les chapitres + manuscript/these-complet.md
 bash scripts/build_docx.sh all
 
 # these-complet uniquement

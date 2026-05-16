@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 REPORTS_DIR = ROOT / "reports"
-OUTPUT = REPORTS_DIR / "google_scholar_queries.md"
+OUTPUT = REPORTS_DIR / "analyses" / "google_scholar_queries.md"
 
 CITATION_RE = re.compile(
     r"\[\s*-?@[A-Za-z0-9_:.+\-]+(?:\s*[,;]\s*-?@[A-Za-z0-9_:.+\-]+)*\s*\]"
@@ -195,8 +195,9 @@ def main() -> None:
     )
     args = parser.parse_args()
 
+    manuscript_dir = ROOT / "manuscript"
     chapters = sorted(
-        list(ROOT.glob("0[0-9]_*.md")) + list(ROOT.glob("1[0-5]_*.md"))
+        list(manuscript_dir.glob("0[0-9]_*.md")) + list(manuscript_dir.glob("1[0-5]_*.md"))
     )
     if not args.include_resume:
         chapters = [c for c in chapters if not c.name.endswith("_resume_abstract.md")]
@@ -223,7 +224,7 @@ def main() -> None:
         "des chapitres. Chaque entrée est prête à être copiée dans Google "
         "Scholar **entre guillemets** pour repérer une formulation potentiellement "
         "proche d'une source existante. Si un résultat apparaît, vérifier la "
-        "citation correspondante dans `references.bib` ou reformuler honnêtement "
+        "citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement "
         "le passage."
     )
     lines.append("")
@@ -278,7 +279,7 @@ def main() -> None:
             lines.append(
                 "Chercher cette phrase dans Google Scholar entre guillemets. "
                 "Si une source proche apparaît, vérifier la citation correspondante "
-                "dans `references.bib` ou reformuler honnêtement."
+                "dans `bibliography/references.bib` ou reformuler honnêtement."
             )
             lines.append("")
             lines.append("---")

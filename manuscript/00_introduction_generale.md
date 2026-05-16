@@ -1,7 +1,7 @@
 ---
 title: "Introduction générale"
-bibliography: references.bib
-csl: apa.csl
+bibliography: bibliography/references.bib
+csl: bibliography/apa.csl
 ---
 
 # INTRODUCTION GÉNÉRALE

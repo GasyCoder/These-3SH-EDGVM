@@ -1,7 +1,7 @@
 ---
 title: "Chapitre 12 : Synthèse quantitative et qualitative"
-bibliography: references.bib
-csl: apa.csl
+bibliography: bibliography/references.bib
+csl: bibliography/apa.csl
 ---
 
 # CHAPITRE 12 : SYNTHÈSE QUANTITATIVE ET QUALITATIVE

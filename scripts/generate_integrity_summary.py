@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 REPORTS_DIR = ROOT / "reports"
 SCRIPTS_DIR = ROOT / "scripts"
-SUMMARY = REPORTS_DIR / "integrity_audit_summary.md"
+SUMMARY = REPORTS_DIR / "analyses" / "integrity_audit_summary.md"
 
 
 def _load(name: str, path: Path):
@@ -37,8 +37,9 @@ def analyse_chapters(min_words: int = 25) -> dict:
         "extract_similarity_queries",
         SCRIPTS_DIR / "extract_similarity_queries.py",
     )
+    manuscript_dir = ROOT / "manuscript"
     chapters = sorted(
-        list(ROOT.glob("0[0-9]_*.md")) + list(ROOT.glob("1[0-5]_*.md"))
+        list(manuscript_dir.glob("0[0-9]_*.md")) + list(manuscript_dir.glob("1[0-5]_*.md"))
     )
     chapters = [c for c in chapters if not c.name.endswith("_resume_abstract.md")]
     per_chapter: dict[str, dict] = {}
@@ -133,7 +134,7 @@ def main() -> None:
     lines.append("")
     lines.append(
         f"_Rapport généré le {date.today().isoformat()} à partir des chapitres "
-        "Markdown et de `references.bib`._"
+        "Markdown et de `bibliography/references.bib`._"
     )
     lines.append("")
     lines.append(
@@ -194,7 +195,7 @@ def main() -> None:
     lines.append(
         "Quinze phrases prioritaires, triées par absence de citation puis par "
         "longueur. La liste exhaustive par chapitre est dans "
-        "`reports/google_scholar_queries.md`."
+        "`reports/analyses/google_scholar_queries.md`."
     )
     lines.append("")
     for idx, item in enumerate(priority_sentences, 1):
@@ -215,7 +216,7 @@ def main() -> None:
         lines.append(
             "Action recommandée : chercher dans Google Scholar entre guillemets ; "
             "si une source proche apparaît, ajouter la citation `[@cle]` "
-            "correspondante depuis `references.bib` ou reformuler honnêtement."
+            "correspondante depuis `bibliography/references.bib` ou reformuler honnêtement."
         )
         lines.append("")
     lines.append("### Statut des citations — récapitulatif")
@@ -247,7 +248,7 @@ def main() -> None:
     lines.append(
         "Synthèse de l'inventaire des références bibliographiques disposant d'un "
         "DOI, d'une URL ou d'un identifiant ouvert. Le détail entrée par entrée "
-        "se trouve dans `reports/open_access_sources_to_check.md`."
+        "se trouve dans `reports/analyses/open_access_sources_to_check.md`."
     )
     lines.append("")
     lines.append(f"- Références totales : **{bib_data['total']}**")
@@ -274,7 +275,7 @@ def main() -> None:
     lines.append("")
     lines.append(
         "1. Ouvrir manuellement les liens listés dans "
-        "`reports/open_access_sources_to_check.md` et confirmer l'accès libre."
+        "`reports/analyses/open_access_sources_to_check.md` et confirmer l'accès libre."
     )
     lines.append(
         "2. Pour les références sans lien direct, interroger "
@@ -323,15 +324,15 @@ def main() -> None:
     lines.append("## Rapports détaillés")
     lines.append("")
     lines.append(
-        "- [`reports/google_scholar_queries.md`](google_scholar_queries.md) — "
+        "- [`reports/analyses/google_scholar_queries.md`](google_scholar_queries.md) — "
         "phrases candidates pour vérification manuelle Google Scholar."
     )
     lines.append(
-        "- [`reports/open_access_sources_to_check.md`](open_access_sources_to_check.md) — "
+        "- [`reports/analyses/open_access_sources_to_check.md`](open_access_sources_to_check.md) — "
         "références avec DOI/URL et procédure de vérification."
     )
     lines.append(
-        "- [`reports/ai_plagiat_2026_05_13/`](ai_plagiat_2026_05_13/) — "
+        "- [`reports/plagiat/2026_05_13/`](../plagiat/2026_05_13/) — "
         "audits anti-IA chapitre par chapitre (sortie de `audit_ai_fr.py`)."
     )
     lines.append("")

@@ -1,7 +1,7 @@
 ---
 title: "Chapitre 7 : Matériels"
-bibliography: references.bib
-csl: apa.csl
+bibliography: bibliography/references.bib
+csl: bibliography/apa.csl
 ---
 
 # CHAPITRE 7 : MATÉRIELS

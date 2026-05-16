@@ -11,9 +11,9 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
-TEMPLATE="reference-template.docx"
-BIB="references.bib"
-CSL="apa.csl"
+TEMPLATE="bibliography/reference-template.docx"
+BIB="bibliography/references.bib"
+CSL="bibliography/apa.csl"
 OUT_DIR="data_private/word_docs"
 
 # Régénérer le template si nécessaire
@@ -61,11 +61,11 @@ TARGET="${1:-all}"
 case "$TARGET" in
     these)
         echo "Compilation de these-complet.md..."
-        compile_file "these-complet.md"
+        compile_file "manuscript/these-complet.md"
         ;;
     chapters)
         echo "Compilation des chapitres individuels..."
-        for f in 0*.md 1*.md; do
+        for f in manuscript/0*.md manuscript/1*.md; do
             [ -f "$f" ] && compile_file "$f"
         done
         ;;
@@ -74,18 +74,18 @@ case "$TARGET" in
         tmp_dir=$(mktemp -d)
         trap 'rm -rf "$tmp_dir"' RETURN
         python3 scripts/fill_placeholders.py data_collection/results_full_mock.yaml \
-            --target filled_provisoire/these-complet.md \
+            --target build/filled_provisoire/these-complet.md \
             --output-dir "$tmp_dir"
         while IFS= read -r fig; do
             name=$(basename "$fig")
-            perl -0pi -e "s#figures/\\Q$name\\E#figures_provisoire/$name#g" "$tmp_dir/these-complet.md"
-        done < <(find figures_provisoire -maxdepth 1 -type f -name '*.png' | sort)
+            perl -0pi -e "s#figures/\\Q$name\\E#figures/provisoire/$name#g" "$tmp_dir/these-complet.md"
+        done < <(find figures/provisoire -maxdepth 1 -type f -name '*.png' | sort)
         compile_file_as "$tmp_dir/these-complet.md" "these-complet-provisoire.docx"
         ;;
     all)
         echo "Compilation complète..."
-        compile_file "these-complet.md"
-        for f in 0*.md 1*.md; do
+        compile_file "manuscript/these-complet.md"
+        for f in manuscript/0*.md manuscript/1*.md; do
             [ -f "$f" ] && compile_file "$f"
         done
         ;;

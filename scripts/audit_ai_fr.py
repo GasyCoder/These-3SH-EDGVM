@@ -8,9 +8,9 @@ Deux modes :
                     Produit un fichier .rewrite.md et un rapport .diff
 
 Usage :
-  python scripts/audit_ai_fr.py --input 01_chapitre1_etat_art.md
-  python scripts/audit_ai_fr.py --input 01_chapitre1_etat_art.md --mode rewrite
-  python scripts/audit_ai_fr.py --input these-complet.md --mode detect --severity high
+  python scripts/audit_ai_fr.py --input manuscript/01_chapitre1_etat_art.md
+  python scripts/audit_ai_fr.py --input manuscript/01_chapitre1_etat_art.md --mode rewrite
+  python scripts/audit_ai_fr.py --input manuscript/these-complet.md --mode detect --severity high
   python scripts/audit_ai_fr.py --all   # audite tous les chapitres
   python scripts/audit_ai_fr.py --all --mode rewrite --apply  # applique les corrections in-place
 """
@@ -438,8 +438,8 @@ def main():
     parser.add_argument("--input", help="Fichier .md à auditer")
     parser.add_argument("--all", action="store_true",
                         help="Auditer tous les chapitres (0*.md)")
-    parser.add_argument("--rules", default="rules_fr/ai_isms_fr.yaml")
-    parser.add_argument("--out", default="reports")
+    parser.add_argument("--rules", default=".claude/rules_fr/ai_isms_fr.yaml")
+    parser.add_argument("--out", default="reports/audits")
     parser.add_argument("--mode", choices=["detect", "rewrite"], default="detect")
     parser.add_argument("--severity", choices=["high", "medium", "low"],
                         help="Filtrer par sévérité")
@@ -450,8 +450,9 @@ def main():
     args = parser.parse_args()
 
     if args.all:
-        files = sorted(Path(".").glob("0*.md"))
-        files += sorted(Path(".").glob("1*.md"))
+        manuscript_dir = Path("manuscript")
+        files = sorted(manuscript_dir.glob("0*.md"))
+        files += sorted(manuscript_dir.glob("1*.md"))
     elif args.input:
         files = [Path(args.input)]
     else:

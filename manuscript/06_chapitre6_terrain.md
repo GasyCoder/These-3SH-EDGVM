@@ -1,7 +1,7 @@
 ---
 title: "Chapitre 6 : Présentation du terrain d'étude"
-bibliography: references.bib
-csl: apa.csl
+bibliography: bibliography/references.bib
+csl: bibliography/apa.csl
 ---
 
 # CHAPITRE 6 : PRÉSENTATION DU TERRAIN D'ÉTUDE

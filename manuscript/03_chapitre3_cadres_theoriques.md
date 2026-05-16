@@ -1,7 +1,7 @@
 ---
 title: "Chapitre 3 : Cadres théoriques et modèle conceptuel"
-bibliography: references.bib
-csl: apa.csl
+bibliography: bibliography/references.bib
+csl: bibliography/apa.csl
 ---
 
 # CHAPITRE 3 : CADRES THÉORIQUES ET MODÈLE CONCEPTUEL

@@ -1,7 +1,7 @@
 ---
 title: "Chapitre 9 : Profil des répondants et données descriptives"
-bibliography: references.bib
-csl: apa.csl
+bibliography: bibliography/references.bib
+csl: bibliography/apa.csl
 ---
 
 # CHAPITRE 9 : PROFIL DES RÉPONDANTS ET DONNÉES DESCRIPTIVES

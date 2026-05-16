@@ -28,9 +28,7 @@ data_collection/results_full_mock.yaml
 *.rtf
 
 # Dossiers de sortie de pandoc / scripts de remplissage
-filled/
-filled_provisoire/
-synthese/
+build/
 
 # -- Tableurs et exports statistiques (potentiellement sensibles) -----------
 *.xlsx
@@ -82,10 +80,11 @@ env/
 # =============================================================================
 
 # Style Pandoc / CSL
-!apa.csl
+!bibliography/apa.csl
 
 # Bibliographie principale (BibTeX et CSL-JSON, sans PDF)
-!references.bib
+!bibliography/references.bib
+!bibliography/reference-template.docx
 !references/references.json
 !references/recentes_ref_index.json
 !references/recentes_ref_liens_valides.json

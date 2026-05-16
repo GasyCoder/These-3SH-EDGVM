@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """extract_open_access_refs.py
 
-Parcourt `references.bib` et liste les references qui declarent un DOI, une
+Parcourt `bibliography/references.bib` et liste les references qui declarent un DOI, une
 URL, un identifiant HAL ou arXiv, ou pointent vers un domaine connu d'acces
 ouvert (OpenEdition, DOAJ, theses.fr, Erudit, etc.). Produit le rapport
-`reports/open_access_sources_to_check.md`.
+`reports/analyses/open_access_sources_to_check.md`.
 
 Aucun telechargement automatique. Toute verification de statut open access
 doit etre faite manuellement (Unpaywall, OpenAlex, CORE).
@@ -20,8 +20,8 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-BIB_PATH = ROOT / "references.bib"
-OUTPUT = ROOT / "reports" / "open_access_sources_to_check.md"
+BIB_PATH = ROOT / "bibliography" / "references.bib"
+OUTPUT = ROOT / "reports" / "analyses" / "open_access_sources_to_check.md"
 
 OPEN_ACCESS_DOMAINS = {
     "hal.science": "HAL",
@@ -219,7 +219,7 @@ def main() -> None:
     lines.append("# Sources open access ou ouvertes à vérifier manuellement")
     lines.append("")
     lines.append(
-        "Liste des références de `references.bib` déclarant un DOI, une URL, un "
+        "Liste des références de `bibliography/references.bib` déclarant un DOI, une URL, un "
         "identifiant HAL/arXiv, ou pointant vers un domaine d'accès ouvert connu "
         "(OpenEdition, DOAJ, theses.fr, Érudit, etc.). Le statut open access "
         "n'est pas garanti par la simple présence d'un lien et doit être confirmé "
@@ -311,7 +311,7 @@ def main() -> None:
         lines.append("")
         lines.append(
             f"_(et {len(closed_refs) - args.max_closed} autres références "
-            "sans lien direct, voir `references.bib`)_"
+            "sans lien direct, voir `bibliography/references.bib`)_"
         )
 
     OUTPUT.write_text("\n".join(lines), encoding="utf-8")

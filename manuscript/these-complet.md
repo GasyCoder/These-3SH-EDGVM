@@ -2,8 +2,8 @@
 title: "Gestion pédagogique et administrative face à la transformation numérique : Cas de l'Université de Mahajanga"
 author: "BEZARA Roussel Florent"
 date: "2026"
-bibliography: references.bib
-csl: apa.csl
+bibliography: bibliography/references.bib
+csl: bibliography/apa.csl
 nocite: |
   @bouhoreira_oubbiche_structural_2025
   @bahyaoui_radi_strategie_2019

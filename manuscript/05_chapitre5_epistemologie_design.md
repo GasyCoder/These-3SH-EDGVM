@@ -1,7 +1,7 @@
 ---
 title: "Chapitre 5 : Posture épistémologique et design de recherche"
-bibliography: references.bib
-csl: apa.csl
+bibliography: bibliography/references.bib
+csl: bibliography/apa.csl
 ---
 
 # DEUXIÈME PARTIE : MATÉRIELS ET MÉTHODES

@@ -16,7 +16,7 @@ Workflow :
 Options :
   --input         fichier YAML de resultats (requis)
   --target        fichier .md a remplir (defaut : tous les chapitres 9-12)
-  --output-dir    dossier de sortie (defaut : filled/)
+  --output-dir    dossier de sortie (defaut : build/filled/)
   --in-place      ecrire directement dans le fichier source
   --check         ne rien ecrire, juste lister les placeholders non remplis
 """
@@ -110,7 +110,7 @@ def main():
                         help="Fichier YAML des resultats")
     parser.add_argument("--target", nargs="+",
                         help="Fichiers .md a remplir (defaut : chapitres 9-12)")
-    parser.add_argument("--output-dir", default="filled",
+    parser.add_argument("--output-dir", default="build/filled",
                         help="Dossier de sortie (defaut : filled/)")
     parser.add_argument("--in-place", action="store_true",
                         help="Ecrire dans le fichier source (ATTENTION: irreversible)")
@@ -133,8 +133,9 @@ def main():
     if args.target:
         targets = [Path(t) for t in args.target]
     else:
-        targets = sorted(Path(".").glob("09_*.md")) \
-                + sorted(Path(".").glob("1[012]_*.md"))
+        manuscript_dir = Path("manuscript")
+        targets = sorted(manuscript_dir.glob("09_*.md")) \
+                + sorted(manuscript_dir.glob("1[012]_*.md"))
 
     if not targets:
         print("Aucun fichier cible trouve.")

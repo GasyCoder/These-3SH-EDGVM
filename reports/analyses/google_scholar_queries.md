@@ -1,6 +1,6 @@
 # Requêtes Google Scholar — vérification manuelle de similarité
 
-Ce rapport liste des phrases longues ou très académiques extraites des chapitres. Chaque entrée est prête à être copiée dans Google Scholar **entre guillemets** pour repérer une formulation potentiellement proche d'une source existante. Si un résultat apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement le passage.
+Ce rapport liste des phrases longues ou très académiques extraites des chapitres. Chaque entrée est prête à être copiée dans Google Scholar **entre guillemets** pour repérer une formulation potentiellement proche d'une source existante. Si un résultat apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement le passage.
 
 Google Scholar est utilisé ici comme **outil de repérage manuel**. Il ne remplace ni Turnitin, ni Compilatio, ni iThenticate, ni l'expertise humaine d'un directeur de thèse ou d'un rapporteur.
 
@@ -9,8 +9,8 @@ Google Scholar est utilisé ici comme **outil de repérage manuel**. Il ne rempl
 - Seuil minimum de mots par phrase : **25**
 - Maximum de phrases listées par chapitre : **8**
 - Chapitres analysés : **16**
-- Phrases totales extraites : **922**
-- Dont sans citation dans le paragraphe : **499**
+- Phrases totales extraites : **923**
+- Dont sans citation dans le paragraphe : **496**
 
 ## Synthèse par chapitre
 
@@ -24,7 +24,7 @@ Google Scholar est utilisé ici comme **outil de repérage manuel**. Il ne rempl
 | `05_chapitre5_epistemologie_design.md` | 34 | 24 |
 | `06_chapitre6_terrain.md` | 36 | 28 |
 | `07_chapitre7_materiels.md` | 24 | 23 |
-| `08_chapitre8_methodes.md` | 102 | 88 |
+| `08_chapitre8_methodes.md` | 103 | 85 |
 | `09_chapitre9_profil_descriptif.md` | 6 | 6 |
 | `10_chapitre10_pratiques_numeriques.md` | 12 | 9 |
 | `11_chapitre11_analyses_hypotheses.md` | 14 | 14 |
@@ -49,7 +49,7 @@ Phrase longue (69 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -65,7 +65,7 @@ Phrase longue (50 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -81,7 +81,7 @@ Phrase longue (43 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -97,7 +97,7 @@ Phrase longue (42 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -113,7 +113,7 @@ Phrase longue (36 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -129,7 +129,7 @@ Phrase longue (33 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -145,7 +145,7 @@ Phrase longue (32 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -161,7 +161,7 @@ Phrase longue (32 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -179,7 +179,7 @@ Phrase longue (38 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -195,7 +195,7 @@ Phrase longue (34 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -211,7 +211,7 @@ Phrase longue (31 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -227,7 +227,7 @@ Phrase longue (30 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -243,7 +243,7 @@ Phrase longue (30 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -259,7 +259,7 @@ Phrase longue (28 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -275,7 +275,7 @@ Phrase longue (27 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -291,7 +291,7 @@ Phrase longue (26 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -309,7 +309,7 @@ Phrase longue (68 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -325,7 +325,7 @@ Phrase longue (53 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -341,7 +341,7 @@ Phrase longue (52 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -357,7 +357,7 @@ Phrase longue (47 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -373,7 +373,7 @@ Phrase longue (47 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -389,7 +389,7 @@ Phrase longue (40 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -405,7 +405,7 @@ Phrase longue (40 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -421,7 +421,7 @@ Phrase longue (39 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -439,7 +439,7 @@ Phrase longue (78 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -455,7 +455,7 @@ Phrase longue (54 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -471,7 +471,7 @@ Phrase longue (52 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -487,7 +487,7 @@ Phrase longue (41 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -503,7 +503,7 @@ Phrase longue (41 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -519,7 +519,7 @@ Phrase longue (40 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -535,7 +535,7 @@ Phrase longue (39 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -551,7 +551,7 @@ Phrase longue (39 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -569,7 +569,7 @@ Phrase longue (46 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -585,7 +585,7 @@ Phrase longue (46 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -601,7 +601,7 @@ Phrase longue (46 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -617,7 +617,7 @@ Phrase longue (45 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -633,7 +633,7 @@ Phrase longue (45 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -649,7 +649,7 @@ Phrase longue (45 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -665,7 +665,7 @@ Phrase longue (43 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -681,7 +681,7 @@ Phrase longue (41 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -699,7 +699,7 @@ Phrase longue (70 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -715,7 +715,7 @@ Phrase longue (68 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -731,7 +731,7 @@ Phrase longue (62 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -747,7 +747,7 @@ Phrase longue (59 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -763,7 +763,7 @@ Phrase longue (58 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -779,7 +779,7 @@ Phrase longue (45 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -795,7 +795,7 @@ Phrase longue (44 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -811,7 +811,7 @@ Phrase longue (43 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -829,7 +829,7 @@ Phrase longue (87 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -845,7 +845,7 @@ Phrase longue (64 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -861,7 +861,7 @@ Phrase longue (61 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -877,7 +877,7 @@ Phrase longue (53 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -893,7 +893,7 @@ Phrase longue (50 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -909,7 +909,7 @@ Phrase longue (50 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -925,7 +925,7 @@ Phrase longue (45 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -941,7 +941,7 @@ Phrase longue (43 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -959,7 +959,7 @@ Phrase longue (43 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -975,7 +975,7 @@ Phrase longue (42 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -991,7 +991,7 @@ Phrase longue (40 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1007,7 +1007,7 @@ Phrase longue (38 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1023,7 +1023,7 @@ Phrase longue (37 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1039,7 +1039,7 @@ Phrase longue (37 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1055,7 +1055,7 @@ Phrase longue (33 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1071,45 +1071,13 @@ Phrase longue (33 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
 ## 08_chapitre8_methodes.md
 
 ### Phrase 1
-
-Phrase à vérifier :
-
-> "Dans cette formule, N~h~ désigne l'effectif réel de la strate dans la population UMG, N l'effectif total de la population cible, n~h~ le nombre de répondants de la strate dans l'échantillon et n l'effectif total exploitable. <!-- TODO citation : manuel de méthodologie d'enquête par sondage (Ardilly, Tillé, ou équivalent) à ajouter à references.bib pour appuyer la formulation classique du poids de post-stratification --> Les poids seront ensuite normalisés pour que leur moyenne soit égale à 1, afin de ne pas gonfler artificiellement la taille de l'échantillon."
-
-Pourquoi vérifier :
-Phrase longue (94 mots), paragraphe sans citation pandoc.
-
-Statut citation : **Citation absente**.
-
-Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
-
----
-
-### Phrase 2
-
-Phrase à vérifier :
-
-> "Chaque participant, qu'il s'agisse du questionnaire ou de l'entretien, recevra une fiche d'information préalable. <!-- TODO citation : code éthique de la recherche en sciences humaines (Déclaration d'Helsinki, CCNE ou équivalent national malgache) à ajouter à references.bib --> Ce document présente l'objet et les objectifs de la recherche, ce qui est attendu du participant, la manière dont les données seront utilisées et les garanties de confidentialité."
-
-Pourquoi vérifier :
-Phrase longue (70 mots), paragraphe sans citation pandoc.
-
-Statut citation : **Citation absente**.
-
-Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
-
----
-
-### Phrase 3
 
 Phrase à vérifier :
 
@@ -1121,11 +1089,11 @@ Phrase longue (40 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
-### Phrase 4
+### Phrase 2
 
 Phrase à vérifier :
 
@@ -1137,11 +1105,11 @@ Phrase longue (38 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
-### Phrase 5
+### Phrase 3
 
 Phrase à vérifier :
 
@@ -1153,11 +1121,11 @@ Phrase longue (38 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
-### Phrase 6
+### Phrase 4
 
 Phrase à vérifier :
 
@@ -1169,11 +1137,11 @@ Phrase longue (38 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
-### Phrase 7
+### Phrase 5
 
 Phrase à vérifier :
 
@@ -1185,11 +1153,11 @@ Phrase longue (38 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
-### Phrase 8
+### Phrase 6
 
 Phrase à vérifier :
 
@@ -1201,7 +1169,39 @@ Phrase longue (38 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
+
+---
+
+### Phrase 7
+
+Phrase à vérifier :
+
+> "Des versions adaptées seront préparées selon la catégorie d'acteur interrogée, afin de ne pas poser exactement les mêmes relances à un enseignant, à un personnel administratif et technique, à un responsable institutionnel ou à un étudiant."
+
+Pourquoi vérifier :
+Phrase longue (37 mots), paragraphe sans citation pandoc.
+
+Statut citation : **Citation absente**.
+
+Action recommandée :
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
+
+---
+
+### Phrase 8
+
+Phrase à vérifier :
+
+> "Les observations directes feront l'objet d'un consentement explicite des services concernés ; les notes seront anonymisées, et un retour synthétique pourra être proposé aux observés lorsque cette restitution ne compromet pas la confidentialité des situations décrites."
+
+Pourquoi vérifier :
+Phrase longue (37 mots), paragraphe sans citation pandoc.
+
+Statut citation : **Citation absente**.
+
+Action recommandée :
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1219,7 +1219,7 @@ Phrase longue (52 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1235,7 +1235,7 @@ Phrase longue (34 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1251,7 +1251,7 @@ Phrase longue (33 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1267,7 +1267,7 @@ Phrase longue (30 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1283,7 +1283,7 @@ Phrase longue (30 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1299,7 +1299,7 @@ Phrase longue (25 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1317,7 +1317,7 @@ Phrase longue (44 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1333,7 +1333,7 @@ Phrase longue (42 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1349,7 +1349,7 @@ Phrase longue (38 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1365,7 +1365,7 @@ Phrase longue (36 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1381,7 +1381,7 @@ Phrase longue (34 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1397,7 +1397,7 @@ Phrase longue (29 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1413,7 +1413,7 @@ Phrase longue (28 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1429,7 +1429,7 @@ Phrase longue (27 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1447,7 +1447,7 @@ Phrase longue (44 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1463,7 +1463,7 @@ Phrase longue (44 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1479,7 +1479,7 @@ Phrase longue (41 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1495,7 +1495,7 @@ Phrase longue (40 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1511,7 +1511,7 @@ Phrase longue (38 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1527,7 +1527,7 @@ Phrase longue (36 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1543,7 +1543,7 @@ Phrase longue (36 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1559,7 +1559,7 @@ Phrase longue (36 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1577,7 +1577,7 @@ Phrase longue (57 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1593,7 +1593,7 @@ Phrase longue (53 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1609,7 +1609,7 @@ Phrase longue (49 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1625,7 +1625,7 @@ Phrase longue (48 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1641,7 +1641,7 @@ Phrase longue (46 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1657,7 +1657,7 @@ Phrase longue (43 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1673,7 +1673,7 @@ Phrase longue (40 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1691,7 +1691,7 @@ Phrase longue (80 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1707,7 +1707,7 @@ Phrase longue (75 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1723,7 +1723,7 @@ Phrase longue (72 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1739,7 +1739,7 @@ Phrase longue (66 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1755,7 +1755,7 @@ Phrase longue (61 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1771,7 +1771,7 @@ Phrase longue (57 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1787,7 +1787,7 @@ Phrase longue (56 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1803,7 +1803,7 @@ Phrase longue (54 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1821,7 +1821,7 @@ Phrase longue (73 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1837,7 +1837,7 @@ Phrase longue (68 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1853,7 +1853,7 @@ Phrase longue (63 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1869,7 +1869,7 @@ Phrase longue (60 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1885,7 +1885,7 @@ Phrase longue (59 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1901,7 +1901,7 @@ Phrase longue (52 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1917,7 +1917,7 @@ Phrase longue (51 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1933,7 +1933,7 @@ Phrase longue (50 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1951,7 +1951,7 @@ Phrase longue (33 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1967,7 +1967,7 @@ Phrase longue (31 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1983,7 +1983,7 @@ Phrase longue (27 mots), paragraphe sans citation pandoc.
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -1999,7 +1999,7 @@ Phrase longue (25 mots), formulation académique typée, paragraphe sans citatio
 Statut citation : **Citation absente**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -2015,7 +2015,7 @@ Phrase longue (34 mots).
 Statut citation : **Citation présente dans le paragraphe**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -2031,7 +2031,7 @@ Phrase longue (33 mots).
 Statut citation : **Citation présente dans le paragraphe**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -2047,7 +2047,7 @@ Phrase longue (32 mots).
 Statut citation : **Citation présente dans le paragraphe**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---
 
@@ -2063,6 +2063,6 @@ Phrase longue (31 mots).
 Statut citation : **Citation présente dans le paragraphe**.
 
 Action recommandée :
-Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `references.bib` ou reformuler honnêtement.
+Chercher cette phrase dans Google Scholar entre guillemets. Si une source proche apparaît, vérifier la citation correspondante dans `bibliography/references.bib` ou reformuler honnêtement.
 
 ---

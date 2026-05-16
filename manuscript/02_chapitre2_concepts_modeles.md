@@ -1,7 +1,7 @@
 ---
 title: "Chapitre 2 : Concepts clés et modèles d'adoption technologique"
-bibliography: references.bib
-csl: apa.csl
+bibliography: bibliography/references.bib
+csl: bibliography/apa.csl
 ---
 
 # CHAPITRE 2 : CONCEPTS CLÉS ET MODÈLES D'ADOPTION TECHNOLOGIQUE
