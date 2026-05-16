@@ -71,6 +71,8 @@ case "$TARGET" in
         ;;
     provisoire)
         echo "Compilation de la version provisoire..."
+        mkdir -p build/filled_provisoire
+        cp manuscript/these-complet.md build/filled_provisoire/these-complet.md
         tmp_dir=$(mktemp -d)
         trap 'rm -rf "$tmp_dir"' RETURN
         python3 scripts/fill_placeholders.py data_collection/results_full_mock.yaml \

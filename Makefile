@@ -10,7 +10,7 @@
 # Voir aussi : docs/PIPELINE.md, docs/COMMANDES.md
 # =============================================================================
 
-.PHONY: help install doctor build build-chapters build-these audit audit-these fill clean
+.PHONY: help install doctor build build-chapters build-these build-provisoire audit audit-these fill clean
 
 # Cible par défaut
 help:
@@ -20,6 +20,7 @@ help:
 	@echo "  make build           Compiler tous les chapitres + these-complet en DOCX"
 	@echo "  make build-these     Compiler uniquement these-complet en DOCX"
 	@echo "  make build-chapters  Compiler chaque chapitre individuellement"
+	@echo "  make build-provisoire Compiler la version provisoire (mock data + figures de travail)"
 	@echo "  make audit           Audit anti-IA sur les 17 chapitres (granulaire)"
 	@echo "  make audit-these     Audit anti-IA sur le document fusionné these-complet.md (global)"
 	@echo "  make fill            Injecter les résultats statistiques dans les chapitres 9-12"
@@ -39,6 +40,9 @@ build-these:
 
 build-chapters:
 	@bash scripts/build_docx.sh chapters
+
+build-provisoire:
+	@bash scripts/build_docx.sh provisoire
 
 audit:
 	@python3 scripts/audit_ai_fr.py --all --mode detect
