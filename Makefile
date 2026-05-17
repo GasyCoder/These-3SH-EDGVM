@@ -10,7 +10,7 @@
 # Voir aussi : docs/PIPELINE.md, docs/COMMANDES.md
 # =============================================================================
 
-.PHONY: help install install-deep doctor build build-chapters build-these build-provisoire audit audit-these audit-provisoire audit-all audit-deep analyse fill pipeline clean
+.PHONY: help install install-deep doctor build build-chapters build-these build-provisoire generate generate-all audit audit-these audit-provisoire audit-all audit-deep analyse fill pipeline clean
 
 # Cible par défaut
 help:
@@ -22,6 +22,8 @@ help:
 	@echo "  make build-these     Compiler uniquement these-complet en DOCX"
 	@echo "  make build-chapters  Compiler chaque chapitre individuellement"
 	@echo "  make build-provisoire Compiler la version provisoire (mock data + figures de travail)"
+	@echo "  make generate FILE=<path> Compiler un fichier .md arbitraire en .docx"
+	@echo "  make generate-all    Compiler tous les .md du manuscrit en .docx (alias de build)"
 	@echo "  make audit           Audit anti-IA sur les 17 chapitres (granulaire)"
 	@echo "  make audit-these     Audit anti-IA sur le document fusionné these-complet.md (global)"
 	@echo "  make audit-provisoire Audit anti-IA sur la version provisoire avec mock data injectées"
@@ -54,6 +56,20 @@ build-chapters:
 
 build-provisoire:
 	@bash scripts/build_docx.sh provisoire
+
+generate:
+	@if [ -z "$(FILE)" ]; then \
+		echo "Erreur : préciser le fichier avec FILE=<chemin>"; \
+		echo "Exemple : make generate FILE=manuscript/01_chapitre1_etat_art.md"; \
+		exit 1; \
+	fi
+	@if [ ! -f "$(FILE)" ]; then \
+		echo "Erreur : fichier introuvable : $(FILE)"; \
+		exit 1; \
+	fi
+	@bash scripts/build_docx.sh "$(FILE)"
+
+generate-all: build
 
 audit:
 	@python3 scripts/audit_ai_fr.py --all --mode detect
