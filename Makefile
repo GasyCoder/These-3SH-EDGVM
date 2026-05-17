@@ -10,7 +10,7 @@
 # Voir aussi : docs/PIPELINE.md, docs/COMMANDES.md
 # =============================================================================
 
-.PHONY: help install install-deep doctor build build-chapters build-these build-provisoire generate generate-all audit audit-these audit-provisoire audit-all audit-deep analyse fill pipeline clean
+.PHONY: help install install-deep doctor build build-chapters build-these build-provisoire generate generate-all generate-provisoire generate-all-provisoire audit audit-these audit-provisoire audit-all audit-deep analyse fill pipeline clean
 
 # Cible par défaut
 help:
@@ -24,6 +24,8 @@ help:
 	@echo "  make build-provisoire Compiler la version provisoire (mock data + figures de travail)"
 	@echo "  make generate FILE=<path> Compiler un fichier .md arbitraire en .docx"
 	@echo "  make generate-all    Compiler tous les .md du manuscrit en .docx (alias de build)"
+	@echo "  make generate-provisoire Compiler these-complet-provisoire.docx (alias de build-provisoire)"
+	@echo "  make generate-all-provisoire Compiler chapitres 9-12 + these-complet en versions provisoire"
 	@echo "  make audit           Audit anti-IA sur les 17 chapitres (granulaire)"
 	@echo "  make audit-these     Audit anti-IA sur le document fusionné these-complet.md (global)"
 	@echo "  make audit-provisoire Audit anti-IA sur la version provisoire avec mock data injectées"
@@ -70,6 +72,27 @@ generate:
 	@bash scripts/build_docx.sh "$(FILE)"
 
 generate-all: build
+
+generate-provisoire: build-provisoire
+
+generate-all-provisoire:
+	@mkdir -p build/filled_provisoire
+	@echo "Préparation des sources provisoires (chapitres 9-12)..."
+	@for f in manuscript/09_*.md manuscript/1[012]_*.md; do \
+		name=$$(basename $$f .md); \
+		cp $$f build/filled_provisoire/$${name}-provisoire.md; \
+	done
+	@echo "Injection des mock data..."
+	@for f in build/filled_provisoire/0[9]_*-provisoire.md build/filled_provisoire/1[012]_*-provisoire.md; do \
+		python3 scripts/fill_placeholders.py data_collection/results_full_mock.yaml \
+			--target $$f --in-place > /dev/null; \
+	done
+	@echo "Compilation des chapitres provisoires..."
+	@for f in build/filled_provisoire/0[9]_*-provisoire.md build/filled_provisoire/1[012]_*-provisoire.md; do \
+		bash scripts/build_docx.sh $$f; \
+	done
+	@echo "Compilation de these-complet-provisoire..."
+	@$(MAKE) --no-print-directory build-provisoire
 
 audit:
 	@python3 scripts/audit_ai_fr.py --all --mode detect
