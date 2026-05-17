@@ -2,28 +2,50 @@
 title: "Résumé / Abstract"
 ---
 
+::: {.center}
+**GESTION PÉDAGOGIQUE ET ADMINISTRATIVE FACE À LA TRANSFORMATION NUMÉRIQUE : CAS DE L'UNIVERSITÉ DE MAHAJANGA**
+
+BEZARA Roussel Florent\
+E-mail : bezaraflorent@gmail.com
+:::
+
 # RÉSUMÉ
 
-La transformation numérique des universités publiques africaines est trop souvent réduite à un enjeu de rattrapage matériel. Cette thèse s'inscrit dans le champ du développement territorial et dans les axes de recherche de l'équipe 3SH. Elle dépasse le déterminisme technologique pour analyser les pratiques de gestion pédagogique et administrative à l'Université de Mahajanga (UMG). L'ambition est descriptive et compréhensive, elle consiste à cartographier, à un instant T0, le *design-reality gap* entre la stratégie institutionnelle affichée et les pratiques réelles de terrain. Le cas malgache reste non documenté pour ce double versant pédagogique et administratif, et la recherche entend combler ce vide empirique.
+Le présent travail de recherche, mené à l'Université de Mahajanga (UMG), a visé à cartographier le décalage entre la stratégie institutionnelle affichée et les pratiques numériques effectives dans la gestion pédagogique et administrative. S'inscrivant dans le champ du développement territorial et les axes de recherche de l'équipe 3SH, l'étude dépasse le déterminisme technologique pour interroger ce que les acteurs font réellement avec les outils numériques dans leurs activités quotidiennes. Trois hypothèses structurent le dispositif empirique, l'avance des usages informels sur les processus formels, le poids déterminant des facteurs humains et organisationnels au-delà du seul équipement, et le rôle médiateur de l'appropriation dans la transformation effective des pratiques. L'approche méthodologique adoptée est mixte séquentielle explicative, croisant un questionnaire administré à {{N_VALIDE}} agents et enseignants avec des observations qualitatives en service et des entretiens semi-directifs auprès des responsables clés. Les résultats ont révélé une asymétrie structurelle entre le pôle pédagogique (moyenne {{C_MOY}}) et le pôle administratif (moyenne {{D_MOY}}), statistiquement confirmée par un test apparié ({{STAT_H1}}, p {{P_H1}}, d = {{D_H1}}). Les modèles de régression hiérarchique et de médiation par bootstrap ont montré que l'infrastructure et les compétences demeurent des prédicteurs importants, tandis que les conditions organisationnelles apportent une contribution additionnelle plus limitée mais décisive pour stabiliser les usages. L'appropriation numérique joue un rôle médiateur partiel entre ces conditions et les pratiques observées. L'adoption rapide de l'intelligence artificielle générative par les usagers (ChatGPT, Gemini, Claude, Copilot, DeepSeek) prolonge ce décalage sous la forme d'un *Shadow AI* émergent. Des recommandations ont été formulées, notamment une hiérarchisation des besoins prioritaires partant des pratiques observées, en privilégiant l'accompagnement humain, la clarification des règles et la reconnaissance des compétences plutôt que l'imposition de processus standards inadaptés au contexte malgache.
 
-Trois hypothèses structurent le dispositif empirique. La première (H1) postule que l'intensité d'usage du numérique pour la coordination informelle est supérieure à celle observée pour les processus formels de gestion. La deuxième (H2) attend que les écarts d'intensité d'usage entre services s'expliquent davantage par les facteurs humains et organisationnels que par les seules différences d'infrastructure. La troisième (H3) suppose que l'appropriation numérique joue un rôle médiateur, partiel mais décisif, dans la transformation effective des pratiques.
+**Mots-clés** : transformation numérique, gouvernance numérique, *design-reality gap*, appropriation, *Shadow IT*, université publique, Madagascar.
 
-Le dispositif méthodologique repose sur une approche mixte séquentielle explicative. L'enquête croise des données quantitatives issues d'un questionnaire administré à {{N_VALIDE}} agents et enseignants avec des observations qualitatives en service et des entretiens semi-directifs. L'analyse révèle une asymétrie structurelle entre le pôle pédagogique (moyenne {{C_MOY}}) et le pôle administratif (moyenne {{D_MOY}}), confirmée statistiquement par un test apparié ({{STAT_H1}}, p {{P_H1}}, d = {{D_H1}}). Les modèles de régression hiérarchique et de médiation par bootstrap conduisent à une conclusion nuancée. L'infrastructure et les compétences demeurent des prédicteurs importants, tandis que les conditions organisationnelles apportent une contribution additionnelle plus limitée mais décisive pour stabiliser les usages. L'appropriation numérique joue un rôle médiateur entre ces conditions et les pratiques observées, validant H3 dans une version partielle. L'adoption rapide de l'intelligence artificielle générative par les usagers (ChatGPT, Gemini, Claude, Copilot, DeepSeek) illustre cette capacité d'innovation tactique qui précède la formalisation institutionnelle, et prolonge le décalage déjà observé sous la forme d'un *Shadow AI* émergent.
-
-La portée de l'étude est analytique et située. Elle ne démontre pas la persistance du décalage dans la durée, elle en propose une cartographie initiale et discute ses implications pour l'enseignement, le suivi des étudiants, la gestion des notes, les inscriptions, les dossiers et la coordination entre services. Le travail débouche sur une hiérarchisation des besoins prioritaires qui invite à partir des pratiques observées, en privilégiant l'accompagnement humain, la clarification des règles et la reconnaissance des compétences plutôt que l'imposition de processus standards inadaptés au contexte malgache.
-
-**Mots-clés** : développement territorial, transformation numérique, gouvernance numérique, université publique, *design-reality gap*, appropriation, *Shadow IT*, intelligence artificielle générative, Madagascar.
+|         |        |
+|:--------|:-------|
+| Nombre de pages    | {{N_PAGES_THESE}} |
+| Nombre de figures  | 17 |
+| Nombre de tableaux | 46 |
+| Auteur             | BEZARA Roussel Florent |
+| E-mail             | bezaraflorent@gmail.com |
+| Directeur de thèse | Pr. RABEHAVANA Van Aldo |
+| Co-encadreur       | Pr. MANASINA Ruffin |
 
 \newpage
 
+::: {.center}
+**PEDAGOGICAL AND ADMINISTRATIVE MANAGEMENT FACING DIGITAL TRANSFORMATION: A CASE STUDY OF THE UNIVERSITY OF MAHAJANGA**
+
+BEZARA Roussel Florent\
+E-mail : bezaraflorent@gmail.com
+:::
+
 # ABSTRACT
 
-The digital transformation of African public universities is too often reduced to a question of material catch-up. Situated within the field of territorial development and the research priorities of the 3SH team, this dissertation moves beyond technological determinism to analyse pedagogical and administrative management practices at the University of Mahajanga (UMG). Its ambition is descriptive and comprehensive, namely to map, at a T0 moment, the *design-reality gap* between the stated institutional strategy and actual field practices. The Malagasy case remains undocumented for this dual pedagogical and administrative dimension, and the research aims to fill this empirical gap.
+This research, conducted at the University of Mahajanga (UMG), aimed to map the gap between the stated institutional strategy and the actual digital practices in pedagogical and administrative management. Situated within the field of territorial development and the research priorities of the 3SH team, the study moves beyond technological determinism to question what actors actually do with digital tools in their daily activities. Three hypotheses structure the empirical design, the lead of informal uses over formal processes, the decisive weight of human and organisational factors beyond mere equipment, and the mediating role of appropriation in the actual transformation of practices. The methodological approach is a sequential explanatory mixed-methods design, combining a questionnaire administered to {{N_VALIDE}} administrative staff and academics with qualitative service observations and semi-structured interviews with key managers. The results revealed a structural asymmetry between the pedagogical pole (mean {{C_MOY}}) and the administrative pole (mean {{D_MOY}}), statistically confirmed by a paired test ({{STAT_H1}}, p {{P_H1}}, d = {{D_H1}}). Hierarchical regression and bootstrap mediation models showed that infrastructure and skills remain important predictors, while organisational conditions provide a more limited but decisive additional contribution to stabilising uses. Digital appropriation plays a partial mediating role between these conditions and observed practices. The rapid adoption of generative artificial intelligence by users (ChatGPT, Gemini, Claude, Copilot, DeepSeek) extends this gap as an emerging *Shadow AI*. Recommendations have been formulated, notably a prioritisation of needs starting from observed practices, emphasising human support, clarification of rules and recognition of skills rather than the imposition of unsuitable standardised processes for the Malagasy context.
 
-Three hypotheses structure the empirical design. The first (H1) posits that the intensity of digital use for informal coordination exceeds that observed for formal management processes. The second (H2) expects that variations in intensity of use across services are explained more by human and organisational factors than by infrastructure differences alone. The third (H3) supposes that digital appropriation plays a mediating role, partial but decisive, in the actual transformation of practices.
+**Keywords** : digital transformation, digital governance, design-reality gap, appropriation, Shadow IT, public university, Madagascar.
 
-The methodological design relies on a sequential explanatory mixed-methods approach. The study combines quantitative data from a questionnaire administered to {{N_VALIDE}} administrative staff and academics with qualitative service observations and semi-structured interviews. The analysis reveals a structural asymmetry between the pedagogical pole (mean {{C_MOY}}) and the administrative pole (mean {{D_MOY}}), statistically confirmed by a paired test ({{STAT_H1}}, p {{P_H1}}, d = {{D_H1}}). Hierarchical regression and bootstrap mediation models lead to a nuanced conclusion. Infrastructure and skills remain important predictors, while organisational conditions provide a more limited but decisive additional contribution to stabilising uses. Digital appropriation plays a mediating role between these conditions and observed practices, supporting H3 in a partial version. The rapid adoption of generative artificial intelligence by users (ChatGPT, Gemini, Claude, Copilot, DeepSeek) illustrates this capacity for tactical innovation that precedes institutional formalisation, extending the previously observed gap as an emerging *Shadow AI*.
-
-The scope of the study is analytical and situated. It does not demonstrate the persistence of the gap over time. It offers an initial mapping and discusses its implications for teaching, student support, grade management, enrolment, records and coordination between services. The work leads to a prioritisation of needs that invites starting from observed practices, with emphasis on human support, clarification of rules and recognition of skills rather than the imposition of unsuitable standardised processes for the Malagasy context.
-
-**Keywords**: territorial development, digital transformation, digital governance, public university, *design-reality gap*, appropriation, *Shadow IT*, generative artificial intelligence, Madagascar.
+|         |        |
+|:--------|:-------|
+| Number of pages    | {{N_PAGES_THESE}} |
+| Number of figures  | 17 |
+| Number of tables   | 46 |
+| Author             | BEZARA Roussel Florent |
+| E-mail             | bezaraflorent@gmail.com |
+| Thesis director    | Pr. RABEHAVANA Van Aldo |
+| Co-supervisor      | Pr. MANASINA Ruffin |
