@@ -1,0 +1,7 @@
+# Dépendances pour la détection IA approfondie (make audit-deep)
+# Installation : pip install -r requirements-deep.txt
+# Espace disque : ~2 Go (torch) + ~500 Mo (modèle au 1er run)
+# Temps de chargement initial : ~30 s sur CPU
+
+transformers>=4.40
+torch>=2.0

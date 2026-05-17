@@ -10,12 +10,13 @@
 # Voir aussi : docs/PIPELINE.md, docs/COMMANDES.md
 # =============================================================================
 
-.PHONY: help install doctor build build-chapters build-these build-provisoire audit audit-these audit-provisoire audit-all analyse fill pipeline clean
+.PHONY: help install install-deep doctor build build-chapters build-these build-provisoire audit audit-these audit-provisoire audit-all audit-deep analyse fill pipeline clean
 
 # Cible par défaut
 help:
 	@echo "Cibles disponibles :"
 	@echo "  make install         Installer toutes les dépendances et configurer le hook Git"
+	@echo "  make install-deep    Installer transformers + torch (~2 Go) pour make audit-deep"
 	@echo "  make doctor          Diagnostic complet de l'environnement"
 	@echo "  make build           Compiler tous les chapitres + these-complet en DOCX"
 	@echo "  make build-these     Compiler uniquement these-complet en DOCX"
@@ -25,6 +26,7 @@ help:
 	@echo "  make audit-these     Audit anti-IA sur le document fusionné these-complet.md (global)"
 	@echo "  make audit-provisoire Audit anti-IA sur la version provisoire avec mock data injectées"
 	@echo "  make audit-all       Lancer les 3 audits ci-dessus à la suite"
+	@echo "  make audit-deep      Détection IA approfondie via HuggingFace (nécessite install-deep)"
 	@echo "  make analyse         Analyser saisie_questionnaires.xlsx -> results.yaml"
 	@echo "  make fill            Remplir les placeholders in-place (chapitres 9-12 + these-complet.md)"
 	@echo "  make pipeline        Tout-en-un fin d'enquête : analyse + fill + audit + build"
@@ -32,6 +34,11 @@ help:
 
 install:
 	@bash scripts/setup.sh
+
+install-deep:
+	@echo "Installation des dépendances pour audit-deep (~2 Go)..."
+	@python3 -m pip install --user --upgrade -r requirements-deep.txt
+	@echo "Done. Lancer : make audit-deep"
 
 doctor:
 	@python3 scripts/doctor.py
@@ -61,6 +68,9 @@ audit-provisoire:
 		--target build/filled_provisoire/these-complet-provisoire.md --in-place > /dev/null
 	@python3 scripts/audit_ai_fr.py --input build/filled_provisoire/these-complet-provisoire.md \
 		--mode detect --out reports/audits/provisoire
+
+audit-deep:
+	@python3 scripts/audit_deep.py
 
 audit-all: audit audit-these audit-provisoire
 	@echo ""
