@@ -1,0 +1,34 @@
+{
+  "input": "manuscript/15_annexe_glossaire.md",
+  "model": "andreas122001/roberta-mixed-detector",
+  "n_chunks": 3,
+  "n_ai_predicted": 0,
+  "ai_chunks_pct": 0.0,
+  "mean_ai_probability": 0.0,
+  "chunks": [
+    {
+      "chunk": 1,
+      "preview": "Le glossaire qui suit définit les termes techniques mobilisés dans la thèse. Il est destiné à faciliter la lecture du manuscrit par des lect...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015506854106206447,
+      "is_ai": false,
+      "n_words": 340
+    },
+    {
+      "chunk": 2,
+      "preview": "Ensemble des techniques de collecte, de traitement et d'interprétation de données produites par les apprenants dans leurs interactions avec ...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015357833763118833,
+      "is_ai": false,
+      "n_words": 340
+    },
+    {
+      "chunk": 3,
+      "preview": "Dans cette thèse, le terme désigne les systèmes parallèles qui soutiennent la gestion pédagogique et administrative en dehors du SI officiel...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001547559950267896,
+      "is_ai": false,
+      "n_words": 319
+    }
+  ]
+}

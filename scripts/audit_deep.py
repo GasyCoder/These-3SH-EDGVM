@@ -108,14 +108,22 @@ def is_ai_label(label: str) -> bool:
     return any(hint in norm for hint in AI_LABEL_HINTS)
 
 
-def extract_ai_score(prediction: list[dict]) -> tuple[float, str]:
-    """À partir d'une prédiction (liste de {label, score}), retourne (score IA, label retenu)."""
+def extract_ai_score(prediction) -> tuple[float, str]:
+    """À partir d'une prédiction du pipeline transformers, retourne (score IA, label retenu).
+
+    Le pipeline peut retourner :
+    - un dict unique : {label, score}
+    - une liste de dicts : [{label, score}, ...]
+    - une liste imbriquée (top_k=None sur batch) : [[{label, score}, ...]]
+    """
+    # Aplatir si imbriqué
+    if isinstance(prediction, list) and prediction and isinstance(prediction[0], list):
+        prediction = prediction[0]
     if not isinstance(prediction, list):
         prediction = [prediction]
     for d in prediction:
         if is_ai_label(d.get("label", "")):
             return float(d["score"]), d["label"]
-    # Si aucun label AI clair, prendre le top
     top = max(prediction, key=lambda d: d.get("score", 0))
     return float(top["score"]), top["label"]
 
@@ -148,15 +156,16 @@ def run_audit(input_path: Path, model_name: str, words_per_chunk: int) -> dict:
     for i, chunk in enumerate(chunks, 1):
         pred = classifier(chunk)
         ai_score, label = extract_ai_score(pred)
+        is_ai = ai_score > 0.5
         results.append({
             "chunk": i,
             "preview": chunk[:140] + ("..." if len(chunk) > 140 else ""),
             "label": label,
             "ai_probability": ai_score,
-            "is_ai": is_ai_label(label),
+            "is_ai": is_ai,
             "n_words": len(chunk.split()),
         })
-        marker = "IA" if is_ai_label(label) else "OK"
+        marker = "IA" if is_ai else "OK"
         if i % 5 == 0 or i == len(chunks):
             print(f"  [{i:3}/{len(chunks)}] {marker} (p={ai_score:.2f})")
 
@@ -184,10 +193,8 @@ def write_reports(result: dict, out_dir: Path, stem: str) -> tuple[Path, Path]:
     json_path.write_text(json.dumps(result, indent=2, ensure_ascii=False))
 
     # Rapport Markdown
-    sorted_chunks = sorted(
-        result["chunks"],
-        key=lambda r: -r["ai_probability"] if r["is_ai"] else r["ai_probability"] - 2,
-    )
+    # Tri par probabilité IA décroissante : les chunks les plus suspects en tête
+    sorted_chunks = sorted(result["chunks"], key=lambda r: -r["ai_probability"])
     lines = [
         f"# Audit IA approfondi — {Path(result['input']).name}",
         "",

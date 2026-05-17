@@ -1,0 +1,1210 @@
+{
+  "input": "manuscript/these-complet.md",
+  "model": "andreas122001/roberta-mixed-detector",
+  "n_chunks": 150,
+  "n_ai_predicted": 7,
+  "ai_chunks_pct": 4.7,
+  "mean_ai_probability": 0.999,
+  "chunks": [
+    {
+      "chunk": 1,
+      "preview": "La transformation numérique des universités publiques africaines est souvent réduite à tort à un simple enjeu de rattrapage matériel. S'insc...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015452537627425045,
+      "is_ai": false,
+      "n_words": 345
+    },
+    {
+      "chunk": 2,
+      "preview": "\\newpage\n\nThe digital transformation of African public universities is often wrongly reduced to a mere issue of material catch-up. Situated ...",
+      "label": "machine-generated",
+      "ai_probability": 0.0030242442153394222,
+      "is_ai": false,
+      "n_words": 345
+    },
+    {
+      "chunk": 3,
+      "preview": "Cette transformation s'étend à l'ensemble du fonctionnement institutionnel, les chaînes d'inscription sont informatisées et le traitement de...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015387931489385664,
+      "is_ai": false,
+      "n_words": 348
+    },
+    {
+      "chunk": 4,
+      "preview": "Une revue systématique le confirme, même dans les pays à hauts revenus, les efforts restent dispersés . Un enseignant lance une initiative, ...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015456220717169344,
+      "is_ai": false,
+      "n_words": 335
+    },
+    {
+      "chunk": 5,
+      "preview": "Dans cette configuration continentale, l'Agence universitaire de la Francophonie occupe une place active, son programme Africa Digital Campu...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015078320575412363,
+      "is_ai": false,
+      "n_words": 337
+    },
+    {
+      "chunk": 6,
+      "preview": "Une convention tripartite AUF, MESupReS et Ministère du Numérique a été signée en 2022 pour lancer une université numérique à Madagascar . L...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015396089293062687,
+      "is_ai": false,
+      "n_words": 348
+    },
+    {
+      "chunk": 7,
+      "preview": "Le vide réglementaire autour de l'IA en donne aujourd'hui la manifestation la plus visible, sous la forme d'une variante contemporaine de ce...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015457518748007715,
+      "is_ai": false,
+      "n_words": 350
+    },
+    {
+      "chunk": 8,
+      "preview": "Une université annoncée comme 100 % numérique compose avec des coupures électriques quotidiennes, une connectivité saturée dès qu'une vingta...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001530555891804397,
+      "is_ai": false,
+      "n_words": 347
+    },
+    {
+      "chunk": 9,
+      "preview": "L'UMG n'est pas restée immobile. Sa sélection dans DIGIT-Africa en 2024 reconnaît à la fois ses besoins et ses capacités . Des indices de tr...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015633285511285067,
+      "is_ai": false,
+      "n_words": 336
+    },
+    {
+      "chunk": 10,
+      "preview": "La gouvernance IT dans l'enseignement supérieur des pays du Sud a donné lieu à quelques travaux , mais aucun ne porte sur Madagascar. Person...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001590039028087631,
+      "is_ai": false,
+      "n_words": 349
+    },
+    {
+      "chunk": 11,
+      "preview": "La technologie ne transforme rien par elle-même. Un outil numérique n'a pas de propriétés figées, ce sont les utilisateurs qui décident ce q...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001542715763207525,
+      "is_ai": false,
+      "n_words": 332
+    },
+    {
+      "chunk": 12,
+      "preview": "- (Q3) Quels facteurs organisationnels, humains et matériels expliquent les différences de pratiques entre les services et les établissement...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015444302698597312,
+      "is_ai": false,
+      "n_words": 291
+    },
+    {
+      "chunk": 13,
+      "preview": "- (OS1) Décrire les pratiques numériques actuelles et identifier les besoins prioritaires, dans les domaines pédagogique et administratif, a...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015387724852189422,
+      "is_ai": false,
+      "n_words": 345
+    },
+    {
+      "chunk": 14,
+      "preview": "- La première partie est consacrée au cadre théorique et conceptuel. Elle présente la revue de littérature sur la transformation numérique d...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015923558385111392,
+      "is_ai": false,
+      "n_words": 333
+    },
+    {
+      "chunk": 15,
+      "preview": "Selwyn  parle de \"degrés de numérisation\" pour souligner que la digitalisation n'est pas un état binaire mais un continuum. Une université p...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015049103240016848,
+      "is_ai": false,
+      "n_words": 330
+    },
+    {
+      "chunk": 16,
+      "preview": "Ce détour historique permet de situer le terrain malgache dans une trajectoire spécifique : la digitalisation universitaire y est à la fois ...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001537772041046992,
+      "is_ai": false,
+      "n_words": 336
+    },
+    {
+      "chunk": 17,
+      "preview": "Les systèmes de gestion de l'apprentissage en Afrique relèvent souvent de mythes institutionnels, les plateformes existent mais leur usage e...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015385699225589633,
+      "is_ai": false,
+      "n_words": 349
+    },
+    {
+      "chunk": 18,
+      "preview": "Celle-ci articule les niveaux micro (classe), méso (établissement) et macro (politique publique). Le retour d'expérience du centre e-learnin...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015290488954633474,
+      "is_ai": false,
+      "n_words": 344
+    },
+    {
+      "chunk": 19,
+      "preview": "Ce constat rejoint l'interrogation déjà posée par d'autres travaux sur les raisons pour lesquelles la technologie n'a pas transformé les pra...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015275944315362722,
+      "is_ai": false,
+      "n_words": 343
+    },
+    {
+      "chunk": 20,
+      "preview": "étudient le passage à des systèmes \"entièrement automatisés et sans papier\" dans l'enseignement supérieur . Leur analyse montre que la trans...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015159310714807361,
+      "is_ai": false,
+      "n_words": 335
+    },
+    {
+      "chunk": 21,
+      "preview": "La CEEA/UNECA  évalue l'administration électronique en Afrique et identifie la traçabilité comme un facteur de confiance institutionnelle. C...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015165992954280227,
+      "is_ai": false,
+      "n_words": 332
+    },
+    {
+      "chunk": 22,
+      "preview": "La promesse des systèmes de gestion de l'apprentissage dans les pays en développement est interrogée frontalement, la réponse restant nuancé...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015210015408229083,
+      "is_ai": false,
+      "n_words": 347
+    },
+    {
+      "chunk": 23,
+      "preview": "Razafindrabe  identifie les déterminants de la réduction de cette fracture. Mais la connectivité n'est qu'un prérequis. Même dans les zones ...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015256628103088588,
+      "is_ai": false,
+      "n_words": 344
+    },
+    {
+      "chunk": 24,
+      "preview": "La mobilisation systématique des grands cadres théoriques d'alignement reste partielle dans cette littérature. Le modèle de Henderson et Ven...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015020748833194375,
+      "is_ai": false,
+      "n_words": 319
+    },
+    {
+      "chunk": 25,
+      "preview": "Vial  a conduit une revue systématique de la littérature et propose une définition qui fait référence : la transformation numérique est un p...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015184599033091217,
+      "is_ai": false,
+      "n_words": 349
+    },
+    {
+      "chunk": 26,
+      "preview": "Hinings et al. ajoutent une perspective institutionnelle : la transformation numérique ne se produit pas dans un vide organisationnel, elle ...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001630221668165177,
+      "is_ai": false,
+      "n_words": 322
+    },
+    {
+      "chunk": 27,
+      "preview": "De Haes et Van Grembergen  montrent que la gouvernance IT s'appuie sur trois types de mécanismes : des structures (comités, rôles), des proc...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015253124001901597,
+      "is_ai": false,
+      "n_words": 323
+    },
+    {
+      "chunk": 28,
+      "preview": "{#fig:alignement-gouvernance width=95%}\n\nUne analyse de la gouvernance universitaire et du numérique en France éclaire les enjeux communs, t...",
+      "label": "machine-generated",
+      "ai_probability": 0.0021223057992756367,
+      "is_ai": false,
+      "n_words": 328
+    },
+    {
+      "chunk": 29,
+      "preview": "Boukhch et Boulkhalil  étudient le numérique dans l'administration pédagogique au Maroc et montrent que la dématérialisation ne produit des ...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015417773101944476,
+      "is_ai": false,
+      "n_words": 323
+    },
+    {
+      "chunk": 30,
+      "preview": "Dans une université, un logiciel de gestion des notes peut être perçu comme un progrès par la direction (perspective rationnelle), comme une...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015079701552167535,
+      "is_ai": false,
+      "n_words": 323
+    },
+    {
+      "chunk": 31,
+      "preview": "L'appropriation des technologies numériques dans l'université algérienne se traduit par un faible usage à des fins d'apprentissage, dû au ma...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015399113181047142,
+      "is_ai": false,
+      "n_words": 332
+    },
+    {
+      "chunk": 32,
+      "preview": "Un groupe WhatsApp utilisé pour transmettre des consignes de cours, un tableur personnel de suivi des notes, un dossier Google Drive pour ar...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015482403978239745,
+      "is_ai": false,
+      "n_words": 342
+    },
+    {
+      "chunk": 33,
+      "preview": "Elle désigne l'usage professionnel non encadré d'outils d'intelligence artificielle générative, tels que ChatGPT, Gemini, Claude, Copilot ou...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015513923426624388,
+      "is_ai": false,
+      "n_words": 346
+    },
+    {
+      "chunk": 34,
+      "preview": "Le design désigne les hypothèses inscrites dans un dispositif officiel : une procédure, un logiciel, un formulaire, un circuit de validation...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015771605831105262,
+      "is_ai": false,
+      "n_words": 333
+    },
+    {
+      "chunk": 35,
+      "preview": "Sa force est sa parcimonie : avec deux variables, il explique une part significative de la variance dans l'intention d'usage. Sa faiblesse e...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015127312508411705,
+      "is_ai": false,
+      "n_words": 320
+    },
+    {
+      "chunk": 36,
+      "preview": "L'étude d'El Jamyly, Jamoud et Amsidder sur l'apprentissage personnalisé piloté par l'IA mobilise précisément l'UTAUT pour montrer que perfo...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015153776621446013,
+      "is_ai": false,
+      "n_words": 326
+    },
+    {
+      "chunk": 37,
+      "preview": "Giddens , avec la théorie de la structuration, fournit le socle théorique de cette approche : les structures sociales sont à la fois le prod...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015409925254061818,
+      "is_ai": false,
+      "n_words": 341
+    },
+    {
+      "chunk": 38,
+      "preview": "Le choix des cadres théoriques répond à une exigence de cohérence avec la problématique. Comprendre comment la transformation numérique se t...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015302974497899413,
+      "is_ai": false,
+      "n_words": 345
+    },
+    {
+      "chunk": 39,
+      "preview": "Leur analyse descriptive éclaire l'innovation ordinaire et le design-reality gap, mais elle ne fonde pas une sous-hypothèse spécifique, car ...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015147750673349947,
+      "is_ai": false,
+      "n_words": 336
+    },
+    {
+      "chunk": 40,
+      "preview": "Sa réponse est nuancée : elles le sont, mais d'une manière spécifique qui rend les outils de gestion classiques partiellement inadaptés. Mus...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001525149418739602,
+      "is_ai": false,
+      "n_words": 347
+    },
+    {
+      "chunk": 41,
+      "preview": "Du point de vue de la gouvernance IT, elles signalent un déficit d'alignement entre droits décisionnels, responsabilités et usages réels, ex...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015128149243537337,
+      "is_ai": false,
+      "n_words": 340
+    },
+    {
+      "chunk": 42,
+      "preview": "Henderson et Venkatraman  proposent le modèle d'alignement stratégique qui lie les objectifs de l'organisation, sa structure interne, ses ch...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015366611478384584,
+      "is_ai": false,
+      "n_words": 340
+    },
+    {
+      "chunk": 43,
+      "preview": "Les travaux sur la conduite du changement sont mobilisés avec prudence. Ils ne fournissent pas une recette managériale à appliquer à l'unive...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015016192628536373,
+      "is_ai": false,
+      "n_words": 344
+    },
+    {
+      "chunk": 44,
+      "preview": "Lewin  pose les bases avec son modèle en trois phases : le dégel (remise en question de l'existant), le mouvement (expérimentation de nouvel...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001530609733890742,
+      "is_ai": false,
+      "n_words": 328
+    },
+    {
+      "chunk": 45,
+      "preview": "La notion d'innovation pédagogique mérite d'être revisitée pour distinguer ce qui transforme durablement les apprentissages de ce qui tient ...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015070989320520312,
+      "is_ai": false,
+      "n_words": 336
+    },
+    {
+      "chunk": 46,
+      "preview": "Le cadre conceptuel les positionne comme un modérateur dont la contribution explicative s'ajoute à celle des facteurs matériels et humains, ...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015141860058065504,
+      "is_ai": false,
+      "n_words": 340
+    },
+    {
+      "chunk": 47,
+      "preview": "Ils passent par le filtre de l'appropriation : c'est la manière dont les acteurs intègrent ou refusent d'intégrer le numérique dans leur tra...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001507645210949704,
+      "is_ai": false,
+      "n_words": 311
+    },
+    {
+      "chunk": 48,
+      "preview": "La problématique de cette thèse tient en une question : comment la transformation numérique se traduit-elle dans les pratiques de gestion pé...",
+      "label": "machine-generated",
+      "ai_probability": 0.00016172272444237024,
+      "is_ai": false,
+      "n_words": 345
+    },
+    {
+      "chunk": 49,
+      "preview": "Dans une logique d'innovation ordinaire, de bricolage organisationnel et de practice lens, à un instant T0, l'intensité d'usage du numérique...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001499903592048213,
+      "is_ai": false,
+      "n_words": 339
+    },
+    {
+      "chunk": 50,
+      "preview": "Dans une perspective d'alignement stratégique, de gouvernance IT et de conditions facilitatrices, à équipement matériel comparable, les écar...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015043467283248901,
+      "is_ai": false,
+      "n_words": 325
+    },
+    {
+      "chunk": 51,
+      "preview": "Sur le plan empirique, cette hypothèse sera testée par des modèles de régression multiple hiérarchique qui compareront la contribution relat...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015091639943420887,
+      "is_ai": false,
+      "n_words": 342
+    },
+    {
+      "chunk": 52,
+      "preview": "L'opérationnalisation consiste à traduire chaque hypothèse en variables mesurables, en indicateurs et en méthodes de test. Le tableau ci-des...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015924530453048646,
+      "is_ai": false,
+      "n_words": 344
+    },
+    {
+      "chunk": 53,
+      "preview": "Les indicateurs matériels incluent : le nombre de postes de travail disponibles, la qualité perçue de la connexion internet, la fréquence de...",
+      "label": "machine-generated",
+      "ai_probability": 0.00014946881856303662,
+      "is_ai": false,
+      "n_words": 343
+    },
+    {
+      "chunk": 54,
+      "preview": "Ils conditionnent ce qu'on peut voir et ce qu'on risque de manquer. Ce chapitre les rend explicites. Il présente la posture épistémologique ...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001571434986544773,
+      "is_ai": false,
+      "n_words": 347
+    },
+    {
+      "chunk": 55,
+      "preview": "La rigueur d'une recherche qualitative ne tient pas aux mêmes critères que celle d'une recherche quantitative, sans en être pour autant moin...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001589515886735171,
+      "is_ai": false,
+      "n_words": 343
+    },
+    {
+      "chunk": 56,
+      "preview": "Dans cette recherche, les comparaisons externes seront présentées avec prudence : elles éclairent le cas UMG, mais elles ne transforment pas...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001584081182954833,
+      "is_ai": false,
+      "n_words": 329
+    },
+    {
+      "chunk": 57,
+      "preview": "Les résultats quantitatifs orientent le guide d'entretien et conduisent à privilégier les points qui surprennent, qui contredisent les atten...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015476986300200224,
+      "is_ai": false,
+      "n_words": 341
+    },
+    {
+      "chunk": 58,
+      "preview": "Il y aura complémentarité lorsque les matériaux qualitatifs expliquent un résultat statistique sans le contredire. Il y aura divergence lors...",
+      "label": "machine-generated",
+      "ai_probability": 0.00016606507415417582,
+      "is_ai": false,
+      "n_words": 316
+    },
+    {
+      "chunk": 59,
+      "preview": "Plusieurs dispositifs sont prévus pour gérer ce risque : la triangulation des données (quantitatives, qualitatives, documentaires), la confr...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001536092604510486,
+      "is_ai": false,
+      "n_words": 349
+    },
+    {
+      "chunk": 60,
+      "preview": "Les analyses qualitatives font l'objet d'une relecture par deux collègues extérieurs à l'établissement, et leurs remarques sont conservées d...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001532401511212811,
+      "is_ai": false,
+      "n_words": 336
+    },
+    {
+      "chunk": 61,
+      "preview": "{width=100%}\n\n: Tableau 3 : Composition institutionnelle de l'Université de Mahajanga\n\nSource : Site officiel de l'Université de Mahajanga (...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001653827348491177,
+      "is_ai": false,
+      "n_words": 322
+    },
+    {
+      "chunk": 62,
+      "preview": "Le premier niveau, la scolarité centrale rattachée aux services centraux de la présidence, prend en charge les processus transversaux qui co...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015153993444982916,
+      "is_ai": false,
+      "n_words": 341
+    },
+    {
+      "chunk": 63,
+      "preview": "Ce qui rend l'UMG intéressante comme terrain, c'est précisément sa diversité interne. D'un établissement à l'autre, les pratiques de gestion...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015415422967635095,
+      "is_ai": false,
+      "n_words": 319
+    },
+    {
+      "chunk": 64,
+      "preview": "Cette convention ne sert donc pas seulement d'autorisation générale ; elle sécurise le cadre d'échantillonnage et limite les pertes de couve...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015238528430927545,
+      "is_ai": false,
+      "n_words": 346
+    },
+    {
+      "chunk": 65,
+      "preview": "Les indicateurs 2018 et le bilan en chiffres 2022 montrent une trajectoire de massification continue, accompagnée d'une diversification des ...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001501752412877977,
+      "is_ai": false,
+      "n_words": 346
+    },
+    {
+      "chunk": 66,
+      "preview": "Un questionnaire allégé sera administré dans ces cinq universités, ciblant 50 a 100 répondants au total. Cet effectif ne permet pas de produ...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015849059855099767,
+      "is_ai": false,
+      "n_words": 336
+    },
+    {
+      "chunk": 67,
+      "preview": "Elle montre que les outils ne sont pas juxtaposés mais organisés en chaîne : collecte, stockage sécurisé, analyse et restitution. {width=100...",
+      "label": "machine-generated",
+      "ai_probability": 0.999815046787262,
+      "is_ai": true,
+      "n_words": 342
+    },
+    {
+      "chunk": 68,
+      "preview": "La dimension réglementaire est saisie de manière transversale par quelques items, notamment F3 et I5, puis approfondie par l'analyse documen...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015716208145022392,
+      "is_ai": false,
+      "n_words": 344
+    },
+    {
+      "chunk": 69,
+      "preview": "Il est semi-directif, c'est-a-dire qu'il propose des thèmes a aborder mais laisse la personne s'exprimer librement a l'intérieur de chaque t...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001600231189513579,
+      "is_ai": false,
+      "n_words": 332
+    },
+    {
+      "chunk": 70,
+      "preview": "La posture de recherche endogène facilite l'accès aux services mais pose un problème classique en observation : les acteurs risquent de modi...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001637737877899781,
+      "is_ai": false,
+      "n_words": 341
+    },
+    {
+      "chunk": 71,
+      "preview": "Un enseignant en informatique et un enseignant en lettres ne vivent pas le numérique de la meme manière. Les personnels administratifs et te...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015662412624806166,
+      "is_ai": false,
+      "n_words": 344
+    },
+    {
+      "chunk": 72,
+      "preview": "Il faut un échantillon suffisamment large pour que les analyses statistiques soient fiables, suffisamment diversifié pour couvrir les différ...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015429037739522755,
+      "is_ai": false,
+      "n_words": 343
+    },
+    {
+      "chunk": 73,
+      "preview": "Pour les universités de cadrage externe, la même logique sera adaptée aux contraintes locales, en passant par des relais institutionnels ide...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015546161739621311,
+      "is_ai": false,
+      "n_words": 350
+    },
+    {
+      "chunk": 74,
+      "preview": "Le tableau 14 présente la répartition indicative de l'échantillon quantitatif a l'UMG. : Tableau 14 : Répartition indicative de l'échantillo...",
+      "label": "machine-generated",
+      "ai_probability": 0.9995744824409485,
+      "is_ai": true,
+      "n_words": 337
+    },
+    {
+      "chunk": 75,
+      "preview": "Pour H1, l'écart entre coordination informelle et processus formels orientera les questions sur les circuits parallèles, les outils non inst...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001564354752190411,
+      "is_ai": false,
+      "n_words": 327
+    },
+    {
+      "chunk": 76,
+      "preview": "Il servira à vérifier la clarté des formulations, le temps moyen de remplissage, la cohérence des échelles, la compréhension des consignes e...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001550171000417322,
+      "is_ai": false,
+      "n_words": 329
+    },
+    {
+      "chunk": 77,
+      "preview": "Les observations directes feront l'objet d'un consentement explicite des services concernés ; les notes seront anonymisées, et un retour syn...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015395384980365634,
+      "is_ai": false,
+      "n_words": 329
+    },
+    {
+      "chunk": 78,
+      "preview": ": Tableau 17 : Chronogramme prévisionnel de la collecte de données\n\nNote : Les mois sont indicatifs et seront ajustés en fonction du calendr...",
+      "label": "machine-generated",
+      "ai_probability": 0.9993723034858704,
+      "is_ai": true,
+      "n_words": 349
+    },
+    {
+      "chunk": 79,
+      "preview": "L'administration sera coordonnée a distance, en s'appuyant sur des contacts institutionnels identifiés au préalable. Le questionnaire rester...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015590710972901434,
+      "is_ai": false,
+      "n_words": 336
+    },
+    {
+      "chunk": 80,
+      "preview": "Pour les entretiens, les noms et les fonctions précises seront anonymisés dans les retranscriptions et dans le texte de la thèse. On parlera...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001534592011012137,
+      "is_ai": false,
+      "n_words": 349
+    },
+    {
+      "chunk": 81,
+      "preview": "Des scores composites seront calculés pour chaque dimension quantitative du modèle : facteurs matériels, facteurs humains, facteurs organisa...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015601463383063674,
+      "is_ai": false,
+      "n_words": 350
+    },
+    {
+      "chunk": 82,
+      "preview": "Les histogrammes, boîtes à moustaches et figures de synthèse seront générés avec Matplotlib et Seaborn à partir des fichiers nettoyés. Des r...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001607851154403761,
+      "is_ai": false,
+      "n_words": 343
+    },
+    {
+      "chunk": 83,
+      "preview": "La comparaison des R² incrémentaux permettra de mesurer la contribution relative de chaque bloc a l'explication de la variance dans les prat...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015908807108644396,
+      "is_ai": false,
+      "n_words": 328
+    },
+    {
+      "chunk": 84,
+      "preview": "Elle vérifie si l'effet des facteurs organisationnels et humains sur la transformation des pratiques passe effectivement par l'appropriation...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015513064863625914,
+      "is_ai": false,
+      "n_words": 329
+    },
+    {
+      "chunk": 85,
+      "preview": "Il précisera aussi les décisions en cas d'échec des conditions d'application : test de Wilcoxon en remplacement du test t apparié si la dist...",
+      "label": "machine-generated",
+      "ai_probability": 0.0005439109518192708,
+      "is_ai": false,
+      "n_words": 349
+    },
+    {
+      "chunk": 86,
+      "preview": "Le troisième inclut les usages de Shadow AI, lorsque l'intelligence artificielle générative est mobilisée sans cadre institutionnel. Ce coda...",
+      "label": "machine-generated",
+      "ai_probability": 0.00016727000183891505,
+      "is_ai": false,
+      "n_words": 342
+    },
+    {
+      "chunk": 87,
+      "preview": "L'idée est simple : si des données issues de sources différentes convergent vers les memes constats, on peut avoir une confiance raisonnable...",
+      "label": "machine-generated",
+      "ai_probability": 0.00017635591211728752,
+      "is_ai": false,
+      "n_words": 343
+    },
+    {
+      "chunk": 88,
+      "preview": "Un constat seulement repéré dans les universités de cadrage externe sera présenté comme indice contextuel, non comme preuve comparative. La ...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015443138545379043,
+      "is_ai": false,
+      "n_words": 338
+    },
+    {
+      "chunk": 89,
+      "preview": "Si l'effectif exploitable atteint au moins 200 répondants, une analyse factorielle exploratoire sera conduite sur les échelles multi-items. ...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015369658649433404,
+      "is_ai": false,
+      "n_words": 340
+    },
+    {
+      "chunk": 90,
+      "preview": "Elles servent à repérer des tendances, non à établir une représentativité nationale. Cette précision vaut au premier chef pour les  réponses...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015054702816996723,
+      "is_ai": false,
+      "n_words": 342
+    },
+    {
+      "chunk": 91,
+      "preview": ": Tableau 26 : Fiabilité des échelles (alpha de Cronbach)\n\nLe tableau 27 présente les éléments suivants : Statistiques descriptives des scor...",
+      "label": "machine-generated",
+      "ai_probability": 0.9998582601547241,
+      "is_ai": true,
+      "n_words": 317
+    },
+    {
+      "chunk": 92,
+      "preview": ": Tableau 31 : Pratiques numériques en gestion administrative (Section D, n = )\n\nDans le versant administratif, le Shadow IT prend une signi...",
+      "label": "machine-generated",
+      "ai_probability": 0.9994766116142273,
+      "is_ai": true,
+      "n_words": 343
+    },
+    {
+      "chunk": 93,
+      "preview": "Aucun répondant ne décrit un cadre pédagogique officiel organisant ces pratiques. Chez les enseignants, les postures sont hétérogènes. Certa...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015254081517923623,
+      "is_ai": false,
+      "n_words": 343
+    },
+    {
+      "chunk": 94,
+      "preview": "H1 postule qu'à un instant T0, l'intensité d'usage du numérique pour la coordination informelle est supérieure à l'intensité d'usage du numé...",
+      "label": "machine-generated",
+      "ai_probability": 0.9925315976142883,
+      "is_ai": true,
+      "n_words": 347
+    },
+    {
+      "chunk": 95,
+      "preview": ": Tableau 40 : Régression hiérarchique, VD = Score administratif\n\nLe tableau 41 présente les éléments suivants : Coefficients du modèle fina...",
+      "label": "machine-generated",
+      "ai_probability": 0.015596197918057442,
+      "is_ai": false,
+      "n_words": 331
+    },
+    {
+      "chunk": 96,
+      "preview": "Le facteur réglementaire n'est pas absent de l'interprétation, mais il intervient dans la triangulation plutôt que dans la régression, ce qu...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001509664871264249,
+      "is_ai": false,
+      "n_words": 321
+    },
+    {
+      "chunk": 97,
+      "preview": "Les extraits ne servent pas seulement à constater l'existence de circuits parallèles ; ils permettent d'identifier si ces circuits restent c...",
+      "label": "machine-generated",
+      "ai_probability": 0.9998273849487305,
+      "is_ai": true,
+      "n_words": 305
+    },
+    {
+      "chunk": 98,
+      "preview": "Il permet de comprendre pourquoi les pratiques parallèles ne sont ni de simples anomalies ni des solutions pleinement institutionnalisées : ...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001506623375462368,
+      "is_ai": false,
+      "n_words": 319
+    },
+    {
+      "chunk": 99,
+      "preview": "Nous explicitons les apports de la thèse sur le plan théorique, méthodologique et pratique, avant de reconnaître sans détour les limites du ...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001505763066234067,
+      "is_ai": false,
+      "n_words": 347
+    },
+    {
+      "chunk": 100,
+      "preview": "Nos données fournissent un cas empirique où cette reconfiguration s'opère sans guide institutionnel. Les agents bricolent des solutions qui ...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015063000319059938,
+      "is_ai": false,
+      "n_words": 350
+    },
+    {
+      "chunk": 101,
+      "preview": "La grille de Crozier et Friedberg impose une condition supplémentaire aux projets de gouvernance numérique : reconnaître les ressources stra...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001541412784717977,
+      "is_ai": false,
+      "n_words": 323
+    },
+    {
+      "chunk": 102,
+      "preview": "Le Shadow IT n'est pas extérieur au processus d'appropriation ; il en constitue une forme manifeste lorsque les acteurs s'approprient des ou...",
+      "label": "machine-generated",
+      "ai_probability": 0.000161861113156192,
+      "is_ai": false,
+      "n_words": 346
+    },
+    {
+      "chunk": 103,
+      "preview": "Lorsque des notes, des dossiers, des listes d'étudiants, des pièces administratives ou des échanges de scolarité circulent par des outils ex...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015423625882249326,
+      "is_ai": false,
+      "n_words": 340
+    },
+    {
+      "chunk": 104,
+      "preview": "Le résultat se lit d'abord dans la progression des R² successifs. Pour le score de pratiques pédagogiques, le bloc sociodémographique attein...",
+      "label": "machine-generated",
+      "ai_probability": 0.00014967017341405153,
+      "is_ai": false,
+      "n_words": 335
+    },
+    {
+      "chunk": 105,
+      "preview": "Pour lui, la transformation numérique ne se décrète pas par une commande publique de matériel, elle s'opère par une refonte lente et souvent...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015267354319803417,
+      "is_ai": false,
+      "n_words": 325
+    },
+    {
+      "chunk": 106,
+      "preview": "Quand nous regardons la distribution des réponses aux items F de notre questionnaire, nous retrouvons exactement les sept points critiques t...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015361512487288564,
+      "is_ai": false,
+      "n_words": 323
+    },
+    {
+      "chunk": 107,
+      "preview": "Tant que la numérisation n'offre aucune compensation symbolique ou fonctionnelle aux agents dont elle réduit les zones d'incertitude, la coe...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015212236030492932,
+      "is_ai": false,
+      "n_words": 334
+    },
+    {
+      "chunk": 108,
+      "preview": "Nous avons testé cette hypothèse par un modèle de médiation simple au sens de Hayes , avec la section F comme variable indépendante, le scor...",
+      "label": "machine-generated",
+      "ai_probability": 0.00014871337043587118,
+      "is_ai": false,
+      "n_words": 349
+    },
+    {
+      "chunk": 109,
+      "preview": "Notre chemin a, qui relie la section F au score GUSE, mesure exactement la capacité d'un environnement organisationnel clair à produire de l...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015111136599443853,
+      "is_ai": false,
+      "n_words": 343
+    },
+    {
+      "chunk": 110,
+      "preview": "Notre médiation peut se relire en langage UTAUT : les facteurs organisationnels mesurés par la section F recouvrent ce que Venkatesh appelle...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015153517597354949,
+      "is_ai": false,
+      "n_words": 324
+    },
+    {
+      "chunk": 111,
+      "preview": "Les convergences renforcent les inférences, les complémentarités en précisent le sens, et les divergences sont conservées comme des informat...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015280141087714583,
+      "is_ai": false,
+      "n_words": 345
+    },
+    {
+      "chunk": 112,
+      "preview": "Cette séquence correspond presque mot pour mot à ce que Kotter décrit dans son modèle en huit étapes, à ceci près qu'aucun de ces cadres n'a...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015604097279720008,
+      "is_ai": false,
+      "n_words": 350
+    },
+    {
+      "chunk": 113,
+      "preview": "Les asymétries internes aux établissements nigérians, entre les départements qui bénéficient de projets internationaux et ceux qui n'en béné...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015165629156399518,
+      "is_ai": false,
+      "n_words": 339
+    },
+    {
+      "chunk": 114,
+      "preview": "Le rapport récent de l'Agence universitaire de la Francophonie sur la gouvernance numérique des universités francophones  établit une cartog...",
+      "label": "machine-generated",
+      "ai_probability": 0.00014999094128143042,
+      "is_ai": false,
+      "n_words": 335
+    },
+    {
+      "chunk": 115,
+      "preview": "Cette rupture n'est pas une fatalité culturelle, elle est un effet de l'absence d'instances intermédiaires qui feraient circuler l'informati...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015327623987104744,
+      "is_ai": false,
+      "n_words": 322
+    },
+    {
+      "chunk": 116,
+      "preview": "La différence tient à l'échelle du risque, car les outils d'IA ajoutent aux enjeux de confidentialité des questions d'intégrité académique, ...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015251377772074193,
+      "is_ai": false,
+      "n_words": 327
+    },
+    {
+      "chunk": 117,
+      "preview": "Une projection prospective largement reprise dans les travaux sur l'avenir du travail rappelle aussi que 85 % des emplois de 2030 n'existent...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001541080855531618,
+      "is_ai": false,
+      "n_words": 329
+    },
+    {
+      "chunk": 118,
+      "preview": "Une régulation académique de l'IAG adaptée aux pratiques observées devrait dès lors articuler trois volets, l'élaboration de chartes d'usage...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015368485765065998,
+      "is_ai": false,
+      "n_words": 347
+    },
+    {
+      "chunk": 119,
+      "preview": "La fragmentation institutionnelle entre le ministère de l'Enseignement supérieur, la présidence d'université et les composantes de l'établis...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015421552234329283,
+      "is_ai": false,
+      "n_words": 333
+    },
+    {
+      "chunk": 120,
+      "preview": "Quand la disponibilité elle-même devient problématique, nous montrons que l'appropriation garde toute sa pertinence théorique mais qu'elle o...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015466332843061537,
+      "is_ai": false,
+      "n_words": 319
+    },
+    {
+      "chunk": 121,
+      "preview": "La figure de l'innovateur ordinaire, ici, est celle du gestionnaire de scolarité qui tient son tableur, du responsable de filière qui anime ...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001551339082652703,
+      "is_ai": false,
+      "n_words": 350
+    },
+    {
+      "chunk": 122,
+      "preview": "Notre enquête apporte un cas malgache situé et l'inscrit dans un cadrage externe construit à partir des autres universités publiques histori...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001544184488011524,
+      "is_ai": false,
+      "n_words": 317
+    },
+    {
+      "chunk": 123,
+      "preview": "Nos résultats prolongent les travaux ICT4D qui invitent à ne pas transférer mécaniquement des modèles du Nord vers les pays du Sud : le desi...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001531091402284801,
+      "is_ai": false,
+      "n_words": 344
+    },
+    {
+      "chunk": 124,
+      "preview": "Sur le plan pratique, la thèse fournit une cartographie hiérarchisée des besoins tels que les acteurs eux-mêmes les classent. La question H ...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001511504378868267,
+      "is_ai": false,
+      "n_words": 307
+    },
+    {
+      "chunk": 125,
+      "preview": "La représentativité par catégorie de personnel n'est pas parfaite : certains services sont sur-représentés parce que le taux de réponse y a ...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015695212641730905,
+      "is_ai": false,
+      "n_words": 347
+    },
+    {
+      "chunk": 126,
+      "preview": "Un suivi de cohorte sur deux ou trois années académiques, avec plusieurs mesures répétées, permettrait de clarifier ce point. La quatrième l...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015887341578491032,
+      "is_ai": false,
+      "n_words": 325
+    },
+    {
+      "chunk": 127,
+      "preview": "Cette retenue est volontaire : nous avons voulu produire une description empirique rigoureuse avant de formuler des implications pratiques, ...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015685457037761807,
+      "is_ai": false,
+      "n_words": 345
+    },
+    {
+      "chunk": 128,
+      "preview": "Ces quatre contextes partagent des contraintes communes liées à l'insularité, à la taille des établissements et à la distance géographique d...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001540294906590134,
+      "is_ai": false,
+      "n_words": 345
+    },
+    {
+      "chunk": 129,
+      "preview": "Nous nous étions demandé comment l'Université de Mahajanga gère la transformation numérique de ses pratiques pédagogiques et administratives...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001537722273496911,
+      "is_ai": false,
+      "n_words": 343
+    },
+    {
+      "chunk": 130,
+      "preview": "La figure 17 synthétise les éléments suivants : Matrice AFOM/SWOT de la transformation numérique à l'UMG. {width=100%}\n\nLa matrice fait appa...",
+      "label": "machine-generated",
+      "ai_probability": 0.004465826787054539,
+      "is_ai": false,
+      "n_words": 350
+    },
+    {
+      "chunk": 131,
+      "preview": "Ce suivi devrait garder une priorité pédagogique : usages des plateformes, circulation des supports, suivi des étudiants, évaluation, gestio...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015467411139979959,
+      "is_ai": false,
+      "n_words": 302
+    },
+    {
+      "chunk": 132,
+      "preview": "Appliquée à la modernisation de la scolarité, elle conduirait à distinguer les processus pédagogiques les plus directement liés aux enseigne...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015404843725264072,
+      "is_ai": false,
+      "n_words": 312
+    },
+    {
+      "chunk": 133,
+      "preview": "La création de figures intermédiaires comparables aux ingénieurs et conseillers pédagogiques que l'on rencontre dans les universités francop...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015183034702204168,
+      "is_ai": false,
+      "n_words": 315
+    },
+    {
+      "chunk": 134,
+      "preview": "Les réponses que la thèse apporte s'adressent à ces deux arrière-plans, et elles méritent d'être rassemblées avec un peu plus de détail que ...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001539268414489925,
+      "is_ai": false,
+      "n_words": 325
+    },
+    {
+      "chunk": 135,
+      "preview": "La combinaison des deux sources donne à la description empirique une solidité que ni l'une ni l'autre n'aurait atteinte seule, et cette soli...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001535158371552825,
+      "is_ai": false,
+      "n_words": 323
+    },
+    {
+      "chunk": 136,
+      "preview": "Le modèle de médiation simple testé avec un rééchantillonnage bootstrap à cinq mille itérations fait apparaître un effet indirect positif et...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015385582810267806,
+      "is_ai": false,
+      "n_words": 318
+    },
+    {
+      "chunk": 137,
+      "preview": "Elles permettent de dire, à l'issue de l'enquête, que l'Université de Mahajanga possède déjà une partie des ressources humaines et technique...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001538511278340593,
+      "is_ai": false,
+      "n_words": 339
+    },
+    {
+      "chunk": 138,
+      "preview": "La thèse documente cette trajectoire dans un cas qui manquait à la série des études africaines sur la transformation numérique universitaire...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015221057401504368,
+      "is_ai": false,
+      "n_words": 314
+    },
+    {
+      "chunk": 139,
+      "preview": "Cette nuance est importante pour les équipes qui voudraient appliquer UTAUT dans d'autres universités africaines : le modèle ne doit pas êtr...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015310548769775778,
+      "is_ai": false,
+      "n_words": 333
+    },
+    {
+      "chunk": 140,
+      "preview": "Il serait inutile de les répéter ici, mais il est utile d'en rappeler les contours pour que le lecteur sache précisément ce que la thèse per...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015422330761794,
+      "is_ai": false,
+      "n_words": 331
+    },
+    {
+      "chunk": 141,
+      "preview": "Aucune de ces limites ne disqualifie les résultats, elles tracent la silhouette d'un agenda de recherche que la thèse appelle sans pouvoir l...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015625239757355303,
+      "is_ai": false,
+      "n_words": 331
+    },
+    {
+      "chunk": 142,
+      "preview": "La troisième piste consiste en une comparaison systématique entre Madagascar et les autres contextes insulaires francophones de l'océan Indi...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015562461339868605,
+      "is_ai": false,
+      "n_words": 321
+    },
+    {
+      "chunk": 143,
+      "preview": "Un travail de recherche dédié à cette question pourrait utilement s'appuyer sur les résultats de la thèse présente, qui fournissent une lign...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015530367090832442,
+      "is_ai": false,
+      "n_words": 299
+    },
+    {
+      "chunk": 144,
+      "preview": "Les dimensions à prendre en compte seraient au moins les suivantes : l'accès effectif des étudiants aux ressources numériques de l'universit...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015385699225589633,
+      "is_ai": false,
+      "n_words": 349
+    },
+    {
+      "chunk": 145,
+      "preview": "Elle explique certaines des prudences du propos et, probablement, quelques-unes de ses hésitations. Un mot enfin sur le dialogue entre reche...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015975024143699557,
+      "is_ai": false,
+      "n_words": 313
+    },
+    {
+      "chunk": 146,
+      "preview": "À défaut, elle restera comme une description située de ce qu'une université publique malgache vivait au milieu des années deux mille vingt, ...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015002454165369272,
+      "is_ai": false,
+      "n_words": 338
+    },
+    {
+      "chunk": 147,
+      "preview": "L'enseignant y trouve un rôle nouveau, celui d'un médiateur qui articule savoirs disciplinaires, environnement numérique et accompagnement i...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015345963765867054,
+      "is_ai": false,
+      "n_words": 334
+    },
+    {
+      "chunk": 148,
+      "preview": "Concept proposé pour expliquer l'échec récurrent des projets de systèmes d'information dans les administrations des pays du Sud . L'écart dé...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001546317944303155,
+      "is_ai": false,
+      "n_words": 331
+    },
+    {
+      "chunk": 149,
+      "preview": "Modèle d'analyse qui décompose l'effet d'une variable indépendante sur une variable dépendante en deux composantes : un effet direct et un e...",
+      "label": "machine-generated",
+      "ai_probability": 0.0001538414362585172,
+      "is_ai": false,
+      "n_words": 333
+    },
+    {
+      "chunk": 150,
+      "preview": "Il accentue les enjeux de confidentialité, d'intégrité académique, de fiabilité des contenus et de dépendance à des plateformes externes. TA...",
+      "label": "machine-generated",
+      "ai_probability": 0.00015481296577490866,
+      "is_ai": false,
+      "n_words": 208
+    }
+  ]
+}
