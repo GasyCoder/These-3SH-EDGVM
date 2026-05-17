@@ -10,7 +10,7 @@
 # Voir aussi : docs/PIPELINE.md, docs/COMMANDES.md
 # =============================================================================
 
-.PHONY: help install doctor build build-chapters build-these build-provisoire audit audit-these analyse fill pipeline clean
+.PHONY: help install doctor build build-chapters build-these build-provisoire audit audit-these audit-provisoire analyse fill pipeline clean
 
 # Cible par défaut
 help:
@@ -23,6 +23,7 @@ help:
 	@echo "  make build-provisoire Compiler la version provisoire (mock data + figures de travail)"
 	@echo "  make audit           Audit anti-IA sur les 17 chapitres (granulaire)"
 	@echo "  make audit-these     Audit anti-IA sur le document fusionné these-complet.md (global)"
+	@echo "  make audit-provisoire Audit anti-IA sur la version provisoire avec mock data injectées"
 	@echo "  make analyse         Analyser saisie_questionnaires.xlsx -> results.yaml"
 	@echo "  make fill            Remplir les placeholders in-place (chapitres 9-12 + these-complet.md)"
 	@echo "  make pipeline        Tout-en-un fin d'enquête : analyse + fill + audit + build"
@@ -51,6 +52,14 @@ audit:
 
 audit-these:
 	@python3 scripts/audit_ai_fr.py --input manuscript/these-complet.md --mode detect
+
+audit-provisoire:
+	@mkdir -p build/filled_provisoire reports/audits/provisoire
+	@cp manuscript/these-complet.md build/filled_provisoire/these-complet.md
+	@python3 scripts/fill_placeholders.py data_collection/results_full_mock.yaml \
+		--target build/filled_provisoire/these-complet.md --in-place > /dev/null
+	@python3 scripts/audit_ai_fr.py --input build/filled_provisoire/these-complet.md \
+		--mode detect --out reports/audits/provisoire
 
 analyse:
 	@python3 scripts/analyse_from_xlsx.py --show
