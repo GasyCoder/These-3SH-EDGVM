@@ -4,6 +4,8 @@ bibliography: bibliography/references.bib
 csl: bibliography/apa.csl
 ---
 
+# TROISIÈME PARTIE : RÉSULTATS
+
 # CHAPITRE 9 : PROFIL DES RÉPONDANTS ET DONNÉES DESCRIPTIVES
 
 Ce chapitre ouvre la troisième partie de la thèse, consacrée aux résultats. Les données proviennent du questionnaire administré a {{N_TOTAL}} répondants, dont {{N_UMG}} a l'Université de Mahajanga et {{N_COMP}} dans les cinq universités de cadrage externe. Après exclusion des questionnaires incomplets a plus de 20 %, {{N_VALIDE}} questionnaires ont été retenus, soit un taux d'exploitation de {{TAUX_EXPLOIT}} %.
@@ -102,7 +104,7 @@ Le tableau 25 présente les éléments suivants : Infrastructure et équipements
 
 {{COMMENTAIRE_INFRA}}
 
-## 9.4. Scores par dimension et distributions
+## 9.4. Scores composites par dimension
 
 ### 9.4.1. Fiabilité des échelles
 
@@ -160,7 +162,7 @@ Le tableau 28 présente les éléments suivants : Scores moyens par catégorie (
 
 {{COMMENTAIRE_ANOVA}}
 
-## 9.5. Usages de l'intelligence artificielle générative
+## 9.5. Profil descriptif des usages d'intelligence artificielle générative
 
 La section K du questionnaire documente la pénétration des outils d'IA générative (ChatGPT, Gemini, Copilot, Claude) dans la population étudiée. Cette section a été ajoutée au questionnaire pour tenir compte d'une évolution technologique majeure survenue depuis fin 2022 et dont l'influence sur les pratiques pédagogiques et administratives ne peut plus etre ignorée.
 

@@ -160,7 +160,7 @@ Le tableau 43 présente les éléments suivants : Analyse de médiation (modèle
 
 {{BILAN_H3}}
 
-## 11.4. Diagnostics, robustesse et tests complémentaires
+## 11.4. Diagnostics et tests de robustesse des modèles
 
 {{DIAGNOSTICS_ROBUSTESSE}}
 

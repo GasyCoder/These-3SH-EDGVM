@@ -48,7 +48,7 @@ L'UTAUT éclaire donc le passage de l'outil prescrit à l'outil accepté, mais i
 
 Les travaux sur la conduite du changement sont mobilisés avec prudence. Ils ne fournissent pas une recette managériale à appliquer à l'université, mais rappellent que les formations, les équipements et les procédures restent peu efficaces si les acteurs ne comprennent pas ce que le changement modifie concrètement dans leur travail [@kotter_leading_1996 ; @autissier_methode_2016]. Dans cette thèse, ils servent surtout à interroger les conditions d'accompagnement des pratiques pédagogiques et administratives, et non à prescrire un modèle de transformation standardisé.
 
-## 3.3. Théorie de la gestion des biens communs appliquée aux ressources numériques
+## 3.3. Gestion des biens communs et ressources numériques
 
 Les ressources numériques dans une université (réseau internet, plateformes partagées, bases de données, équipements informatiques communs) présentent des caractéristiques qui les rapprochent des "biens communs" au sens de la théorie économique : elles sont partagées par une communauté d'utilisateurs et leur usage par les uns peut affecter la disponibilité pour les autres. Une connexion internet saturée, un serveur surchargé, une plateforme mal administrée : ces situations illustrent les problèmes de gestion collective des ressources partagées.
 
@@ -58,7 +58,7 @@ Weill et Ross [-@weill_it_2004] montrent que la gouvernance IT efficace repose s
 
 L'AUF [-@auf_strategie_2024] intègre cette dimension dans sa stratégie 2021-2025 en soutenant la mise en place de "Campus Numériques Francophones" [@auf_campus_2024] qui mutualisent des ressources (connectivité, salles, formations) entre universités francophones. Ce modèle de mutualisation suppose des règles de gouvernance explicites, ce qui rejoint la problématique de la recherche.
 
-## 3.4. Approches complémentaires
+## 3.4. Approches théoriques complémentaires
 
 Deux courants théoriques enrichissent le cadre sans en constituer les piliers principaux : les théories du changement organisationnel et les approches de l'innovation éducative.
 

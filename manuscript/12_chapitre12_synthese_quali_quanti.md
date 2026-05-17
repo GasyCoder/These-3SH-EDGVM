@@ -121,7 +121,7 @@ Les observations directes permettent de vérifier la matérialité du Shadow IT 
 
 {{CARTOGRAPHIE_BESOINS}}
 
-## 12.5. Synthèse du chapitre
+## 12.5. Synthèse intégrative quanti-quali
 
 Quatre apports majeurs se dégagent de la triangulation.
 

@@ -274,7 +274,7 @@ La matrice de saturation sera tenue en parallèle du codage thématique. Elle ne
 
 Pour assurer la fiabilité du codage, une partie des entretiens (au moins 20 %) sera codée indépendamment par un second codeur. Le taux d'accord inter-codeurs sera calculé à partir du kappa de Cohen lorsque les unités de codage s'y prêtent. Si la structure des codes rend le kappa peu pertinent, par exemple en cas de codage multilabel ou de segments de longueur variable, un coefficient équivalent sera utilisé et justifié. Les désaccords seront discutés et résolus, et les codes ajustés si nécessaire. Le manuscrit indiquera le nombre d'entretiens recodés, le coefficient obtenu et les principales décisions prises après discussion.
 
-## 8.9. Stratégie de triangulation et critères de robustesse
+## 8.9. Triangulation et critères de robustesse
 
 La triangulation est le dispositif central qui garantit la robustesse des résultats. L'idée est simple : si des données issues de sources différentes convergent vers les memes constats, on peut avoir une confiance raisonnable dans ces constats. Si elles divergent, c'est encore plus intéressant, car les divergences révèlent des dimensions que chaque source prise isolément ne capte pas.
 

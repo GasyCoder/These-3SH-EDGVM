@@ -10,7 +10,7 @@ Le chapitre précédent a dressé le profil des répondants et les données desc
 
 ## 10.1. Gestion pédagogique numérique
 
-### 10.1.1. Usage des plateformes pédagogiques et fréquence d'utilisation
+### 10.1.1. Usage et fréquence des plateformes pédagogiques
 
 Le tableau 30 présente les éléments suivants : Pratiques numériques en gestion pédagogique (Section C, *n* = {{N_UMG}}).
 
@@ -61,7 +61,7 @@ Le tableau 31 présente les éléments suivants : Pratiques numériques en gesti
 
 Dans le versant administratif, le Shadow IT prend une signification plus sensible encore, parce qu'il touche des informations nominatives, des pièces justificatives, des dossiers d'étudiants, des actes de scolarité et parfois des données financières. Un fichier local ou un espace cloud personnel peut accélérer le traitement d'un dossier, mais il fragilise la traçabilité, la continuité de service et la responsabilité institutionnelle lorsque le circuit officiel n'en conserve pas la maîtrise.
 
-### 10.2.2. Impact sur les délais et couts administratifs
+### 10.2.2. Impact sur les délais et coûts administratifs
 
 {{ANALYSE_IMPACT}}
 
@@ -122,7 +122,7 @@ Le tableau 34 présente les éléments suivants : Classement des besoins priorit
 
 {{COMMENTAIRE_BESOINS}}
 
-## 10.4. Émergence des usages d'intelligence artificielle générative
+## 10.4. Pratiques émergentes d'intelligence artificielle générative en gestion
 
 La section K du questionnaire mesure l'existence et la perception des usages d'intelligence artificielle générative. Les entretiens et les observations permettent d'en préciser les formes concrètes. Dans les composantes de l'UMG étudiées, ces usages apparaissent comme des pratiques émergentes, individuelles et faiblement formalisées. Ils relèvent du Shadow AI, c'est-à-dire d'une variante contemporaine du Shadow IT dans laquelle l'outil parallèle n'est plus un tableur ou un espace de stockage, mais un service d'intelligence artificielle mobilisé sans cadre institutionnel stabilisé.
 

@@ -89,7 +89,7 @@ Le choix séquentiel plutôt que concurrent se justifie par un argument pratique
 
 La posture de recherche endogène, dans laquelle le chercheur appartient à l'institution étudiée, ajoute une couche de complexité méthodologique. Elle offre un accès privilégié au terrain mais comporte un risque de biais lié à la familiarité avec l'objet d'étude. Plusieurs dispositifs sont prévus pour gérer ce risque : la triangulation des données (quantitatives, qualitatives, documentaires), la confrontation des résultats avec des acteurs extérieurs, et la tenue d'un journal de réflexivité qui permet de tracer les choix et les interprétations [@dumez_methodologie_2016]. Les chapitres 6 à 8 précisent ces précautions dans le protocole de collecte et d'analyse.
 
-## 5.4. Position endogène du chercheur et dispositifs d'atténuation des biais
+## 5.4. Position endogène du chercheur et atténuation des biais
 
 La proximité du chercheur avec l'UMG n'est pas présentée ici comme une garantie d'objectivité ni comme un accès privilégié à une vérité du terrain. Elle constitue simultanément une ressource d'accès et un risque méthodologique. La littérature qualitative invite précisément à rendre visibles ces conditions de production des données, plutôt qu'à prétendre les neutraliser par une simple déclaration de distance [@paille_analyse_2016 ; @dumez_methodologie_2016]. En sciences de gestion, la robustesse d'une recherche conduite sur un terrain familier repose donc moins sur l'affirmation d'une neutralité personnelle que sur la traçabilité du protocole, la pluralité des sources et la possibilité donnée au lecteur de suivre le chemin entre matériaux empiriques et interprétations [@thietart_methodes_2014].
 

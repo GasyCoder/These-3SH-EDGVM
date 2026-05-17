@@ -230,7 +230,7 @@ Une nouvelle couche s'ajoute aujourd'hui à cette trajectoire. L'intelligence ar
 
 Ce détour historique permet de situer le terrain malgache dans une trajectoire spécifique : la digitalisation universitaire y est à la fois récente, discontinue et fortement dépendante de facteurs extérieurs (bailleurs, pandémie, décisions ministérielles, arrivée de l'IA générative).
 
-## 1.2. Impacts pédagogiques du numérique
+## 1.2. Effets du numérique sur les pratiques pédagogiques
 
 Le numérique modifie la manière dont les universités organisent l'enseignement, l'évaluation et le suivi des étudiants. Ces transformations ne se limitent pas à la mise en ligne de cours. Elles touchent les formats pédagogiques, les modes d'interaction entre enseignants et étudiants, et les procédures d'évaluation. Deux domaines concentrent l'essentiel des changements documentés dans la littérature : les dispositifs d'enseignement à distance et hybrides, ainsi que les systèmes d'évaluation et de suivi des parcours.
 
@@ -256,7 +256,7 @@ Pourtant, les résistances sont fortes. Les systèmes d'évaluation sont au coeu
 
 Rafanomezantsoa et al. [-@rafanomezantsoa_towards_2025] travaillent sur l'intégration des normes ISO et des ODD dans la construction d'une université numérique à Madagascar, ce qui inclut la traçabilité des parcours étudiants. Mais entre la norme et la pratique, l'écart reste à mesurer.
 
-## 1.3. Impacts administratifs du numérique
+## 1.3. Effets du numérique sur les processus administratifs
 
 La dimension administrative de la digitalisation universitaire reste moins étudiée que le volet pédagogique. Elle n'en est pas moins déterminante. Les processus d'inscription, de gestion des examens, de traitement des dossiers étudiants, de suivi budgétaire et de coordination entre services occupent une part considérable du fonctionnement quotidien d'une université. Leur numérisation soulève des questions d'efficacité, mais aussi de gouvernance et de transparence.
 
@@ -415,7 +415,7 @@ Le TAM a été massivement utilisé dans la recherche sur l'adoption technologiq
 
 Oliveira et Martins [-@oliveira_literature_2011] passent en revue les modèles d'adoption au niveau organisationnel et montrent les limites du TAM pour des contextes où les décisions d'usage ne sont pas purement individuelles. Tornatzky et Fleischer [-@tornatzky_processes_1990] proposent le cadre TOE (Technology-Organization-Environment) qui intègre les dimensions organisationnelles et environnementales absentes du TAM.
 
-### 2.6.2. Théorie Unifiée de l'Acceptation et de l'Utilisation de la Technologie (UTAUT)
+### 2.6.2. La théorie UTAUT (Venkatesh et al., 2003)
 
 Venkatesh et al. [-@venkatesh_user_2003] proposent l'UTAUT en synthétisant huit modèles antérieurs. Le modèle identifie quatre déterminants directs de l'intention d'usage et de l'usage effectif : la performance attendue, l'effort attendu, l'influence sociale et les conditions facilitatrices. Quatre variables modératrices (genre, âge, expérience, volontarisme) affectent la force de ces relations. L'UTAUT représente un progrès par rapport au TAM en intégrant des facteurs sociaux et contextuels.
 
@@ -485,7 +485,7 @@ L'UTAUT éclaire donc le passage de l'outil prescrit à l'outil accepté, mais i
 
 Les travaux sur la conduite du changement sont mobilisés avec prudence. Ils ne fournissent pas une recette managériale à appliquer à l'université, mais rappellent que les formations, les équipements et les procédures restent peu efficaces si les acteurs ne comprennent pas ce que le changement modifie concrètement dans leur travail [@kotter_leading_1996 ; @autissier_methode_2016]. Dans cette thèse, ils servent surtout à interroger les conditions d'accompagnement des pratiques pédagogiques et administratives, et non à prescrire un modèle de transformation standardisé.
 
-## 3.3. Théorie de la gestion des biens communs appliquée aux ressources numériques
+## 3.3. Gestion des biens communs et ressources numériques
 
 Les ressources numériques dans une université (réseau internet, plateformes partagées, bases de données, équipements informatiques communs) présentent des caractéristiques qui les rapprochent des "biens communs" au sens de la théorie économique : elles sont partagées par une communauté d'utilisateurs et leur usage par les uns peut affecter la disponibilité pour les autres. Une connexion internet saturée, un serveur surchargé, une plateforme mal administrée : ces situations illustrent les problèmes de gestion collective des ressources partagées.
 
@@ -495,7 +495,7 @@ Weill et Ross [-@weill_it_2004] montrent que la gouvernance IT efficace repose s
 
 L'AUF [-@auf_strategie_2024] intègre cette dimension dans sa stratégie 2021-2025 en soutenant la mise en place de "Campus Numériques Francophones" [@auf_campus_2024] qui mutualisent des ressources (connectivité, salles, formations) entre universités francophones. Ce modèle de mutualisation suppose des règles de gouvernance explicites, ce qui rejoint la problématique de la recherche.
 
-## 3.4. Approches complémentaires
+## 3.4. Approches théoriques complémentaires
 
 Deux courants théoriques enrichissent le cadre sans en constituer les piliers principaux : les théories du changement organisationnel et les approches de l'innovation éducative.
 
@@ -712,7 +712,7 @@ Le choix séquentiel plutôt que concurrent se justifie par un argument pratique
 
 La posture de recherche endogène, dans laquelle le chercheur appartient à l'institution étudiée, ajoute une couche de complexité méthodologique. Elle offre un accès privilégié au terrain mais comporte un risque de biais lié à la familiarité avec l'objet d'étude. Plusieurs dispositifs sont prévus pour gérer ce risque : la triangulation des données (quantitatives, qualitatives, documentaires), la confrontation des résultats avec des acteurs extérieurs, et la tenue d'un journal de réflexivité qui permet de tracer les choix et les interprétations [@dumez_methodologie_2016]. Les chapitres 6 à 8 précisent ces précautions dans le protocole de collecte et d'analyse.
 
-## 5.4. Position endogène du chercheur et dispositifs d'atténuation des biais
+## 5.4. Position endogène du chercheur et atténuation des biais
 
 La proximité du chercheur avec l'UMG n'est pas présentée ici comme une garantie d'objectivité ni comme un accès privilégié à une vérité du terrain. Elle constitue simultanément une ressource d'accès et un risque méthodologique. La littérature qualitative invite précisément à rendre visibles ces conditions de production des données, plutôt qu'à prétendre les neutraliser par une simple déclaration de distance [@paille_analyse_2016 ; @dumez_methodologie_2016]. En sciences de gestion, la robustesse d'une recherche conduite sur un terrain familier repose donc moins sur l'affirmation d'une neutralité personnelle que sur la traçabilité du protocole, la pluralité des sources et la possibilité donnée au lecteur de suivre le chemin entre matériaux empiriques et interprétations [@thietart_methodes_2014].
 
@@ -749,7 +749,7 @@ La figure 4 présente la structure institutionnelle de l'UMG sous forme de carto
 
 *Sources : pages « Historique », « Organisation » et « Mot du Président » du site officiel de l'Université de Mahajanga (www.mahajanga-univ.mg), 2026 ; informations de terrain pour la répartition par annexe.*
 
-### 6.1.2. Effectifs et gouvernance
+### 6.1.2. Effectifs et organisation des sites
 
 En termes d'effectifs, l'UMG accueille environ 40 000 étudiants, encadrés par quelque 500 enseignants et enseignants-chercheurs. Le personnel administratif et technique (PAT) compte 547 agents. Ces trois catégories forment les acteurs principaux de la recherche, auxquels s'ajoute un encadrement institutionnel d'environ cinquante responsables (présidence, directeurs d'établissement, chefs de service, vice-présidents). L'institution est actuellement dirigée par le Professeur RANDRIANAMBININA Blanchard, onzième président de l'UMG, dont le mandat couvre la période 2022-2028. Sa configuration spatiale impose de distinguer deux pôles complémentaires. Le pôle administratif est localisé à Mahajanga Be, dans le bâtiment Kakal, où se concentrent les services centraux, notamment le rectorat, la scolarité centrale, la Direction TIC, le SGRH, le patrimoine, les finances, la communication, la radio universitaire et le service du baccalauréat. Le campus d'Ambondrona, situé en périphérie, s'étend sur 200,8 hectares et regroupe à la fois des services d'appui et de vie universitaire, tels que le COUM, le CIEL, la médecine préventive, le musée Akiba et la sécurité, ainsi que plusieurs établissements d'enseignement et de recherche, dont la FSTE, l'IUGM, l'IUTAM, l'École de Tourisme et l'ILCSS. Cette organisation est prolongée par des annexes régionales dans la région Sofia, à Antsohihy, et dans la région Betsiboka, à Maevatanana. Ces implantations renforcent l'enjeu de coordination numérique, car elles obligent l'université à articuler des flux d'information entre le siège, les campus mahajangais et des unités d'enseignement éloignées. La distance ne constitue donc pas seulement une donnée topographique, elle structure les circuits de gestion et oblige l'université à maintenir une approche hybride, dans laquelle le numérique facilite la circulation de l'information et la traçabilité des dossiers tandis que le support manuel conserve la validité légale des actes qui exigent encore une signature physique, comme la délivrance des diplômes.
 
@@ -1256,7 +1256,7 @@ La matrice de saturation sera tenue en parallèle du codage thématique. Elle ne
 
 Pour assurer la fiabilité du codage, une partie des entretiens (au moins 20 %) sera codée indépendamment par un second codeur. Le taux d'accord inter-codeurs sera calculé à partir du kappa de Cohen lorsque les unités de codage s'y prêtent. Si la structure des codes rend le kappa peu pertinent, par exemple en cas de codage multilabel ou de segments de longueur variable, un coefficient équivalent sera utilisé et justifié. Les désaccords seront discutés et résolus, et les codes ajustés si nécessaire. Le manuscrit indiquera le nombre d'entretiens recodés, le coefficient obtenu et les principales décisions prises après discussion.
 
-## 8.9. Stratégie de triangulation et critères de robustesse
+## 8.9. Triangulation et critères de robustesse
 
 La triangulation est le dispositif central qui garantit la robustesse des résultats. L'idée est simple : si des données issues de sources différentes convergent vers les memes constats, on peut avoir une confiance raisonnable dans ces constats. Si elles divergent, c'est encore plus intéressant, car les divergences révèlent des dimensions que chaque source prise isolément ne capte pas.
 
@@ -1431,7 +1431,7 @@ Le tableau 25 présente les éléments suivants : Infrastructure et équipements
 
 {{COMMENTAIRE_INFRA}}
 
-## 9.4. Scores par dimension et distributions
+## 9.4. Scores composites par dimension
 
 ### 9.4.1. Fiabilité des échelles
 
@@ -1489,7 +1489,7 @@ Le tableau 28 présente les éléments suivants : Scores moyens par catégorie (
 
 {{COMMENTAIRE_ANOVA}}
 
-## 9.5. Usages de l'intelligence artificielle générative
+## 9.5. Profil descriptif des usages d'intelligence artificielle générative
 
 La section K du questionnaire documente la pénétration des outils d'IA générative (ChatGPT, Gemini, Copilot, Claude) dans la population étudiée. Cette section a été ajoutée au questionnaire pour tenir compte d'une évolution technologique majeure survenue depuis fin 2022 et dont l'influence sur les pratiques pédagogiques et administratives ne peut plus etre ignorée.
 
@@ -1515,7 +1515,7 @@ Le chapitre précédent a dressé le profil des répondants et les données desc
 
 ## 10.1. Gestion pédagogique numérique
 
-### 10.1.1. Usage des plateformes pédagogiques et fréquence d'utilisation
+### 10.1.1. Usage et fréquence des plateformes pédagogiques
 
 Le tableau 30 présente les éléments suivants : Pratiques numériques en gestion pédagogique (Section C, *n* = {{N_UMG}}).
 
@@ -1566,7 +1566,7 @@ Le tableau 31 présente les éléments suivants : Pratiques numériques en gesti
 
 Dans le versant administratif, le Shadow IT prend une signification plus sensible encore, parce qu'il touche des informations nominatives, des pièces justificatives, des dossiers d'étudiants, des actes de scolarité et parfois des données financières. Un fichier local ou un espace cloud personnel peut accélérer le traitement d'un dossier, mais il fragilise la traçabilité, la continuité de service et la responsabilité institutionnelle lorsque le circuit officiel n'en conserve pas la maîtrise.
 
-### 10.2.2. Impact sur les délais et couts administratifs
+### 10.2.2. Impact sur les délais et coûts administratifs
 
 {{ANALYSE_IMPACT}}
 
@@ -1627,7 +1627,7 @@ Le tableau 34 présente les éléments suivants : Classement des besoins priorit
 
 {{COMMENTAIRE_BESOINS}}
 
-## 10.4. Émergence des usages d'intelligence artificielle générative
+## 10.4. Pratiques émergentes d'intelligence artificielle générative en gestion
 
 La section K du questionnaire mesure l'existence et la perception des usages d'intelligence artificielle générative. Les entretiens et les observations permettent d'en préciser les formes concrètes. Dans les composantes de l'UMG étudiées, ces usages apparaissent comme des pratiques émergentes, individuelles et faiblement formalisées. Ils relèvent du Shadow AI, c'est-à-dire d'une variante contemporaine du Shadow IT dans laquelle l'outil parallèle n'est plus un tableur ou un espace de stockage, mais un service d'intelligence artificielle mobilisé sans cadre institutionnel stabilisé.
 
@@ -1795,7 +1795,7 @@ Le tableau 43 présente les éléments suivants : Analyse de médiation (modèle
 
 {{BILAN_H3}}
 
-## 11.4. Diagnostics, robustesse et tests complémentaires
+## 11.4. Diagnostics et tests de robustesse des modèles
 
 {{DIAGNOSTICS_ROBUSTESSE}}
 
@@ -1932,7 +1932,7 @@ Les observations directes permettent de vérifier la matérialité du Shadow IT 
 
 {{CARTOGRAPHIE_BESOINS}}
 
-## 12.5. Synthèse du chapitre
+## 12.5. Synthèse intégrative quanti-quali
 
 Quatre apports majeurs se dégagent de la triangulation.
 

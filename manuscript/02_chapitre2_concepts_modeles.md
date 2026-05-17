@@ -100,7 +100,7 @@ Le TAM a été massivement utilisé dans la recherche sur l'adoption technologiq
 
 Oliveira et Martins [-@oliveira_literature_2011] passent en revue les modèles d'adoption au niveau organisationnel et montrent les limites du TAM pour des contextes où les décisions d'usage ne sont pas purement individuelles. Tornatzky et Fleischer [-@tornatzky_processes_1990] proposent le cadre TOE (Technology-Organization-Environment) qui intègre les dimensions organisationnelles et environnementales absentes du TAM.
 
-### 2.6.2. Théorie Unifiée de l'Acceptation et de l'Utilisation de la Technologie (UTAUT)
+### 2.6.2. La théorie UTAUT (Venkatesh et al., 2003)
 
 Venkatesh et al. [-@venkatesh_user_2003] proposent l'UTAUT en synthétisant huit modèles antérieurs. Le modèle identifie quatre déterminants directs de l'intention d'usage et de l'usage effectif : la performance attendue, l'effort attendu, l'influence sociale et les conditions facilitatrices. Quatre variables modératrices (genre, âge, expérience, volontarisme) affectent la force de ces relations. L'UTAUT représente un progrès par rapport au TAM en intégrant des facteurs sociaux et contextuels.
 
