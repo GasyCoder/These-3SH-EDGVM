@@ -26,6 +26,7 @@ theses/
 ├── .gitignore
 │
 ├── manuscript/                           # Sources Markdown de la thèse
+│   ├── 00_abreviations.md                # Sigles et abréviations
 │   ├── 00_introduction_generale.md       # Introduction générale
 │   ├── 00_resume_abstract.md             # Résumé / abstract
 │   ├── 01_chapitre1_etat_art.md          # Partie 1 — Cadre théorique
