@@ -72,17 +72,17 @@ case "$TARGET" in
     provisoire)
         echo "Compilation de la version provisoire..."
         mkdir -p build/filled_provisoire
-        cp manuscript/these-complet.md build/filled_provisoire/these-complet.md
+        cp manuscript/these-complet.md build/filled_provisoire/these-complet-provisoire.md
         tmp_dir=$(mktemp -d)
         trap 'rm -rf "$tmp_dir"' RETURN
         python3 scripts/fill_placeholders.py data_collection/results_full_mock.yaml \
-            --target build/filled_provisoire/these-complet.md \
+            --target build/filled_provisoire/these-complet-provisoire.md \
             --output-dir "$tmp_dir"
         while IFS= read -r fig; do
             name=$(basename "$fig")
-            perl -0pi -e "s#figures/\\Q$name\\E#figures/provisoire/$name#g" "$tmp_dir/these-complet.md"
+            perl -0pi -e "s#figures/\\Q$name\\E#figures/provisoire/$name#g" "$tmp_dir/these-complet-provisoire.md"
         done < <(find figures/provisoire -maxdepth 1 -type f -name '*.png' | sort)
-        compile_file_as "$tmp_dir/these-complet.md" "these-complet-provisoire.docx"
+        compile_file_as "$tmp_dir/these-complet-provisoire.md" "these-complet-provisoire.docx"
         ;;
     all)
         echo "Compilation complète..."

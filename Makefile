@@ -56,10 +56,10 @@ audit-these:
 
 audit-provisoire:
 	@mkdir -p build/filled_provisoire reports/audits/provisoire
-	@cp manuscript/these-complet.md build/filled_provisoire/these-complet.md
+	@cp manuscript/these-complet.md build/filled_provisoire/these-complet-provisoire.md
 	@python3 scripts/fill_placeholders.py data_collection/results_full_mock.yaml \
-		--target build/filled_provisoire/these-complet.md --in-place > /dev/null
-	@python3 scripts/audit_ai_fr.py --input build/filled_provisoire/these-complet.md \
+		--target build/filled_provisoire/these-complet-provisoire.md --in-place > /dev/null
+	@python3 scripts/audit_ai_fr.py --input build/filled_provisoire/these-complet-provisoire.md \
 		--mode detect --out reports/audits/provisoire
 
 audit-all: audit audit-these audit-provisoire
