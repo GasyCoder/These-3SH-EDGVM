@@ -22,7 +22,7 @@ Une nouvelle couche s'ajoute aujourd'hui à cette trajectoire. L'intelligence ar
 
 Ce détour historique permet de situer le terrain malgache dans une trajectoire spécifique : la digitalisation universitaire y est à la fois récente, discontinue et fortement dépendante de facteurs extérieurs (bailleurs, pandémie, décisions ministérielles, arrivée de l'IA générative).
 
-## 1.2. Effets du numérique sur les pratiques pédagogiques
+## 1.2. Effets pédagogiques du numérique
 
 Le numérique modifie la manière dont les universités organisent l'enseignement, l'évaluation et le suivi des étudiants. Ces transformations ne se limitent pas à la mise en ligne de cours. Elles touchent les formats pédagogiques, les modes d'interaction entre enseignants et étudiants, et les procédures d'évaluation. Deux domaines concentrent l'essentiel des changements documentés dans la littérature : les dispositifs d'enseignement à distance et hybrides, ainsi que les systèmes d'évaluation et de suivi des parcours.
 
@@ -48,7 +48,7 @@ Pourtant, les résistances sont fortes. Les systèmes d'évaluation sont au coeu
 
 Rafanomezantsoa et al. [-@rafanomezantsoa_towards_2025] travaillent sur l'intégration des normes ISO et des ODD dans la construction d'une université numérique à Madagascar, ce qui inclut la traçabilité des parcours étudiants. Mais entre la norme et la pratique, l'écart reste à mesurer.
 
-## 1.3. Effets du numérique sur les processus administratifs
+## 1.3. Effets administratifs du numérique
 
 La dimension administrative de la digitalisation universitaire reste moins étudiée que le volet pédagogique. Elle n'en est pas moins déterminante. Les processus d'inscription, de gestion des examens, de traitement des dossiers étudiants, de suivi budgétaire et de coordination entre services occupent une part considérable du fonctionnement quotidien d'une université. Leur numérisation soulève des questions d'efficacité, mais aussi de gouvernance et de transparence.
 

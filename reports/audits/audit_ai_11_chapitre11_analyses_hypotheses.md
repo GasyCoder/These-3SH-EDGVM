@@ -4,7 +4,7 @@
 **Score IA** : 4/100 
 (Faible risque de détection IA)
 
-**Mots analysés** : 991
+**Mots analysés** : 993
 **Problèmes détectés** : 1
 
 ## Résumé par catégorie
