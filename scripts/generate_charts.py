@@ -218,25 +218,119 @@ def fig_design_recherche() -> Path:
 
 
 def fig_organigramme_umg() -> Path:
-    fig, ax = plt.subplots(figsize=(13.8, 8.4))
-    ax.set_xlim(0, 22)
-    ax.set_ylim(0, 11)
+    fig, ax = plt.subplots(figsize=(14.6, 9.6))
+    ax.set_xlim(0, 24)
+    ax.set_ylim(-0.4, 13)
     ax.set_axis_off()
-    _box(ax, (11, 10.0), "Présidence de l'Université", face=NAVY, edge=NAVY, color=WHITE, w=5.2, h=1.1, bold=True)
-    for x, label in [(4.5, "Secrétariat général"), (11.0, "Vice-présidence Recherche"), (17.5, "Vice-présidence Scolarité\net Vie universitaire")]:
-        _box(ax, (x, 8.0), label, face=GREEN, edge=NAVY, color=WHITE, w=4.6, h=1.0)
-        _arrow(ax, (11, 9.4), (x, 8.55))
-    ax.text(4.5, 6.3, "Services centraux", ha="center", color=INK, fontsize=9, style="italic")
-    for x, label in [(1.0, "Agence\ncomptable"), (2.9, "Direction\ndes affaires\nfinancières"), (4.8, "Direction\ndes ressources\nhumaines"), (6.7, "Service TIC"), (8.6, "Direction\ndu patrimoine")]:
-        _box(ax, (x, 4.5), label, face=LIGHT, edge=GREEN, color=INK, w=1.75, h=1.6)
-        _arrow(ax, (4.5, 7.45), (x, 5.35), color=GREEN)
-    ax.text(17.5, 6.3, "Composantes pédagogiques", ha="center", color=INK, fontsize=9, style="italic")
-    for x, label in [(13.0, "Faculté\ndes sciences"), (14.9, "Faculté LSH"), (16.8, "Faculté SEG"), (18.7, "Faculté\nde médecine"), (20.6, "Institut\nsupérieur\nde technologie")]:
-        _box(ax, (x, 4.5), label, face=WHITE, edge=NAVY, color=INK, w=1.75, h=1.6)
-        _arrow(ax, (17.5, 7.45), (x, 5.35), color=GREEN)
-    _box(ax, (11.0, 2.0), "École doctorale EDGVM", face=WHITE, edge=NAVY, color=INK, w=4.4, h=1.0, bold=True)
-    _arrow(ax, (11.0, 7.45), (11.0, 2.55), color=GREEN)
-    ax.set_title("Structure institutionnelle de l'Université de Mahajanga", pad=14, color=INK)
+
+    def panel(x, y, w, h, title, lines, color):
+        patch = FancyBboxPatch(
+            (x - w / 2, y - h / 2),
+            w,
+            h,
+            boxstyle="round,pad=0.08,rounding_size=0.12",
+            linewidth=1.25,
+            facecolor=WHITE,
+            edgecolor=color,
+        )
+        ax.add_patch(patch)
+        ax.text(x, y + h / 2 - 0.38, title, ha="center", va="center", color=color, fontsize=10, fontweight="bold")
+        ax.plot([x - w / 2 + 0.25, x + w / 2 - 0.25], [y + h / 2 - 0.75, y + h / 2 - 0.75], color=color, linewidth=0.8)
+        ax.text(x, y - 0.18, "\n".join(lines), ha="center", va="center", color=INK, fontsize=8.7, linespacing=1.25)
+
+    umg_xy = (12, 11.55)
+    _box(
+        ax,
+        umg_xy,
+        "Université de Mahajanga\nUMG",
+        face=NAVY,
+        edge=NAVY,
+        color=WHITE,
+        w=4.4,
+        h=1.45,
+        bold=True,
+    )
+    ax.text(
+        12,
+        10.55,
+        "terrain principal de l'enquête",
+        ha="center",
+        va="center",
+        color=INK,
+        fontsize=8.7,
+        style="italic",
+    )
+
+    panels = [
+        ((5.1, 8.75), 7.2, 2.4, "Gouvernance et services centraux", [
+            "Présidence, vice-présidences",
+            "Scolarité centrale, DAAF, patrimoine",
+            "DTIC, office du baccalauréat, services d'appui",
+        ], NAVY, "campus"),
+        ((18.9, 8.75), 7.2, 2.4, "Facultés", [
+            "Faculté de Médecine (FM)",
+            "Faculté des Sciences, Technologies",
+            "et de l'Environnement (FSTE)",
+        ], GREEN, "campus"),
+        ((5.1, 5.35), 7.2, 3.3, "Instituts", [
+            "IOSTM - odontostomatologie",
+            "IUGM - gestion et management",
+            "ISSTM - sciences et technologie",
+            "IUTAM - technologie et agronomie",
+            "ILCSS - lettres et sciences sociales",
+        ], ORANGE, "campus"),
+        ((18.9, 5.35), 7.2, 3.3, "Écoles et formations rattachées", [
+            "EDSP, ET, ELCI",
+            "EV, EP, ENS",
+            "EATP, UFRSS",
+        ], PURPLE, "campus"),
+        ((6.3, 2.15), 8.6, 2.5, "Recherche doctorale et appui scientifique", [
+            "EDGVM - Génie du Vivant et Modélisation",
+            "EDEN - Écosystèmes Naturels",
+            "EDNES - Nutrition, Environnement, Santé",
+            "Musée régional Akiba",
+        ], TEAL, "campus"),
+        ((17.7, 2.15), 8.6, 2.5, "Annexes régionales (hors campus)", [
+            "Sofia, district d'Antsohihy :",
+            "IUGM, EDSP, IUTAM",
+            "Betsiboka, district de Maevatanana : IUGM",
+        ], GOLD, "regional"),
+    ]
+    # Tracer d'abord les lignes de rattachement, pour qu'elles passent sous les boîtes
+    for (xy, w, h, title, lines, color, kind) in panels:
+        x_target, y_target = xy
+        linestyle = "-" if kind == "campus" else (0, (4, 2))
+        ax.plot(
+            [umg_xy[0], x_target],
+            [umg_xy[1] - 0.7, y_target + h / 2],
+            color=color,
+            linewidth=0.9,
+            linestyle=linestyle,
+            alpha=0.55,
+            zorder=1,
+        )
+    for (xy, w, h, title, lines, color, kind) in panels:
+        panel(*xy, w, h, title, lines, color)
+
+    ax.text(
+        12,
+        0.35,
+        "Lecture : l'UMG articule six catégories de composantes pédagogiques, administratives et scientifiques sur ses campus mahajangais",
+        ha="center",
+        va="center",
+        color=INK,
+        fontsize=8.5,
+    )
+    ax.text(
+        12,
+        -0.05,
+        "(Mahajanga Be, Ambondrona) et dans deux implantations régionales (Sofia/Antsohihy, Betsiboka/Maevatanana), d'où l'enjeu de coordination numérique.",
+        ha="center",
+        va="center",
+        color=INK,
+        fontsize=8.5,
+    )
+    ax.set_title("Cartographie des composantes de l'Université de Mahajanga", pad=14, color=INK)
     return save(fig, "fig_organigramme_umg.png")
 
 

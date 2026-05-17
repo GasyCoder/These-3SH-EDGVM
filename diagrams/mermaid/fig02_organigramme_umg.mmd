@@ -1,42 +1,27 @@
-%% Figure 2 - Structure institutionnelle de l'Université de Mahajanga
+%% Figure 4 - Cartographie des composantes de l'Université de Mahajanga
 flowchart TB
     classDef gouv fill:#2C3E50,stroke:#1A242F,color:#FFFFFF
-    classDef vice fill:#566573,stroke:#2C3E50,color:#FFFFFF
+    classDef group fill:#FFFFFF,stroke:#2C3E50,color:#1C2833
     classDef service fill:#BFC9CA,stroke:#566573,color:#1C2833
-    classDef facu fill:#FFFFFF,stroke:#2C3E50,color:#1C2833
+    classDef regional fill:#FCF3CF,stroke:#B7950B,color:#1C2833
 
-    PRES["Présidence<br/>de l'Université"]:::gouv
+    UMG["Université de Mahajanga<br/>terrain principal de l'enquête"]:::gouv
 
-    SG["Secrétariat général"]:::vice
-    VP1["Vice-présidence<br/>Recherche"]:::vice
-    VP2["Vice-présidence<br/>Scolarité et Vie universitaire"]:::vice
+    GOV["Gouvernance et services centraux<br/>Présidence, vice-présidences, scolarité centrale,<br/>DAAF, DTIC, DOB, patrimoine"]:::service
+    FAC["Facultés<br/>FM, FSTE"]:::group
+    INST["Instituts<br/>IOSTM, IUGM, ISSTM, IUTAM, ILCSS"]:::group
+    ECOLES["Écoles et formations rattachées<br/>EDSP, ET, ELCI, EV, EP, ENS, EATP, UFRSS"]:::group
+    RECH["Recherche doctorale et appui scientifique<br/>EDGVM, EDEN, EDNES, Musée régional Akiba"]:::group
+    REG["Annexes régionales (hors campus)<br/>Sofia, district d'Antsohihy : IUGM, EDSP, IUTAM<br/>Betsiboka, district de Maevatanana : IUGM"]:::regional
 
-    AC["Agence comptable"]:::service
-    DAF["Direction des affaires<br/>financières"]:::service
-    DRH["Direction des ressources<br/>humaines"]:::service
-    STIC["Service TIC"]:::service
-    DPAT["Direction du patrimoine"]:::service
+    UMG --- GOV
+    UMG --- FAC
+    UMG --- INST
+    UMG --- ECOLES
+    UMG --- RECH
+    UMG -.- REG
 
-    FS["Faculté des sciences"]:::facu
-    FLSH["Faculté des lettres<br/>et sciences humaines"]:::facu
-    FSEG["Faculté des sciences<br/>économiques et de gestion"]:::facu
-    FM["Faculté de médecine"]:::facu
-    IST["Institut supérieur<br/>de technologie"]:::facu
-    ED["École doctorale"]:::facu
-
-    PRES --> SG
-    PRES --> VP1
-    PRES --> VP2
-
-    SG --> AC
-    SG --> DAF
-    SG --> DRH
-    SG --> STIC
-    SG --> DPAT
-
-    VP2 --> FS
-    VP2 --> FLSH
-    VP2 --> FSEG
-    VP2 --> FM
-    VP2 --> IST
-    VP1 --> ED
+    %% Lecture : l'UMG articule six catégories de composantes pédagogiques,
+    %% administratives et scientifiques sur ses campus mahajangais
+    %% (Mahajanga Be, Ambondrona) et dans deux implantations régionales
+    %% (Sofia/Antsohihy, Betsiboka/Maevatanana), d'où l'enjeu de coordination numérique.

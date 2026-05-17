@@ -728,43 +728,30 @@ Le chapitre précédent a posé les choix épistémologiques et le design de rec
 
 ## 6.1. Description du terrain principal : Université de Mahajanga
 
-L'Université de Mahajanga constitue le terrain principal de la recherche. Située dans la région Boeny, au nord-ouest de Madagascar, sur la côte du Canal de Mozambique, elle est l'une des six universités publiques historiques du pays. Son histoire commence en 1977 avec la création de l'École supérieure de chirurgie dentaire (ESCD). En 1982, des formations en médecine et en sciences naturelles viennent s'ajouter, et l'institution acquiert le statut d'université a part entière en 1983. Depuis lors, l'UMG n'a cessé de se diversifier. Elle regroupe aujourd'hui quatorze établissements répartis en plusieurs catégories, couvrant des domaines aussi variés que la médecine, les sciences fondamentales, la gestion, le droit, le tourisme, la pharmacie ou l'agronomie.
+L'Université de Mahajanga constitue le terrain principal de la recherche. Située dans la région Boeny, au nord-ouest de Madagascar, sur la côte du Canal de Mozambique, elle est l'une des six universités publiques historiques du pays. Son histoire commence en 1977 avec la création de l'École supérieure de chirurgie dentaire (ESCD). En 1982, des formations en médecine et en sciences naturelles viennent s'ajouter, et l'institution acquiert le statut d'université a part entière en 1983. Depuis lors, l'UMG n'a cessé de se diversifier. Elle regroupe aujourd'hui un ensemble de composantes pédagogiques, scientifiques et administratives, couvrant des domaines aussi variés que la médecine, les sciences fondamentales, la gestion, le droit, le tourisme, la pharmacie, l'agronomie ou les sciences sociales, et s'étend également vers des annexes régionales qui relèvent de la logique d'université de proximité.
 
 ### 6.1.1. Structure institutionnelle
 
-La figure 4 présente la structure institutionnelle de l'UMG sous forme d'organigramme, et le tableau 3 en détaille la composition.
+La figure 4 présente la structure institutionnelle de l'UMG sous forme de cartographie des composantes, et le tableau 3 en détaille la composition. Cette représentation rend visible le caractère multi-composantes et multi-sites de l'établissement, qui constitue la condition matérielle de la problématique de coordination numérique étudiée. L'UMG ne peut pas être analysée comme un campus unique et homogène. Elle articule six catégories d'entités, à savoir la gouvernance et les services centraux, les facultés, les instituts, les écoles et formations rattachées, la recherche doctorale et l'appui scientifique, ainsi que les annexes régionales. Chacune de ces catégories relève d'acteurs distincts dont les routines de scolarité, de circulation documentaire et de gestion numérique doivent être articulées. La présence d'implantations régionales dans la région Sofia, au district d'Antsohihy, et dans la région Betsiboka, au district de Maevatanana, accentue cet enjeu. Elle oblige le siège mahajangais à maintenir des circuits administratifs et pédagogiques cohérents avec des unités d'enseignement situées à plusieurs centaines de kilomètres, ce qui constitue un test concret de la maturité numérique institutionnelle.
 
-![Figure 4 : Structure institutionnelle de l'Université de Mahajanga](figures/fig_organigramme_umg.png){width=100%}
+![Figure 4 : Cartographie des composantes de l'Université de Mahajanga](figures/fig_organigramme_umg.png){width=100%}
 
 : Tableau 3 : Composition institutionnelle de l'Université de Mahajanga
 
-| Catégorie | Établissement | Acronyme |
-|:----------|:-------------|:---------|
-| **Facultés** (2) | Faculté de Médecine | FM |
-| | Faculté des Sciences, Technologies et de l'Environnement | FSTE |
-| **Instituts** (5) | Institut Universitaire de Gestion et de Management | IUGM |
-| | Institut Universitaire de Technologie et d'Agronomie de Mahajanga | IUTAM |
-| | Institut Supérieur des Sciences et de Technologie | ISSTM |
-| | Institut d'Odontostomatologie Tropicale de Madagascar | IOSTM |
-| | Institut des Lettres, Civilisations et Sciences Sociales | ILCSS |
-| **Écoles** (6) | École Supérieure de Chirurgie Dentaire | ESCD |
-| | École de Droit et des Sciences Politiques | EDSP |
-| | École de Tourisme | ET |
-| | École des Langues Commerciales Internationales | ELCI |
-| | École de Vétérinaire | EV |
-| | École de Pharmacie | EP |
-| **Autres** | École des Arts et Techniques en Prothèse Dentaire | EATP |
-| | Unité de Formation et de Recherche en Sciences Sociales | UFRSS |
-| | Musée régional Akiba | - |
-| **Écoles doctorales** (3) | École Doctorale Génie du Vivant et Modélisation | EDGVM |
-| | École Doctorale Écosystèmes Naturels | EDEN |
-| | École Doctorale Nutrition-Environnement-Santé | EDNES |
+| Catégorie | Composantes ou services | Acronymes principaux |
+|:----------|:------------------------|:---------------------|
+| **Gouvernance et services centraux** | Présidence, vice-présidences, scolarité centrale, Direction des Technologies de l'Information et de la Communication, Direction des Affaires Administratives et Financières, Direction du Patrimoine, Direction de l'Office du Baccalauréat | DTIC, DAAF, DOB |
+| **Facultés** | Faculté de Médecine ; Faculté des Sciences, Technologies et de l'Environnement | FM, FSTE |
+| **Instituts** | Institut d'Odonto-Stomatologie Tropicale de Madagascar ; Institut Universitaire de Gestion et de Management ; Institut Supérieur des Sciences et de Technologie de Mahajanga ; Institut Universitaire de Technologie et d'Agronomie de Mahajanga ; Institut des Lettres, Civilisations et Sciences Sociales | IOSTM, IUGM, ISSTM, IUTAM, ILCSS |
+| **Écoles et formations rattachées** | École de Droit et des Sciences Politiques ; École de Tourisme ; École des Langues Commerciales Internationales ; École de Vétérinaire ; École de Pharmacie ; École Normale Supérieure ; École des Arts et Techniques en Prothèses dentaires ; Unité de Formation et de Recherche en Sciences Sociales | EDSP, ET, ELCI, EV, EP, ENS, EATP, UFRSS |
+| **Recherche doctorale et appui scientifique** | École Doctorale Génie du Vivant et Modélisation ; École Doctorale Écosystèmes Naturels ; École Doctorale Nutrition-Environnement-Santé ; Musée régional Akiba | EDGVM, EDEN, EDNES |
+| **Annexes régionales** | Région Sofia, district d'Antsohihy : IUGM, EDSP et IUTAM ; région Betsiboka, district de Maevatanana : IUGM | IUGM, EDSP, IUTAM |
 
-*Source : Site officiel de l'Université de Mahajanga (www.mahajanga-univ.mg), 2026.*
+*Sources : pages « Historique », « Organisation » et « Mot du Président » du site officiel de l'Université de Mahajanga (www.mahajanga-univ.mg), 2026 ; informations de terrain pour la répartition par annexe.*
 
 ### 6.1.2. Effectifs et gouvernance
 
-En termes d'effectifs, l'UMG accueille environ 40 000 étudiants, encadrés par quelque 500 enseignants et enseignants-chercheurs. Le personnel administratif et technique (PAT) compte 547 agents. Ces trois catégories forment les acteurs principaux de la recherche, auxquels s'ajoute un encadrement institutionnel d'environ cinquante responsables (présidence, directeurs d'établissement, chefs de service, vice-présidents). L'institution est actuellement dirigée par le Professeur RANDRIANAMBININA Blanchard, onzième président de l'UMG, dont le mandat couvre la période 2022-2028. Sa configuration spatiale impose de distinguer deux pôles complémentaires. Le pôle administratif est localisé à Mahajanga Be, dans le bâtiment Kakal, où se concentrent les services centraux, notamment le rectorat, la scolarité centrale, la Direction TIC, le SGRH, le patrimoine, les finances, la communication, la radio universitaire et le service du baccalauréat. Le campus d'Ambondrona, situé en périphérie, s'étend sur 200,8 hectares et regroupe à la fois des services d'appui et de vie universitaire, tels que le COUM, le CIEL, la médecine préventive, le musée Akiba et la sécurité, ainsi que plusieurs établissements d'enseignement et de recherche, dont la FSTE, l'IUGM, l'IUTAM, l'École de Tourisme et l'ILCSS. Cette distance ne constitue pas seulement une donnée topographique, elle structure les circuits de gestion et oblige l'université à maintenir une approche hybride, dans laquelle le numérique facilite la circulation de l'information et la traçabilité des dossiers tandis que le support manuel conserve la validité légale des actes qui exigent encore une signature physique, comme la délivrance des diplômes.
+En termes d'effectifs, l'UMG accueille environ 40 000 étudiants, encadrés par quelque 500 enseignants et enseignants-chercheurs. Le personnel administratif et technique (PAT) compte 547 agents. Ces trois catégories forment les acteurs principaux de la recherche, auxquels s'ajoute un encadrement institutionnel d'environ cinquante responsables (présidence, directeurs d'établissement, chefs de service, vice-présidents). L'institution est actuellement dirigée par le Professeur RANDRIANAMBININA Blanchard, onzième président de l'UMG, dont le mandat couvre la période 2022-2028. Sa configuration spatiale impose de distinguer deux pôles complémentaires. Le pôle administratif est localisé à Mahajanga Be, dans le bâtiment Kakal, où se concentrent les services centraux, notamment le rectorat, la scolarité centrale, la Direction TIC, le SGRH, le patrimoine, les finances, la communication, la radio universitaire et le service du baccalauréat. Le campus d'Ambondrona, situé en périphérie, s'étend sur 200,8 hectares et regroupe à la fois des services d'appui et de vie universitaire, tels que le COUM, le CIEL, la médecine préventive, le musée Akiba et la sécurité, ainsi que plusieurs établissements d'enseignement et de recherche, dont la FSTE, l'IUGM, l'IUTAM, l'École de Tourisme et l'ILCSS. Cette organisation est prolongée par des annexes régionales dans la région Sofia, à Antsohihy, et dans la région Betsiboka, à Maevatanana. Ces implantations renforcent l'enjeu de coordination numérique, car elles obligent l'université à articuler des flux d'information entre le siège, les campus mahajangais et des unités d'enseignement éloignées. La distance ne constitue donc pas seulement une donnée topographique, elle structure les circuits de gestion et oblige l'université à maintenir une approche hybride, dans laquelle le numérique facilite la circulation de l'information et la traçabilité des dossiers tandis que le support manuel conserve la validité légale des actes qui exigent encore une signature physique, comme la délivrance des diplômes.
 
 La figure 5 situe le terrain principal de l'enquête et les deux pôles fonctionnels de l'UMG.
 
@@ -827,7 +814,7 @@ La figure 6 localise les six universités publiques historiques sur le territoir
 | Université de Toamasina | Toamasina | Atsinanana | 1973 | Orientation gestion/commerce |
 | Université d'Antsiranana | Antsiranana | Diana | 1973 | Sciences et technologie ; enclavement géographique |
 | Université de Toliara | Toliara | Atsimo-Andrefana | 1973 | Halieutique, sciences marines ; contraintes de connectivité |
-| **Université de Mahajanga** | **Mahajanga** | **Boeny** | **1977** | **14 établissements ; 3 écoles doctorales ; terrain principal** |
+| **Université de Mahajanga** | **Mahajanga** | **Boeny** | **1977** | **Composantes pluridisciplinaires ; 3 écoles doctorales ; terrain principal** |
 
 *Sources : Ministère de l'Enseignement Supérieur et de la Recherche Scientifique (MESupReS) ; Wikipédia « Enseignement supérieur a Madagascar ».*
 
