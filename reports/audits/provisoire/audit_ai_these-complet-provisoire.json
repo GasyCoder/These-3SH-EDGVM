@@ -1,16 +1,25 @@
 {
   "score": 0,
-  "word_count": 54431,
-  "findings_count": 1,
+  "word_count": 57029,
+  "findings_count": 2,
   "findings": [
     {
       "rule_id": "STAT_monotone_sequence",
       "category": "structure_stat",
       "severity": "medium",
-      "match": "Phrases 710-714: longueurs [23, 25, 25, 24, 18]",
+      "match": "Phrases 1088-1092: longueurs [21, 27, 27, 22, 25]",
       "line": 0,
       "context": "Séquence de 5 phrases de longueur quasi identique",
       "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
+    },
+    {
+      "rule_id": "C01_en_outre",
+      "category": "connecteurs",
+      "severity": "medium",
+      "match": "en outre",
+      "line": 1285,
+      "context": "...de s'exprimer librement. Ils permettent en outre de relier directement les besoins expri...",
+      "suggestion": "Varier : 'De plus', 'Ajoutons que', ou supprimer si le lien est évident"
     }
   ]
 }
