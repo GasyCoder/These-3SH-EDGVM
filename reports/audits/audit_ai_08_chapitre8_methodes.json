@@ -1,7 +1,7 @@
 {
-  "score": 1,
-  "word_count": 8125,
-  "findings_count": 2,
+  "score": 0,
+  "word_count": 8124,
+  "findings_count": 1,
   "findings": [
     {
       "rule_id": "STAT_monotone_sequence",
@@ -11,15 +11,6 @@
       "line": 0,
       "context": "Séquence de 5 phrases de longueur quasi identique",
       "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
-    },
-    {
-      "rule_id": "C01_en_outre",
-      "category": "connecteurs",
-      "severity": "medium",
-      "match": "en outre",
-      "line": 287,
-      "context": "...de s'exprimer librement. Ils permettent en outre de relier directement les besoins expri...",
-      "suggestion": "Varier : 'De plus', 'Ajoutons que', ou supprimer si le lien est évident"
     }
   ]
 }

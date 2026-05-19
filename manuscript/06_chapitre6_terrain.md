@@ -71,15 +71,17 @@ L'accès au terrain est formalisé par une lettre d'introduction signée par le 
 
 L'atténuation du biais lié à la position endogène du chercheur, dont le cadre général est exposé en section 5.4, fait l'objet d'un dispositif spécifique pour la collecte du volet quantitatif. Le questionnaire est administré par un tiers neutre extérieur à l'établissement, désigné conjointement avec l'encadrement doctoral et formé au protocole. Cette délégation vise à réduire l'effet de désirabilité organisationnelle qui peut résulter de la diffusion du questionnaire par les canaux internes habituels, tout en préservant la profondeur d'accès qui rend les entretiens et l'observation directe possibles. Les entretiens semi-directifs et les séquences d'observation restent conduits par le chercheur, en mobilisant la triangulation, le journal de réflexivité et la double lecture comme garde-fous décrits en section 5.4.
 
-### 6.1.6. Antécédents numériques universitaires malgaches
+## 6.2. Cadre national et antécédents universitaires malgaches
+
+### 6.2.1. Antécédents numériques universitaires malgaches
 
 Les chantiers numériques universitaires malgaches s'inscrivent dans une chronologie longue. Les campus numériques francophones se déploient dès les années deux mille [@andriamparany_les_campus_numeriques_franco_2008]. Le schéma directeur de développement des réseaux universitaires malgaches est élaboré au début des années deux mille dix [@mesupres-dtic_mission_d_expertise-conseil_2011]. Le projet de progiciel intégré Cocktail mobilise les universités publiques en 2014 avec un comité de pilotage national [@auf_projet_de_deploiement_du_pgi_2014]. Le projet MADES, présenté la même décennie, propose de coupler dématérialisation et système LMD [@alain_carayon_x_girod_projet_mades_2010]. Plus récemment, l'évaluation de préparation numérique de Madagascar et le plan stratégique du numérique 2023-2028 marquent une recomposition de la gouvernance numérique nationale [@pnud_madagascar_madagascar_2024 ; @wearetech_madagascar_numerisation_enseignement_superieur_2026]. Le présent travail prolonge cette chronologie en documentant les pratiques effectives à l'échelle d'un établissement public, l'Université de Mahajanga.
 
-### 6.1.7. Cadre statistique et politique national
+### 6.2.2. Cadre statistique et politique national
 
 Les indicateurs nationaux fournissent un cadrage utile pour situer l'Université de Mahajanga. L'annuaire statistique 2010-2011 documente la phase d'expansion postérieure à la mise en place du LMD [@mesupres_annuaire_statistique_2010-20_2011]. Les indicateurs 2018 et le bilan en chiffres 2022 montrent une trajectoire de massification continue, accompagnée d'une diversification des établissements et des programmes [@mesupres_indicateurs_de_l_enseignemen_2018 ; @mesupres_l_enseignement_superieur_et_2022]. Les conclusions du rapport intermédiaire sur le fonds compétitif d'innovation insistent sur le besoin d'un soutien spécifique aux projets pédagogiques et administratifs [@mamy_rapport_intermediaire_detail_2014]. Le programme national de formation aux compétences numériques inscrit la formation continue comme priorité d'État [@tdr-ami-35_pdf_presidence_de_la_republique_2023]. Les difficultés d'implémentation du LMD à Madagascar [@ramangason_gestion_de_l_implementation_2024] et la lecture critique des défis contemporains de l'enseignement supérieur malgache [@rakotovao_enjeux_et_defis_de_l_enseign_2024] complètent ce panorama.
 
-## 6.2. Cadrage externe : cinq universités nationales de référence
+## 6.3. Cadrage externe : cinq universités nationales de référence
 
 Les cinq autres universités publiques historiques de Madagascar ne sont pas étudiées comme des cas équivalents à l'UMG. Elles servent de cadrage externe. Il ne s'agit donc pas de conduire une étude de cas multiple, mais de disposer de repères contextuels permettant de situer Mahajanga dans l'ensemble universitaire public malgache. Cette distinction protège le dispositif méthodologique : les données collectées hors UMG éclairent l'interprétation, sans prétendre fonder une comparaison statistique robuste entre établissements.
 

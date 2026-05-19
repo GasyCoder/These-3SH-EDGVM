@@ -61,7 +61,7 @@ Le tableau 31 présente les éléments suivants : Pratiques numériques en gesti
 
 Dans le versant administratif, le Shadow IT prend une signification plus sensible encore, parce qu'il touche des informations nominatives, des pièces justificatives, des dossiers d'étudiants, des actes de scolarité et parfois des données financières. Un fichier local ou un espace cloud personnel peut accélérer le traitement d'un dossier, mais il fragilise la traçabilité, la continuité de service et la responsabilité institutionnelle lorsque le circuit officiel n'en conserve pas la maîtrise.
 
-### 10.2.2. Impact sur les délais et coûts administratifs
+### 10.2.2. Effets sur les délais et coûts administratifs
 
 {{ANALYSE_IMPACT}}
 

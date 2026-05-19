@@ -4,8 +4,10 @@ build_reference_template.py
 ============================
 Génère bibliography/reference-template.docx avec la mise en page exigée par la thèse :
   - Times New Roman partout
-  - Corps de texte : 12pt, noir, justifié
-  - Titre niveau 1 : 14pt, noir, gras
+  - Corps de texte : 12pt, noir, justifié, interligne 1,5
+  - Retrait de première ligne : 1 cm pour les paragraphes courants
+  - First Paragraph (premier après un titre) : sans retrait
+  - Titre niveau 1 : 14pt, noir, gras, centré
   - Titre niveau 2 : 12pt, noir, gras
   - Titre niveau 3 : 12pt, noir, gras italique
   - Marges : 2.5 cm
@@ -14,6 +16,7 @@ Utilisé par pandoc comme --reference-doc.
 from docx import Document
 from docx.shared import Pt, Cm, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.style import WD_STYLE_TYPE
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
@@ -21,8 +24,27 @@ BLACK = RGBColor(0, 0, 0)
 FONT = "Times New Roman"
 
 
-def set_style_font(style, size_pt, bold=False, italic=False, justify=False):
-    """Applique police, taille, couleur, alignement à un style."""
+def get_or_create_style(styles, name, style_type=WD_STYLE_TYPE.PARAGRAPH):
+    """Retourne le style nommé, en le créant s'il n'existe pas."""
+    existing = [s.name for s in styles]
+    if name in existing:
+        return styles[name]
+    return styles.add_style(name, style_type)
+
+
+def set_style_font(
+    style,
+    size_pt,
+    bold=False,
+    italic=False,
+    justify=False,
+    first_line_indent_cm=None,
+    line_spacing=1.5,
+    space_after_pt=6,
+    space_before_pt=0,
+    left_indent_cm=None,
+):
+    """Applique police, taille, couleur, alignement et mise en page à un style."""
     f = style.font
     f.name = FONT
     f.size = Pt(size_pt)
@@ -44,9 +66,13 @@ def set_style_font(style, size_pt, bold=False, italic=False, justify=False):
     pf = style.paragraph_format
     if justify:
         pf.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
-    pf.space_after = Pt(6)
-    pf.space_before = Pt(0)
-    pf.line_spacing = 1.15
+    pf.space_after = Pt(space_after_pt)
+    pf.space_before = Pt(space_before_pt)
+    pf.line_spacing = line_spacing
+    if first_line_indent_cm is not None:
+        pf.first_line_indent = Cm(first_line_indent_cm)
+    if left_indent_cm is not None:
+        pf.left_indent = Cm(left_indent_cm)
 
 
 def set_table_style_borders(style):
@@ -76,7 +102,7 @@ def set_table_style_borders(style):
     if cell_mar is None:
         cell_mar = OxmlElement("w:tblCellMar")
         tbl_pr.append(cell_mar)
-    for side, width in (("top", "80"), ("bottom", "80"), ("left", "100"), ("right", "100")):
+    for side, width in (("top", "140"), ("bottom", "140"), ("left", "160"), ("right", "160")):
         tag = qn(f"w:{side}")
         node = cell_mar.find(tag)
         if node is None:
@@ -84,6 +110,21 @@ def set_table_style_borders(style):
             cell_mar.append(node)
         node.set(qn("w:w"), width)
         node.set(qn("w:type"), "dxa")
+
+    # Largeur du tableau : 100 % de la zone de texte (évite le débord à droite)
+    tbl_w = tbl_pr.find(qn("w:tblW"))
+    if tbl_w is None:
+        tbl_w = OxmlElement("w:tblW")
+        tbl_pr.append(tbl_w)
+    tbl_w.set(qn("w:w"), "5000")
+    tbl_w.set(qn("w:type"), "pct")
+
+    # Disposition automatique : Word ajuste les colonnes au contenu réel
+    tbl_layout = tbl_pr.find(qn("w:tblLayout"))
+    if tbl_layout is None:
+        tbl_layout = OxmlElement("w:tblLayout")
+        tbl_pr.append(tbl_layout)
+    tbl_layout.set(qn("w:type"), "autofit")
 
 
 def main():
@@ -98,56 +139,138 @@ def main():
 
     styles = doc.styles
 
-    # Normal (corps de texte) : 12pt, noir, Times, justifié
-    set_style_font(styles["Normal"], 12, justify=True)
+    # Normal (corps de texte) : 12pt, noir, Times, justifié, retrait 1 cm, interligne 1,5
+    set_style_font(
+        styles["Normal"],
+        12,
+        justify=True,
+        first_line_indent_cm=1.0,
+        line_spacing=1.5,
+        space_after_pt=6,
+    )
 
-    # First Paragraph (pandoc utilise parfois ce style)
+    # First Paragraph : sans retrait (premier paragraphe après un titre)
     if "First Paragraph" in [s.name for s in styles]:
-        set_style_font(styles["First Paragraph"], 12, justify=True)
+        set_style_font(
+            styles["First Paragraph"],
+            12,
+            justify=True,
+            first_line_indent_cm=0,
+            line_spacing=1.5,
+            space_after_pt=6,
+        )
 
-    # Body Text
+    # Body Text : même mise en page que Normal
     if "Body Text" in [s.name for s in styles]:
-        set_style_font(styles["Body Text"], 12, justify=True)
+        set_style_font(
+            styles["Body Text"],
+            12,
+            justify=True,
+            first_line_indent_cm=1.0,
+            line_spacing=1.5,
+            space_after_pt=6,
+        )
 
-    # Titre 1 : 14pt gras noir
+    # Titre 1 : 14pt gras noir, centré, sans retrait
     h1 = styles["Heading 1"]
-    set_style_font(h1, 14, bold=True)
+    set_style_font(
+        h1,
+        14,
+        bold=True,
+        first_line_indent_cm=0,
+        line_spacing=1.15,
+        space_after_pt=12,
+        space_before_pt=18,
+    )
     h1.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    h1.paragraph_format.space_before = Pt(18)
-    h1.paragraph_format.space_after = Pt(12)
     h1.paragraph_format.keep_with_next = True
 
-    # Titre 2 : 12pt gras noir
+    # Titre 2 : 12pt gras noir, sans retrait
     h2 = styles["Heading 2"]
-    set_style_font(h2, 12, bold=True)
-    h2.paragraph_format.space_before = Pt(12)
-    h2.paragraph_format.space_after = Pt(6)
+    set_style_font(
+        h2,
+        12,
+        bold=True,
+        first_line_indent_cm=0,
+        line_spacing=1.15,
+        space_after_pt=6,
+        space_before_pt=14,
+    )
     h2.paragraph_format.keep_with_next = True
 
-    # Titre 3 : 12pt gras italique noir
+    # Titre 3 : 12pt gras italique noir, retrait gauche 1 cm
     h3 = styles["Heading 3"]
-    set_style_font(h3, 12, bold=True, italic=True)
-    h3.paragraph_format.space_before = Pt(10)
-    h3.paragraph_format.space_after = Pt(6)
+    set_style_font(
+        h3,
+        12,
+        bold=True,
+        italic=True,
+        first_line_indent_cm=0,
+        line_spacing=1.15,
+        space_after_pt=6,
+        space_before_pt=10,
+        left_indent_cm=1.0,
+    )
+    h3.paragraph_format.keep_with_next = True
 
-    # Titre 4, 5, 6 : 12pt italique noir
-    for name in ["Heading 4", "Heading 5", "Heading 6"]:
+    # Titre 4, 5, 6 : 12pt italique noir, retrait gauche progressif
+    h456_indents = {"Heading 4": 2.0, "Heading 5": 2.5, "Heading 6": 3.0}
+    for name, indent in h456_indents.items():
         if name in [s.name for s in styles]:
             s = styles[name]
-            set_style_font(s, 12, italic=True)
+            set_style_font(
+                s,
+                12,
+                italic=True,
+                first_line_indent_cm=0,
+                line_spacing=1.15,
+                space_after_pt=4,
+                space_before_pt=8,
+                left_indent_cm=indent,
+            )
 
-    # Title (page de titre)
+    # Title (page de titre) : centré, sans retrait
     if "Title" in [s.name for s in styles]:
-        set_style_font(styles["Title"], 16, bold=True)
+        set_style_font(
+            styles["Title"],
+            16,
+            bold=True,
+            first_line_indent_cm=0,
+            line_spacing=1.15,
+        )
         styles["Title"].paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
     for name in ("Author", "Date"):
         if name in [s.name for s in styles]:
-            set_style_font(styles[name], 12)
+            set_style_font(
+                styles[name],
+                12,
+                first_line_indent_cm=0,
+                line_spacing=1.15,
+            )
             styles[name].paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
+    # Compact : style appliqué par Pandoc aux paragraphes situés dans les cellules
+    # de tableau. Sans configuration explicite, ils héritent du retrait de 1 cm
+    # de Normal et le texte s'affiche tronqué ou décalé. On force ici :
+    #   - sans retrait de première ligne ;
+    #   - sans retrait gauche ;
+    #   - interligne 1,15 ;
+    #   - taille 11 pt pour faire respirer le contenu cellule.
+    compact = get_or_create_style(styles, "Compact")
+    set_style_font(
+        compact,
+        11,
+        first_line_indent_cm=0,
+        line_spacing=1.15,
+        space_after_pt=2,
+        space_before_pt=0,
+        left_indent_cm=0,
+    )
+
     # Tableaux : Pandoc applique souvent "Normal Table" (styleId="Table").
-    # On renforce donc Normal Table et Table Grid pour obtenir des cadres visibles.
+    # On renforce donc Normal Table et Table Grid pour obtenir des cadres visibles
+    # et des marges internes suffisantes pour que le texte ne soit pas tronqué.
     for table_style in ("Normal Table", "Table Grid"):
         if table_style in [s.name for s in styles]:
             try:
@@ -155,18 +278,80 @@ def main():
             except Exception:
                 pass
 
-    # Block quote (citations d'entretiens)
+    # Bibliography : Pandoc applique ce style aux entrées générées par citeproc.
+    # Sans configuration explicite, elles héritent du retrait de 1 cm de Normal
+    # et chaque référence est décalée à droite comme un paragraphe de corps.
+    # On force ici une mise en page classique de bibliographie :
+    #   - sans retrait de première ligne ;
+    #   - retrait suspendu (« hanging indent ») de 1 cm pour les lignes suivantes ;
+    #   - espacement entre entrées pour les détacher.
+    bib = get_or_create_style(styles, "Bibliography")
+    set_style_font(
+        bib,
+        12,
+        justify=True,
+        first_line_indent_cm=0,
+        line_spacing=1.15,
+        space_after_pt=6,
+        space_before_pt=0,
+        left_indent_cm=1.0,
+    )
+    # Retrait suspendu : première ligne ramenée au bord gauche.
+    bib.paragraph_format.first_line_indent = Cm(-1.0)
+
+    # Block quote (citations d'entretiens) : sans retrait, retrait gauche/droite 1 cm
     if "Quote" in [s.name for s in styles]:
         q = styles["Quote"]
-        set_style_font(q, 11, italic=True, justify=True)
+        set_style_font(
+            q,
+            11,
+            italic=True,
+            justify=True,
+            first_line_indent_cm=0,
+            line_spacing=1.15,
+            space_after_pt=8,
+            space_before_pt=8,
+        )
         q.paragraph_format.left_indent = Cm(1)
         q.paragraph_format.right_indent = Cm(1)
 
-    # Caption (tableaux et figures)
+    # Caption (tableaux et figures) : sans retrait, italique optionnel
     if "Caption" in [s.name for s in styles]:
         c = styles["Caption"]
-        set_style_font(c, 11, italic=False)
+        set_style_font(
+            c,
+            11,
+            italic=False,
+            first_line_indent_cm=0,
+            line_spacing=1.15,
+            space_after_pt=8,
+            space_before_pt=4,
+        )
         c.font.bold = False
+
+    # List Paragraph (listes à puces et numérotées) : sans retrait de 1ère ligne
+    if "List Paragraph" in [s.name for s in styles]:
+        set_style_font(
+            styles["List Paragraph"],
+            12,
+            justify=True,
+            first_line_indent_cm=0,
+            line_spacing=1.15,
+            space_after_pt=4,
+        )
+
+    # Table des matières (TOC 1, 2, 3) : reflète visuellement la hiérarchie
+    toc_indents = {"TOC 1": 0.0, "TOC 2": 0.5, "TOC 3": 1.0, "TOC 4": 1.5}
+    for name, indent in toc_indents.items():
+        if name in [s.name for s in styles]:
+            set_style_font(
+                styles[name],
+                12,
+                first_line_indent_cm=0,
+                line_spacing=1.15,
+                space_after_pt=2,
+                left_indent_cm=indent,
+            )
 
     # Supprimer tout contenu du document (on veut un template vide)
     for p in list(doc.paragraphs):

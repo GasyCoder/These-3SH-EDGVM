@@ -1,13 +1,13 @@
 {
   "score": 0,
-  "word_count": 53242,
-  "findings_count": 3,
+  "word_count": 50082,
+  "findings_count": 2,
   "findings": [
     {
       "rule_id": "STAT_monotone_sequence",
       "category": "structure_stat",
       "severity": "medium",
-      "match": "Phrases 994-998: longueurs [21, 27, 27, 22, 25]",
+      "match": "Phrases 997-1001: longueurs [21, 27, 27, 22, 25]",
       "line": 0,
       "context": "Séquence de 5 phrases de longueur quasi identique",
       "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
@@ -17,18 +17,9 @@
       "category": "structure",
       "severity": "low",
       "match": "d'une part, entre dotation matérielle et appropriation par les acteurs d'autre part",
-      "line": 171,
+      "line": 169,
       "context": "...stitutionnelles et pratiques effectives d'une part, entre dotation matérielle et appropriation par les acteurs d'autre part, fonde la question de recherche dévelop...",
       "suggestion": "Acceptable si naturel. Vérifier que ce n'est pas systématique"
-    },
-    {
-      "rule_id": "C01_en_outre",
-      "category": "connecteurs",
-      "severity": "medium",
-      "match": "en outre",
-      "line": 1282,
-      "context": "...de s'exprimer librement. Ils permettent en outre de relier directement les besoins expri...",
-      "suggestion": "Varier : 'De plus', 'Ajoutons que', ou supprimer si le lien est évident"
     }
   ]
 }

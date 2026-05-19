@@ -47,7 +47,7 @@ Le tableau 36 présente les éléments suivants : Matrice de corrélation de Pea
 
 {{COMMENTAIRE_CORR}}
 
-## 11.2. Modèles de régression explicatifs
+## 11.2. Test de H2 : modèles de régression explicatifs
 
 ### 11.2.1. Vérification des conditions d'application
 
@@ -62,7 +62,7 @@ Le tableau 37 présente les éléments suivants : Conditions de la régression.
 | Multicolinéarité | VIF | {{VIF}} | {{VIF_V}} |
 | Indépendance résidus | Durbin-Watson | {{DW}} | {{DW_V}} |
 
-### 11.2.2. Test de H2 : régression hiérarchique sur Score pédagogique
+### 11.2.2. Régression hiérarchique sur Score pédagogique
 
 H2 examine si les compétences et les conditions organisationnelles ajoutent une contribution explicative substantielle aux facteurs matériels dans les variations de pratiques. Le critère retenu avant analyse est un gain cumulé d'au moins 10 % de variance expliquée au-delà du bloc infrastructure (ΔR² cumulé ≥ 0,10), avec un changement statistiquement significatif. La dimension réglementaire sera discutée par triangulation, à partir de F3, I5, des entretiens et des documents.
 
