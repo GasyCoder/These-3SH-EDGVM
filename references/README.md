@@ -35,11 +35,12 @@ Le fichier principal `references.bib` se trouve à la **racine** du dépôt, pas
 
 ## 3. Fichiers **non** versionnés (locaux uniquement)
 
-Les sous-dossiers suivants contiennent les PDF d'articles et de livres, ainsi que les pièces jointes Zotero. Ils sont exclus par `.gitignore` :
+Depuis le 24/12/2026, les PDF d'articles et de livres sont rangés à un seul endroit : la bibliothèque thématique `Biblio-These_ORGANISEE/`, dossiers `00_` à `11_`, qui contient ce dépôt. Les champs `file` des deux fichiers `references.bib` pointent vers elle.
 
-- `references/recentes_ref/` — Corpus de sources récentes (2020-2026).
-- `references/new-sources-pdf/` — PDF de sources nouvellement ajoutées (hors `.md`, `.bib`, `.png` listés ci-dessus).
-- `references/references_with_files_bib/files/` — Pièces jointes exportées par Zotero.
+Les sous-dossiers suivants, exclus par `.gitignore`, ne contiennent plus que des pages web enregistrées et des documents de contexte :
+
+- `references/recentes_ref/`
+- `references/references_with_files_bib/files/`
 
 Ces fichiers restent disponibles localement pour le travail de l'auteur, mais ne sont pas redistribués via Git pour respecter les droits d'auteur des éditeurs.
 

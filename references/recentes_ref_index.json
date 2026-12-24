@@ -31,8 +31,8 @@
 					"literal": "UNESCO Regional Office for Education in Africa (Senegal)"
 				}
 			],
-			"file": "references/recentes_ref/078272mulo.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/078272mulo.pdf",
+			"file": "../09_Afrique_et_pays_du_Sud/04_Rapports_documents_institutionnels/UNESCO_1986_Case_studies_on_higher_education_in_Africa_Educafrica.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/09_Afrique_et_pays_du_Sud/04_Rapports_documents_institutionnels/UNESCO_1986_Case_studies_on_higher_education_in_Africa_Educafrica.pdf",
 			"mime": "application/pdf",
 			"sha256": "13445446ced6cb9f6e4480f06e9dfe9906a9b7386f4789f65aa4c2c5c5a81047",
 			"bibliographic-status": "machine-extracted",
@@ -74,8 +74,8 @@
 					"given": "Hasinjatovo"
 				}
 			],
-			"file": "references/recentes_ref/10.-Enjeux-et-defis-de-lenseignement-superieur-a-Madagascar-1.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/10.-Enjeux-et-defis-de-lenseignement-superieur-a-Madagascar-1.pdf",
+			"file": "../00_MADAGASCAR/01_Articles_revues/Rakotovao_et_al_2024_Enjeux_et_defis_de_l_enseignement_superieur_a_Madagascar.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/01_Articles_revues/Rakotovao_et_al_2024_Enjeux_et_defis_de_l_enseignement_superieur_a_Madagascar.pdf",
 			"mime": "application/pdf",
 			"sha256": "550a42ba091de5feec166370d630fcc9e8b01d158084a6281291f7077c377391",
 			"bibliographic-status": "manual-reviewed",
@@ -123,8 +123,8 @@
 					"given": "Lise"
 				}
 			],
-			"file": "references/recentes_ref/10.1080@13538322.2019.1603611.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/10.1080@13538322.2019.1603611.pdf",
+			"file": "../02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Tomte_et_al_2019_Digitalisation_in_higher_education_mapping_institutional_approaches.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Tomte_et_al_2019_Digitalisation_in_higher_education_mapping_institutional_approaches.pdf",
 			"mime": "application/pdf",
 			"sha256": "ffe8105f91575de0d38066f2743f2a9296edf06a177767da1983534635e282ea",
 			"bibliographic-status": "doi-verified-crossref",
@@ -156,8 +156,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "Apprendre autrement à l’ère du numérique",
 			"author": [],
-			"file": "references/recentes_ref/124000169.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/124000169.pdf",
+			"file": "../10_Numerique_et_education_scolaire_primaire_secondaire/04_Rapports_documents_institutionnels/Fourgous_2012_Apprendre_autrement_a_l_ere_numerique.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/10_Numerique_et_education_scolaire_primaire_secondaire/04_Rapports_documents_institutionnels/Fourgous_2012_Apprendre_autrement_a_l_ere_numerique.pdf",
 			"mime": "application/pdf",
 			"sha256": "badd9054d814966c320a7aba00e7c91165e8bce153e632cc50035cd1b1d7914b",
 			"bibliographic-status": "machine-extracted",
@@ -182,8 +182,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "Revue Internationale de la Recherche Scientifique",
 			"author": [],
-			"file": "references/recentes_ref/1385-Article Text-2440-1-10-20260104.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/1385-Article Text-2440-1-10-20260104.pdf",
+			"file": "../03_Gouvernance_et_gestion_administrative_universitaire/01_Articles_revues/El_Moutchou_et_Touate_2025_La_transformation_numerique_comme_levier_de_performance_des_etablissements.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/03_Gouvernance_et_gestion_administrative_universitaire/01_Articles_revues/El_Moutchou_et_Touate_2025_La_transformation_numerique_comme_levier_de_performance_des_etablissements.pdf",
 			"mime": "application/pdf",
 			"sha256": "3470db654a443c8d577d25841fe02bed698184473ac7145ed7eca3f11a18570f",
 			"bibliographic-status": "machine-extracted",
@@ -210,8 +210,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "Azwaw Djebara et Danielle Dubrac",
 			"author": [],
-			"file": "references/recentes_ref/2015_06_pedagogie_numerique.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/2015_06_pedagogie_numerique.pdf",
+			"file": "../04_Pedagogie_universitaire_innovation_FOAD_evaluation/04_Rapports_documents_institutionnels/Djebara_et_Dubrac_2015_La_pedagogie_numerique_un_defi_pour_l_enseignement_superieur.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/04_Pedagogie_universitaire_innovation_FOAD_evaluation/04_Rapports_documents_institutionnels/Djebara_et_Dubrac_2015_La_pedagogie_numerique_un_defi_pour_l_enseignement_superieur.pdf",
 			"mime": "application/pdf",
 			"sha256": "2fe03971808eda20c14ee423c8f99a76a6873a7bcb87f048d2c59d2264372475",
 			"bibliographic-status": "machine-extracted",
@@ -241,8 +241,8 @@
 					"given": "Bodo"
 				}
 			],
-			"file": "references/recentes_ref/23-Art.-Bodo-RAMANGASON-pp.313-334.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/23-Art.-Bodo-RAMANGASON-pp.313-334.pdf",
+			"file": "../00_MADAGASCAR/01_Articles_revues/Ramangason_2024_Gestion_de_l_implementation_des_preceptes_du_systeme_LMD_dans_un_contexte_complexe.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/01_Articles_revues/Ramangason_2024_Gestion_de_l_implementation_des_preceptes_du_systeme_LMD_dans_un_contexte_complexe.pdf",
 			"mime": "application/pdf",
 			"sha256": "0356c78615b063248a8d4cd7dea814dd970c144e5b99a5758e0128e2953ae88a",
 			"bibliographic-status": "manual-reviewed",
@@ -273,8 +273,8 @@
 					"given": "Elie"
 				}
 			],
-			"file": "references/recentes_ref/2406.11861v1.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/2406.11861v1.pdf",
+			"file": "../02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Allouche_2024_Transformation_numerique_de_l_education_approche_systemique_et_recherche_appliquee.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Allouche_2024_Transformation_numerique_de_l_education_approche_systemique_et_recherche_appliquee.pdf",
 			"mime": "application/pdf",
 			"sha256": "ac3cdadd7ca3ec85ed88a1a85b20414e36fd9951dda42048ce997025c03f78a1",
 			"bibliographic-status": "doi-verified-crossref",
@@ -333,8 +333,8 @@
 					"literal": "ZHANG,Miaojing"
 				}
 			],
-			"file": "references/recentes_ref/33886194-La-politique-d-education-numerique-en-Chine.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/33886194-La-politique-d-education-numerique-en-Chine.pdf",
+			"file": "../02_Enseignement_superieur_et_numerique_politiques_enjeux/06_Autres_cours_presentations_pages_web/33886194-La-politique-d-education-numerique-en-Chine.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/02_Enseignement_superieur_et_numerique_politiques_enjeux/06_Autres_cours_presentations_pages_web/33886194-La-politique-d-education-numerique-en-Chine.pdf",
 			"mime": "application/pdf",
 			"sha256": "60635dcf43a6f1e1f60300ac93ac947fffde3482d8e96cf4cd88d4592d889770",
 			"bibliographic-status": "machine-extracted",
@@ -359,8 +359,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "leadership du ministère",
 			"author": [],
-			"file": "references/recentes_ref/383719fre.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/383719fre.pdf",
+			"file": "../00_MADAGASCAR/04_Rapports_documents_institutionnels/UNESCO_2022_Reponses_educatives_rapides_en_situation_d_urgence_a_Madagascar_etude_de_cas.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/04_Rapports_documents_institutionnels/UNESCO_2022_Reponses_educatives_rapides_en_situation_d_urgence_a_Madagascar_etude_de_cas.pdf",
 			"mime": "application/pdf",
 			"sha256": "713397e1aa3ede4b99447ab8448d9d0795ad332634e29f23c8e76f88b78657c0",
 			"bibliographic-status": "machine-extracted",
@@ -389,8 +389,8 @@
 					"literal": "Conseil supérieur de l'éducation"
 				}
 			],
-			"file": "references/recentes_ref/50-2109-ER-Rep-sociales-numerique-en-education-1.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/50-2109-ER-Rep-sociales-numerique-en-education-1.pdf",
+			"file": "../11_Societe_culture_numerique_SIC/04_Rapports_documents_institutionnels/Conseil_superieur_de_leducation_2020_Discours_imaginaires_et_representations_sociales_du_numerique_en_education.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/11_Societe_culture_numerique_SIC/04_Rapports_documents_institutionnels/Conseil_superieur_de_leducation_2020_Discours_imaginaires_et_representations_sociales_du_numerique_en_education.pdf",
 			"mime": "application/pdf",
 			"sha256": "c0db80bc18fc43d4a60dad979ef9fb3ae1edc35bc4b6ae9f98f54deb428bf154",
 			"bibliographic-status": "machine-extracted",
@@ -419,8 +419,8 @@
 					"literal": "S Soufiani"
 				}
 			],
-			"file": "references/recentes_ref/7.SAADSOUFIANI.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/7.SAADSOUFIANI.pdf",
+			"file": "../09_Afrique_et_pays_du_Sud/01_Articles_revues/Soufiani_et_Iseksioui_2025_Humanites_numeriques_a_l_Universite_Ibn_Tofail_integration_dans_le_superieur.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/09_Afrique_et_pays_du_Sud/01_Articles_revues/Soufiani_et_Iseksioui_2025_Humanites_numeriques_a_l_Universite_Ibn_Tofail_integration_dans_le_superieur.pdf",
 			"mime": "application/pdf",
 			"sha256": "110e3476d55ea654d8b10125e9c099a6e0d62218e83e8d015d20e54768cf8fe4",
 			"bibliographic-status": "machine-extracted",
@@ -449,8 +449,8 @@
 					"literal": "Tiphaine Liu"
 				}
 			],
-			"file": "references/recentes_ref/74780_LIU_2018_archivage.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/74780_LIU_2018_archivage.pdf",
+			"file": "../04_Pedagogie_universitaire_innovation_FOAD_evaluation/02_Theses_memoires_HDR/Liu_2018_Les_formations_a_l_innovation_entre_tradition_et_rupture.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/04_Pedagogie_universitaire_innovation_FOAD_evaluation/02_Theses_memoires_HDR/Liu_2018_Les_formations_a_l_innovation_entre_tradition_et_rupture.pdf",
 			"mime": "application/pdf",
 			"sha256": "b2910d7d7c40d33961f33c4eed081c1d3120f0037465572b4db7fdb4c96fe5b8",
 			"bibliographic-status": "machine-extracted",
@@ -475,8 +475,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "RÉPUBLIQUE DU CAMEROUN",
 			"author": [],
-			"file": "references/recentes_ref/827612333-Cours-Partie-1-Digitalisation-de-l-enseignement-Dr-KENLACK-124029.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/827612333-Cours-Partie-1-Digitalisation-de-l-enseignement-Dr-KENLACK-124029.pdf",
+			"file": "../09_Afrique_et_pays_du_Sud/06_Autres_cours_presentations_pages_web/Kenlack_2024_Digitalisation_de_l_enseignement_support_de_cours.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/09_Afrique_et_pays_du_Sud/06_Autres_cours_presentations_pages_web/Kenlack_2024_Digitalisation_de_l_enseignement_support_de_cours.pdf",
 			"mime": "application/pdf",
 			"sha256": "5f7cb8065b9d353e6bf07ced1cefd594e5df545bf1aaf08cbb12d0f4e763e3de",
 			"bibliographic-status": "machine-extracted",
@@ -501,8 +501,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "Remus Pricopie Editors",
 			"author": [],
-			"file": "references/recentes_ref/978-3-030-56316-5.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/978-3-030-56316-5.pdf",
+			"file": "../02_Enseignement_superieur_et_numerique_politiques_enjeux/03_Ouvrages_chapitres/Curaj_et_al_2020_European_Higher_Education_Area_Challenges_for_a_New_Decade.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/02_Enseignement_superieur_et_numerique_politiques_enjeux/03_Ouvrages_chapitres/Curaj_et_al_2020_European_Higher_Education_Area_Challenges_for_a_New_Decade.pdf",
 			"mime": "application/pdf",
 			"sha256": "bd5c8d8a35fec5c05cd66fc17767bb35b463cccb9ef02e4d01e426f53797252b",
 			"bibliographic-status": "doi-verified-crossref",
@@ -536,7 +536,7 @@
 				}
 			],
 			"file": "references/recentes_ref/_context_docs/MON-PRESENTATION-FLORENT-D1-2025-2026-EDGVM-FINALE.pptx",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/_context_docs/MON-PRESENTATION-FLORENT-D1-2025-2026-EDGVM-FINALE.pptx",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/Ma-Theses-Redaction/references/recentes_ref/_context_docs/MON-PRESENTATION-FLORENT-D1-2025-2026-EDGVM-FINALE.pptx",
 			"mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
 			"sha256": "1e7ec0dbfbd94e3e5348d4e9c497caee32bcbefc00e828b5f664aebbb24ed79a",
 			"bibliographic-status": "manual-reviewed",
@@ -564,8 +564,8 @@
 					"given": "Roussel Florent"
 				}
 			],
-			"file": "references/recentes_ref/_context_docs/PROJET-THESE-DOCTORAT-FLORENT-BEZARA-V6.0.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/_context_docs/PROJET-THESE-DOCTORAT-FLORENT-BEZARA-V6.0.pdf",
+			"file": "../91_Mes_documents_de_travail_these_NON_CITABLES/PROJET-THESE-DOCTORAT-FLORENT-BEZARA-V6.0.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/91_Mes_documents_de_travail_these_NON_CITABLES/PROJET-THESE-DOCTORAT-FLORENT-BEZARA-V6.0.pdf",
 			"mime": "application/pdf",
 			"sha256": "fc18f28ffc3b6b618bdb510173af3cdd6fd4352ece35f1dcb20fafa37119c513",
 			"bibliographic-status": "manual-reviewed",
@@ -602,8 +602,8 @@
 					"given": "Razan I."
 				}
 			],
-			"file": "references/recentes_ref/abutalib2021.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/abutalib2021.pdf",
+			"file": "../02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Abu_Talib_et_al_2021_Analytical_study_on_the_impact_of_technology_in_higher_education.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Abu_Talib_et_al_2021_Analytical_study_on_the_impact_of_technology_in_higher_education.pdf",
 			"mime": "application/pdf",
 			"sha256": "efcad9882ddfbf1aea68b4ca0c98f1527ee99b392e96dc10bc11a99e65db7940",
 			"bibliographic-status": "doi-verified-crossref",
@@ -635,8 +635,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "Jan Bosch · Jan Carlson",
 			"author": [],
-			"file": "references/recentes_ref/Accelerating-Digital-Transformation.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Accelerating-Digital-Transformation.pdf",
+			"file": "../01_Transformation_numerique_concepts_et_organisations/03_Ouvrages_chapitres/Bosch_et_al_2022_Accelerating_Digital_Transformation_10_Years_of_Software_Center.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/01_Transformation_numerique_concepts_et_organisations/03_Ouvrages_chapitres/Bosch_et_al_2022_Accelerating_Digital_Transformation_10_Years_of_Software_Center.pdf",
 			"mime": "application/pdf",
 			"sha256": "e28e67a86d7ff546b3775b758cb45ab7e4fc565831c00b417c37228c5ef8edd8",
 			"bibliographic-status": "doi-verified-crossref",
@@ -673,8 +673,8 @@
 					"given": "Mariam"
 				}
 			],
-			"file": "references/recentes_ref/admin,+Article+FILALI.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/admin,+Article+FILALI.pdf",
+			"file": "../03_Gouvernance_et_gestion_administrative_universitaire/01_Articles_revues/Idbenssi_et_Filali_Allach_2022_Digitalisation_et_performance_globale_de_l_enseignement_superieur.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/03_Gouvernance_et_gestion_administrative_universitaire/01_Articles_revues/Idbenssi_et_Filali_Allach_2022_Digitalisation_et_performance_globale_de_l_enseignement_superieur.pdf",
 			"mime": "application/pdf",
 			"sha256": "8dea6e64bac7d641ce2f911ddf29a5f8e9fdb19a30c1dd9f60d64cd054d85a16",
 			"bibliographic-status": "manual-reviewed",
@@ -704,8 +704,8 @@
 					"given": "Tade Akin"
 				}
 			],
-			"file": "references/recentes_ref/aina2010.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/aina2010.pdf",
+			"file": "../09_Afrique_et_pays_du_Sud/01_Articles_revues/Aina_2010_Beyond_Reforms_The_Politics_of_Higher_Education_Transformation_in_Africa.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/09_Afrique_et_pays_du_Sud/01_Articles_revues/Aina_2010_Beyond_Reforms_The_Politics_of_Higher_Education_Transformation_in_Africa.pdf",
 			"mime": "application/pdf",
 			"sha256": "be1697aadfa65c2cb0132dc700455b9249bc9da52469ad5da1776e2305b73f8a",
 			"bibliographic-status": "manual-reviewed",
@@ -737,8 +737,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "Améliorer l’éducation scientifique à Madagascar grâce au numérique | AFD - Agence Française de Développement",
 			"author": [],
-			"file": "references/recentes_ref/Améliorer l’éducation scientifique à Madagascar grâce au numérique _ AFD - Agence Française de Développement.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Améliorer l’éducation scientifique à Madagascar grâce au numérique _ AFD - Agence Française de Développement.pdf",
+			"file": "../00_MADAGASCAR/06_Autres_cours_presentations_pages_web/Am\u00e9liorer l\u2019\u00e9ducation scientifique \u00e0 Madagascar gr\u00e2ce au num\u00e9rique _ AFD - Agence Fran\u00e7aise de D\u00e9veloppement.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/06_Autres_cours_presentations_pages_web/Am\u00e9liorer l\u2019\u00e9ducation scientifique \u00e0 Madagascar gr\u00e2ce au num\u00e9rique _ AFD - Agence Fran\u00e7aise de D\u00e9veloppement.pdf",
 			"mime": "application/pdf",
 			"sha256": "4dddeb3d233d64904e2a2a3e95175f0f5811840c8662e4d98ea4b8561874065c",
 			"bibliographic-status": "machine-extracted",
@@ -772,8 +772,8 @@
 					"given": "Ange Ninà"
 				}
 			],
-			"file": "references/recentes_ref/andriamparany-2008-les-campus-numeriques-francophones-de-lauf-et-lemergence-duniversites-ouvertes-au-sud.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/andriamparany-2008-les-campus-numeriques-francophones-de-lauf-et-lemergence-duniversites-ouvertes-au-sud.pdf",
+			"file": "../00_MADAGASCAR/01_Articles_revues/Andriamparany_et_Rakotomalala_2008_Les_campus_numeriques_francophones_de_l_AUF_cas_de_Madagascar.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/01_Articles_revues/Andriamparany_et_Rakotomalala_2008_Les_campus_numeriques_francophones_de_l_AUF_cas_de_Madagascar.pdf",
 			"mime": "application/pdf",
 			"sha256": "aa188ee180a9ec8cbe0339aca96b5d6e9bd9cbe4ed278b697a04a59f0f583dca",
 			"bibliographic-status": "manual-reviewed",
@@ -805,8 +805,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "MINISTERE DE L’ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE SCIENTIFIQUE",
 			"author": [],
-			"file": "references/recentes_ref/Arrete-31122_2018-11-Decembre-2018-Autorisant-louverture-des-Etablissements-dEnseignement-Superieur-Prives-et-portant-ha-.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Arrete-31122_2018-11-Decembre-2018-Autorisant-louverture-des-Etablissements-dEnseignement-Superieur-Prives-et-portant-ha-.pdf",
+			"file": "../00_MADAGASCAR/04_Rapports_documents_institutionnels/MESupReS_2018_Arrete_31122-2018_ouverture_des_etablissements_d_enseignement_superieur_prives.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/04_Rapports_documents_institutionnels/MESupReS_2018_Arrete_31122-2018_ouverture_des_etablissements_d_enseignement_superieur_prives.pdf",
 			"mime": "application/pdf",
 			"sha256": "145cc8ba8cd34df04c8baf9b468ed31a0de73e6bc273554894e38408f5a934c4",
 			"bibliographic-status": "machine-extracted",
@@ -840,8 +840,8 @@
 					"given": "Ahmed"
 				}
 			],
-			"file": "references/recentes_ref/Article+Bouterraka+Salma+VF.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Article+Bouterraka+Salma+VF.pdf",
+			"file": "../06_Etudiants_et_pratiques_numeriques/01_Articles_revues/Bouterraka_et_Zehaf_2025_Approches_pedagogiques_et_innovation_a_l_ere_du_numerique.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/06_Etudiants_et_pratiques_numeriques/01_Articles_revues/Bouterraka_et_Zehaf_2025_Approches_pedagogiques_et_innovation_a_l_ere_du_numerique.pdf",
 			"mime": "application/pdf",
 			"sha256": "9094de5f53b09050047f9075fda9c68518665c7659d36fb70d8e4d5b46f187b3",
 			"bibliographic-status": "manual-reviewed",
@@ -876,8 +876,8 @@
 					"literal": "MESupReS"
 				}
 			],
-			"file": "references/recentes_ref/AUF-iRENALA-2014-02-14-MiseEnPlace-CPN-PGI-Cocktail-Madagascar.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/AUF-iRENALA-2014-02-14-MiseEnPlace-CPN-PGI-Cocktail-Madagascar.pdf",
+			"file": "../00_MADAGASCAR/04_Rapports_documents_institutionnels/AUF_et_al_2014_PGI_Cocktail_dans_les_etablissements_d_enseignement_superieur_a_Madagascar.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/04_Rapports_documents_institutionnels/AUF_et_al_2014_PGI_Cocktail_dans_les_etablissements_d_enseignement_superieur_a_Madagascar.pdf",
 			"mime": "application/pdf",
 			"sha256": "79b4c62ca50544056434e37b592b9e3ee463802eab76f6518772bdb8acf051e6",
 			"bibliographic-status": "manual-reviewed",
@@ -911,8 +911,8 @@
 					"given": "Vassilios"
 				}
 			],
-			"file": "references/recentes_ref/Barriers-to-digital-transformation-in-higher-education-institutions.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Barriers-to-digital-transformation-in-higher-education-institutions.pdf",
+			"file": "../02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Gkrimpizi_et_Peristeras_2022_Barriers_to_digital_transformation_in_higher_education_institutions.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Gkrimpizi_et_Peristeras_2022_Barriers_to_digital_transformation_in_higher_education_institutions.pdf",
 			"mime": "application/pdf",
 			"sha256": "e62dd317b086a534fefc621cba409f6c0e9271e401c8f0fab7ab642fce0b03c2",
 			"bibliographic-status": "doi-verified-crossref",
@@ -947,8 +947,8 @@
 					"given": "Catherine"
 				}
 			],
-			"file": "references/recentes_ref/becchetti-bizot-2012-la-question-du-numerique-enjeux-defis-et-perspectives-pour-lenseignement-des-lettres.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/becchetti-bizot-2012-la-question-du-numerique-enjeux-defis-et-perspectives-pour-lenseignement-des-lettres.pdf",
+			"file": "../10_Numerique_et_education_scolaire_primaire_secondaire/01_Articles_revues/Becchetti-Bizot_2012_La_question_du_numerique_Enjeux_defis_et_perspectives_pour_l_enseignement_des_lettres.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/10_Numerique_et_education_scolaire_primaire_secondaire/01_Articles_revues/Becchetti-Bizot_2012_La_question_du_numerique_Enjeux_defis_et_perspectives_pour_l_enseignement_des_lettres.pdf",
 			"mime": "application/pdf",
 			"sha256": "1f73ff793194dce446a89d1332cc3f13c3c67950a9094c857061ad102ad62cd2",
 			"bibliographic-status": "doi-verified-crossref",
@@ -1001,8 +1001,8 @@
 					"given": "Daniel"
 				}
 			],
-			"file": "references/recentes_ref/benavides2020.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/benavides2020.pdf",
+			"file": "../02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Benavides_et_al_2020_Digital_Transformation_in_Higher_Education_Institutions_A_Systematic_Literature_Review.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Benavides_et_al_2020_Digital_Transformation_in_Higher_Education_Institutions_A_Systematic_Literature_Review.pdf",
 			"mime": "application/pdf",
 			"sha256": "f3f146afefb77212dc82a2d5eb6d3d6a7137dc9e550a80ee695d46eadc2e18c6",
 			"bibliographic-status": "doi-verified-crossref",
@@ -1039,8 +1039,8 @@
 					"literal": "Jean-Edouard Bigot"
 				}
 			],
-			"file": "references/recentes_ref/BIGOT_Jean-Edouard_Thèse_2018.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/BIGOT_Jean-Edouard_Thèse_2018.pdf",
+			"file": "../11_Societe_culture_numerique_SIC/02_Theses_memoires_HDR/Bigot_2018_Instruments_pratiques_et_enjeux_d_une_recherche_numeriquement_equipee.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/11_Societe_culture_numerique_SIC/02_Theses_memoires_HDR/Bigot_2018_Instruments_pratiques_et_enjeux_d_une_recherche_numeriquement_equipee.pdf",
 			"mime": "application/pdf",
 			"sha256": "ac0038928852db984703e8a895c7ea93b4363d976cc2575ebcea39332ed50e8e",
 			"bibliographic-status": "machine-extracted",
@@ -1078,8 +1078,8 @@
 					"given": "Hartwig"
 				}
 			],
-			"file": "references/recentes_ref/Challenging-Transformation-for-Universities.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Challenging-Transformation-for-Universities.pdf",
+			"file": "../02_Enseignement_superieur_et_numerique_politiques_enjeux/03_Ouvrages_chapitres/Ruhmland_et_al_2023_Challenging_Transformation_for_Universities.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/02_Enseignement_superieur_et_numerique_politiques_enjeux/03_Ouvrages_chapitres/Ruhmland_et_al_2023_Challenging_Transformation_for_Universities.pdf",
 			"mime": "application/pdf",
 			"sha256": "0efe7c1c4e4c587b92d414362b2221ba64680038312d6bd0be672d2ff21f116c",
 			"bibliographic-status": "doi-verified-crossref",
@@ -1113,8 +1113,8 @@
 					"literal": "Ayad Said"
 				}
 			],
-			"file": "references/recentes_ref/Communication SFSIC.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Communication SFSIC.pdf",
+			"file": "../02_Enseignement_superieur_et_numerique_politiques_enjeux/05_Communications_actes_colloques/Said_2024_Innovation_et_apprentissage_dans_la_transformation_numerique_de_l_ESR_Mayotte.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/02_Enseignement_superieur_et_numerique_politiques_enjeux/05_Communications_actes_colloques/Said_2024_Innovation_et_apprentissage_dans_la_transformation_numerique_de_l_ESR_Mayotte.pdf",
 			"mime": "application/pdf",
 			"sha256": "53a0bd3388a4a2bf32e867804172bc1ac769196bbff250c12ce80e66738ace14",
 			"bibliographic-status": "machine-extracted",
@@ -1144,8 +1144,8 @@
 					"given": "Bertrand"
 				}
 			],
-			"file": "references/recentes_ref/Design_organisationnel_du_numerique_univ.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Design_organisationnel_du_numerique_univ.pdf",
+			"file": "../03_Gouvernance_et_gestion_administrative_universitaire/01_Articles_revues/Mocquet_2015_Design_organisationnel_du_numerique_universitaire_schema_directeur_du_numerique.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/03_Gouvernance_et_gestion_administrative_universitaire/01_Articles_revues/Mocquet_2015_Design_organisationnel_du_numerique_universitaire_schema_directeur_du_numerique.pdf",
 			"mime": "application/pdf",
 			"sha256": "8381ac204ccdb48f5f2a081c3ae8bad39ac0da13967458210e25093189a711da",
 			"bibliographic-status": "manual-reviewed",
@@ -1175,8 +1175,8 @@
 					"given": "Senad"
 				}
 			],
-			"file": "references/recentes_ref/Digital-Pedagogy.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Digital-Pedagogy.pdf",
+			"file": "../04_Pedagogie_universitaire_innovation_FOAD_evaluation/03_Ouvrages_chapitres/Becirovic_2023_Digital_Pedagogy_The_Use_of_Digital_Technologies_in_Contemporary_Education.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/04_Pedagogie_universitaire_innovation_FOAD_evaluation/03_Ouvrages_chapitres/Becirovic_2023_Digital_Pedagogy_The_Use_of_Digital_Technologies_in_Contemporary_Education.pdf",
 			"mime": "application/pdf",
 			"sha256": "6d44e0f04bb3f8a3c3f0bc7e6a70f7984d2a05ac3709e63b94b99ac54c64dc12",
 			"bibliographic-status": "manual-reviewed",
@@ -1208,8 +1208,8 @@
 					"given": "Christoph"
 				}
 			],
-			"file": "references/recentes_ref/Digital-Project-Based-Learning-in-the-Higher-Education-Sector.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Digital-Project-Based-Learning-in-the-Higher-Education-Sector.pdf",
+			"file": "../04_Pedagogie_universitaire_innovation_FOAD_evaluation/05_Communications_actes_colloques/Knoblauch_2022_Digital_Project-Based_Learning_in_the_Higher_Education_Sector.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/04_Pedagogie_universitaire_innovation_FOAD_evaluation/05_Communications_actes_colloques/Knoblauch_2022_Digital_Project-Based_Learning_in_the_Higher_Education_Sector.pdf",
 			"mime": "application/pdf",
 			"sha256": "de7b29c66353d61f00f3bfff25141d5dab34437f1a07f1215a71d701b102ec41",
 			"bibliographic-status": "doi-verified-crossref",
@@ -1248,8 +1248,8 @@
 					"given": "Gülçin"
 				}
 			],
-			"file": "references/recentes_ref/Digital-transformation-in-education-A-systematic-review-of-education-4-0.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Digital-transformation-in-education-A-systematic-review-of-education-4-0.pdf",
+			"file": "../02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Mukul_et_Buyukozkan_2023_Digital_transformation_in_education_A_systematic_review_of_education_4-0.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Mukul_et_Buyukozkan_2023_Digital_transformation_in_education_A_systematic_review_of_education_4-0.pdf",
 			"mime": "application/pdf",
 			"sha256": "48c8b22e44bfd5f7222d5a4f7c8b4013e16ed720ba7cc872baeeee31701c88be",
 			"bibliographic-status": "doi-verified-crossref",
@@ -1280,8 +1280,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "document signé de l'aide-mémoire de la revue 2019.pdf",
 			"author": [],
-			"file": "references/recentes_ref/document signé de l'aide-mémoire de la revue 2019.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/document signé de l'aide-mémoire de la revue 2019.pdf",
+			"file": "../00_MADAGASCAR/04_Rapports_documents_institutionnels/Madagascar_2019_Aide-memoire_de_la_revue_de_demarrage_du_Plan_sectoriel_de_l_education.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/04_Rapports_documents_institutionnels/Madagascar_2019_Aide-memoire_de_la_revue_de_demarrage_du_Plan_sectoriel_de_l_education.pdf",
 			"mime": "application/pdf",
 			"sha256": "7031bb1fcb52157686ff149c34b411249b9add5dc289c10a9066316a411b6e43",
 			"bibliographic-status": "machine-extracted",
@@ -1302,8 +1302,8 @@
 					"literal": "PNUD"
 				}
 			],
-			"file": "references/recentes_ref/dra_final_report_madagascar_vf_0.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/dra_final_report_madagascar_vf_0.pdf",
+			"file": "../00_MADAGASCAR/04_Rapports_documents_institutionnels/PNUD_2025_Madagascar_Digital_Readiness_Assessment_evaluation_de_la_preparation_numerique.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/04_Rapports_documents_institutionnels/PNUD_2025_Madagascar_Digital_Readiness_Assessment_evaluation_de_la_preparation_numerique.pdf",
 			"mime": "application/pdf",
 			"sha256": "b97e5409f9b26b8ad0b4737b24a29a0adc2376aefa2cb1c74ea79e552e98826a",
 			"bibliographic-status": "manual-reviewed",
@@ -1332,8 +1332,8 @@
 					"literal": "Elie Allouche"
 				}
 			],
-			"file": "references/recentes_ref/Enjeux_num_educ_apports_rech_Edunumrech_200522_v2.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Enjeux_num_educ_apports_rech_Edunumrech_200522_v2.pdf",
+			"file": "../04_Pedagogie_universitaire_innovation_FOAD_evaluation/04_Rapports_documents_institutionnels/Allouche_2022_Comprendre_les_enjeux_du_numerique_en_education_quelques_apports_de_la_recherche.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/04_Pedagogie_universitaire_innovation_FOAD_evaluation/04_Rapports_documents_institutionnels/Allouche_2022_Comprendre_les_enjeux_du_numerique_en_education_quelques_apports_de_la_recherche.pdf",
 			"mime": "application/pdf",
 			"sha256": "3e9e5e98b4bdadf93883d049b9540b8171258c53764e40f4215eac9a22575013",
 			"bibliographic-status": "machine-extracted",
@@ -1363,8 +1363,8 @@
 					"given": "Andrianasy Angelo"
 				}
 			],
-			"file": "references/recentes_ref/Ewolucja_i_wyzwania_szkolnictwa_wyż.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Ewolucja_i_wyzwania_szkolnictwa_wyż.pdf",
+			"file": "../00_MADAGASCAR/01_Articles_revues/Ewolucja_i_wyzwania_szkolnictwa_wy\u017c.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/01_Articles_revues/Ewolucja_i_wyzwania_szkolnictwa_wy\u017c.pdf",
 			"mime": "application/pdf",
 			"sha256": "1baf00b22fe88011e08830096122c8dd9709ee3840875ccbb397a9ab141f9339",
 			"bibliographic-status": "doi-verified-crossref",
@@ -1395,8 +1395,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "Tableau 01 : Types d’outils TIC utilisés au sein de l’ENS/EPS",
 			"author": [],
-			"file": "references/recentes_ref/fra19rapham1473.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/fra19rapham1473.pdf",
+			"file": "../06_Etudiants_et_pratiques_numeriques/02_Theses_memoires_HDR/fra19rapham1473.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/06_Etudiants_et_pratiques_numeriques/02_Theses_memoires_HDR/fra19rapham1473.pdf",
 			"mime": "application/pdf",
 			"sha256": "b8e1c4507b4f0083a9062372deb7134f20dd9d8f8f26f2cc5aa7ad35921d46bb",
 			"bibliographic-status": "machine-extracted",
@@ -1427,8 +1427,8 @@
 					"given": "Fahima"
 				}
 			],
-			"file": "references/recentes_ref/Gamification-of-e-learning-in-higher-education-a-systematic-literature-review.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Gamification-of-e-learning-in-higher-education-a-systematic-literature-review.pdf",
+			"file": "../04_Pedagogie_universitaire_innovation_FOAD_evaluation/01_Articles_revues/Khaldi_et_al_2023_Gamification_of_e-learning_in_higher_education_a_systematic_literature_review.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/04_Pedagogie_universitaire_innovation_FOAD_evaluation/01_Articles_revues/Khaldi_et_al_2023_Gamification_of_e-learning_in_higher_education_a_systematic_literature_review.pdf",
 			"mime": "application/pdf",
 			"sha256": "13d3867cc796cb9a1bbf3563007a63c8c8d2f17b834b0339314ee0f5113af9fb",
 			"bibliographic-status": "doi-verified-crossref",
@@ -1459,8 +1459,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "Gestion pédagogique et administrative face à la transformation numérique : Cas de l'Université de Mahajanga",
 			"author": [],
-			"file": "references/recentes_ref/Gestion pédagogique et administrative face à la transformation numérique : Cas de l'Université de Mahajanga",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Gestion pédagogique et administrative face à la transformation numérique : Cas de l'Université de Mahajanga",
+			"file": "../91_Mes_documents_de_travail_these_NON_CITABLES/Gestion p\u00e9dagogique et administrative face \u00e0 la transformation num\u00e9rique : Cas de l'Universit\u00e9 de Mahajanga",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/91_Mes_documents_de_travail_these_NON_CITABLES/Gestion p\u00e9dagogique et administrative face \u00e0 la transformation num\u00e9rique : Cas de l'Universit\u00e9 de Mahajanga",
 			"mime": "",
 			"sha256": "2cadd947370a580280a4d81a12fd278932fc1cb630e08d1b89bc577db5b282dd",
 			"bibliographic-status": "machine-extracted",
@@ -1476,8 +1476,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "Gestion universitaire (pédagogie/administrative) et transformation numérique",
 			"author": [],
-			"file": "references/recentes_ref/Gestion universitaire (pédagogie_administrative) et transformation numérique",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Gestion universitaire (pédagogie_administrative) et transformation numérique",
+			"file": "../91_Mes_documents_de_travail_these_NON_CITABLES/Gestion universitaire (p\u00e9dagogie_administrative) et transformation num\u00e9rique",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/91_Mes_documents_de_travail_these_NON_CITABLES/Gestion universitaire (p\u00e9dagogie_administrative) et transformation num\u00e9rique",
 			"mime": "",
 			"sha256": "27b9ad6c2d5e9cf32f2d7f0bbbd655ddede05720e4d27009bd9c04c3b6d0e51e",
 			"bibliographic-status": "machine-extracted",
@@ -1502,8 +1502,8 @@
 					"given": "Ian W."
 				}
 			],
-			"file": "references/recentes_ref/gunga2006.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/gunga2006.pdf",
+			"file": "../09_Afrique_et_pays_du_Sud/01_Articles_revues/Gunga_et_Ricketts_2007_Facing_the_challenges_of_e-learning_initiatives_in_African_universities.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/09_Afrique_et_pays_du_Sud/01_Articles_revues/Gunga_et_Ricketts_2007_Facing_the_challenges_of_e-learning_initiatives_in_African_universities.pdf",
 			"mime": "application/pdf",
 			"sha256": "02f0a243f190e2ee67dc015f2518e5f56a9f6c97d7d3232331a5dc67a1e0c06c",
 			"bibliographic-status": "manual-reviewed",
@@ -1548,8 +1548,8 @@
 					"given": "Hamish"
 				}
 			],
-			"file": "references/recentes_ref/guo2020.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/guo2020.pdf",
+			"file": "../02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Guo_et_al_2020_Accelerated_transformation_designing_global_online_higher_education.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Guo_et_al_2020_Accelerated_transformation_designing_global_online_higher_education.pdf",
 			"mime": "application/pdf",
 			"sha256": "fc8813d295ad7fccb1c9d0eb6cb032612049ebdeae54f9eac271a06e5b6ca250",
 			"bibliographic-status": "doi-verified-crossref",
@@ -1594,8 +1594,8 @@
 					"given": "Bich-Hang"
 				}
 			],
-			"file": "references/recentes_ref/Higher-education-policy-and-management-in-the-post-pandemic-era.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Higher-education-policy-and-management-in-the-post-pandemic-era.pdf",
+			"file": "../03_Gouvernance_et_gestion_administrative_universitaire/01_Articles_revues/Nguyen_et_al_2023_Higher_education_policy_and_management_in_the_post-pandemic_era.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/03_Gouvernance_et_gestion_administrative_universitaire/01_Articles_revues/Nguyen_et_al_2023_Higher_education_policy_and_management_in_the_post-pandemic_era.pdf",
 			"mime": "application/pdf",
 			"sha256": "a0121a7b4b6df53e04e436e72f9f53c1cf7ee00981e8d5a073da6ff06efff1f0",
 			"bibliographic-status": "manual-reviewed",
@@ -1627,8 +1627,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "pédagogiques numériques",
 			"author": [],
-			"file": "references/recentes_ref/IGAENR-Rapport-2018-049-Innovations-pedagogiques-numeriques-transformation-etablissements-enseignement-superieur-2_980436.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/IGAENR-Rapport-2018-049-Innovations-pedagogiques-numeriques-transformation-etablissements-enseignement-superieur-2_980436.pdf",
+			"file": "../04_Pedagogie_universitaire_innovation_FOAD_evaluation/04_Rapports_documents_institutionnels/Dulbecco_et_al_2018_Les_innovations_pedagogiques_numeriques_et_la_transformation_des_etablissements.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/04_Pedagogie_universitaire_innovation_FOAD_evaluation/04_Rapports_documents_institutionnels/Dulbecco_et_al_2018_Les_innovations_pedagogiques_numeriques_et_la_transformation_des_etablissements.pdf",
 			"mime": "application/pdf",
 			"sha256": "c08602f7837e5a3f4d7d894bd02e26d2a3c928d25ec3e3b65ce50ab8a19c0024",
 			"bibliographic-status": "machine-extracted",
@@ -1653,8 +1653,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "ISO 15930 - Electronic document file format for prepress digital data exchange (PDF/X)",
 			"author": [],
-			"file": "references/recentes_ref/Information-Technology-in-Educational-Management.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Information-Technology-in-Educational-Management.pdf",
+			"file": "../03_Gouvernance_et_gestion_administrative_universitaire/03_Ouvrages_chapitres/Barta_et_al_1995_Information_Technology_in_Educational_Management.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/03_Gouvernance_et_gestion_administrative_universitaire/03_Ouvrages_chapitres/Barta_et_al_1995_Information_Technology_in_Educational_Management.pdf",
 			"mime": "application/pdf",
 			"sha256": "a86702b75bcc73d9d8732421900ce328a2edfce2a82397a4af01221e4bea1e20",
 			"bibliographic-status": "doi-verified-crossref",
@@ -1696,8 +1696,8 @@
 					"given": "Juan Benito"
 				}
 			],
-			"file": "references/recentes_ref/Interaction-between-knowledge-management-intellectual-capital-and-innovation-in-higher-education.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Interaction-between-knowledge-management-intellectual-capital-and-innovation-in-higher-education.pdf",
+			"file": "../03_Gouvernance_et_gestion_administrative_universitaire/01_Articles_revues/Ibarra-Cisneros_et_al_2023_Interaction_between_knowledge_management_intellectual_capital_and_innovation.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/03_Gouvernance_et_gestion_administrative_universitaire/01_Articles_revues/Ibarra-Cisneros_et_al_2023_Interaction_between_knowledge_management_intellectual_capital_and_innovation.pdf",
 			"mime": "application/pdf",
 			"sha256": "740ca3a5bdd763eced6af6474a93b2736f0605c304d9a0bc24e25d72b51c565c",
 			"bibliographic-status": "manual-reviewed",
@@ -1733,8 +1733,8 @@
 					"literal": "yann"
 				}
 			],
-			"file": "references/recentes_ref/isdm37.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/isdm37.pdf",
+			"file": "../11_Societe_culture_numerique_SIC/05_Communications_actes_colloques/Veyrier_2009_Numerique_defis_enjeux_et_perspectives_ISDM_37.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/11_Societe_culture_numerique_SIC/05_Communications_actes_colloques/Veyrier_2009_Numerique_defis_enjeux_et_perspectives_ISDM_37.pdf",
 			"mime": "application/pdf",
 			"sha256": "90dc7b9e53085185627cf148c93b2c6f22309f022b2b41490af31dbdba3188e6",
 			"bibliographic-status": "machine-extracted",
@@ -1763,8 +1763,8 @@
 					"literal": "MENUT Victoire"
 				}
 			],
-			"file": "references/recentes_ref/L'enseignement supérieur à Madagascar.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/L'enseignement supérieur à Madagascar.pdf",
+			"file": "../00_MADAGASCAR/06_Autres_cours_presentations_pages_web/L'enseignement sup\u00e9rieur \u00e0 Madagascar.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/06_Autres_cours_presentations_pages_web/L'enseignement sup\u00e9rieur \u00e0 Madagascar.pdf",
 			"mime": "application/pdf",
 			"sha256": "b1dc76f06a6bb47ad4ae7b5fb8f7f7bbb9cca6de3440cd7ffeeca43cf87a8af5",
 			"bibliographic-status": "machine-extracted",
@@ -1789,8 +1789,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "Vol. 23, N°01, Juin 2024, pp50- 70",
 			"author": [],
-			"file": "references/recentes_ref/la-transformation-digitale-de-l’université-_-de-nouveaux-outils -modes-de-travail-et-compétences..pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/la-transformation-digitale-de-l’université-_-de-nouveaux-outils -modes-de-travail-et-compétences..pdf",
+			"file": "../09_Afrique_et_pays_du_Sud/01_Articles_revues/Touri_2024_La_transformation_digitale_de_l_universite_nouveaux_outils_modes_de_travail.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/09_Afrique_et_pays_du_Sud/01_Articles_revues/Touri_2024_La_transformation_digitale_de_l_universite_nouveaux_outils_modes_de_travail.pdf",
 			"mime": "application/pdf",
 			"sha256": "ec0db721fb3ca597f7e8f2c93be6343ea5945601ad9ebb2c4d0b1a358cf04e91",
 			"bibliographic-status": "machine-extracted",
@@ -1820,8 +1820,8 @@
 					"given": "Bertrand"
 				}
 			],
-			"file": "references/recentes_ref/La_gouvernance_universitaire_et_levoluti_IMPORTANT.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/La_gouvernance_universitaire_et_levoluti_IMPORTANT.pdf",
+			"file": "../03_Gouvernance_et_gestion_administrative_universitaire/02_Theses_memoires_HDR/Mocquet_2017_La_gouvernance_universitaire_et_l_evolution_des_usages_du_numerique.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/03_Gouvernance_et_gestion_administrative_universitaire/02_Theses_memoires_HDR/Mocquet_2017_La_gouvernance_universitaire_et_l_evolution_des_usages_du_numerique.pdf",
 			"mime": "application/pdf",
 			"sha256": "38033743f45fa1a046652ad49d9d259df79a88428cbe5ab964106d0cfc2890f2",
 			"bibliographic-status": "manual-reviewed",
@@ -1848,8 +1848,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "Liens des sites pour références, date de consultation : 27/04/2026 à 15h00",
 			"author": [],
-			"file": "references/recentes_ref/LIENS",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/LIENS",
+			"file": "../90_LIENS_WEB_et_BibTeX/LIENS",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/90_LIENS_WEB_et_BibTeX/LIENS",
 			"mime": "",
 			"sha256": "5e565fa6816cfd646f949c10fc4d936cd62250350f297703dd6a9d4494e5cc13",
 			"bibliographic-status": "machine-extracted",
@@ -1886,8 +1886,8 @@
 					"given": "S S"
 				}
 			],
-			"file": "references/recentes_ref/mamaeva2020.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/mamaeva2020.pdf",
+			"file": "../02_Enseignement_superieur_et_numerique_politiques_enjeux/05_Communications_actes_colloques/Mamaeva_et_al_2020_Digital_transformation_of_higher_educational_system.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/02_Enseignement_superieur_et_numerique_politiques_enjeux/05_Communications_actes_colloques/Mamaeva_et_al_2020_Digital_transformation_of_higher_educational_system.pdf",
 			"mime": "application/pdf",
 			"sha256": "0de836cda5448536712d66068ee463aaa8d09bf7da70e0d46c25730b7e7a7f4a",
 			"bibliographic-status": "doi-verified-crossref",
@@ -1940,8 +1940,8 @@
 					"given": "S S"
 				}
 			],
-			"file": "references/recentes_ref/Mamaeva_2020_J._Phys.__Conf._Ser._1691_012081.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Mamaeva_2020_J._Phys.__Conf._Ser._1691_012081.pdf",
+			"file": "../02_Enseignement_superieur_et_numerique_politiques_enjeux/05_Communications_actes_colloques/Mamaeva_et_al_2020_Digital_transformation_of_higher_educational_system.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/02_Enseignement_superieur_et_numerique_politiques_enjeux/05_Communications_actes_colloques/Mamaeva_et_al_2020_Digital_transformation_of_higher_educational_system.pdf",
 			"mime": "application/pdf",
 			"sha256": "02c6a3f6bb6946ea04b0615c7f0284fc0c6b2049cdeedc8aeeee1f788382b728",
 			"bibliographic-status": "doi-verified-crossref",
@@ -1974,8 +1974,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "Lecture Notes in Networks and Systems 525",
 			"author": [],
-			"file": "references/recentes_ref/managing-and-implementing-the-digital-transformation-2022.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/managing-and-implementing-the-digital-transformation-2022.pdf",
+			"file": "../01_Transformation_numerique_concepts_et_organisations/03_Ouvrages_chapitres/Matt_et_al_2022_Managing_and_Implementing_the_Digital_Transformation_ISIEA_2022.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/01_Transformation_numerique_concepts_et_organisations/03_Ouvrages_chapitres/Matt_et_al_2022_Managing_and_Implementing_the_Digital_Transformation_ISIEA_2022.pdf",
 			"mime": "application/pdf",
 			"sha256": "e1f2c7973d84ed0f2aee54cd4d3bb62dedc41c81d8f386ea3fc3e48ff9367d1e",
 			"bibliographic-status": "machine-extracted",
@@ -2004,8 +2004,8 @@
 					"literal": "MESUPRES"
 				}
 			],
-			"file": "references/recentes_ref/MESUPRES_ANNUAIRE_STAT_2010-2011.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/MESUPRES_ANNUAIRE_STAT_2010-2011.pdf",
+			"file": "../00_MADAGASCAR/04_Rapports_documents_institutionnels/MESupReS_2011_Annuaire_statistique_2010-2011.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/04_Rapports_documents_institutionnels/MESupReS_2011_Annuaire_statistique_2010-2011.pdf",
 			"mime": "application/pdf",
 			"sha256": "9d0349c59809b1e610832a11abc2bd938e22cd184660ab8b0ded9ba5b8082827",
 			"bibliographic-status": "manual-reviewed",
@@ -2034,8 +2034,8 @@
 					"literal": "MESUPRES"
 				}
 			],
-			"file": "references/recentes_ref/MESUPRES_en_chiffres_MAJ.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/MESUPRES_en_chiffres_MAJ.pdf",
+			"file": "../00_MADAGASCAR/04_Rapports_documents_institutionnels/MESupReS_2022_L_enseignement_superieur_en_chiffres_2018-2022.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/04_Rapports_documents_institutionnels/MESupReS_2022_L_enseignement_superieur_en_chiffres_2018-2022.pdf",
 			"mime": "application/pdf",
 			"sha256": "8f24632d51ee04d0968627bf357bdc0bf613a02265611fd92eb353e72701602f",
 			"bibliographic-status": "manual-reviewed",
@@ -2064,8 +2064,8 @@
 					"literal": "MESUPRES"
 				}
 			],
-			"file": "references/recentes_ref/MESUPRES_INDICATEURS.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/MESUPRES_INDICATEURS.pdf",
+			"file": "../00_MADAGASCAR/04_Rapports_documents_institutionnels/MESUPRES_INDICATEURS.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/04_Rapports_documents_institutionnels/MESUPRES_INDICATEURS.pdf",
 			"mime": "application/pdf",
 			"sha256": "4f9cdfeebd99da697c45d6deed0df7078560ec29e5347dce4d28c9270f12126b",
 			"bibliographic-status": "manual-reviewed",
@@ -2090,8 +2090,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "African Scientific Journal",
 			"author": [],
-			"file": "references/recentes_ref/N31-09-le+rôle+de+l’enseignant+à+l’ère+numérique+une+analyse+théorique+appliquée+au+contexte+universitaire+marocain.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/N31-09-le+rôle+de+l’enseignant+à+l’ère+numérique+une+analyse+théorique+appliquée+au+contexte+universitaire+marocain.pdf",
+			"file": "../09_Afrique_et_pays_du_Sud/01_Articles_revues/Ouchnid_2025_Le_role_de_l_enseignant_a_l_ere_numerique_dans_le_contexte_universitaire_marocain.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/09_Afrique_et_pays_du_Sud/01_Articles_revues/Ouchnid_2025_Le_role_de_l_enseignant_a_l_ere_numerique_dans_le_contexte_universitaire_marocain.pdf",
 			"mime": "application/pdf",
 			"sha256": "356af7b414b496e2223068d01023fd59be98aae949004cf25b14be1780b5fb00",
 			"bibliographic-status": "machine-extracted",
@@ -2135,8 +2135,8 @@
 					"given": "Jan M."
 				}
 			],
-			"file": "references/recentes_ref/nurhas2021.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/nurhas2021.pdf",
+			"file": "../01_Transformation_numerique_concepts_et_organisations/01_Articles_revues/Nurhas_et_al_2022_Understanding_the_challenges_of_rapid_digital_transformation_the_case_of_COVID-19.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/01_Transformation_numerique_concepts_et_organisations/01_Articles_revues/Nurhas_et_al_2022_Understanding_the_challenges_of_rapid_digital_transformation_the_case_of_COVID-19.pdf",
 			"mime": "application/pdf",
 			"sha256": "1c5ea6df5e222e411f77465bedda1f6ecf07cf73beae08b283bd95f24a4815a0",
 			"bibliographic-status": "doi-verified-crossref",
@@ -2173,8 +2173,8 @@
 					"given": "Pai"
 				}
 			],
-			"file": "references/recentes_ref/obanya1998.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/obanya1998.pdf",
+			"file": "../09_Afrique_et_pays_du_Sud/01_Articles_revues/Obanya_1998_A_three-pronged_approach_to_transforming_African_universities.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/09_Afrique_et_pays_du_Sud/01_Articles_revues/Obanya_1998_A_three-pronged_approach_to_transforming_African_universities.pdf",
 			"mime": "application/pdf",
 			"sha256": "e872ca787862577081c82ed15ede310b3b3edb9d90f96110589db81c6eaa6203",
 			"bibliographic-status": "manual-reviewed",
@@ -2208,8 +2208,8 @@
 					"literal": "World Bank Group"
 				}
 			],
-			"file": "references/recentes_ref/P16941317739c50571841e1374a6cd70847.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/P16941317739c50571841e1374a6cd70847.pdf",
+			"file": "../00_MADAGASCAR/04_Rapports_documents_institutionnels/Banque_mondiale_2024_Projet_PRODIGY_Madagascar_aide-memoire_de_la_mission_d_appui_de_novembre_2024.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/04_Rapports_documents_institutionnels/Banque_mondiale_2024_Projet_PRODIGY_Madagascar_aide-memoire_de_la_mission_d_appui_de_novembre_2024.pdf",
 			"mime": "application/pdf",
 			"sha256": "bcab67e3f7f47b1a637543b0758c66c05205a1d1660031956bd89261de68d82d",
 			"bibliographic-status": "machine-extracted",
@@ -2238,8 +2238,8 @@
 					"literal": "zakaria ezzarzari"
 				}
 			],
-			"file": "references/recentes_ref/pp+379-397+V005IS10N002081+Yassine+Khomsi_compressed.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/pp+379-397+V005IS10N002081+Yassine+Khomsi_compressed.pdf",
+			"file": "../09_Afrique_et_pays_du_Sud/01_Articles_revues/Khomsi_et_al_2025_L_integration_des_technologies_du_numerique_dans_l_enseignement_superieur.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/09_Afrique_et_pays_du_Sud/01_Articles_revues/Khomsi_et_al_2025_L_integration_des_technologies_du_numerique_dans_l_enseignement_superieur.pdf",
 			"mime": "application/pdf",
 			"sha256": "d0552b05cf9705608ae3fef0d9956977f559b4e4c1cdfbe6bb32579845dd6676",
 			"bibliographic-status": "machine-extracted",
@@ -2256,7 +2256,7 @@
 			},
 			"DOI": "10.5281/zenodo.14873277",
 			"number-of-pages": "19",
-			"duplicate-of": "pp379-397V005IS10N002081YassineKhomsi_compressed.pdf",
+			"duplicate-of": "Khomsi_et_al_2025_L_integration_des_technologies_du_numerique_dans_l_enseignement_superieur.pdf",
 			"abstract": "ISSN: 2658-8455 Volume 6, Issue 2 (2025), pp. 379-397. © Authors: CC BY-NC-ND L’intégration des technologies du numérique dans l’enseignement supérieur et son impact sur la réduction des inégalités : revue de littérature The integration of digital technologies in higher education and its impact on reducing inequalities: literature review Yassine KHOMSI, (PhD researcher) Faculté des Sciences Juridiques, Economiques et Sociales Aïn Sebâa Université Hassan II de Casablanca, Maroc Imane SOUKRI, (PhD researcher) Faculté des Sciences Juridiques, Economiques et Sociales Aïn Sebâa FSJES Aïn Sebâa, Université Hassan II de Casablanca, Maroc Youssef KHOMSI, (PhD researcher) Faculté des Sciences Juridiques, Economiques et Sociales Aïn Sebâa Université Hassan II de Casablanca, Maroc Adresse de correspondance : Déclaration de divulgation : Conflit d’intérêts : Citer cet article Licence Received: December 06, 2024 Faculté des Sciences Juridiques, Economiques et Sociales Aïn Sebâa Université Hassan II. Maroc (Casablanca), 20600 05224-33032 Les auteurs n'ont pas connaissance de quelconque financement qui pourrait affecter l'objectivité de cette étude et ils sont responsables de tout plagiat dans ce",
 			"note": "DOI détecté localement, non vérifié via Crossref."
 		},
@@ -2270,8 +2270,8 @@
 					"literal": "zakaria ezzarzari"
 				}
 			],
-			"file": "references/recentes_ref/pp379-397V005IS10N002081YassineKhomsi_compressed.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/pp379-397V005IS10N002081YassineKhomsi_compressed.pdf",
+			"file": "../09_Afrique_et_pays_du_Sud/01_Articles_revues/Khomsi_et_al_2025_L_integration_des_technologies_du_numerique_dans_l_enseignement_superieur.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/09_Afrique_et_pays_du_Sud/01_Articles_revues/Khomsi_et_al_2025_L_integration_des_technologies_du_numerique_dans_l_enseignement_superieur.pdf",
 			"mime": "application/pdf",
 			"sha256": "d0552b05cf9705608ae3fef0d9956977f559b4e4c1cdfbe6bb32579845dd6676",
 			"bibliographic-status": "machine-extracted",
@@ -2302,8 +2302,8 @@
 					"literal": "Alain CARAYON"
 				}
 			],
-			"file": "references/recentes_ref/PresentationLMD.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/PresentationLMD.pdf",
+			"file": "../00_MADAGASCAR/06_Autres_cours_presentations_pages_web/PresentationLMD.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/06_Autres_cours_presentations_pages_web/PresentationLMD.pdf",
 			"mime": "application/pdf",
 			"sha256": "6450d9150cc14861fcbc439bd42baf46ab98ab7a862498cfc69d34f9c18ce212",
 			"bibliographic-status": "machine-extracted",
@@ -2337,8 +2337,8 @@
 					"given": "Éric"
 				}
 			],
-			"file": "references/recentes_ref/Quelle_gestion_des_ressources_educatives_par_les_e.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Quelle_gestion_des_ressources_educatives_par_les_e.pdf",
+			"file": "../00_MADAGASCAR/01_Articles_revues/Ratompomalala_et_Bruillard_2019_Quelle_gestion_des_ressources_educatives_par_les_enseignants_de_sciences.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/01_Articles_revues/Ratompomalala_et_Bruillard_2019_Quelle_gestion_des_ressources_educatives_par_les_enseignants_de_sciences.pdf",
 			"mime": "application/pdf",
 			"sha256": "82d2a74b872d1f0d56ec0923c52cf8a1c8125981c65b4b87bb6180410f3888ea",
 			"bibliographic-status": "manual-reviewed",
@@ -2370,8 +2370,8 @@
 					"literal": "MAMY"
 				}
 			],
-			"file": "references/recentes_ref/RAPPORT INTERMEDIAIRE DETAIL.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/RAPPORT INTERMEDIAIRE DETAIL.pdf",
+			"file": "../00_MADAGASCAR/04_Rapports_documents_institutionnels/Rakotomahenina_2014_Fonds_competitifs_et_d_innovation_pour_l_enseignement_superieur_a_Madagascar.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/04_Rapports_documents_institutionnels/Rakotomahenina_2014_Fonds_competitifs_et_d_innovation_pour_l_enseignement_superieur_a_Madagascar.pdf",
 			"mime": "application/pdf",
 			"sha256": "5fd74874e14b1d0b1793e3d1de515e425f9485c127cbc1cd0282d2e5eec3d497",
 			"bibliographic-status": "machine-extracted",
@@ -2405,8 +2405,8 @@
 					"given": "Bernard"
 				}
 			],
-			"file": "references/recentes_ref/rei-8601.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/rei-8601.pdf",
+			"file": "../01_Transformation_numerique_concepts_et_organisations/01_Articles_revues/Dutertre_et_Jullien_2019_Transformation_numerique_revee_d_une_industrie_a_sa_transformation_numerique_reelle.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/01_Transformation_numerique_concepts_et_organisations/01_Articles_revues/Dutertre_et_Jullien_2019_Transformation_numerique_revee_d_une_industrie_a_sa_transformation_numerique_reelle.pdf",
 			"mime": "application/pdf",
 			"sha256": "a5a783300c04d02986e6cfb21fe57387280472af020e356d20438fd48ad81035",
 			"bibliographic-status": "doi-verified-crossref",
@@ -2458,8 +2458,8 @@
 					"given": "Vincent"
 				}
 			],
-			"file": "references/recentes_ref/ripes-5694.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/ripes-5694.pdf",
+			"file": "../00_MADAGASCAR/01_Articles_revues/Rafanomezantsoa_et_al_2024_Conceptions_de_l_enseignement_et_pratiques_pedagogiques_des_enseignants_a_Madagascar.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/01_Articles_revues/Rafanomezantsoa_et_al_2024_Conceptions_de_l_enseignement_et_pratiques_pedagogiques_des_enseignants_a_Madagascar.pdf",
 			"mime": "application/pdf",
 			"sha256": "2d6b1820c7000ad562a07f6260d34007e569420ad216ca2b6db454e1b52d411d",
 			"bibliographic-status": "manual-reviewed",
@@ -2507,8 +2507,8 @@
 					"given": "Elinda Kajo"
 				}
 			],
-			"file": "references/recentes_ref/s10639-022-11544-0.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/s10639-022-11544-0.pdf",
+			"file": "../02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Fernandez_et_al_2023_Digital_transformation_initiatives_in_higher_education_institutions.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Fernandez_et_al_2023_Digital_transformation_initiatives_in_higher_education_institutions.pdf",
 			"mime": "application/pdf",
 			"sha256": "35fe3b8de1d51ef4c702beb4e291a583c3181762d0f68fe84c263faf2f1fa1ba",
 			"bibliographic-status": "doi-verified-crossref",
@@ -2561,8 +2561,8 @@
 					"given": "Loïc"
 				}
 			],
-			"file": "references/recentes_ref/shsconf_shst2013_05001.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/shsconf_shst2013_05001.pdf",
+			"file": "../11_Societe_culture_numerique_SIC/05_Communications_actes_colloques/Lenay_et_al_2014_Pour_une_recherche_technologique_en_sciences_humaines_et_sociales.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/11_Societe_culture_numerique_SIC/05_Communications_actes_colloques/Lenay_et_al_2014_Pour_une_recherche_technologique_en_sciences_humaines_et_sociales.pdf",
 			"mime": "application/pdf",
 			"sha256": "a2ff8bf2ffb709a52f920018f4909b5155eca37ee1d253b99aea9f9e4afa668b",
 			"bibliographic-status": "doi-verified-crossref",
@@ -2597,8 +2597,8 @@
 					"literal": "PSalembier"
 				}
 			],
-			"file": "references/recentes_ref/SHST2013_v.1.0.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/SHST2013_v.1.0.pdf",
+			"file": "../11_Societe_culture_numerique_SIC/05_Communications_actes_colloques/Lenay_et_al_2014_Pour_une_recherche_technologique_en_sciences_humaines_et_sociales.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/11_Societe_culture_numerique_SIC/05_Communications_actes_colloques/Lenay_et_al_2014_Pour_une_recherche_technologique_en_sciences_humaines_et_sociales.pdf",
 			"mime": "application/pdf",
 			"sha256": "67d772b604e4078af0609f0573c9a01ccdf1adcc10d1b928475c91cf1ff4cb91",
 			"bibliographic-status": "machine-extracted",
@@ -2624,7 +2624,7 @@
 			"title": "Soumissions | Revue Management des organisations et des territoires",
 			"author": [],
 			"file": "references/recentes_ref/Soumissions _ Revue Management des organisations et des territoires.html",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Soumissions _ Revue Management des organisations et des territoires.html",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/Ma-Theses-Redaction/references/recentes_ref/Soumissions _ Revue Management des organisations et des territoires.html",
 			"mime": "text/html",
 			"sha256": "6420340f4eaad5a43a0d3ba3561c48297501e70f0bb85677d3a0ce32b0f9cf8b",
 			"bibliographic-status": "machine-extracted",
@@ -2640,8 +2640,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "PRÉSIDENCE DE LA RÉPUBLIQUE",
 			"author": [],
-			"file": "references/recentes_ref/TDR-AMI-35.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/TDR-AMI-35.pdf",
+			"file": "../00_MADAGASCAR/04_Rapports_documents_institutionnels/PRODIGY_2023_Programme_de_formation_en_competences_numeriques_a_Madagascar_termes_de_reference.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/04_Rapports_documents_institutionnels/PRODIGY_2023_Programme_de_formation_en_competences_numeriques_a_Madagascar_termes_de_reference.pdf",
 			"mime": "application/pdf",
 			"sha256": "0994244b0204c4d3d6a17f064d2c490963c9677d8dc05a8dac7b41f20065243d",
 			"bibliographic-status": "machine-extracted",
@@ -2673,8 +2673,8 @@
 					"literal": "Projet MADES"
 				}
 			],
-			"file": "references/recentes_ref/TdR-MissionPLaforgue.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/TdR-MissionPLaforgue.pdf",
+			"file": "../00_MADAGASCAR/04_Rapports_documents_institutionnels/MESupReS_2011_Termes_de_reference_de_la_mission_d_expertise_Laforgue_projet_MADES.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/04_Rapports_documents_institutionnels/MESupReS_2011_Termes_de_reference_de_la_mission_d_expertise_Laforgue_projet_MADES.pdf",
 			"mime": "application/pdf",
 			"sha256": "10c92b893229b10b5a247341f0e6c062536d2e2eab72ce5b9a034d38ddb85f6d",
 			"bibliographic-status": "manual-reviewed",
@@ -2720,8 +2720,8 @@
 					"given": "Nouran Raafat"
 				}
 			],
-			"file": "references/recentes_ref/The-challenges-and-opportunities-of-online-learning-and-teaching-at-engineering-and-theoretical.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/The-challenges-and-opportunities-of-online-learning-and-teaching-at-engineering-and-theoretical.pdf",
+			"file": "../04_Pedagogie_universitaire_innovation_FOAD_evaluation/01_Articles_revues/Mushtaha_et_al_2022_The_challenges_and_opportunities_of_online_learning_and_teaching.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/04_Pedagogie_universitaire_innovation_FOAD_evaluation/01_Articles_revues/Mushtaha_et_al_2022_The_challenges_and_opportunities_of_online_learning_and_teaching.pdf",
 			"mime": "application/pdf",
 			"sha256": "2567b2a59f524812dd9244885bcb93cc3e121d7b5225421f2c3fa14d40b1f0ec",
 			"bibliographic-status": "manual-reviewed",
@@ -2770,8 +2770,8 @@
 					"given": "Ekaterina"
 				}
 			],
-			"file": "references/recentes_ref/The-Impact-of-COVID-19-on-Higher-Education-A-Systematic-Literature-Review-of-Pedagogical.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/The-Impact-of-COVID-19-on-Higher-Education-A-Systematic-Literature-Review-of-Pedagogical.pdf",
+			"file": "../04_Pedagogie_universitaire_innovation_FOAD_evaluation/01_Articles_revues/Struthers_et_al_2022_The_Impact_of_COVID-19_on_Higher_Education_A_Systematic_Literature_Review.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/04_Pedagogie_universitaire_innovation_FOAD_evaluation/01_Articles_revues/Struthers_et_al_2022_The_Impact_of_COVID-19_on_Higher_Education_A_Systematic_Literature_Review.pdf",
 			"mime": "application/pdf",
 			"sha256": "932fcedea592deb9c740b2ef192dd502d88bcc9e9f33ea376f06ebe810f3864a",
 			"bibliographic-status": "doi-verified-crossref",
@@ -2805,8 +2805,8 @@
 					"literal": "Kamal Hmidan"
 				}
 			],
-			"file": "references/recentes_ref/TheseHmidan.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/TheseHmidan.pdf",
+			"file": "../10_Numerique_et_education_scolaire_primaire_secondaire/02_Theses_memoires_HDR/Hmidan_2020_L_education_face_a_la_culture_numerique_des_jeunes_cas_des_collegiens_en_Picardie.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/10_Numerique_et_education_scolaire_primaire_secondaire/02_Theses_memoires_HDR/Hmidan_2020_L_education_face_a_la_culture_numerique_des_jeunes_cas_des_collegiens_en_Picardie.pdf",
 			"mime": "application/pdf",
 			"sha256": "15ac1c841961d33d5da8cdc222f6a7037cbbc65207981842d0cd3df04349d629",
 			"bibliographic-status": "machine-extracted",
@@ -2836,8 +2836,8 @@
 					"given": "Hélène"
 				}
 			],
-			"file": "references/recentes_ref/ticetsociete-1500.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/ticetsociete-1500.pdf",
+			"file": "../11_Societe_culture_numerique_SIC/01_Articles_revues/Bourdeloie_2013_Ce_que_le_numerique_fait_aux_sciences_humaines_et_sociales.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/11_Societe_culture_numerique_SIC/01_Articles_revues/Bourdeloie_2013_Ce_que_le_numerique_fait_aux_sciences_humaines_et_sociales.pdf",
 			"mime": "application/pdf",
 			"sha256": "d10b59380b61ffb01f77701903511996e745ca0191521ed6fa8149aa220784f7",
 			"bibliographic-status": "doi-verified-crossref",
@@ -2867,8 +2867,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "La Transformation Numérique de l'Enseignement Supérieur : Dimensions, Défis et Perspectives",
 			"author": [],
-			"file": "references/recentes_ref/transformation numérique de l'enseignement supérieur",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/transformation numérique de l'enseignement supérieur",
+			"file": "../91_Mes_documents_de_travail_these_NON_CITABLES/transformation num\u00e9rique de l'enseignement sup\u00e9rieur",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/91_Mes_documents_de_travail_these_NON_CITABLES/transformation num\u00e9rique de l'enseignement sup\u00e9rieur",
 			"mime": "",
 			"sha256": "d13820eefec2e6898b226e4538a4354c7aea8e05dff2b4d921dca90e0d73a438",
 			"bibliographic-status": "machine-extracted",
@@ -2889,8 +2889,8 @@
 					"given": "Youssef"
 				}
 			],
-			"file": "references/recentes_ref/Transformation+digitae+et+enseignement+supérieur+au+Maroc.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Transformation+digitae+et+enseignement+supérieur+au+Maroc.pdf",
+			"file": "../09_Afrique_et_pays_du_Sud/01_Articles_revues/Hamdani_2026_Transformation_digitale_et_enseignement_superieur_au_Maroc_vers_un_modele_agile.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/09_Afrique_et_pays_du_Sud/01_Articles_revues/Hamdani_2026_Transformation_digitale_et_enseignement_superieur_au_Maroc_vers_un_modele_agile.pdf",
 			"mime": "application/pdf",
 			"sha256": "7b733f86580f3f7d6954af0293fd10f4c75f7930fb81526706c513aaa5334a76",
 			"bibliographic-status": "manual-reviewed",
@@ -2920,8 +2920,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "Transformation of Higher Education in the Age of Society 5.0",
 			"author": [],
-			"file": "references/recentes_ref/Transformation-of-Higher-Education-in-the-Age-of-Society-5-0.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/Transformation-of-Higher-Education-in-the-Age-of-Society-5-0.pdf",
+			"file": "../02_Enseignement_superieur_et_numerique_politiques_enjeux/03_Ouvrages_chapitres/Yamada_et_al_2023_Transformation_of_Higher_Education_in_the_Age_of_Society_5-0.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/02_Enseignement_superieur_et_numerique_politiques_enjeux/03_Ouvrages_chapitres/Yamada_et_al_2023_Transformation_of_Higher_Education_in_the_Age_of_Society_5-0.pdf",
 			"mime": "application/pdf",
 			"sha256": "86d8f55cad57f5155b12580985e09914fc3c6da9839ba64d98b408ffafb98edf",
 			"bibliographic-status": "machine-extracted",
@@ -2939,8 +2939,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "Recherche de \"transformation numérique définition enjeux entreprises\"",
 			"author": [],
-			"file": "references/recentes_ref/transformation_numérique",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/transformation_numérique",
+			"file": "../91_Mes_documents_de_travail_these_NON_CITABLES/transformation_num\u00e9rique",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/91_Mes_documents_de_travail_these_NON_CITABLES/transformation_num\u00e9rique",
 			"mime": "",
 			"sha256": "55755ffb1c01b7c2dc5f187596dbbd8e1db53f53dcb221e14855e84429511ddf",
 			"bibliographic-status": "machine-extracted",
@@ -2956,8 +2956,8 @@
 			"source": "recentes_ref_import_2026-04-30",
 			"title": "Transition numérique et pratiques de recherche et",
 			"author": [],
-			"file": "references/recentes_ref/TRANSITION_NUMERIQUE_ET_PRATIQUES_DE_REC.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/TRANSITION_NUMERIQUE_ET_PRATIQUES_DE_REC.pdf",
+			"file": "../02_Enseignement_superieur_et_numerique_politiques_enjeux/04_Rapports_documents_institutionnels/Barzman_et_al_2019_Transition_numerique_et_pratiques_de_recherche_et_d_enseignement_superieur.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/02_Enseignement_superieur_et_numerique_politiques_enjeux/04_Rapports_documents_institutionnels/Barzman_et_al_2019_Transition_numerique_et_pratiques_de_recherche_et_d_enseignement_superieur.pdf",
 			"mime": "application/pdf",
 			"sha256": "a16e88fb630ba9cb2d36cc8fd5609cc08da575febc05b410d0581679cc0c4954",
 			"bibliographic-status": "machine-extracted",
@@ -3003,8 +3003,8 @@
 					"given": "Mirisoa"
 				}
 			],
-			"file": "references/recentes_ref/UtilisationdesTICparlesenseignantsduniveausecondairedelaRégionAnalamanga_1695320256715 (2).pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/UtilisationdesTICparlesenseignantsduniveausecondairedelaRégionAnalamanga_1695320256715 (2).pdf",
+			"file": "../00_MADAGASCAR/01_Articles_revues/Tianarivelo_et_al_2023_Utilisation_des_TIC_par_les_enseignants_du_niveau_secondaire_de_la_Region_Analamanga.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/00_MADAGASCAR/01_Articles_revues/Tianarivelo_et_al_2023_Utilisation_des_TIC_par_les_enseignants_du_niveau_secondaire_de_la_Region_Analamanga.pdf",
 			"mime": "application/pdf",
 			"sha256": "dfcb8edbd581d7197588d01793884a9209868b3c2d34b5e847af4c3f5fb4cd29",
 			"bibliographic-status": "manual-reviewed",
@@ -3038,8 +3038,8 @@
 					"given": "Melpomeni"
 				}
 			],
-			"file": "references/recentes_ref/vryzas.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/vryzas.pdf",
+			"file": "../11_Societe_culture_numerique_SIC/01_Articles_revues/Vryzas_et_Tsitouridou_2011_Technologie_culture_et_education.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/11_Societe_culture_numerique_SIC/01_Articles_revues/Vryzas_et_Tsitouridou_2011_Technologie_culture_et_education.pdf",
 			"mime": "application/pdf",
 			"sha256": "dd4401357a3f41c45cbe5daa0c1060beb371db8d896972b548bad674636da1bb",
 			"bibliographic-status": "manual-reviewed",
@@ -3084,8 +3084,8 @@
 					"given": "Reiner"
 				}
 			],
-			"file": "references/recentes_ref/wende2020.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/wende2020.pdf",
+			"file": "../04_Pedagogie_universitaire_innovation_FOAD_evaluation/05_Communications_actes_colloques/Wende_et_al_2020_Online_Lectures_Strategies_for_Applying_Advanced_Digital_Media.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/04_Pedagogie_universitaire_innovation_FOAD_evaluation/05_Communications_actes_colloques/Wende_et_al_2020_Online_Lectures_Strategies_for_Applying_Advanced_Digital_Media.pdf",
 			"mime": "application/pdf",
 			"sha256": "06c069fc698fc22b22b292ef95d9fbc1135c4f274bf660d27c93c07f63686c84",
 			"bibliographic-status": "doi-verified-crossref",
@@ -3124,8 +3124,8 @@
 					"given": "Cheng"
 				}
 			],
-			"file": "references/recentes_ref/yang2020.pdf",
-			"local-path": "/home/reinia/projects/theses/references/recentes_ref/yang2020.pdf",
+			"file": "../02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Yang_et_Huang_2021_Turn_crisis_into_opportunity_in_response_to_COVID-19.pdf",
+			"local-path": "/home/reinia/projects/Biblio-These_ORGANISEE/02_Enseignement_superieur_et_numerique_politiques_enjeux/01_Articles_revues/Yang_et_Huang_2021_Turn_crisis_into_opportunity_in_response_to_COVID-19.pdf",
 			"mime": "application/pdf",
 			"sha256": "5e49c22db03acf7bacf2f27a8f22e83b168735ef5602dc717a925d6da3e95f55",
 			"bibliographic-status": "doi-verified-crossref",
