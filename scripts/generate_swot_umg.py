@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Génère la matrice AFOM/SWOT de la transformation numérique à l'UMG."""
+"""Génère la matrice AFOM/SWOT de l'UMG : points à vérifier par l'enquête D2, avec les questions correspondantes."""
 
 from __future__ import annotations
 
@@ -38,15 +38,17 @@ plt.rcParams.update(
 )
 
 
-def wrapped_items(items: list[str], width: int = 42) -> str:
+def wrapped_items(items: list[str], width: int = 50) -> str:
     lines: list[str] = []
     for item in items:
         wrapped = textwrap.wrap(item, width=width)
         if not wrapped:
             continue
+        if lines:
+            lines.append("")
         lines.append("• " + wrapped[0])
         for cont in wrapped[1:]:
-            lines.append("  " + cont)
+            lines.append("   " + cont)
     return "\n".join(lines)
 
 
@@ -63,7 +65,7 @@ def quadrant(ax, x: float, y: float, title: str, subtitle: str, items: list[str]
     ax.add_patch(box)
     ax.text(x + 0.25, y + 2.62, title, ha="left", va="center", fontsize=13, color=edge, fontweight="bold")
     ax.text(x + 0.25, y + 2.34, subtitle, ha="left", va="center", fontsize=8.2, color=MUTED)
-    ax.text(x + 0.28, y + 1.92, wrapped_items(items), ha="left", va="top", fontsize=9.1, color=INK, linespacing=1.18)
+    ax.text(x + 0.28, y + 2.02, wrapped_items(items), ha="left", va="top", fontsize=10.4, color=INK, linespacing=1.12)
 
 
 def fig_afom() -> Path:
@@ -85,7 +87,7 @@ def fig_afom() -> Path:
     ax.text(
         5.2,
         6.55,
-        "Lecture stratégique des résultats : forces et faiblesses internes, opportunités et menaces externes",
+        "Points à vérifier par l'enquête, avec les questions correspondantes",
         ha="center",
         va="center",
         fontsize=9.2,
@@ -97,11 +99,11 @@ def fig_afom() -> Path:
         0.3,
         3.25,
         "Atouts / Forces",
-        "Facteurs internes à consolider",
+        "Facteurs internes favorables",
         [
-            "Usages numériques quotidiens déjà présents dans la coordination pédagogique et administrative.",
-            "Acteurs relais capables de bricoler, former les pairs et maintenir les routines de service.",
-            "Premiers outils et données disponibles pour construire un baromètre annuel de l'appropriation.",
+            "Usages numériques quotidiens dans la coordination (question 4).",
+            "Personnes capables d'aider leurs collègues et de faire vivre un outil (questions 11, 12 et 17).",
+            "Outils de l'université déjà en service (questions 6 et 21).",
         ],
         PALE_BLUE,
         BLUE,
@@ -111,11 +113,11 @@ def fig_afom() -> Path:
         5.3,
         3.25,
         "Faiblesses",
-        "Facteurs internes à corriger",
+        "Facteurs internes défavorables",
         [
-            "Absence de schéma directeur numérique explicite et de règles partagées entre services.",
-            "Fragmentation des outils, ressaisies, faible interopérabilité et coexistence durable du papier.",
-            "Formation, support de proximité et reconnaissance des compétences encore insuffisants.",
+            "Règles absentes, peu connues ou peu appliquées (question 15).",
+            "Double saisie, impressions et maintien du papier (questions 4 et 18).",
+            "Formation et aide de proximité insuffisantes (questions 11 et 13).",
         ],
         PALE_ORANGE,
         ORANGE,
@@ -125,11 +127,11 @@ def fig_afom() -> Path:
         0.3,
         0.1,
         "Opportunités",
-        "Facteurs externes à saisir",
+        "Facteurs externes favorables",
         [
-            "Orientations nationales et partenariats capables d'appuyer la dématérialisation progressive.",
-            "Cadres francophones de gouvernance numérique, d'agilité organisationnelle et d'indicateurs.",
-            "IA générative et outils collaboratifs comme leviers, si un cadre responsable est défini.",
+            "Orientations nationales et partenariats en faveur de la dématérialisation (documents, entretiens).",
+            "Cadres francophones de gouvernance numérique (documents).",
+            "IA générative, si un cadre d'usage est défini (questions 6 et 15).",
         ],
         PALE_GREEN,
         GREEN,
@@ -139,11 +141,11 @@ def fig_afom() -> Path:
         5.3,
         0.1,
         "Menaces",
-        "Facteurs externes ou systémiques à maîtriser",
+        "Facteurs externes ou risques",
         [
-            "Dépendance à des outils grand public et risque de perte, fuite ou non-traçabilité des données.",
-            "Fracture de connectivité, instabilité budgétaire et vieillissement rapide des équipements.",
-            "Résistance au changement si la formalisation retire aux acteurs leurs marges d'action sans compensation.",
+            "Dépendance à des outils grand public et perte de maîtrise des données (questions 6 et 18).",
+            "Coupures d'électricité, connexion instable et coût de l'accès (questions 8 à 10).",
+            "Résistances si la formalisation retire aux acteurs leurs marges d'action (entretiens).",
         ],
         PALE_RED,
         RED,
@@ -152,7 +154,7 @@ def fig_afom() -> Path:
     ax.text(
         5.2,
         -0.18,
-        "Synthèse issue de la triangulation questionnaire, entretiens et observations ; grille inspirée de l'analyse stratégique mobilisée par Mocquet.",
+        "Grille établie avant l'enquête, à partir de la littérature et des documents. Chaque point sera confirmé, corrigé ou retiré. D'après l'usage de l'AFOM par Mocquet.",
         ha="center",
         va="center",
         fontsize=8.1,

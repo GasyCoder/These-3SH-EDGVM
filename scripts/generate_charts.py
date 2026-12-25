@@ -188,31 +188,33 @@ def _arrow(ax, start, end, *, color=NAVY, label=None):
 
 
 def fig_design_recherche() -> Path:
+    pale_navy, pale_green = "#E8F1FA", "#E9F3ED"
     fig, ax = plt.subplots(figsize=(8.8, 7.2))
     ax.set_xlim(0, 10)
-    ax.set_ylim(0, 11)
+    ax.set_ylim(0.8, 11)
     ax.set_axis_off()
-    _box(ax, (5, 10.2), "Question de recherche\nQ1, Q2, Q3", face=WHITE, edge=INK, bold=True)
-    _box(ax, (3.0, 8.5), "Conception questionnaire\n7 dimensions Likert", face=NAVY, edge=NAVY, color=WHITE)
-    _box(ax, (3.0, 7.2), "Administration\nUMG et 5 universités", face=NAVY, edge=NAVY, color=WHITE)
-    _box(ax, (3.0, 5.9), "Analyse statistique\ndescriptive, bivariée, multivariée", face=NAVY, edge=NAVY, color=WHITE)
-    _box(ax, (7.0, 8.5), "Sélection informateurs clés\nà partir des résultats QUAN", face=ORANGE, edge=GREEN, color=WHITE)
-    _box(ax, (7.0, 7.2), "Entretiens semi-directifs\net observation directe", face=ORANGE, edge=GREEN, color=WHITE)
-    _box(ax, (7.0, 5.9), "Analyse thématique\nBraun et Clarke (2006)", face=ORANGE, edge=GREEN, color=WHITE)
-    _box(ax, (5, 3.6), "Intégration mixte\nTriangulation convergente (Creswell & Plano Clark)", face=WHITE, edge=NAVY, bold=True, w=6.0)
-    _box(ax, (5, 1.7), "Résultats consolidés\nTest des hypothèses H1, H2, H3", face=WHITE, edge=INK, bold=True, w=5.4)
-    _arrow(ax, (5, 9.7), (3.0, 9.0))
-    _arrow(ax, (5, 9.7), (7.0, 9.0))
-    _arrow(ax, (3.0, 8.0), (3.0, 7.7))
-    _arrow(ax, (3.0, 6.7), (3.0, 6.4))
-    _arrow(ax, (7.0, 8.0), (7.0, 7.7))
-    _arrow(ax, (7.0, 6.7), (7.0, 6.4))
-    _arrow(ax, (3.6, 5.5), (6.4, 5.5))
-    _arrow(ax, (3.0, 5.4), (4.5, 4.1))
-    _arrow(ax, (7.0, 5.4), (5.5, 4.1))
-    _arrow(ax, (5, 3.1), (5, 2.2))
-    ax.text(3.0, 9.6, "Phase 1 - Quantitative", ha="center", color=NAVY, fontsize=10, fontweight="bold")
-    ax.text(7.0, 9.6, "Phase 2 - Qualitative", ha="center", color=GREEN, fontsize=10, fontweight="bold")
+    _box(ax, (5, 10.35), "Questions de recherche\nQ1, Q2, Q3", face=WHITE, edge=INK, bold=True)
+    _box(ax, (2.1, 8.4), "Questionnaire structuré\nconception et pré-test", face=pale_navy, edge=NAVY)
+    _box(ax, (2.1, 7.0), "Administration\nUMG et 5 universités", face=pale_navy, edge=NAVY)
+    _box(ax, (2.1, 5.6), "Analyse statistique\ndescriptive, bivariée, multivariée", face=pale_navy, edge=NAVY)
+    _box(ax, (5, 7.0), "Matrice\nde passage\nQUAN -> QUAL", face=WHITE, edge=INK, w=1.65, h=1.15)
+    _box(ax, (7.9, 8.4), "Choix des personnes et des thèmes\nà partir des résultats QUAN", face=pale_green, edge=GREEN)
+    _box(ax, (7.9, 7.0), "Entretiens semi-directifs\nobservations, documents", face=pale_green, edge=GREEN)
+    _box(ax, (7.9, 5.6), "Analyse thématique\nBraun et Clarke (2006)", face=pale_green, edge=GREEN)
+    _box(ax, (5, 3.6), "Triangulation finale\nconvergence, complémentarité ou divergence", face=WHITE, edge=NAVY, bold=True, w=6.0)
+    _box(ax, (5, 1.8), "Réponses à Q1, Q2 et Q3\ninterprétation des hypothèses H1, H2 et H3", face=WHITE, edge=INK, bold=True, w=6.0)
+    _arrow(ax, (3.25, 10.35), (2.1, 9.45), color=INK)
+    _arrow(ax, (2.1, 7.85), (2.1, 7.55))
+    _arrow(ax, (2.1, 6.45), (2.1, 6.15))
+    _arrow(ax, (3.85, 5.75), (4.7, 6.38), color=INK)
+    _arrow(ax, (5.3, 7.62), (6.15, 8.3), color=INK)
+    _arrow(ax, (7.9, 7.85), (7.9, 7.55), color=GREEN)
+    _arrow(ax, (7.9, 6.45), (7.9, 6.15), color=GREEN)
+    _arrow(ax, (2.6, 5.05), (4.0, 4.18))
+    _arrow(ax, (7.4, 5.05), (6.0, 4.18), color=GREEN)
+    _arrow(ax, (5, 3.05), (5, 2.35), color=INK)
+    ax.text(2.1, 9.2, "Phase 1 : quantitative", ha="center", va="center", color=NAVY, fontsize=10, fontweight="bold")
+    ax.text(7.9, 9.2, "Phase 2 : qualitative", ha="center", va="center", color=GREEN, fontsize=10, fontweight="bold")
     ax.set_title("Architecture du design séquentiel explicatif", pad=14, color=INK)
     return save(fig, "fig_design_recherche.png")
 
@@ -349,30 +351,6 @@ def fig_mediation_model() -> Path:
     ax.text(6.0, 6.2, "Hayes (2013), bootstrap à 5000 itérations", ha="center", color=GREEN, fontsize=9)
     ax.set_title("Modèle de médiation simple (chemins a, b, c, c')", pad=14, color=INK)
     return save(fig, "fig_mediation_model.png")
-
-
-def fig_echantillon_instruments() -> Path:
-    placeholder = maybe_neutral("fig_echantillon_instruments.png", "Population, échantillon et instruments")
-    if placeholder:
-        return placeholder
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.5, 4.8))
-    pop_labels = ["Questionnaires totaux", "UMG", "Universités comparées", "Questionnaires exploitables"]
-    pop_values = [val("N_TOTAL", 0), val("N_UMG", 0), val("N_COMP", 0), val("N_VALIDE", 0)]
-    colors = [LIGHT, NAVY, ORANGE, GREEN]
-    ax1.barh(pop_labels, pop_values, color=colors, edgecolor=INK, linewidth=0.6)
-    ax1.invert_yaxis()
-    ax1.set_xlabel("Effectif", color=INK)
-    for i, v in enumerate(pop_values):
-        ax1.text(v + max(pop_values) * 0.02, i, fr_num(v, 0), va="center", color=INK, fontsize=9, fontweight="bold")
-    ax1.set_title("Population et échantillon", color=INK)
-    instruments = ["Q1 Pratiques", "Q2 Usages et travail", "Q3 Facteurs explicatifs"]
-    matrix = np.array([[1.0, 0.4, 0.2, 0.3], [0.3, 1.0, 0.6, 0.2], [0.5, 0.6, 1.0, 0.9]])
-    col_labels = ["Questionnaire", "Entretiens", "Observation", "Analyse doc."]
-    sns.heatmap(matrix, xticklabels=col_labels, yticklabels=instruments, cmap=sns.light_palette(NAVY, as_cmap=True), annot=True, fmt=".1f", linewidths=0.5, linecolor=WHITE, cbar=False, ax=ax2)
-    ax2.set_title("Instruments par question de recherche", color=INK)
-    ax2.tick_params(axis="y", rotation=0)
-    fig.tight_layout()
-    return save(fig, "fig_echantillon_instruments.png")
 
 
 def fig_repartition_socio() -> Path:
@@ -702,7 +680,6 @@ CONCEPTUAL_GENERATORS = [
 ]
 
 STATISTICAL_GENERATORS = [
-    fig_echantillon_instruments,
     fig_repartition_socio,
     fig_competences,
     fig_infrastructure,

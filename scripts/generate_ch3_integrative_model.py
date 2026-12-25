@@ -83,14 +83,15 @@ def box(
     )
 
 
-def arrow(ax, start, end, *, color=BLUE, lw=1.25, dashed: bool = False, label: str | None = None) -> None:
+def arrow(ax, start, end, *, color=BLUE, lw=1.25, dashed: bool = False, dotted: bool = False, rad: float = 0.0, label: str | None = None) -> None:
     arr = FancyArrowPatch(
         start,
         end,
         arrowstyle="-|>",
         mutation_scale=13,
         linewidth=lw,
-        linestyle="--" if dashed else "-",
+        linestyle=":" if dotted else "--" if dashed else "-",
+        connectionstyle=f"arc3,rad={rad}",
         color=color,
         shrinkA=5,
         shrinkB=5,
@@ -145,9 +146,9 @@ def main() -> None:
         ("Micro pratiques", 2.95, PALE_GREEN, GREEN, "Giddens / Orlikowski\nPractice lens\nAlter\nCrozier & Friedberg"),
     ]
     for label, y, face, edge, frames in levels:
-        box(ax, 1.45, y, label, w=2.25, h=0.72, face=edge, edge=edge, color=WHITE, bold=True, fs=8.7)
-        box(ax, 3.9, y, frames, w=3.4, h=1.18, face=face, edge=edge, fs=8.2)
-        arrow(ax, (5.55, y), (6.25, y), color=edge)
+        box(ax, 1.25, y, label, w=2.2, h=0.72, face=edge, edge=edge, color=WHITE, bold=True, fs=8.7)
+        box(ax, 4.05, y, frames, w=2.65, h=1.18, face=face, edge=edge, fs=8.2)
+        arrow(ax, (5.42, y), (6.12, y), color=edge)
 
     box(
         ax,
@@ -185,10 +186,10 @@ def main() -> None:
 
     box(
         ax,
-        10.25,
+        10.1,
         4.75,
         "Appropriation\nnumérique\n(médiateur)",
-        w=2.1,
+        w=1.6,
         h=1.1,
         face=PALE_ORANGE,
         edge=ORANGE,
@@ -197,10 +198,10 @@ def main() -> None:
     )
     box(
         ax,
-        12.55,
+        12.75,
         5.55,
         "Transformation des\npratiques pédagogiques\n(enseignements,\névaluation, suivi)",
-        w=2.45,
+        w=2.3,
         h=1.15,
         face=PALE_TEAL,
         edge=TEAL,
@@ -209,27 +210,31 @@ def main() -> None:
     )
     box(
         ax,
-        12.55,
+        12.75,
         3.95,
         "Transformation des\npratiques administratives\n(inscriptions, dossiers,\ntraçabilité)",
-        w=2.45,
+        w=2.3,
         h=1.15,
         face=WHITE,
         edge=TEAL,
         fs=7.9,
     )
 
-    for y, color in [(6.55, PURPLE), (4.75, BLUE), (2.95, GREEN)]:
-        arrow(ax, (8.65, y), (9.18, 4.85), color=color)
-        arrow(ax, (8.65, y), (11.35, 5.42 if y >= 4.75 else 4.08), color=color, dashed=True)
-
-    arrow(ax, (11.15, 4.95), (11.35, 5.48), color=ORANGE, lw=1.5)
-    arrow(ax, (11.15, 4.55), (11.35, 4.02), color=ORANGE, lw=1.5)
+    # cadre réglementaire : lecture qualitative et documentaire, hors du test statistique
+    arrow(ax, (8.65, 6.55), (10.3, 5.36), color=PURPLE, dotted=True, lw=1.6, rad=-0.32)
+    # médiation testée (H3) : facteurs organisationnels et humains, puis pratiques
+    arrow(ax, (8.65, 4.75), (9.28, 4.75), color=BLUE, lw=1.6)
+    arrow(ax, (8.65, 3.1), (9.45, 4.14), color=GREEN, lw=1.6)
+    arrow(ax, (10.95, 4.95), (11.6, 5.4), color=ORANGE, lw=1.6)
+    arrow(ax, (10.95, 4.55), (11.6, 4.1), color=ORANGE, lw=1.6)
+    # effets directs contrôlés
+    arrow(ax, (8.65, 5.12), (11.6, 5.8), color=BLUE, dashed=True, rad=-0.12)
+    arrow(ax, (8.65, 2.85), (11.6, 3.65), color=GREEN, dashed=True, rad=0.12)
 
     box(
         ax,
-        10.25,
-        2.0,
+        10.1,
+        1.75,
         "TAM / UTAUT\nopérationnalisent\nl'acceptation et\nles conditions facilitatrices",
         w=2.45,
         h=1.0,
@@ -237,14 +242,13 @@ def main() -> None:
         edge=RED,
         fs=7.8,
     )
-    arrow(ax, (9.25, 2.45), (8.3, 2.75), color=RED, dashed=True)
-    arrow(ax, (10.25, 2.52), (10.25, 4.18), color=RED, dashed=True)
+    arrow(ax, (8.85, 1.9), (7.9, 2.33), color=RED, lw=1.0)
 
     ax.text(
         7,
         0.85,
         "Lecture : les cadres pivots structurent les niveaux d'analyse ; les modèles d'adoption et de changement servent surtout à opérationnaliser les variables.\n"
-        "Les liens pleins représentent l'hypothèse de médiation par l'appropriation ; les liens pointillés représentent les effets directs contrôlés empiriquement.",
+        "Liens pleins : médiation par l'appropriation (H3). Tirets : effets directs contrôlés. Pointillés : cadre réglementaire, lu par les documents et les entretiens, hors du test statistique.",
         ha="center",
         va="center",
         fontsize=7.8,

@@ -9,3 +9,10 @@ function RawBlock(el)
   end
 end
 
+-- Centre dans Word les blocs « ::: {.center} » (titre et auteur du résumé).
+function Div(el)
+  if FORMAT:match('docx') and el.classes:includes('center') then
+    el.attributes['custom-style'] = 'Centre'
+    return el
+  end
+end

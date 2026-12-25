@@ -1,6 +1,25 @@
 {
-  "score": 0,
-  "word_count": 12154,
-  "findings_count": 0,
-  "findings": []
+  "score": 1,
+  "word_count": 10428,
+  "findings_count": 2,
+  "findings": [
+    {
+      "rule_id": "STAT_monotone_sequence",
+      "category": "structure_stat",
+      "severity": "medium",
+      "match": "Phrases 9-13: longueurs [14, 19, 16, 16, 16]",
+      "line": 0,
+      "context": "Séquence de 5 phrases de longueur quasi identique",
+      "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
+    },
+    {
+      "rule_id": "C01_en_effet",
+      "category": "connecteurs",
+      "severity": "low",
+      "match": "en effet",
+      "line": 131,
+      "context": "...qués à l'enseignement supérieur gagnent en effet à être testés sur des services concrets...",
+      "suggestion": "Acceptable ponctuellement mais surutilisé par les IA. Vérifier la fréquence"
+    }
+  ]
 }

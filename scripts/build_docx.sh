@@ -36,6 +36,7 @@ PANDOC_OPTS=(
     --toc
     --toc-depth=3
     --metadata=toc-title:"TABLE DES MATIÈRES"
+    --metadata=lang:fr-FR
     --lua-filter=scripts/pagebreak.lua
     --highlight-style=tango
 )

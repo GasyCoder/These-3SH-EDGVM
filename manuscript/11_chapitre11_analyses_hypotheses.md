@@ -6,176 +6,204 @@ csl: bibliography/apa.csl
 
 # CHAPITRE 11 : ANALYSES STATISTIQUES AVANCÉES ET TEST DES HYPOTHÈSES
 
-Les deux chapitres précédents ont présenté les résultats descriptifs. Celui-ci teste les trois hypothèses de recherche par des analyses inférentielles : tests de différence (H1), régression hiérarchique (H2) et analyse de médiation (modèle 4 de Hayes, H3).
+Les deux chapitres précédents ont présenté les résultats descriptifs. Celui-ci teste les trois hypothèses selon le plan fixé avant l'enquête (voir section 8.7.4). Chaque section rappelle la règle de décision, présente les calculs, puis indique la conclusion. Une analyse absente du plan déposé est signalée comme exploratoire.
 
 ## 11.1. Tests d'association et de différence
 
-### 11.1.1. Test de H1 : gestion pédagogique vs administrative
+### 11.1.1. Test de H1 : coordination quotidienne et procédures officielles
 
-H1 postule qu'à un instant T0, l'intensité d'usage du numérique pour la coordination informelle est supérieure à l'intensité d'usage du numérique pour les processus formels de gestion. Les scores Score pédagogique et Score administratif ont été comparés au sein du meme échantillon.
+H1 suppose qu'à un instant T0, l'intensité d'usage du numérique pour la coordination informelle est supérieure à celle observée pour les processus formels de gestion. Le test compare, chez une même personne, le score quotidien et le score officiel tirés de la question 4. L'hypothèse est confirmée si l'écart moyen est positif et significatif au seuil de 5 % pour l'ensemble des répondants de l'UMG. Le même calcul est repris dans chaque groupe, afin de distinguer un écart général d'un écart porté par un seul groupe. Il est refait dans les autres universités sur les six tâches communes.
 
-Le tableau 35 présente les éléments suivants : Comparaison Score pédagogique vs Score administratif (test apparié).
+La distribution des différences entre les deux scores détermine le choix entre le test t apparié et le test de Wilcoxon. {{COM_COND_H1}} Le tableau 38 présente les résultats.
 
-: Tableau 35 : Comparaison Score pédagogique vs Score administratif (test apparié)
+: Tableau 38 : Test de H1, score quotidien et score officiel
 
-| Score | Moy. | É.T. | Diff. | Test | Stat. | *p* | *d* |
-|:------|:----:|:----:|:-----:|:-----|:-----:|:---:|:---:|
-| Score pédagogique (pédagogique) | {{C_MOY}} | {{C_ET}} | | | | | |
-| Score administratif (administrative) | {{D_MOY}} | {{D_ET}} | {{DIFF_H1}} | {{TEST_H1}} | {{STAT_H1}} | {{P_H1}} | {{D_H1}} |
+| Répondants | *n* | Score quotidien | Score officiel | Écart moyen | Statistique et *p* | *d* de Cohen |
+|:------------------------|:---------:|:-----------:|:-----------:|:-----------:|:------------:|:-----------:|
+| **Ensemble UMG** | {{T38_TN}} | {{T38_TQ}} | {{T38_TO}} | {{T38_TE}} | {{T38_TS}} | {{T38_TD}} |
+| PAT | {{T38_PN}} | {{T38_PQ}} | {{T38_PO}} | {{T38_PE}} | {{T38_PS}} | {{T38_PD}} |
+| Enseignants | {{T38_EN}} | {{T38_EQ}} | {{T38_EO}} | {{T38_EE}} | {{T38_ES}} | {{T38_ED}} |
+| Étudiants | {{T38_SN}} | {{T38_SQ}} | {{T38_SO}} | {{T38_SE}} | {{T38_SS}} | {{T38_SD}} |
+| Autres universités, tâches communes | {{T38_VN}} | {{T38_VQ}} | {{T38_VO}} | {{T38_VE}} | {{T38_VS}} | {{T38_VD}} |
 
-{{COMMENTAIRE_H1}}
+*Note : Les moyennes de l'ensemble donnent le même poids aux trois groupes. Le test porte sur les différences individuelles de tous les répondants. Le d de Cohen est calculé pour mesures appariées.*
 
-Ce résultat peut être relu comme une asymétrie entre Shadow IT et système d'information officiel. Le score de coordination capte des usages qui se développent vite parce qu'ils reposent sur des outils déjà disponibles pour les acteurs, tandis que le score administratif formel dépend davantage de procédures validées, de droits d'accès, d'archivage et de responsabilités stabilisées. H1 ne mesure donc pas seulement un écart d'intensité numérique ; elle met au jour le décalage entre des circuits parallèles actifs et une formalisation institutionnelle plus lente.
+{{COM_T38}}
 
-### 11.1.2. Corrélations bivariées
+Un écart positif indiquerait que le numérique s'est installé dans les échanges de tous les jours plus que dans les procédures. Il ne suffirait pas à établir un Shadow IT, puisqu'un échange numérique peut passer par un outil de l'université. Cette lecture suppose de rapprocher l'écart des outils réellement utilisés et des contournements présentés au tableau 32. Un écart nul ou négatif conduirait à rejeter H1 et à chercher, dans les entretiens, ce qui soutient la numérisation des procédures.
 
-Le tableau 36 présente les éléments suivants : Matrice de corrélation de Pearson (*n* = {{N_UMG}}).
+### 11.1.2. Corrélations entre les scores
 
-: Tableau 36 : Matrice de corrélation de Pearson (*n* = {{N_UMG}})
+Le tableau 39 présente les corrélations de Pearson entre les scores explicatifs et les quatre scores principaux. Il prépare les régressions et permet de vérifier que deux échelles différentes ne mesurent pas la même chose.
 
-| | B | C | D | E | F | G | I |
-|:--|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Score infrastructure | 1 | | | | | | |
-| Score pédagogique | {{R_BC}} | 1 | | | | | |
-| Score administratif | {{R_BD}} | {{R_CD}} | 1 | | | | |
-| Score compétences | {{R_BE}} | {{R_CE}} | {{R_DE}} | 1 | | | |
-| Score organisationnel | {{R_BF}} | {{R_CF}} | {{R_DF}} | {{R_EF}} | 1 | | |
-| Score appropriation | {{R_BG}} | {{R_CG}} | {{R_DG}} | {{R_EG}} | {{R_FG}} | 1 | |
-| Score gouvernance | {{R_BI}} | {{R_CI}} | {{R_DI}} | {{R_EI}} | {{R_FI}} | {{R_GI}} | 1 |
+: Tableau 39 : Corrélations avec les quatre scores principaux à l'UMG
 
-*\*p < 0.05 ; \*\*p < 0.01 ; \*\*\*p < 0.001*
+| Score | Score quotidien | Score officiel | Appropriation | Effets constatés |
+|:------------------------------|:-------------:|:-------------:|:-------------:|:-------------:|
+| Score d'incidents | {{T39_IN_Q}} | {{T39_IN_O}} | {{T39_IN_A}} | {{T39_IN_E}} |
+| Savoir-faire | {{T39_SA_Q}} | {{T39_SA_O}} | {{T39_SA_A}} | {{T39_SA_E}} |
+| Utilité perçue | {{T39_UT_Q}} | {{T39_UT_O}} | {{T39_UT_A}} | {{T39_UT_E}} |
+| Facilité d'utilisation | {{T39_FA_Q}} | {{T39_FA_O}} | {{T39_FA_A}} | {{T39_FA_E}} |
+| Influence sociale | {{T39_SO_Q}} | {{T39_SO_O}} | {{T39_SO_A}} | {{T39_SO_E}} |
+| Indice des règles | {{T39_RE_Q}} | {{T39_RE_O}} | {{T39_RE_A}} | {{T39_RE_E}} |
+| Fonctionnement de l'université | {{T39_FO_Q}} | {{T39_FO_O}} | {{T39_FO_A}} | {{T39_FO_E}} |
+| Score officiel | {{T39_OF_Q}} | 1 | -- | -- |
+| Appropriation du numérique | {{T39_AP_Q}} | {{T39_AP_O}} | 1 | -- |
+| Effets constatés sur le service | {{T39_EF_Q}} | {{T39_EF_O}} | {{T39_EF_A}} | 1 |
 
-{{COMMENTAIRE_CORR}}
+*Note : \* p < 0,05 ; \*\* p < 0,01 ; \*\*\* p < 0,001. La matrice complète des onze scores est conservée dans le dossier d'analyse.*
 
-## 11.2. Test de H2 : modèles de régression explicatifs
+La corrélation la plus forte entre deux scores explicatifs est de {{ENQ_R_MAX}}. {{COM_T39}}
+
+## 11.2. Test de H2 : régressions hiérarchiques
+
+H2 suppose qu'à équipement matériel comparable, les écarts d'intensité d'usage du numérique entre services s'expliquent davantage par les facteurs humains et organisationnels que par les seuls écarts d'infrastructure. Le critère fixé avant l'enquête est un apport cumulé d'au moins 10 % de variance expliquée au-delà du bloc matériel (ΔR² cumulé ≥ 0,10), avec un changement statistiquement significatif. La variable expliquée est le score officiel. La même régression sur le score quotidien est donnée à titre complémentaire.
+
+La dimension réglementaire entre dans le calcul par l'indice des règles. Le contenu et la portée des textes sont discutés au chapitre 12, à partir des entretiens et des documents.
 
 ### 11.2.1. Vérification des conditions d'application
 
-Le tableau 37 présente les éléments suivants : Conditions de la régression.
+Le tableau 40 présente les vérifications faites avant de lire les régressions.
 
-: Tableau 37 : Conditions de la régression
+: Tableau 40 : Conditions d'application des régressions
 
-| Condition | Test | Résultat | Verdict |
-|:----------|:-----|:---------|:--------|
-| Normalité résidus | Kolmogorov-Smirnov | {{KS}} | {{KS_V}} |
-| Homoscédasticité | Breusch-Pagan | {{BP}} | {{BP_V}} |
-| Multicolinéarité | VIF | {{VIF}} | {{VIF_V}} |
-| Indépendance résidus | Durbin-Watson | {{DW}} | {{DW_V}} |
+| Condition | Vérification | Score officiel | Score quotidien | Décision |
+|:----------------------|:----------------------------:|:------------:|:------------:|:------------:|
+| Linéarité | Graphique des résidus | {{T40_L_O}} | {{T40_L_Q}} | {{T40_L_D}} |
+| Normalité des résidus | Kolmogorov-Smirnov et graphique | {{T40_N_O}} | {{T40_N_Q}} | {{T40_N_D}} |
+| Homoscédasticité | Breusch-Pagan | {{T40_H_O}} | {{T40_H_Q}} | {{T40_H_D}} |
+| Multicolinéarité | VIF le plus élevé | {{T40_V_O}} | {{T40_V_Q}} | {{T40_V_D}} |
+| Points influents | Distance de Cook la plus élevée | {{T40_C_O}} | {{T40_C_Q}} | {{T40_C_D}} |
+| Ressemblance dans un même service | Part de variance entre services | {{T40_S_O}} | {{T40_S_Q}} | {{T40_S_D}} |
 
-### 11.2.2. Régression hiérarchique sur Score pédagogique
+Les répondants d'un même service partagent les mêmes conditions de travail. Les erreurs types sont donc groupées par service ou établissement. {{COM_T40}}
 
-H2 examine si les compétences et les conditions organisationnelles ajoutent une contribution explicative substantielle aux facteurs matériels dans les variations de pratiques. Le critère retenu avant analyse est un gain cumulé d'au moins 10 % de variance expliquée au-delà du bloc infrastructure (ΔR² cumulé ≥ 0,10), avec un changement statistiquement significatif. La dimension réglementaire sera discutée par triangulation, à partir de F3, I5, des entretiens et des documents.
+### 11.2.2. Contribution des blocs matériel, humain et organisationnel
 
-Le tableau 38 présente les éléments suivants : Régression hiérarchique, VD = Score pédagogique.
+Les blocs sont introduits l'un après l'autre. Le tableau 41 indique ce que chacun ajoute à la variance expliquée.
 
-: Tableau 38 : Régression hiérarchique, VD = Score pédagogique
+: Tableau 41 : Régressions hiérarchiques, variance expliquée par bloc
 
-| Bloc | Variables | R² | ΔR² | ΔF | *p* (ΔF) |
-|:-----|:---------|:---:|:---:|:--:|:---------:|
-| 1 | Controle (A1, A2, A5) | {{R2_1C}} | {{DR2_1C}} | {{DF_1C}} | {{PF_1C}} |
-| 2 | + Score infrastructure (matériels) | {{R2_2C}} | {{DR2_2C}} | {{DF_2C}} | {{PF_2C}} |
-| 3 | + Score compétences (humains) | {{R2_3C}} | {{DR2_3C}} | {{DF_3C}} | {{PF_3C}} |
-| 4 | + Score organisationnel (organisationnels) | {{R2_4C}} | {{DR2_4C}} | {{DF_4C}} | {{PF_4C}} |
+| Bloc | Officiel, R² | Officiel, ΔR² | Officiel, *p* | Quotidien, R² | Quotidien, ΔR² | Quotidien, *p* |
+|:------------------------------|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
+| 1. Contrôles (groupe, sexe, âge) | {{T41_1A}} | {{T41_1B}} | {{T41_1C}} | {{T41_1D}} | {{T41_1E}} | {{T41_1F}} |
+| 2. Matériel (questions 7 à 10) | {{T41_2A}} | {{T41_2B}} | {{T41_2C}} | {{T41_2D}} | {{T41_2E}} | {{T41_2F}} |
+| 3. Humain (questions 12 à 14) | {{T41_3A}} | {{T41_3B}} | {{T41_3C}} | {{T41_3D}} | {{T41_3E}} | {{T41_3F}} |
+| 4. Organisationnel (questions 11, 15 et 16) | {{T41_4A}} | {{T41_4B}} | {{T41_4C}} | {{T41_4D}} | {{T41_4E}} | {{T41_4F}} |
+| **Blocs 3 et 4 réunis, critère de H2** | -- | **{{T41_5B}}** | **{{T41_5C}}** | -- | **{{T41_5E}}** | **{{T41_5F}}** |
 
-Le tableau 39 présente les éléments suivants : Coefficients du modèle final (VD = Score pédagogique).
+{{COM_T41}}
 
-: Tableau 39 : Coefficients du modèle final (VD = Score pédagogique)
+### 11.2.3. Coefficients des modèles complets
 
-| Prédicteur | B | β | *t* | *p* |
-|:-----------|:---:|:---:|:---:|:---:|
-| (Constante) | {{B0_C}} | | {{T0_C}} | {{P0_C}} |
-| Score infrastructure | {{B_B_C}} | {{BETA_B_C}} | {{T_B_C}} | {{P_B_C}} |
-| Score compétences | {{B_E_C}} | {{BETA_E_C}} | {{T_E_C}} | {{P_E_C}} |
-| Score organisationnel | {{B_F_C}} | {{BETA_F_C}} | {{T_F_C}} | {{P_F_C}} |
+Le tableau 42 présente les coefficients une fois les quatre blocs introduits.
 
-{{COMMENTAIRE_REG_C}}
+: Tableau 42 : Coefficients des modèles complets
 
-### 11.2.3. Régression hiérarchique sur Score administratif
+| Variable | Officiel, B (erreur type) | Officiel, *p* | Quotidien, B (erreur type) | Quotidien, *p* |
+|:------------------------------------|:-------------:|:-----------:|:-------------:|:-----------:|
+| **Contrôles** |  |  |  |  |
+| Enseignant (référence : PAT) | {{T42_G1_A}} | {{T42_G1_B}} | {{T42_G1_C}} | {{T42_G1_D}} |
+| Étudiant (référence : PAT) | {{T42_G2_A}} | {{T42_G2_B}} | {{T42_G2_C}} | {{T42_G2_D}} |
+| Femme (référence : homme) | {{T42_F_A}} | {{T42_F_B}} | {{T42_F_C}} | {{T42_F_D}} |
+| 30 ans ou plus (référence : moins de 30 ans) | {{T42_A_A}} | {{T42_A_B}} | {{T42_A_C}} | {{T42_A_D}} |
+| **Bloc matériel** |  |  |  |  |
+| Score d'incidents | {{T42_IN_A}} | {{T42_IN_B}} | {{T42_IN_C}} | {{T42_IN_D}} |
+| Ordinateur disponible | {{T42_OR_A}} | {{T42_OR_B}} | {{T42_OR_C}} | {{T42_OR_D}} |
+| Connexion de l'université (référence : autre) | {{T42_CX_A}} | {{T42_CX_B}} | {{T42_CX_C}} | {{T42_CX_D}} |
+| Dépense personnelle | {{T42_DP_A}} | {{T42_DP_B}} | {{T42_DP_C}} | {{T42_DP_D}} |
+| **Bloc humain** |  |  |  |  |
+| Savoir-faire | {{T42_SA_A}} | {{T42_SA_B}} | {{T42_SA_C}} | {{T42_SA_D}} |
+| Formation suivie | {{T42_FM_A}} | {{T42_FM_B}} | {{T42_FM_C}} | {{T42_FM_D}} |
+| Utilité perçue | {{T42_UT_A}} | {{T42_UT_B}} | {{T42_UT_C}} | {{T42_UT_D}} |
+| Facilité d'utilisation | {{T42_FA_A}} | {{T42_FA_B}} | {{T42_FA_C}} | {{T42_FA_D}} |
+| Influence sociale | {{T42_SO_A}} | {{T42_SO_B}} | {{T42_SO_C}} | {{T42_SO_D}} |
+| **Bloc organisationnel** |  |  |  |  |
+| Aide d'un service de l'université (référence : autre issue) | {{T42_AI_A}} | {{T42_AI_B}} | {{T42_AI_C}} | {{T42_AI_D}} |
+| Indice des règles | {{T42_RE_A}} | {{T42_RE_B}} | {{T42_RE_C}} | {{T42_RE_D}} |
+| Fonctionnement de l'université | {{T42_FO_A}} | {{T42_FO_B}} | {{T42_FO_C}} | {{T42_FO_D}} |
 
-Le tableau 40 présente les éléments suivants : Régression hiérarchique, VD = Score administratif.
+*Note : Un score d'incidents élevé signale des conditions dégradées, un coefficient négatif est donc attendu sur cette ligne. L'acceptation des outils est introduite par ses trois dimensions.*
 
-: Tableau 40 : Régression hiérarchique, VD = Score administratif
+{{COM_T42}}
 
-| Bloc | Variables | R² | ΔR² | ΔF | *p* (ΔF) |
-|:-----|:---------|:---:|:---:|:--:|:---------:|
-| 1 | Controle (A1, A2, A5) | {{R2_1D}} | {{DR2_1D}} | {{DF_1D}} | {{PF_1D}} |
-| 2 | + Score infrastructure | {{R2_2D}} | {{DR2_2D}} | {{DF_2D}} | {{PF_2D}} |
-| 3 | + Score compétences | {{R2_3D}} | {{DR2_3D}} | {{DF_3D}} | {{PF_3D}} |
-| 4 | + Score organisationnel | {{R2_4D}} | {{DR2_4D}} | {{DF_4D}} | {{PF_4D}} |
+### 11.2.4. Bilan de H2
 
-Le tableau 41 présente les éléments suivants : Coefficients du modèle final (VD = Score administratif).
+{{ENQ_BILAN_H2}}
 
-: Tableau 41 : Coefficients du modèle final (VD = Score administratif)
+Trois issues sont possibles. Si le seuil est atteint et que le changement est significatif, H2 est fortement confirmée. Si l'apport des deux blocs est significatif mais inférieur à 10 %, H2 est partiellement validée. Si l'apport n'est pas significatif, H2 n'est pas confirmée. Dans ce dernier cas, le résultat ne prouverait pas que l'équipement suffit. Il indiquerait que les facteurs humains et organisationnels, tels qu'ils sont mesurés ici, ajoutent peu à l'explication.
 
-| Prédicteur | B | β | *t* | *p* |
-|:-----------|:---:|:---:|:---:|:---:|
-| (Constante) | {{B0_D}} | | {{T0_D}} | {{P0_D}} |
-| Score infrastructure | {{B_B_D}} | {{BETA_B_D}} | {{T_B_D}} | {{P_B_D}} |
-| Score compétences | {{B_E_D}} | {{BETA_E_D}} | {{T_E_D}} | {{P_E_D}} |
-| Score organisationnel | {{B_F_D}} | {{BETA_F_D}} | {{T_F_D}} | {{P_F_D}} |
+## 11.3. Test de H3 : médiation par l'appropriation numérique
 
-{{COMMENTAIRE_REG_D}}
+### 11.3.1. Résultats de l'analyse de médiation
 
-### 11.2.4. Bilan H2
+H3 suppose que l'appropriation numérique joue un rôle médiateur, au moins partiel, entre les facteurs organisationnels et humains et la transformation effective des pratiques de gestion pédagogique et administrative. La variable de départ est le score de conditions, qui réunit les savoir-faire, la formation reçue, l'indice des règles et le fonctionnement de l'université. La variable médiatrice est l'appropriation, et la variable d'arrivée est le score des effets constatés sur le service.
 
-{{BILAN_H2}}
+L'analyse suit le modèle 4 [@hayes_mediation_2013], avec 5000 rééchantillonnages et le groupe comme variable de contrôle dans chaque équation. H3 est confirmée si l'intervalle de confiance à 95 % de l'effet indirect ne contient pas zéro. La médiation est dite partielle si l'effet direct reste significatif, et complète dans le cas contraire. Le calcul porte sur {{ENQ_N_H3}} répondants. Les {{ENQ_SANS_OUTIL}} personnes qui déclarent n'utiliser aucun outil numérique n'ont pas de score d'appropriation et sont décrites à part. Le tableau 43 présente les résultats.
 
-## 11.3. Analyse de médiation de l'appropriation numérique
+: Tableau 43 : Médiation par l'appropriation, résultat principal
 
-### 11.3.1. Test de H3 : médiation (modèle 4 de Hayes)
+| Chemin | Coefficient | Erreur type | *p* | IC à 95 % |
+|:------------------------------------|:------------:|:------------:|:------------:|:--------------:|
+| a. Conditions vers appropriation | {{T43_A_B}} | {{T43_A_E}} | {{T43_A_P}} | {{T43_A_I}} |
+| b. Appropriation vers effets constatés | {{T43_B_B}} | {{T43_B_E}} | {{T43_B_P}} | {{T43_B_I}} |
+| c'. Effet direct des conditions | {{T43_C_B}} | {{T43_C_E}} | {{T43_C_P}} | {{T43_C_I}} |
+| c. Effet total des conditions | {{T43_T_B}} | {{T43_T_E}} | {{T43_T_P}} | {{T43_T_I}} |
+| **ab. Effet indirect par l'appropriation** | **{{T43_M_B}}** | **{{T43_M_E}}** | **{{T43_M_P}}** | **{{T43_M_I}}** |
 
-H3 postule que l'appropriation numérique joue un rôle médiateur, au moins partiel, entre les facteurs organisationnels et humains et la transformation effective des pratiques de gestion pédagogique et administrative.
+{{COM_T43}}
 
-La procédure de médiation de @hayes_mediation_2013 (modèle 4) a été mise en œuvre sous Python via `pingouin.mediation_analysis()` et sous Jamovi v.2.6 via le module jAMM, avec 5000 rééchantillonnages bootstrap et intervalles de confiance à 95 %.
+Le tableau 44 présente les analyses complémentaires prévues. La première partie cherche quelle condition passe réellement par l'appropriation. La seconde remplace les effets déclarés par le score officiel ou par des faits.
 
-Le tableau 42 présente les éléments suivants : Analyse de médiation (modèle 4), VD = Score pédagogique.
+: Tableau 44 : Médiation par l'appropriation, analyses complémentaires
 
-: Tableau 42 : Analyse de médiation (modèle 4), VD = Score pédagogique
+| Analyse | *n* | Effet indirect | IC à 95 % | Lecture |
+|:------------------------------------|:-----------:|:------------:|:-------------:|:--------------:|
+| **Chaque condition, vers les effets constatés (question 19)** |  |  |  |  |
+| Savoir-faire (question 12) | {{T44_1_N}} | {{T44_1_E}} | {{T44_1_I}} | {{T44_1_L}} |
+| Formation reçue (question 13) | {{T44_2_N}} | {{T44_2_E}} | {{T44_2_I}} | {{T44_2_L}} |
+| Indice des règles (question 15) | {{T44_3_N}} | {{T44_3_E}} | {{T44_3_I}} | {{T44_3_L}} |
+| Fonctionnement de l'université (question 16) | {{T44_4_N}} | {{T44_4_E}} | {{T44_4_I}} | {{T44_4_L}} |
+| **Conditions réunies, vers un autre résultat** |  |  |  |  |
+| Score officiel (question 4) | {{T44_5_N}} | {{T44_5_E}} | {{T44_5_I}} | {{T44_5_L}} |
+| Délai du dernier document (question 20) | {{T44_6_N}} | {{T44_6_E}} | {{T44_6_I}} | {{T44_6_L}} |
+| Nombre de déplacements (question 20) | {{T44_7_N}} | {{T44_7_E}} | {{T44_7_I}} | {{T44_7_L}} |
+| Outils encore utilisés (question 21) | {{T44_8_N}} | {{T44_8_E}} | {{T44_8_I}} | {{T44_8_L}} |
 
-| Chemin | Coeff. | SE | *t* | *p* | IC 95 % |
-|:-------|:------:|:--:|:---:|:---:|:-------:|
-| a (VI -> APPR) | {{A_C}} | {{SEA_C}} | {{TA_C}} | {{PA_C}} | [{{ICA_LO_C}}, {{ICA_HI_C}}] |
-| b (APPR -> VD) | {{B_C}} | {{SEB_C}} | {{TB_C}} | {{PB_C}} | [{{ICB_LO_C}}, {{ICB_HI_C}}] |
-| c' (direct) | {{CP_C}} | {{SECP_C}} | {{TCP_C}} | {{PCP_C}} | [{{ICCP_LO_C}}, {{ICCP_HI_C}}] |
-| c (total) | {{CT_C}} | {{SECT_C}} | {{TCT_C}} | {{PCT_C}} | [{{ICCT_LO_C}}, {{ICCT_HI_C}}] |
-| **ab (indirect)** | **{{AB_C}}** | **{{SEAB_C}}** | | | **[{{ICAB_LO_C}}, {{ICAB_HI_C}}]** |
+{{COM_T44}}
 
-{{COMMENTAIRE_MED_C}}
+### 11.3.2. Bilan de H3
 
-Le tableau 43 présente les éléments suivants : Analyse de médiation (modèle 4), VD = Score administratif.
+{{ENQ_BILAN_H3}}
 
-: Tableau 43 : Analyse de médiation (modèle 4), VD = Score administratif
+Les conditions, l'appropriation et les effets sont déclarés par la même personne au même moment. Une médiation significative serait donc compatible avec le mécanisme supposé, sans démontrer une relation de cause à effet. Si elle apparaît dans les effets déclarés sans laisser de trace dans les délais, les déplacements ou les procédures, elle sera présentée comme une amélioration perçue et non comme une transformation établie.
 
-| Chemin | Coeff. | SE | *t* | *p* | IC 95 % |
-|:-------|:------:|:--:|:---:|:---:|:-------:|
-| a (VI -> APPR) | {{A_D}} | {{SEA_D}} | {{TA_D}} | {{PA_D}} | [{{ICA_LO_D}}, {{ICA_HI_D}}] |
-| b (APPR -> VD) | {{B_D}} | {{SEB_D}} | {{TB_D}} | {{PB_D}} | [{{ICB_LO_D}}, {{ICB_HI_D}}] |
-| c' (direct) | {{CP_D}} | {{SECP_D}} | {{TCP_D}} | {{PCP_D}} | [{{ICCP_LO_D}}, {{ICCP_HI_D}}] |
-| c (total) | {{CT_D}} | {{SECT_D}} | {{TCT_D}} | {{PCT_D}} | [{{ICCT_LO_D}}, {{ICCT_HI_D}}] |
-| **ab (indirect)** | **{{AB_D}}** | **{{SEAB_D}}** | | | **[{{ICAB_LO_D}}, {{ICAB_HI_D}}]** |
+## 11.4. Analyses de sensibilité
 
-{{COMMENTAIRE_MED_D}}
+Les analyses de sensibilité annoncées au chapitre 8 vérifient que les conclusions ne dépendent pas d'un choix de calcul.
 
-### 11.3.2. Bilan H3
+La première recalcule les tests avec les poids normalisés, qui redonnent à chaque groupe son importance dans la population. {{COM_REDRESSEMENT}}
 
-{{BILAN_H3}}
+La deuxième retire les énoncés jugés fragiles lors du pré-test ou de l'examen des échelles. {{COM_ENONCES}}
 
-## 11.4. Diagnostics et tests de robustesse des modèles
+La troisième change les règles de calcul des scores. Elle exige 80 % de lignes renseignées au lieu de la moitié, puis corrige le score officiel de la moyenne de chaque tâche. {{COM_REGLES_CALCUL}}
 
-{{DIAGNOSTICS_ROBUSTESSE}}
+La quatrième attribue la valeur la plus basse de l'échelle d'appropriation aux personnes qui n'utilisent aucun outil numérique. {{COM_SANS_OUTIL}}
+
+La dernière reprend les analyses dans les sous-groupes dont l'effectif le permet. {{COM_SOUS_GROUPES}}
 
 ## 11.5. Synthèse du test des hypothèses
 
-Le tableau 44 présente les éléments suivants : Synthèse des résultats par hypothèse.
+Le tableau 45 rappelle, pour chaque hypothèse, le critère fixé avant l'enquête, le résultat obtenu et la décision.
 
-: Tableau 44 : Synthèse des résultats par hypothèse
+: Tableau 45 : Synthèse du test des hypothèses
 
-| Hypothèse | Énoncé | Test | Résultat | Statut |
-|:----------|:-------|:-----|:---------|:-------|
-| H1 | Coordination informelle > processus formels à T0 | Test t / Wilcoxon | {{RES_H1}} | {{STAT_H1}} |
-| H2 | ΔR² cumulé ≥ 0,10 au-delà de l'infrastructure | Régression hiérarchique | {{RES_H2}} | {{STAT_H2}} |
-| H3 | Médiation au moins partielle par l'appropriation | Médiation modèle 4 (pingouin / jAMM) | {{RES_H3}} | {{STAT_H3}} |
+| Hypothèse | Énoncé résumé | Critère fixé avant l'enquête | Résultat | Décision |
+|:----------|:--------------------------------|:----------------------------:|:--------------:|:--------------:|
+| H1 | À T0, le numérique est plus utilisé pour la coordination informelle que pour les processus formels | Écart moyen positif, p < 0,05 | {{T45_H1_R}} | {{T45_H1_D}} |
+| H2 | À équipement comparable, les facteurs humains et organisationnels expliquent davantage les écarts entre services que l'infrastructure | ΔR² cumulé ≥ 0,10 au-delà du bloc matériel, p < 0,05 | {{T45_H2_R}} | {{T45_H2_D}} |
+| H3 | L'appropriation joue un rôle médiateur, au moins partiel, entre les conditions et la transformation des pratiques | Intervalle de confiance à 95 % de l'effet indirect ne contenant pas zéro | {{T45_H3_R}} | {{T45_H3_D}} |
 
-{{COMMENTAIRE_SYNTHESE}}
+{{COM_T45}}
 
-La synthèse statistique fait ressortir la coordination des pratiques pédagogiques et administratives comme point critique de la transformation numérique à l'UMG. L'écart documenté par H1 entre coordination informelle et processus formels indique que le terrain construit ses propres circuits là où la règle formelle n'organise pas la coopération autour des enseignements, du suivi des étudiants et des dossiers administratifs. Ces circuits relèvent du Shadow IT lorsqu'ils mobilisent des outils non validés ou non gouvernés par le Service TIC. H2 doit être lue à partir du seuil fixé avant l'analyse : les blocs humain et organisationnel doivent expliquer ensemble au moins 10 % de variance additionnelle au-delà de l'infrastructure pour que l'hypothèse soit pleinement confirmée. Lorsque l'amplitude reste inférieure à ce seuil, le résultat ne valide pas une domination simple de l'organisationnel ; il indique plutôt qu'une infrastructure disponible ne produit pas, à elle seule, de transformation des pratiques. Le facteur réglementaire n'est pas absent de l'interprétation, mais il intervient dans la triangulation plutôt que dans la régression, ce qui évite de construire un score artificiel à partir d'items trop peu nombreux. La médiation par l'appropriation (H3) confirme qu'entre la dotation et l'usage effectif s'intercalent des conditions psychologiques et pratiques qui doivent être travaillées en propre, avec une médiation au moins partielle lorsque l'effet direct résiduel demeure significatif. Ces résultats convergent pour désigner le pôle institutionnel (présidence, directions, chefs de service) et le pôle de terrain (enseignants-chercheurs, personnels administratifs, étudiants) comme deux foyers que des instances intermédiaires devraient relier afin que les pratiques pédagogiques et leurs supports administratifs puissent se stabiliser. La comparaison systématique avec les universités d'Antananarivo, Fianarantsoa, Toamasina, Antsiranana et Toliara confirme que ce constat dépasse le seul cas de l'UMG et renvoie à une tendance nationale. La lecture théorique de ces résultats, à la lumière des cadres mobilisés au chapitre 3, est conduite dans la quatrième partie.
+Ces tests indiquent si les relations supposées existent dans l'échantillon et quelle est leur ampleur. Ils ne disent pas comment elles se forment dans le travail quotidien, ce que le chapitre 12 examine à partir des entretiens, des observations et des documents. Les réponses des autres universités montrent si l'écart de H1 existe aussi hors de Mahajanga. Leur petit nombre ne permet pas de conclure à une situation nationale. La lecture théorique des résultats, à la lumière des cadres présentés au chapitre 3, est conduite dans la quatrième partie.

@@ -10,12 +10,12 @@ Génère bibliography/reference-template.docx avec la mise en page exigée par l
   - Titre niveau 1 : 14pt, noir, gras, centré
   - Titre niveau 2 : 12pt, noir, gras
   - Titre niveau 3 : 12pt, noir, gras italique
-  - Marges : 2.5 cm
+  - Page A4, marges de 2,5 cm, numéro de page centré en bas
 Utilisé par pandoc comme --reference-doc.
 """
 from docx import Document
 from docx.shared import Pt, Cm, RGBColor
-from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_TAB_ALIGNMENT, WD_TAB_LEADER
 from docx.enum.style import WD_STYLE_TYPE
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
@@ -62,6 +62,10 @@ def set_style_font(
     rfonts.set(qn("w:hAnsi"), FONT)
     rfonts.set(qn("w:cs"), FONT)
     rfonts.set(qn("w:eastAsia"), FONT)
+    # Les polices de thème du modèle par défaut passent avant w:ascii : sans ce
+    # nettoyage, les titres sortent en Calibri et non en Times New Roman.
+    for attribut in ("asciiTheme", "hAnsiTheme", "eastAsiaTheme", "cstheme"):
+        rfonts.attrib.pop(qn(f"w:{attribut}"), None)
 
     pf = style.paragraph_format
     if justify:
@@ -76,7 +80,11 @@ def set_style_font(
 
 
 def set_table_style_borders(style):
-    """Force des bordures visibles sur un style de tableau Word."""
+    """Force des bordures visibles sur un style de tableau Word.
+
+    Word attend les éléments de w:tblPr dans un ordre fixe : chacun est donc
+    inséré avant ceux qui doivent le suivre.
+    """
     tbl_pr = style.element.find(qn("w:tblPr"))
     if tbl_pr is None:
         tbl_pr = OxmlElement("w:tblPr")
@@ -85,7 +93,7 @@ def set_table_style_borders(style):
     borders = tbl_pr.find(qn("w:tblBorders"))
     if borders is None:
         borders = OxmlElement("w:tblBorders")
-        tbl_pr.append(borders)
+        tbl_pr.insert_element_before(borders, "w:shd", "w:tblLayout", "w:tblCellMar", "w:tblLook")
 
     for edge in ("top", "left", "bottom", "right", "insideH", "insideV"):
         tag = qn(f"w:{edge}")
@@ -101,8 +109,8 @@ def set_table_style_borders(style):
     cell_mar = tbl_pr.find(qn("w:tblCellMar"))
     if cell_mar is None:
         cell_mar = OxmlElement("w:tblCellMar")
-        tbl_pr.append(cell_mar)
-    for side, width in (("top", "140"), ("bottom", "140"), ("left", "160"), ("right", "160")):
+        tbl_pr.insert_element_before(cell_mar, "w:tblLook")
+    for side, width in (("top", "140"), ("left", "160"), ("bottom", "140"), ("right", "160")):
         tag = qn(f"w:{side}")
         node = cell_mar.find(tag)
         if node is None:
@@ -115,7 +123,9 @@ def set_table_style_borders(style):
     tbl_w = tbl_pr.find(qn("w:tblW"))
     if tbl_w is None:
         tbl_w = OxmlElement("w:tblW")
-        tbl_pr.append(tbl_w)
+        tbl_pr.insert_element_before(
+            tbl_w, "w:jc", "w:tblInd", "w:tblBorders", "w:shd", "w:tblLayout", "w:tblCellMar", "w:tblLook"
+        )
     tbl_w.set(qn("w:w"), "5000")
     tbl_w.set(qn("w:type"), "pct")
 
@@ -123,15 +133,38 @@ def set_table_style_borders(style):
     tbl_layout = tbl_pr.find(qn("w:tblLayout"))
     if tbl_layout is None:
         tbl_layout = OxmlElement("w:tblLayout")
-        tbl_pr.append(tbl_layout)
+        tbl_pr.insert_element_before(tbl_layout, "w:tblCellMar", "w:tblLook")
     tbl_layout.set(qn("w:type"), "autofit")
+
+
+def ajouter_numero_de_page(section):
+    """Place un champ PAGE centré dans le pied de page."""
+    paragraphe = section.footer.paragraphs[0]
+    paragraphe.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    paragraphe.paragraph_format.first_line_indent = Cm(0)
+    for type_champ, texte in (("begin", None), (None, "PAGE"), ("separate", None), ("text", "1"), ("end", None)):
+        run = paragraphe.add_run(texte if type_champ == "text" else None)
+        run.font.name = FONT
+        run.font.size = Pt(11)
+        if type_champ in ("begin", "separate", "end"):
+            champ = OxmlElement("w:fldChar")
+            champ.set(qn("w:fldCharType"), type_champ)
+            run._element.append(champ)
+        elif type_champ is None:
+            instruction = OxmlElement("w:instrText")
+            instruction.set(qn("xml:space"), "preserve")
+            instruction.text = f" {texte} "
+            run._element.append(instruction)
 
 
 def main():
     doc = Document()
 
-    # Marges
+    # Page A4, marges et numéro de page
     for section in doc.sections:
+        section.page_width = Cm(21.0)
+        section.page_height = Cm(29.7)
+        ajouter_numero_de_page(section)
         section.top_margin = Cm(2.5)
         section.bottom_margin = Cm(2.5)
         section.left_margin = Cm(2.5)
@@ -149,16 +182,26 @@ def main():
         space_after_pt=6,
     )
 
-    # First Paragraph : sans retrait (premier paragraphe après un titre)
-    if "First Paragraph" in [s.name for s in styles]:
-        set_style_font(
-            styles["First Paragraph"],
-            12,
-            justify=True,
-            first_line_indent_cm=0,
-            line_spacing=1.5,
-            space_after_pt=6,
-        )
+    # First Paragraph : sans retrait (premier paragraphe après un titre).
+    # Le modèle par défaut ne contient pas ce style de Pandoc : il faut le créer.
+    set_style_font(
+        get_or_create_style(styles, "First Paragraph"),
+        12,
+        justify=True,
+        first_line_indent_cm=0,
+        line_spacing=1.5,
+        space_after_pt=6,
+    )
+
+    # Centre : blocs « ::: {.center} » du Markdown (voir scripts/pagebreak.lua)
+    set_style_font(
+        get_or_create_style(styles, "Centre"),
+        12,
+        first_line_indent_cm=0,
+        line_spacing=1.5,
+        space_after_pt=6,
+    )
+    styles["Centre"].paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
     # Body Text : même mise en page que Normal
     if "Body Text" in [s.name for s in styles]:
@@ -239,6 +282,10 @@ def main():
             line_spacing=1.15,
         )
         styles["Title"].paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        # Le modèle par défaut trace un filet bleu sous le titre
+        filet = styles["Title"].element.pPr.find(qn("w:pBdr"))
+        if filet is not None:
+            styles["Title"].element.pPr.remove(filet)
 
     for name in ("Author", "Date"):
         if name in [s.name for s in styles]:
@@ -284,12 +331,12 @@ def main():
     # On force ici une mise en page classique de bibliographie :
     #   - sans retrait de première ligne ;
     #   - retrait suspendu (« hanging indent ») de 1 cm pour les lignes suivantes ;
+    #   - pas de justification, qui étire les lignes placées avant une longue adresse web ;
     #   - espacement entre entrées pour les détacher.
     bib = get_or_create_style(styles, "Bibliography")
     set_style_font(
         bib,
         12,
-        justify=True,
         first_line_indent_cm=0,
         line_spacing=1.15,
         space_after_pt=6,
@@ -299,9 +346,10 @@ def main():
     # Retrait suspendu : première ligne ramenée au bord gauche.
     bib.paragraph_format.first_line_indent = Cm(-1.0)
 
-    # Block quote (citations d'entretiens) : sans retrait, retrait gauche/droite 1 cm
-    if "Quote" in [s.name for s in styles]:
-        q = styles["Quote"]
+    # Block quote (citations d'entretiens) : sans retrait, retrait gauche/droite 1 cm.
+    # Pandoc utilise le style « Block Text » pour ces citations.
+    for name in ("Quote", "Block Text"):
+        q = get_or_create_style(styles, name)
         set_style_font(
             q,
             11,
@@ -315,9 +363,11 @@ def main():
         q.paragraph_format.left_indent = Cm(1)
         q.paragraph_format.right_indent = Cm(1)
 
-    # Caption (tableaux et figures) : sans retrait, italique optionnel
-    if "Caption" in [s.name for s in styles]:
-        c = styles["Caption"]
+    # Caption (tableaux et figures) : sans retrait, italique optionnel.
+    # Pandoc utilise « Table Caption » au-dessus des tableaux, « Captioned Figure »
+    # pour l'image et « Image Caption » sous la figure.
+    for name in ("Caption", "Table Caption", "Image Caption", "Captioned Figure"):
+        c = get_or_create_style(styles, name)
         set_style_font(
             c,
             11,
@@ -328,6 +378,9 @@ def main():
             space_before_pt=4,
         )
         c.font.bold = False
+        # Le titre reste avec son tableau, et l'image avec sa légende
+        c.paragraph_format.keep_with_next = name in ("Table Caption", "Captioned Figure")
+    styles["Captioned Figure"].paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
     # List Paragraph (listes à puces et numérotées) : sans retrait de 1ère ligne
     if "List Paragraph" in [s.name for s in styles]:
@@ -340,18 +393,25 @@ def main():
             space_after_pt=4,
         )
 
-    # Table des matières (TOC 1, 2, 3) : reflète visuellement la hiérarchie
-    toc_indents = {"TOC 1": 0.0, "TOC 2": 0.5, "TOC 3": 1.0, "TOC 4": 1.5}
-    for name, indent in toc_indents.items():
-        if name in [s.name for s in styles]:
-            set_style_font(
-                styles[name],
-                12,
-                first_line_indent_cm=0,
-                line_spacing=1.15,
-                space_after_pt=2,
-                left_indent_cm=indent,
-            )
+    # Table des matières (TOC 1, 2, 3) : reflète visuellement la hiérarchie,
+    # avec des points de conduite jusqu'au numéro de page
+    toc_indents = {1: 0.0, 2: 0.5, 3: 1.0, 4: 1.5}
+    for niveau, indent in toc_indents.items():
+        style = get_or_create_style(styles, f"toc {niveau}")
+        style.element.set(qn("w:styleId"), f"TOC{niveau}")
+        set_style_font(
+            style,
+            12,
+            bold=niveau == 1,
+            first_line_indent_cm=0,
+            line_spacing=1.15,
+            space_after_pt=2,
+            left_indent_cm=indent,
+        )
+        style.paragraph_format.right_indent = Cm(1.0)
+        style.paragraph_format.tab_stops.add_tab_stop(
+            Cm(16.0), WD_TAB_ALIGNMENT.RIGHT, WD_TAB_LEADER.DOTS
+        )
 
     # Supprimer tout contenu du document (on veut un template vide)
     for p in list(doc.paragraphs):

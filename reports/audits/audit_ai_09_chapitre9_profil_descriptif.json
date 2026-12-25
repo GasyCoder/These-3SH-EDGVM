@@ -1,16 +1,25 @@
 {
-  "score": 5,
-  "word_count": 787,
-  "findings_count": 1,
+  "score": 4,
+  "word_count": 1385,
+  "findings_count": 2,
   "findings": [
     {
       "rule_id": "STAT_monotone_sequence",
       "category": "structure_stat",
       "severity": "medium",
-      "match": "Phrases 20-24: longueurs [14, 12, 10, 14, 12]",
+      "match": "Phrases 46-50: longueurs [21, 18, 20, 16, 16]",
       "line": 0,
       "context": "Séquence de 5 phrases de longueur quasi identique",
       "suggestion": "Varier la longueur dans ce passage. Couper ou fusionner certaines phrases."
+    },
+    {
+      "rule_id": "C06_chapitre_suivant",
+      "category": "conclusions",
+      "severity": "low",
+      "match": "Le chapitre suivant examine",
+      "line": 270,
+      "context": "...'usage et son encadrement. {{COM_T30}}  Le chapitre suivant examine les pratiques numériques tâche par tâch...",
+      "suggestion": "Transition mécanique. Acceptable en thèse mais vérifier la formulation"
     }
   ]
 }
