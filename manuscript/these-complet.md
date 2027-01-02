@@ -678,7 +678,7 @@ La typologie classique distingue les cas à visée exploratoire, descriptive et 
 
 L'approche mixte consiste à combiner des données quantitatives et qualitatives dans une même recherche. Ce n'est pas un gadget méthodologique. C'est une réponse à la complexité du terrain. Plusieurs designs mixtes existent dans la littérature méthodologique [@creswell_designing_2018]. Celui qui correspond le mieux à cette recherche est le design séquentiel explicatif : on commence par la phase quantitative, puis on utilise les résultats pour orienter la phase qualitative.
 
-Pourquoi cet ordre ? Parce que la phase quantitative (le questionnaire administré à 300-400 personnes à l'UMG, complété par 60-85 réponses de cadrage externe dans les autres universités) permet de dresser un panorama large : qui utilise quoi, à quelle fréquence, avec quelle satisfaction, sous quelles contraintes. Elle permet aussi de tester les hypothèses par des analyses statistiques centrées sur l'UMG. Mais elle laisse des zones d'ombre. Pourquoi un service a-t-il un score d'usage élevé et son voisin un score faible, alors qu'ils ont le même équipement ? Pourquoi les enseignants perçoivent-ils l'utilité d'un outil mais ne l'utilisent pas ? Les chiffres posent ces questions sans y répondre.
+Pourquoi cet ordre ? Parce que la phase quantitative (le questionnaire distribué à 800 personnes à l'UMG, et à 250 autres dans les universités de cadrage externe) permet de dresser un panorama large : qui utilise quoi, à quelle fréquence, avec quelle satisfaction, sous quelles contraintes. Elle permet aussi de tester les hypothèses par des analyses statistiques centrées sur l'UMG. Mais elle laisse des zones d'ombre. Pourquoi un service a-t-il un score d'usage élevé et son voisin un score faible, alors qu'ils ont le même équipement ? Pourquoi les enseignants perçoivent-ils l'utilité d'un outil mais ne l'utilisent pas ? Les chiffres posent ces questions sans y répondre.
 
 C'est là que la phase qualitative prend le relais. Les 30 à 40 entretiens semi-directifs permettent de creuser les résultats quantitatifs, de comprendre les raisonnements des acteurs, de repérer les contraintes invisibles dans un questionnaire. Les données qualitatives offrent une richesse particulière pour comprendre les processus et les mécanismes causaux [@miles_qualitative_2014]. L'analyse qualitative en sciences humaines peut produire des résultats rigoureux et communicables [@paille_analyse_2016].
 
@@ -768,7 +768,7 @@ La figure 4 présente la structure institutionnelle de l'UMG sous forme de carto
 
 ### 6.1.2. Effectifs et organisation des sites
 
-En termes d'effectifs, l'UMG accueille environ 40 000 étudiants, encadrés par quelque 500 enseignants et enseignants-chercheurs. Le personnel administratif et technique (PAT) compte 547 agents. Ces trois catégories forment les acteurs principaux de la recherche, auxquels s'ajoute un encadrement institutionnel d'environ cinquante responsables (présidence, directeurs d'établissement, chefs de service, vice-présidents). L'institution est actuellement dirigée par le Professeur RANDRIANAMBININA Blanchard, onzième président de l'UMG, dont le mandat couvre la période 2022-2028. Sa configuration spatiale impose de distinguer deux pôles complémentaires. Le pôle administratif est localisé à Mahajanga Be, dans le bâtiment Kakal, où se concentrent les services centraux, notamment le rectorat, la scolarité centrale, la Direction TIC, le SGRH, le patrimoine, les finances, la communication, la radio universitaire et le service du baccalauréat. Le campus d'Ambondrona, situé en périphérie, s'étend sur 200,8 hectares et regroupe à la fois des services d'appui et de vie universitaire, tels que le COUM, le CIEL, la médecine préventive, le musée Akiba et la sécurité, ainsi que plusieurs établissements d'enseignement et de recherche, dont la FSTE, l'IUGM, l'IUTAM, l'École de Tourisme et l'ILCSS. Cette organisation est prolongée par des annexes régionales dans la région Sofia, à Antsohihy, et dans la région Betsiboka, à Maevatanana. Ces implantations renforcent l'enjeu de coordination numérique, car elles obligent l'université à articuler des flux d'information entre le siège, les campus mahajangais et des unités d'enseignement éloignées. La distance ne constitue donc pas seulement une donnée topographique, elle structure les circuits de gestion et oblige l'université à maintenir une approche hybride, dans laquelle le numérique facilite la circulation de l'information et la traçabilité des dossiers tandis que le support manuel conserve la validité légale des actes qui exigent encore une signature physique, comme la délivrance des diplômes.
+En termes d'effectifs, l'UMG accueille environ 24 000 étudiants, encadrés par 215 enseignants et enseignants-chercheurs. Le personnel administratif et technique (PAT) compte 552 agents. Ces trois catégories forment les acteurs principaux de la recherche, auxquels s'ajoute un encadrement institutionnel d'environ cinquante responsables (présidence, directeurs d'établissement, chefs de service, vice-présidents). L'institution est actuellement dirigée par le Professeur RANDRIANAMBININA Blanchard, onzième président de l'UMG, dont le mandat couvre la période 2022-2028. Sa configuration spatiale impose de distinguer deux pôles complémentaires. Le pôle administratif est localisé à Mahajanga Be, dans le bâtiment Kakal, où se concentrent les services centraux, notamment le rectorat, la scolarité centrale, la Direction TIC, le SGRH, le patrimoine, les finances, la communication, la radio universitaire et le service du baccalauréat. Le campus d'Ambondrona, situé en périphérie, s'étend sur 200,8 hectares et regroupe à la fois des services d'appui et de vie universitaire, tels que le COUM, le CIEL, la médecine préventive, le musée Akiba et la sécurité, ainsi que plusieurs établissements d'enseignement et de recherche, dont la FSTE, l'IUGM, l'IUTAM, l'École de Tourisme et l'ILCSS. Cette organisation est prolongée par des annexes régionales dans la région Sofia, à Antsohihy, et dans la région Betsiboka, à Maevatanana. Ces implantations renforcent l'enjeu de coordination numérique, car elles obligent l'université à articuler des flux d'information entre le siège, les campus mahajangais et des unités d'enseignement éloignées. La distance ne constitue donc pas seulement une donnée topographique, elle structure les circuits de gestion et oblige l'université à maintenir une approche hybride, dans laquelle le numérique facilite la circulation de l'information et la traçabilité des dossiers tandis que le support manuel conserve la validité légale des actes qui exigent encore une signature physique, comme la délivrance des diplômes.
 
 La figure 5 situe le terrain principal de l'enquête et les deux pôles fonctionnels de l'UMG.
 
@@ -780,13 +780,13 @@ Le tableau 4 synthétise les effectifs par catégorie d'acteurs.
 
 | Catégorie | Effectif | Observations |
 |:--------|:--------:|:-------------|
-| Étudiants | ≈ 40 000 | Tous niveaux (L, M, D), destinataires directs de la gestion pédagogique |
-| Enseignants et enseignants-chercheurs | ≈ 500 | Permanents et vacataires |
-| Personnel administratif et technique (PAT) | 547 | Services centraux et établissements |
+| Étudiants | ≈ 24 000 | Tous niveaux (L, M, D), destinataires directs de la gestion pédagogique |
+| Enseignants et enseignants-chercheurs | 215 | Établissements |
+| Personnel administratif et technique (PAT) | 552 | Services centraux et établissements |
 | Responsables institutionnels | ≈ 50, déjà comptés parmi les enseignants et le PAT | Présidence, directeurs, chefs de service, vice-présidents |
-| **Total population cible** | **≈ 41 047** | Usagers et gestionnaires de la transformation numérique |
+| **Total population cible** | **≈ 24 767** | Usagers et gestionnaires de la transformation numérique |
 
-*Source : Site officiel de l'UMG, 2026.*
+*Source : Service des ressources humaines de l'Université de Mahajanga, 2026.*
 
 ### 6.1.3. Organisation duale de la scolarité
 
@@ -841,9 +841,9 @@ L'Université d'Antananarivo est la plus grande et la plus ancienne. Elle dispos
 
 La carte universitaire publique malgache s'est élargie depuis 2013, avec la création de nouvelles universités (Vakinankaratra en 2013, Itasy en 2015, et quatre autres en 2025). Toutefois, seules les six universités historiques sont retenues dans le périmètre de cadrage de cette recherche, en raison de leur ancienneté, de leur taille et de la maturité relative de leurs structures organisationnelles.
 
-Un questionnaire allégé sera administré dans ces cinq universités, ciblant 60 à 85 répondants au total. Cet effectif ne permet pas de produire des analyses inférentielles solides par établissement. Les résultats serviront donc de repères de contextualisation, par exemple pour identifier des tendances proches de celles observées à l'UMG ou, au contraire, des écarts qui mériteraient une enquête ultérieure. Quelques entretiens exploratoires pourront compléter ces données si les conditions le permettent.
+Un questionnaire allégé sera distribué à 250 personnes dans ces cinq universités, soit 50 par université. Cet effectif ne permet pas de produire des analyses inférentielles solides par établissement. Les résultats serviront donc de repères de contextualisation, par exemple pour identifier des tendances proches de celles observées à l'UMG ou, au contraire, des écarts qui mériteraient une enquête ultérieure. Quelques entretiens exploratoires pourront compléter ces données si les conditions le permettent.
 
-La cible totale visée se situe entre 360 et 485 questionnaires exploitables, soit environ 300 à 400 répondants à l'UMG complétés par 60 à 85 dans les cinq universités de cadrage externe. Cette amplitude permet de couvrir les exigences de puissance statistique des tests centraux conduits sur le cas UMG, tout en conservant des repères nationaux utiles à l'interprétation. Les comparaisons fines entre établissements seront traitées comme exploratoires.
+L'enquête prévoit 1 050 questionnaires, dont 800 à l'UMG et 250 dans les cinq universités de cadrage externe. Avec 15 % de pertes attendues, environ 890 devraient être exploitables, dont 680 à l'UMG. Cet effectif permet de couvrir les exigences de puissance statistique des tests centraux conduits sur le cas UMG, tout en conservant des repères nationaux utiles à l'interprétation. Les comparaisons fines entre établissements seront traitées comme exploratoires.
 
 Les matériels mobilisés pour la collecte, le traitement et l'analyse des données font l'objet du chapitre suivant.
 
@@ -865,7 +865,7 @@ Le tableau 6 recense les matériels physiques utilisés pour la collecte.
 | Clé USB de sauvegarde | Stockage sécurisé des données collectées | 32 Go minimum, chiffrée |
 | Dictaphone numérique | Enregistrement des entretiens semi-directifs | Qualité audio suffisante pour retranscription fidèle |
 | Téléphone portable | Enregistrement de secours, prise de photos (observation), communication avec les répondants | Fonction enregistreur vocal et appareil photo |
-| Questionnaires imprimés et numérotés | Collecte auprès de tous les répondants | 575 exemplaires prévus, et 24 pour le pré-test (format A4 recto verso, référence et QR code) |
+| Questionnaires imprimés et numérotés | Collecte auprès de tous les répondants | 1 050 exemplaires prévus (format A4 recto verso, référence et QR code) |
 | Enveloppes et urnes fermées | Remise et dépôt des questionnaires sans passer par un responsable | Une enveloppe par exemplaire |
 | Bloc-notes et stylos | Prise de notes pendant les observations et entretiens | Support de terrain complémentaire |
 | Appareil photo | Documentation visuelle des environnements de travail lors des observations | Pour illustrer l'état des équipements et des espaces |
@@ -925,12 +925,12 @@ La figure 9 précise la complémentarité des instruments. Le questionnaire prod
 
 | Instrument | Type de données | Cibles | Volume visé | Lien avec les questions de recherche |
 |:-----------|:---------------|:-------|:------------|:-------------------------------------|
-| Questionnaire structuré | Quantitatives (échelles, fréquences, faits) | PAT, enseignants et étudiants, responsables compris | 360-485 répondants | Q1, Q2, Q3 (test des hypothèses) |
+| Questionnaire structuré | Quantitatives (échelles, fréquences, faits) | PAT, enseignants et étudiants, responsables compris | 1 050 questionnaires distribués, environ 890 exploitables attendus | Q1, Q2, Q3 (test des hypothèses) |
 | Entretien semi-directif | Qualitatives (discours, récits) | Acteurs sélectionnés | 30-40 entretiens | Q2, Q3 (compréhension des logiques) |
 | Grille d'observation | Qualitatives (pratiques observées) | Services et postes de travail | 8-12 séances | Q1 (pratiques effectives) |
 | Analyse documentaire | Qualitatives (textes, rapports) | Documents institutionnels | Variable | Q1, Q3 (cadre formel et écarts) |
 
-Ces instruments seront stabilisés avant la collecte principale. Cinq personnes qui connaissent l'université vérifieront le classement des tâches de la question 4. Dix-huit personnes, six par groupe, essaieront le questionnaire de l'UMG, puis six autres la fiche destinée aux autres universités. Les guides d'entretien seront éprouvés par trois à cinq entretiens pilotes, et la grille d'observation sera testée dans deux ou trois services. Le chapitre 8 précise les critères de validation retenus : temps de remplissage, compréhension des questions et des termes techniques, couverture des trois hypothèses, qualité des relances et adéquation des catégories d'observation.
+Le questionnaire est distribué directement, sans pré-test auprès de répondants. Cinq personnes qui connaissent l'université vérifieront le classement des tâches de la question 4, et les cinquante premiers questionnaires rendus feront l'objet d'un contrôle particulier. Les guides d'entretien seront éprouvés par trois à cinq entretiens pilotes, et la grille d'observation sera testée dans deux ou trois services. Le chapitre 8 précise les critères de validation retenus : temps de remplissage, compréhension des questions et des termes techniques, couverture des trois hypothèses, qualité des relances et adéquation des catégories d'observation.
 
 ### 7.4.1. Questionnaire structuré
 
@@ -966,7 +966,7 @@ Les besoins prioritaires sont recueillis à la question 22. Chaque répondant ch
 
 Une case « non concerné » accompagne les douze tâches, et une case « je ne sais pas » accompagne les questions sur les règles, l'organisation, les effets et la durée des outils. Ces réponses sont distinguées des oublis lors de la saisie. Aucun énoncé n'est formulé en sens inverse, car une phrase négative se lit mal lorsque le français n'est pas la langue principale de travail. Le risque d'acquiescement, que les énoncés inversés servent habituellement à limiter, est réduit par la place donnée aux questions de fait.
 
-Chaque exemplaire porte une référence unique, par exemple D2-UMG-PAT-001, qui indique l'enquête, le lieu, le groupe et le numéro. Elle est répétée en haut de chaque page et dans un QR code. Elle identifie la fiche et non la personne. Elle permet de reclasser des feuilles séparées, de repérer une fiche saisie deux fois et d'exercer le droit de retrait décrit en section 8.6. Les formulations évitent le jargon technique et seront vérifiées pendant le pré-test auprès de personnes dont le français n'est pas la langue principale de travail.
+Chaque exemplaire porte une référence unique, par exemple D2-UMG-PAT-001, qui indique l'enquête, le lieu, le groupe et le numéro. Elle est répétée en haut de chaque page et dans un QR code. Elle identifie la fiche et non la personne. Elle permet de reclasser des feuilles séparées, de repérer une fiche saisie deux fois et d'exercer le droit de retrait décrit en section 8.6. Les formulations évitent le jargon technique, et l'enquêteur peut lire les questions à voix haute aux personnes qui le préfèrent.
 
 ### 7.4.2. Guide d'entretien semi-directif
 
@@ -1041,11 +1041,11 @@ Le tableau 13 résume les quatre catégories de la population cible et leurs car
 
 | Catégorie | Effectif estimé (UMG) | Rôle dans la gestion | Rapport au numérique |
 |:----------|:---------------------:|:---------------------|:---------------------|
-| Enseignants et enseignants-chercheurs | ≈ 500 | Saisie des notes, organisation pédagogique, coordination avec les étudiants | Variable selon discipline, génération et formation |
-| Personnel administratif et technique (PAT) | 547 | Inscriptions, dossiers, logistique des examens, comptabilité, patrimoine | Procédures souvent manuelles ; formation numérique limitée |
-| Étudiants | ≈ 40 000 | Destinataires des services pédagogiques, usagers des plateformes et des IA génératives | Forte familiarité avec les outils grand public ; faible recours aux systèmes institutionnels |
+| Enseignants et enseignants-chercheurs | 215 | Saisie des notes, organisation pédagogique, coordination avec les étudiants | Variable selon discipline, génération et formation |
+| Personnel administratif et technique (PAT) | 552 | Inscriptions, dossiers, logistique des examens, comptabilité, patrimoine | Procédures souvent manuelles ; formation numérique limitée |
+| Étudiants | ≈ 24 000 | Destinataires des services pédagogiques, usagers des plateformes et des IA génératives | Forte familiarité avec les outils grand public ; faible recours aux systèmes institutionnels |
 | Responsables institutionnels | ≈ 50, déjà comptés parmi les enseignants et le PAT | Décisions stratégiques, allocation des ressources, pilotage | Rôle de facilitateur ou de frein selon la vision individuelle |
-| **Total population cible** | **≈ 41 047** | | |
+| **Total population cible** | **≈ 24 767** | | |
 
 *Source : Données institutionnelles UMG, 2026.*
 
@@ -1057,17 +1057,17 @@ L'échantillonnage est le point où la rigueur méthodologique rencontre les con
 
 ### 8.2.1. Méthode d'échantillonnage et calcul de la taille
 
-Pour le volet quantitatif, la recherche vise 300 à 400 questionnaires à l'UMG et 60 à 85 dans les cinq autres universités retenues comme cadrage externe, soit une cible totale comprise entre 360 et 485 questionnaires exploitables. La borne haute sert à fixer les effectifs par groupe. À l'UMG, elle correspond à 120 questionnaires pour le PAT, 100 pour les enseignants et 180 pour les étudiants. Avec 15 % de pertes attendues, il faut en distribuer 472 à l'UMG et 103 dans les autres universités.
+Pour le volet quantitatif, l'échantillon comprend 800 personnes à l'UMG et 250 dans les cinq autres universités retenues comme cadrage externe, soit 1 050 questionnaires à distribuer. À l'UMG, il réunit 350 membres du PAT, 150 enseignants et 300 étudiants. Il couvre ainsi 63 % du PAT et 70 % des enseignants, d'après les effectifs du service des ressources humaines. Avec 15 % de pertes attendues, environ 680 questionnaires devraient être exploitables à l'UMG et 210 dans les autres universités, soit 890 au total.
 
-Le calcul de la taille de l'échantillon repose sur des considérations à la fois statistiques et pratiques. H1 compare deux scores chez une même personne. Avec 100 à 180 réponses par groupe, un écart faible à moyen (*d* de Cohen de 0,24 à 0,33) est détecté neuf fois sur dix au seuil de 5 %. H2 et H3 demandent davantage d'observations et sont donc testées sur l'ensemble des groupes, avec le groupe comme variable de contrôle. Le seuil retenu pour H2, un apport de 10 points de R², serait détecté presque à coup sûr, même avec 300 réponses. Une médiation de petite taille (coefficients standardisés de 0,20) est détectée dans 96 % des simulations avec 400 réponses et dans 87 % avec 300.
+Le calcul de la taille de l'échantillon repose sur des considérations à la fois statistiques et pratiques. H1 compare deux scores chez une même personne. Avec 127 à 298 réponses par groupe, un écart faible (*d* de Cohen de 0,19 à 0,29) est détecté neuf fois sur dix au seuil de 5 %. H2 et H3 demandent davantage d'observations et sont donc testées sur l'ensemble des groupes, avec le groupe comme variable de contrôle. Le seuil retenu pour H2, un apport de 10 points de R², serait détecté presque à coup sûr, même avec 300 réponses. Une médiation de petite taille (coefficients standardisés de 0,20) est détectée dans plus de 99 % des cas avec 680 réponses, et encore dans 96 % des cas avec 400.
 
 Cette cible constitue un objectif méthodologique initial et non une condition mécanique de validité. Si le terrain produit un effectif exploitable inférieur, les tests principaux seront maintenus sur les scores composites, tandis que les analyses par sous-groupes et les lectures descriptives du cadrage externe seront interprétées comme exploratoires. Le chapitre 9 précisera l'écart entre la cible et l'échantillon réalisé, ainsi que ses conséquences sur la portée statistique des résultats.
 
 La réalisation de cette cible dépend d'une sécurisation opérationnelle du cadre d'échantillonnage. L'accès aux personnes est facilité par la lettre d'introduction signée par le directeur de l'EDGVM (voir section 8.6), remise aux responsables des établissements et services concernés. Les listes nominatives exhaustives ne sont pas systématiquement accessibles. Les relais administratifs des établissements et des services indiquent donc les lieux et les horaires favorables, sans remettre ni recueillir eux-mêmes les questionnaires. Aucune coordonnée individuelle n'est intégrée à la base statistique finale. Pour les universités de cadrage externe, la même logique est adaptée aux contraintes locales, par l'intermédiaire de relais institutionnels identifiés au préalable.
 
-La méthode retenue est celle des quotas. Les répondants ne sont pas tirés au hasard dans la population totale. Le nombre de questionnaires par groupe est fixé à l'avance et, dans chaque groupe, les quotas par service ou établissement suivent les effectifs réels, avec au moins cinq personnes par unité. Les unités trop petites sont regroupées avec une unité voisine par sa fonction. Les enseignants et le PAT sont volontairement surreprésentés, car les étudiants forment la quasi-totalité de la population et 45 % seulement de l'échantillon.
+La méthode retenue est celle des quotas. Les répondants ne sont pas tirés au hasard dans la population totale. Le nombre de questionnaires par groupe est fixé à l'avance et, dans chaque groupe, les quotas par service ou établissement suivent les effectifs réels, avec au moins cinq personnes par unité. Les unités trop petites sont regroupées avec une unité voisine par sa fonction. Les enseignants et le PAT sont volontairement surreprésentés, car les étudiants forment la quasi-totalité de la population et 37,5 % seulement de l'échantillon.
 
-Dans chaque unité, le recrutement suit une logique de volontariat encadré. Le tiers neutre se rend dans les services, les salles des enseignants et les salles de cours, à des moments différents de la semaine, et propose le questionnaire jusqu'à ce que le quota soit atteint. Cette procédure n'est pas un tirage probabiliste aléatoire. Les marges d'erreur calculées pour chaque groupe (7 à 9 points à 95 %) ne sont donc que des repères, et les résultats décrivent les personnes interrogées sans être étendus mécaniquement à toute l'université. Le registre des questionnaires remis et rendus permet de calculer un taux de retour par groupe, rapporté au chapitre 9.
+Dans chaque unité, le recrutement suit une logique de volontariat encadré. Le tiers neutre se rend dans les services, les salles des enseignants et les salles de cours, à des moments différents de la semaine, et propose le questionnaire jusqu'à ce que le quota soit atteint. Cette procédure n'est pas un tirage probabiliste aléatoire. Les marges d'erreur calculées pour chaque groupe (4 à 6 points à 95 %) ne sont donc que des repères, et les résultats décrivent les personnes interrogées sans être étendus mécaniquement à toute l'université. Le registre des questionnaires remis et rendus permet de calculer un taux de retour par groupe, rapporté au chapitre 9.
 
 Les résultats sont présentés par groupe, car les trois groupes n'accomplissent pas les mêmes tâches. Lorsqu'une moyenne d'ensemble est donnée, chaque groupe y compte pour un tiers. Un redressement calé sur la population donnerait aux étudiants, qui en représentent environ 97 %, un poids tel que les réponses du personnel et des enseignants n'apparaîtraient plus dans le résultat. Il est donc réservé à une analyse de sensibilité. Pour une strate *h*, le poids brut s'exprime comme *w*~h~ = (*N*~h~ / *N*) / (*n*~h~ / *n*) [@ardilly_techniques_2006]. Dans cette formule, *N*~h~ désigne l'effectif réel du groupe dans la population UMG, *N* l'effectif total de la population cible, *n*~h~ le nombre de répondants du groupe dans l'échantillon et *n* l'effectif total exploitable. Les poids seront ensuite normalisés pour que leur moyenne soit égale à 1, afin de ne pas gonfler artificiellement la taille de l'échantillon. Les tableaux de résultats indiqueront si ce redressement modifie le sens, l'ampleur ou la significativité des relations observées. En cas d'écart notable, l'interprétation privilégiera la prudence et discutera explicitement l'effet de structure d'échantillon.
 
@@ -1079,12 +1079,12 @@ Le tableau 14 présente la répartition indicative de l'échantillon quantitatif
 
 : Tableau 14 : Répartition indicative de l'échantillon quantitatif (UMG)
 
-| Groupe | Population | Questionnaires valides visés | Questionnaires à distribuer | Unités de quota |
+| Groupe | Population | Questionnaires à distribuer | Questionnaires valides attendus | Unités de quota |
 |:-------|:----------:|:----------------------------:|:---------------------------:|:----------------|
-| PAT | 547 | 120 | 142 | Services centraux et établissements |
-| Enseignants | ≈ 500 | 100 | 118 | Établissements |
-| Étudiants | ≈ 40 000 | 180 | 212 | Établissements |
-| **Total UMG** | **≈ 41 047** | **400** | **472** | |
+| PAT | 552 | 350 | 298 | Services centraux et établissements |
+| Enseignants | 215 | 150 | 127 | Établissements |
+| Étudiants | ≈ 24 000 | 300 | 255 | Établissements |
+| **Total UMG** | **≈ 24 767** | **800** | **680** | |
 
 *Note : Les responsables institutionnels sont comptés dans le PAT ou dans les enseignants. Les quotas par service et par établissement seront fixés avant le lancement, à partir des effectifs fournis par le service des ressources humaines et par la scolarité centrale. Ils seront joints en annexe. La collecte veille aussi à la diversité des statuts (permanents, vacataires) et des années d'études.*
 
@@ -1094,18 +1094,18 @@ Le tableau 15 présente la répartition indicative de l'échantillon de cadrage 
 
 : Tableau 15 : Répartition indicative de l'échantillon de cadrage externe (cinq universités)
 
-| Université | PAT | Enseignants | Étudiants | Questionnaires valides visés | Questionnaires à distribuer |
+| Université | PAT | Enseignants | Étudiants | Questionnaires à distribuer | Questionnaires valides attendus |
 |:-----------|:---:|:-----------:|:---------:|:----------------------------:|:---------------------------:|
-| Université d'Antananarivo | 9 | 8 | 8 | 25 | 31 |
-| Université de Fianarantsoa | 5 | 5 | 5 | 15 | 18 |
-| Université de Toamasina | 5 | 5 | 5 | 15 | 18 |
-| Université d'Antsiranana | 5 | 5 | 5 | 15 | 18 |
-| Université de Toliara | 5 | 5 | 5 | 15 | 18 |
-| **Total cadrage externe** | **29** | **28** | **28** | **85** | **103** |
+| Université d'Antananarivo | 17 | 16 | 17 | 50 | 42 |
+| Université de Fianarantsoa | 17 | 16 | 17 | 50 | 42 |
+| Université de Toamasina | 17 | 16 | 17 | 50 | 42 |
+| Université d'Antsiranana | 17 | 16 | 17 | 50 | 42 |
+| Université de Toliara | 17 | 16 | 17 | 50 | 42 |
+| **Total cadrage externe** | **85** | **80** | **85** | **250** | **210** |
 
-*Note : Ces effectifs correspondent à la borne haute de la cible (60 à 85 questionnaires).*
+*Note : Les effectifs par groupe sont ceux des questionnaires à distribuer. Les trois groupes y ont presque le même poids, afin que chacun puisse être rapproché du même groupe à l'UMG.*
 
-Avec 15 à 25 réponses par université, ces données ne décrivent aucune université en particulier. L'analyse rapproche donc l'UMG des cinq autres universités réunies et ne compare pas les universités deux à deux. Pour une université donnée, seuls les résultats des trois groupes réunis sont publiés.
+Avec environ 42 réponses par université, ces données ne décrivent aucune université en particulier. L'analyse rapproche donc l'UMG des cinq autres universités réunies et ne compare pas les universités deux à deux. Pour une université donnée, seuls les résultats des trois groupes réunis sont publiés.
 
 ### 8.2.3. Plan d'échantillonnage qualitatif pour entretiens
 
@@ -1135,7 +1135,7 @@ La transition entre les deux phases sera formalisée dans une matrice QUAN -> QU
 
 La saturation théorique sera évaluée de manière concrète, entretien après entretien. Une matrice de saturation sera tenue pendant le codage, avec pour chaque entretien : identifiant anonymisé, catégorie d'acteur, service ou établissement, thèmes déjà présents, thèmes nouveaux, verbatims associés et décision de poursuite ou d'arrêt. La saturation sera considérée comme atteinte lorsqu'une série d'entretiens successifs n'apporte plus de thème substantiellement nouveau sur les dimensions centrales du modèle [@miles_qualitative_2014]. Les dimensions concernées sont la coordination informelle, les processus formels, l'appropriation, les compétences, les règles d'usage, le Shadow IT et le Shadow AI. Un seuil minimal de 25 entretiens exploitables est fixé avant collecte : en deçà, l'analyse qualitative sera considérée comme insuffisante pour soutenir la triangulation principale, même si quelques entretiens riches existent. Les 30 à 40 entretiens annoncés constituent donc la cible normale, tandis que 25 représente le seuil plancher de défendabilité qualitative.
 
-## 8.3. Pré-test et validation des instruments
+## 8.3. Validation des instruments
 
 Une enquête exploratoire, appelée D1, a précédé l'enquête principale. Elle a été conduite à l'UMG d'avril à juin 2026, en ligne et sur papier. Son questionnaire comptait neuf parties, dont 48 énoncés notés de 1 à 5. Il a circulé en deux versions, qui diffèrent sur la façon de décrire l'expérience du numérique. Le fichier a été mis en forme à la main après la collecte, et l'export d'origine n'est plus disponible.
 
@@ -1143,11 +1143,11 @@ Le fichier contient 293 lignes, dont 161 répètent exactement les réponses d'u
 
 D1 ne teste aucune hypothèse. Elle interrogeait peu les échanges quotidiens et ne comportait aucune partie sur l'organisation du service ni sur les règles. Ces manques ont guidé la construction du questionnaire principal. Comme une même personne a pu répondre aux deux enquêtes, les répondants ne sont jamais additionnés. Les résultats sont comparés par thème à la section 12.5.
 
-Les instruments ne seront pas utilisés directement sur le terrain sans vérification préalable. Un pré-test sera conduit avant la phase de collecte principale.
+Le questionnaire de l'enquête principale est distribué directement, sans pré-test auprès de répondants. Ce choix répond aux contraintes de calendrier de la collecte. Il comporte un risque, car une question mal comprise ne peut plus être corrigée une fois l'enquête lancée. Trois précautions réduisent ce risque sans le supprimer.
 
-Le pré-test du questionnaire ne se réduira pas à une relecture par l'encadrement. Il comprend trois étapes. Cinq personnes qui connaissent l'UMG classent les 36 tâches de la question 4 en « quotidien » ou « officiel », sans voir le classement prévu, et une tâche est conservée si quatre d'entre elles le confirment. Dix-huit personnes, six par groupe, remplissent ensuite le questionnaire seules, puis expliquent ce qui les a fait hésiter. Après correction, la fiche destinée aux autres universités est essayée par six personnes, deux par groupe. Ces essais servent à vérifier la clarté des formulations, la durée réelle, la compréhension des consignes et les questions qui posent problème (ambiguïté, double sens, termes mal compris). La durée observée sera indiquée dans la fiche d'information afin que les répondants sachent à quoi ils s'engagent.
+La première tient à la construction du questionnaire. Les réponses de D1 ont montré les thèmes qui manquaient, et les questions s'appuient sur les travaux présentés au chapitre 7. La deuxième porte sur la question 4. Pendant la collecte et avant toute analyse, cinq personnes qui connaissent l'UMG classent ses 36 tâches en « quotidien » ou « officiel », sans voir le classement prévu. Une tâche est conservée dans son score si quatre d'entre elles le confirment. La troisième est le contrôle des cinquante premiers questionnaires rendus. La durée de remplissage, les questions laissées vides, les réponses contradictoires et les remarques notées par l'enquêteur y sont relevées dès leur réception.
 
-Les règles de décision sont fixées avant le pré-test. Une question qui fait hésiter trois personnes est reformulée puis essayée de nouveau. Le questionnaire est raccourci si la moitié des personnes dépasse vingt minutes. Les termes les plus exposés (plateforme, sauvegarde, dossier en ligne, intelligence artificielle) seront vérifiés avec des personnes dont le français n'est pas la langue principale de travail. Si des difficultés apparaissent, une version bilingue français-malagasy sera préparée, traduite par une personne puis retraduite par une autre. Aucun alpha de Cronbach ne sera calculé sur dix-huit réponses, car l'estimation serait trop instable. La première vérification des échelles se fera sur les cent premiers questionnaires de l'enquête, sans examen des relations liées aux hypothèses et sans modification du questionnaire en cours de collecte.
+Le questionnaire n'est pas modifié en cours de collecte, afin que toutes les réponses restent comparables. Une question souvent laissée vide ou visiblement mal comprise est signalée au chapitre 9, puis retirée des scores dans une analyse de sensibilité. La première vérification des échelles se fera sur les cent premiers questionnaires de l'enquête, sans examen des relations liées aux hypothèses.
 
 Le guide d'entretien sera testé avec trois à cinq entretiens pilotes. Chaque entretien pilote donnera lieu à une note d'ajustement indiquant les questions conservées, reformulées, supprimées ou ajoutées. Le guide devra couvrir explicitement les trois hypothèses : coordination informelle et systèmes parallèles pour H1, poids relatif des facteurs matériels, humains et organisationnels pour H2, appropriation numérique et transformation effective des pratiques pour H3. Des versions adaptées seront préparées selon la catégorie d'acteur interrogée, afin de ne pas poser exactement les mêmes relances à un enseignant, à un personnel administratif et technique, à un responsable institutionnel ou à un étudiant.
 
@@ -1157,7 +1157,7 @@ La grille d'observation sera testée dans deux ou trois services pilotes. Ce tes
 
 La collecte de données se déroule en deux phases principales, conformément au design séquentiel explicatif [@creswell_designing_2018].
 
-La première phase est quantitative. Elle commence par le pré-test du questionnaire, suivi de l'administration à grande échelle à l'UMG (300 à 400 répondants) puis dans les cinq autres universités retenues comme cadrage externe (60 à 85 répondants). Cette phase dure environ deux mois (six à huit semaines de diffusion effective, conformément au tableau 17), en tenant compte des contraintes du calendrier universitaire. Les périodes d'examens, durant lesquelles enseignants et administratifs sont fortement sollicités, ainsi que les vacances, durant lesquelles une partie du personnel est absente, sont évitées. Le mois qui suit les vacances l'est aussi, car deux questions portent sur les trente derniers jours. La règle de clôture est fixée avant le lancement de la collecte : date butoir, nombre minimal de réponses exploitables par grande catégorie, décision prévue si la cible n'est pas atteinte. Cette règle est intégrée au plan d'analyse pré-enregistré afin d'éviter toute clôture opportuniste.
+La première phase est quantitative. Le questionnaire est distribué à l'UMG (800 exemplaires), puis dans les cinq autres universités retenues comme cadrage externe (250 exemplaires). Cette phase dure environ deux mois (six à huit semaines de diffusion effective, conformément au tableau 17), en tenant compte des contraintes du calendrier universitaire. Les périodes d'examens, durant lesquelles enseignants et administratifs sont fortement sollicités, ainsi que les vacances, durant lesquelles une partie du personnel est absente, sont évitées. Le mois qui suit les vacances l'est aussi, car deux questions portent sur les trente derniers jours. La règle de clôture est fixée avant le lancement de la collecte : date butoir, nombre minimal de réponses exploitables par grande catégorie, décision prévue si la cible n'est pas atteinte. Cette règle est intégrée au plan d'analyse pré-enregistré afin d'éviter toute clôture opportuniste.
 
 La deuxième phase est qualitative. Elle intervient après une première analyse des résultats quantitatifs, ce qui laisse un délai d'environ un mois entre les deux phases (mois 6-7 du chronogramme). Les entretiens semi-directifs (30 à 40) et les observations sont conduits sur une période d'environ deux mois (huit à dix semaines). Leur rôle n'est pas seulement d'illustrer les résultats statistiques. Ils doivent aussi les mettre à l'épreuve, les préciser et, lorsque le terrain le justifie, les contredire. Une divergence entre un score et un récit ne sera donc pas traitée comme une erreur à éliminer, mais comme une information sur les limites de la mesure ou sur la diversité des situations locales.
 
@@ -1170,12 +1170,11 @@ Le tableau 17 présente le chronogramme prévisionnel de la collecte de données
 | Phase | Activité | Période indicative | Durée |
 |:------|:---------|:-------------------|:------|
 | **Préparation** | Finalisation du questionnaire et du guide d'entretien | Mois 1 | 4 semaines |
-| | Pré-test des instruments (classement des tâches, 24 questionnaires, 3-5 entretiens pilotes) | Mois 2 | 3 semaines |
-| | Ajustement des instruments après pré-test | Mois 2 | 1 semaine |
-| **Phase 1 : Quantitative** | Distribution du questionnaire à l'UMG (300-400 répondants), puis deux passages de rappel | Mois 3-4 | 6-8 semaines |
-| | Distribution de la fiche unique dans les 5 universités de cadrage externe (60-85 répondants), puis rappel | Mois 4-5 | 4-6 semaines |
+| | Impression des questionnaires numérotés et formation du tiers neutre | Mois 2 | 2 semaines |
+| **Phase 1 : Quantitative** | Distribution du questionnaire à l'UMG (800 exemplaires), contrôle des 50 premiers retours, puis deux passages de rappel | Mois 2-4 | 6-8 semaines |
+| | Distribution de la fiche unique dans les 5 universités de cadrage externe (250 exemplaires), puis rappel | Mois 4-5 | 4-6 semaines |
 | | Saisie, double saisie de contrôle, nettoyage et premières analyses descriptives | Mois 5-6 | 4 semaines |
-| **Transition** | Analyse des résultats quantitatifs, matrice QUAN -> QUAL et ajustement du guide d'entretien | Mois 6-7 | 3-4 semaines |
+| **Transition** | Analyse des résultats quantitatifs, matrice QUAN -> QUAL, ajustement du guide d'entretien et 3 à 5 entretiens pilotes | Mois 6-7 | 3-4 semaines |
 | **Phase 2 : Qualitative** | Entretiens semi-directifs (30-40 entretiens) | Mois 7-9 | 8-10 semaines |
 | | Observations directes (8-12 séances) | Mois 7-9 | En parallèle |
 | | Retranscription et codage des entretiens | Mois 8-10 | En continu |
@@ -1276,7 +1275,7 @@ Les conditions, l'appropriation et les effets sont déclarés par la même perso
 
 Les résultats de H1, H2 et H3 seront présentés avec une analyse de sensibilité au redressement décrit en section 8.2.1. Les moyennes appariées, les régressions et, lorsque l'environnement statistique le permet, les équations du modèle de médiation seront recalculées avec les poids normalisés. Les divergences entre versions ne seront pas masquées ; elles seront discutées comme un effet possible de la composition de l'échantillon.
 
-Trois autres analyses de sensibilité compléteront ce dispositif. La première portera sur les énoncés : les analyses principales seront comparées aux résultats obtenus après retrait d'un énoncé problématique lorsque l'alpha-if-item-deleted, la compréhension issue du pré-test ou la distribution observée le justifie. La deuxième portera sur les règles de calcul des scores, avec un seuil de 80 % de lignes renseignées au lieu de la moitié. Le score officiel y sera aussi corrigé de la moyenne de chaque tâche, afin qu'un écart entre deux services ne vienne pas seulement de tâches différentes. La troisième portera sur les sous-groupes : les découpages par service ou établissement seront testés seulement lorsque l'effectif permet une interprétation raisonnable ; sinon, ils resteront descriptifs.
+Trois autres analyses de sensibilité compléteront ce dispositif. La première portera sur les énoncés : les analyses principales seront comparées aux résultats obtenus après retrait d'un énoncé problématique lorsque l'alpha-if-item-deleted, le contrôle des premiers retours ou la distribution observée le justifie. La deuxième portera sur les règles de calcul des scores, avec un seuil de 80 % de lignes renseignées au lieu de la moitié. Le score officiel y sera aussi corrigé de la moyenne de chaque tâche, afin qu'un écart entre deux services ne vienne pas seulement de tâches différentes. La troisième portera sur les sous-groupes : les découpages par service ou établissement seront testés seulement lorsque l'effectif permet une interprétation raisonnable ; sinon, ils resteront descriptifs.
 
 ### 8.7.5. Analyse de médiation
 
@@ -1288,7 +1287,7 @@ L'effet indirect (a x b) sera estimé par bootstrap, avec 5000 rééchantillonna
 
 Des analyses complémentaires pourront être conduites avec les modèles 7 ou 14 de médiation modérée [@hayes_mediation_2013], directement disponibles dans le module jAMM de Jamovi v.2.6, si des effets de modération sont suspectés. Le rôle modérateur de l'établissement ou de la catégorie d'acteur pourra alors être testé. Les modérateurs classiquement associés à UTAUT, notamment l'âge, le genre, l'expérience et l'ancienneté, seront d'abord introduits comme variables de contrôle descriptives. Compte tenu de l'effectif disponible dans certains sous-groupes, les tests formels de modération seront considérés comme complémentaires et exploratoires, non comme le cœur de la démonstration.
 
-Le plan d'analyse sera figé avant la collecte réelle des données. Il décrira pour chaque hypothèse les variables utilisées, les critères d'exclusion, les scores composites, les tests statistiques, les seuils de décision et les analyses complémentaires prévues. Il précisera aussi les décisions en cas d'échec des conditions d'application : test de Wilcoxon en remplacement du test t apparié si la distribution des différences s'écarte fortement de la normalité, régression robuste ou transformation exploratoire si les résidus présentent des anomalies majeures, interprétation descriptive si l'effectif d'un sous-groupe devient insuffisant. La règle de clôture de la collecte y sera également inscrite : date butoir, nombre de relances prévues, seuil minimal exploitable et conduite à tenir si la cible de 300 à 400 réponses UMG n'est pas atteinte. Ce document sera horodaté et déposé avant l'enquête sur l'Open Science Framework ou sur HAL, afin de distinguer clairement les analyses confirmatoires des analyses exploratoires. Cette démarche réduit le risque de *p-hacking* et de HARKing, c'est-à-dire la reformulation a posteriori d'hypothèses après observation des résultats [@nosek_preregistration_2018].
+Le plan d'analyse sera figé avant la collecte réelle des données. Il décrira pour chaque hypothèse les variables utilisées, les critères d'exclusion, les scores composites, les tests statistiques, les seuils de décision et les analyses complémentaires prévues. Il précisera aussi les décisions en cas d'échec des conditions d'application : test de Wilcoxon en remplacement du test t apparié si la distribution des différences s'écarte fortement de la normalité, régression robuste ou transformation exploratoire si les résidus présentent des anomalies majeures, interprétation descriptive si l'effectif d'un sous-groupe devient insuffisant. La règle de clôture de la collecte y sera également inscrite : date butoir, nombre de relances prévues, seuil minimal exploitable et conduite à tenir si la cible de 680 réponses exploitables à l'UMG n'est pas atteinte. Ce document sera horodaté et déposé avant l'enquête sur l'Open Science Framework ou sur HAL, afin de distinguer clairement les analyses confirmatoires des analyses exploratoires. Cette démarche réduit le risque de *p-hacking* et de HARKing, c'est-à-dire la reformulation a posteriori d'hypothèses après observation des résultats [@nosek_preregistration_2018].
 
 La figure 12 synthétise le pipeline de traitement des données. Elle explicite la chaîne d'évidence qui relie les données brutes, les analyses quantitatives et qualitatives, puis la triangulation finale.
 
@@ -1348,7 +1347,7 @@ La qualité d'une recherche mixte ne se mesure pas avec les mêmes critères que
 | Composante | Critère | Indicateur | Seuil ou procédure |
 |:-----------|:--------|:-----------|:-------------------|
 | **Quantitative** | Fiabilité interne | Alpha de Cronbach et oméga (questions 12, 14, 16 et 17) | ≥ 0,70 [@tashakkori_sage_2010] |
-| | Validité de contenu | Ancrage dans la littérature + classement des tâches + pré-test | 5 personnes pour le classement, 24 pour le pré-test, revue par experts et ajustement |
+| | Validité de contenu | Ancrage dans la littérature + classement des tâches + contrôle des premiers retours | 5 personnes pour le classement, 50 premiers questionnaires contrôlés, revue par experts |
 | | Qualité de la saisie | Double saisie de contrôle | 10 % des questionnaires, taux de désaccord rapporté |
 | | Validité de construit | Analyse factorielle exploratoire | Si *n* ≥ 200 |
 | | Conditions d'application | Tests préalables aux analyses inférentielles | Normalité, VIF, homoscédasticité, points influents |
@@ -1402,11 +1401,11 @@ Ce chapitre ouvre la troisième partie de la thèse, consacrée aux résultats. 
 
 À l'UMG, {{ENQ_RENDUS_UMG}} questionnaires ont été rendus sur {{ENQ_REMIS_UMG}} remis. Le registre des numéros donne un taux de retour de {{ENQ_RETOUR_P}} % pour le PAT, de {{ENQ_RETOUR_E}} % pour les enseignants et de {{ENQ_RETOUR_S}} % pour les étudiants. Dans les cinq autres universités, {{ENQ_RENDUS_EXT}} fiches ont été rendues sur {{ENQ_REMIS_EXT}}. Les questionnaires auxquels il manque plus de 20 % des réponses attendues ont été écartés ({{ENQ_ECARTES}}). L'analyse porte donc sur {{ENQ_N}} questionnaires, soit {{ENQ_N_UMG}} à l'UMG et {{ENQ_N_EXT}} dans les autres universités. La double saisie d'un questionnaire sur dix donne un taux de désaccord de {{ENQ_DESACCORD}} %.
 
-Ces effectifs se lisent au regard de la cible fixée au chapitre 8, soit 360 à 485 questionnaires exploitables, dont 300 à 400 à l'UMG. {{COM_CIBLE}}
+Ces effectifs se lisent au regard de la cible fixée au chapitre 8, soit environ 890 questionnaires exploitables, dont 680 à l'UMG. {{COM_CIBLE}}
 
 La portée des analyses dépend de cet effectif. H1 compare deux scores chez une même personne et peut être testée dans chaque groupe. H2 et H3 demandent davantage d'observations et portent sur l'ensemble des répondants de l'UMG. Les comparaisons par service, par établissement ou par année d'études restent descriptives. Les réponses des autres universités servent de repère extérieur et ne forment pas un échantillon national.
 
-L'échantillon est construit par quotas et ne reproduit pas la population. Les étudiants représentent environ 97 % de la population et 45 % de la cible, car le PAT et les enseignants sont volontairement surreprésentés. Les résultats sont donc présentés par groupe. Lorsqu'une moyenne d'ensemble est donnée, chaque groupe y compte pour un tiers. Le redressement calé sur la population est réservé à l'analyse de sensibilité de la section 11.4. Aucune cellule de moins de cinq personnes n'est publiée, et les modalités concernées sont regroupées.
+L'échantillon est construit par quotas et ne reproduit pas la population. Les étudiants représentent environ 97 % de la population et 37,5 % de l'échantillon prévu, car le PAT et les enseignants sont volontairement surreprésentés. Les résultats sont donc présentés par groupe. Lorsqu'une moyenne d'ensemble est donnée, chaque groupe y compte pour un tiers. Le redressement calé sur la population est réservé à l'analyse de sensibilité de la section 11.4. Aucune cellule de moins de cinq personnes n'est publiée, et les modalités concernées sont regroupées.
 
 Le Shadow IT n'est pas une variable du modèle. Ce chapitre décrit les conditions dans lesquelles il peut apparaître, c'est-à-dire l'équipement, la connexion, les savoir-faire, l'aide et les règles. Les outils personnels et les contournements (questions 6 et 18) sont décrits au chapitre 10, puis rapprochés des entretiens et des observations au chapitre 12.
 
@@ -2059,7 +2058,7 @@ Les analyses de sensibilité annoncées au chapitre 8 vérifient que les conclus
 
 La première recalcule les tests avec les poids normalisés, qui redonnent à chaque groupe son importance dans la population. {{COM_REDRESSEMENT}}
 
-La deuxième retire les énoncés jugés fragiles lors du pré-test ou de l'examen des échelles. {{COM_ENONCES}}
+La deuxième retire les énoncés jugés fragiles lors du contrôle des premiers retours ou de l'examen des échelles. {{COM_ENONCES}}
 
 La troisième change les règles de calcul des scores. Elle exige 80 % de lignes renseignées au lieu de la moitié, puis corrige le score officiel de la moyenne de chaque tâche. {{COM_REGLES_CALCUL}}
 
@@ -2425,7 +2424,7 @@ La troisième limite est liée à la nature transversale de l'étude. Le disposi
 
 La quatrième limite concerne la nature déclarative des scores. Les répondants décrivent leur propre usage du numérique, et cette description peut dépasser l'usage réellement visible. Plusieurs questions demandent des faits, comme la façon de réaliser une tâche ou le dernier document obtenu, afin de réduire ce biais. La triangulation avec les entretiens et les observations l'atténue sans le supprimer. Une mesure objective, fondée sur des traces informatiques ou des journaux d'activité des systèmes, serait complémentaire. Elle n'a pas été prévue dans ce dispositif, car elle demanderait un accès aux systèmes et un cadre de protection des données.
 
-La cinquième limite porte sur la compréhension des questions. Un énoncé rédigé en français n'est pas compris de la même manière par une personne habituée au registre universitaire et par une personne dont le français n'est pas la langue de travail quotidienne. Le pré-test sert à repérer les formulations difficiles, et les entretiens permettent de vérifier le sens donné à certaines réponses. Cette vérification reste partielle.
+La cinquième limite porte sur la compréhension des questions. Un énoncé rédigé en français n'est pas compris de la même manière par une personne habituée au registre universitaire et par une personne dont le français n'est pas la langue de travail quotidienne. Le questionnaire n'a pas été essayé auprès de répondants avant l'enquête. Le contrôle des premiers retours aide à repérer les questions difficiles, et les entretiens permettent de vérifier le sens donné à certaines réponses. Cette vérification reste partielle.
 
 La sixième limite est propre à l'analyse de médiation. Le modèle ne comporte qu'une variable médiatrice, l'appropriation, et les trois mesures viennent de la même personne au même moment. Une médiation multiple, avec plusieurs médiateurs parallèles tels que la culture de service ou l'animation locale, affinerait l'analyse et permettrait de décomposer plus finement les chemins d'influence. Ce prolongement exige un échantillon plus large que celui dont nous disposons et il constitue une piste pour les travaux à venir.
 

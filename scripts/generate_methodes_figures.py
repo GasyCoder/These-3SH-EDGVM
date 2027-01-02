@@ -154,24 +154,24 @@ def fig_ecosysteme_outils() -> Path:
 
 def fig_echantillon_instruments() -> Path:
     fig, (a, b) = plt.subplots(1, 2, figsize=(11.6, 4.3), gridspec_kw={"width_ratios": [1.22, 1], "wspace": 0.42})
-    groupes = ["PAT\n(547 à l'UMG)", "Enseignants\n(≈ 500 à l'UMG)", "Étudiants\n(≈ 40 000 à l'UMG)"]
-    umg, autres, h = [120, 100, 180], [29, 28, 28], 0.27
+    groupes = ["PAT\n(552 à l'UMG)", "Enseignants\n(215 à l'UMG)", "Étudiants\n(≈ 24 000 à l'UMG)"]
+    umg, autres, h = [350, 150, 300], [85, 80, 85], 0.27
     for i in range(3):
         a.barh(i - 0.16, umg[i], height=h, color=BLUE, label="UMG" if i == 0 else None, zorder=3)
         a.barh(i + 0.16, autres[i], height=h, color=ORANGE, label="Cinq autres universités" if i == 0 else None, zorder=3)
-        a.text(umg[i] + 3, i - 0.16, str(umg[i]), va="center", fontsize=9, color=INK)
-        a.text(autres[i] + 3, i + 0.16, str(autres[i]), va="center", fontsize=9, color=INK)
+        a.text(umg[i] + 6, i - 0.16, str(umg[i]), va="center", fontsize=9, color=INK)
+        a.text(autres[i] + 6, i + 0.16, str(autres[i]), va="center", fontsize=9, color=INK)
     a.set_yticks(range(3), groupes, fontsize=8.8, color=INK)
     a.invert_yaxis()
-    a.set_xlim(0, 210)
-    a.set_xticks([0, 50, 100, 150, 200])
+    a.set_xlim(0, 400)
+    a.set_xticks([0, 100, 200, 300, 400])
     a.tick_params(axis="x", labelsize=8.2, colors=MUTED, length=0)
     a.tick_params(axis="y", length=0)
     a.grid(axis="x", color=GRID, linewidth=0.6, zorder=0)
     for s in ("top", "right", "left"):
         a.spines[s].set_visible(False)
     a.spines["bottom"].set_color(GRID)
-    a.set_xlabel("Questionnaires valides visés", fontsize=8.6, color=INK)
+    a.set_xlabel("Questionnaires à distribuer", fontsize=8.6, color=INK)
     a.legend(loc="lower left", bbox_to_anchor=(-0.01, 1.0), ncol=2, frameon=False, fontsize=8.4, handlelength=1.1, handleheight=0.9, columnspacing=1.4, borderaxespad=0.2)
     lignes = ["Questionnaire", "Entretiens", "Observation", "Documents"]
     oui = {(0, 0), (0, 1), (0, 2), (1, 1), (1, 2), (2, 0), (3, 0), (3, 2)}
@@ -238,7 +238,7 @@ def fig_echantillonnage_mixte() -> Path:
         box(ax, 1.9, y, t, w=2.3, h=0.66, face=f, edge=c, bold=True)
     ax.text(1.9, 3.12, "Les responsables institutionnels\nrépondent dans leur groupe", ha="center", va="center", fontsize=7.8, color=INK)
     cadre(ax, 4.7, 2.75, 12.2, 6.7, "Cas principal : UMG")
-    box(ax, 6.5, 5.55, "Volet quantitatif\nquotas par groupe\n300-400 questionnaires", w=2.95, h=1.1, face=PALE_BLUE, edge=BLUE, bold=True)
+    box(ax, 6.5, 5.55, "Volet quantitatif\nquotas par groupe\n800 questionnaires", w=2.95, h=1.1, face=PALE_BLUE, edge=BLUE, bold=True)
     box(ax, 6.5, 3.6, "Volet qualitatif\nsélection intentionnelle\n30-40 entretiens", w=2.95, h=1.1, face=PALE_GREEN, edge=GREEN, bold=True)
     box(ax, 10.5, 5.55, "Tests statistiques\ncomparaisons,\nrégressions, médiation", w=2.7, h=1.1, face=WHITE, edge=BLUE)
     box(ax, 10.5, 3.6, "Saturation théorique\ncas contrastés,\nexplication des scores", w=2.7, h=1.1, face=WHITE, edge=GREEN)
@@ -246,7 +246,7 @@ def fig_echantillonnage_mixte() -> Path:
     arrow(ax, (3.62, 4.65), (4.98, 3.7), color=GREEN)
     arrow(ax, (8.02, 5.55), (9.1, 5.55), color=BLUE)
     arrow(ax, (8.02, 3.6), (9.1, 3.6), color=GREEN)
-    box(ax, 8.45, 1.3, "Cadrage externe : cinq autres universités publiques\n60-85 questionnaires auprès des trois mêmes groupes, 4-6 entretiens", w=7.4, h=0.85, face=PALE_ORANGE, edge=ORANGE, bold=True)
+    box(ax, 8.45, 1.3, "Cadrage externe : cinq autres universités publiques\n250 questionnaires auprès des trois mêmes groupes, 4-6 entretiens", w=7.4, h=0.85, face=PALE_ORANGE, edge=ORANGE, bold=True)
     arrow(ax, (8.45, 1.75), (8.45, 2.74), color=ORANGE, label="mise en perspective")
     return save(fig, "fig_methodes_echantillonnage_mixte.png")
 
@@ -268,9 +268,8 @@ def fig_chronogramme_collecte() -> Path:
 
     tasks = [
         ("Finalisation instruments", 1, 1.0, BLUE),
-        ("Pré-test instruments", 2, 0.75, BLUE),
-        ("Ajustement après pré-test", 2.75, 0.25, BLUE),
-        ("Questionnaire UMG", 3, 2.0, GREEN),
+        ("Impression et formation du tiers neutre", 2, 0.5, BLUE),
+        ("Questionnaire UMG", 2.5, 2.0, GREEN),
         ("Questionnaire universités comparatives", 4, 1.5, GREEN),
         ("Nettoyage et analyses descriptives", 5, 1.0, ORANGE),
         ("Transition QUAN -> QUAL", 6, 1.0, PURPLE),

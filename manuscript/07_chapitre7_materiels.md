@@ -20,7 +20,7 @@ Le tableau 6 recense les matériels physiques utilisés pour la collecte.
 | Clé USB de sauvegarde | Stockage sécurisé des données collectées | 32 Go minimum, chiffrée |
 | Dictaphone numérique | Enregistrement des entretiens semi-directifs | Qualité audio suffisante pour retranscription fidèle |
 | Téléphone portable | Enregistrement de secours, prise de photos (observation), communication avec les répondants | Fonction enregistreur vocal et appareil photo |
-| Questionnaires imprimés et numérotés | Collecte auprès de tous les répondants | 575 exemplaires prévus, et 24 pour le pré-test (format A4 recto verso, référence et QR code) |
+| Questionnaires imprimés et numérotés | Collecte auprès de tous les répondants | 1 050 exemplaires prévus (format A4 recto verso, référence et QR code) |
 | Enveloppes et urnes fermées | Remise et dépôt des questionnaires sans passer par un responsable | Une enveloppe par exemplaire |
 | Bloc-notes et stylos | Prise de notes pendant les observations et entretiens | Support de terrain complémentaire |
 | Appareil photo | Documentation visuelle des environnements de travail lors des observations | Pour illustrer l'état des équipements et des espaces |
@@ -80,12 +80,12 @@ La figure 9 précise la complémentarité des instruments. Le questionnaire prod
 
 | Instrument | Type de données | Cibles | Volume visé | Lien avec les questions de recherche |
 |:-----------|:---------------|:-------|:------------|:-------------------------------------|
-| Questionnaire structuré | Quantitatives (échelles, fréquences, faits) | PAT, enseignants et étudiants, responsables compris | 360-485 répondants | Q1, Q2, Q3 (test des hypothèses) |
+| Questionnaire structuré | Quantitatives (échelles, fréquences, faits) | PAT, enseignants et étudiants, responsables compris | 1 050 questionnaires distribués, environ 890 exploitables attendus | Q1, Q2, Q3 (test des hypothèses) |
 | Entretien semi-directif | Qualitatives (discours, récits) | Acteurs sélectionnés | 30-40 entretiens | Q2, Q3 (compréhension des logiques) |
 | Grille d'observation | Qualitatives (pratiques observées) | Services et postes de travail | 8-12 séances | Q1 (pratiques effectives) |
 | Analyse documentaire | Qualitatives (textes, rapports) | Documents institutionnels | Variable | Q1, Q3 (cadre formel et écarts) |
 
-Ces instruments seront stabilisés avant la collecte principale. Cinq personnes qui connaissent l'université vérifieront le classement des tâches de la question 4. Dix-huit personnes, six par groupe, essaieront le questionnaire de l'UMG, puis six autres la fiche destinée aux autres universités. Les guides d'entretien seront éprouvés par trois à cinq entretiens pilotes, et la grille d'observation sera testée dans deux ou trois services. Le chapitre 8 précise les critères de validation retenus : temps de remplissage, compréhension des questions et des termes techniques, couverture des trois hypothèses, qualité des relances et adéquation des catégories d'observation.
+Le questionnaire est distribué directement, sans pré-test auprès de répondants. Cinq personnes qui connaissent l'université vérifieront le classement des tâches de la question 4, et les cinquante premiers questionnaires rendus feront l'objet d'un contrôle particulier. Les guides d'entretien seront éprouvés par trois à cinq entretiens pilotes, et la grille d'observation sera testée dans deux ou trois services. Le chapitre 8 précise les critères de validation retenus : temps de remplissage, compréhension des questions et des termes techniques, couverture des trois hypothèses, qualité des relances et adéquation des catégories d'observation.
 
 ### 7.4.1. Questionnaire structuré
 
@@ -121,7 +121,7 @@ Les besoins prioritaires sont recueillis à la question 22. Chaque répondant ch
 
 Une case « non concerné » accompagne les douze tâches, et une case « je ne sais pas » accompagne les questions sur les règles, l'organisation, les effets et la durée des outils. Ces réponses sont distinguées des oublis lors de la saisie. Aucun énoncé n'est formulé en sens inverse, car une phrase négative se lit mal lorsque le français n'est pas la langue principale de travail. Le risque d'acquiescement, que les énoncés inversés servent habituellement à limiter, est réduit par la place donnée aux questions de fait.
 
-Chaque exemplaire porte une référence unique, par exemple D2-UMG-PAT-001, qui indique l'enquête, le lieu, le groupe et le numéro. Elle est répétée en haut de chaque page et dans un QR code. Elle identifie la fiche et non la personne. Elle permet de reclasser des feuilles séparées, de repérer une fiche saisie deux fois et d'exercer le droit de retrait décrit en section 8.6. Les formulations évitent le jargon technique et seront vérifiées pendant le pré-test auprès de personnes dont le français n'est pas la langue principale de travail.
+Chaque exemplaire porte une référence unique, par exemple D2-UMG-PAT-001, qui indique l'enquête, le lieu, le groupe et le numéro. Elle est répétée en haut de chaque page et dans un QR code. Elle identifie la fiche et non la personne. Elle permet de reclasser des feuilles séparées, de repérer une fiche saisie deux fois et d'exercer le droit de retrait décrit en section 8.6. Les formulations évitent le jargon technique, et l'enquêteur peut lire les questions à voix haute aux personnes qui le préfèrent.
 
 ### 7.4.2. Guide d'entretien semi-directif
 

@@ -184,7 +184,7 @@ Les analyses de sensibilité annoncées au chapitre 8 vérifient que les conclus
 
 La première recalcule les tests avec les poids normalisés, qui redonnent à chaque groupe son importance dans la population. {{COM_REDRESSEMENT}}
 
-La deuxième retire les énoncés jugés fragiles lors du pré-test ou de l'examen des échelles. {{COM_ENONCES}}
+La deuxième retire les énoncés jugés fragiles lors du contrôle des premiers retours ou de l'examen des échelles. {{COM_ENONCES}}
 
 La troisième change les règles de calcul des scores. Elle exige 80 % de lignes renseignées au lieu de la moitié, puis corrige le score officiel de la moyenne de chaque tâche. {{COM_REGLES_CALCUL}}
 
