@@ -4,5 +4,5 @@
 **Score IA** : 0/100 
 (Faible risque de détection IA)
 
-**Mots analysés** : 1961
+**Mots analysés** : 1950
 **Problèmes détectés** : 0
